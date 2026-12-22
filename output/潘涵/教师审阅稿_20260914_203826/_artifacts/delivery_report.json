@@ -1,0 +1,36 @@
+{
+  "delivery_status": "teacher_review",
+  "source_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_v7.docx",
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\教师审阅稿_20260914_203826\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究.docx",
+  "source_sha256": "d5ceeeccfaa0769cae1d32cd070cd7d9121f7ee91a3af3639842af1bb9c1eb6b",
+  "visual_validation": {
+    "available": true,
+    "passed": true,
+    "pages": [
+      {
+        "page": 2,
+        "entries": 27,
+        "right_edge_spread_pt": 0.205,
+        "passed": true
+      },
+      {
+        "page": 3,
+        "entries": 7,
+        "right_edge_spread_pt": 0.0,
+        "passed": true
+      }
+    ],
+    "source_sha256": "d5ceeeccfaa0769cae1d32cd070cd7d9121f7ee91a3af3639842af1bb9c1eb6b",
+    "checked_pages": [
+      1,
+      2,
+      5,
+      22
+    ],
+    "cover_labels_readable": true,
+    "body_page_start": 1,
+    "references_normal_baseline": true,
+    "remaining_scope": "教师审阅稿，非全专业项目验收；全部文献来源卡仍待完整复核"
+  },
+  "formal_eligible": false
+}

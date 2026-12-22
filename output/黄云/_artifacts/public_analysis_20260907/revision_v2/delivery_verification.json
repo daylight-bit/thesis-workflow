@@ -1,0 +1,393 @@
+{
+  "body_hanzi": 8352,
+  "missing_paragraphs": [],
+  "short_paragraphs": [],
+  "source_anchors_and_hashes_passed": true,
+  "source_checks": [
+    {
+      "reference_number": 1,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 2,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 3,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 4,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 5,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 6,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 7,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 8,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 9,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 10,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 11,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 12,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    }
+  ],
+  "reference_count": 12,
+  "web_reference_urls_present": true,
+  "citation_passed": true,
+  "renderers": {
+    "wps": {
+      "pages": 17,
+      "toc_passed": true,
+      "records": [
+        {
+          "title": "一、绪论",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（一）研究背景与意义",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（二）国内外研究现状",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（三）研究内容与方法",
+          "actual": 2,
+          "toc": 2,
+          "passed": true
+        },
+        {
+          "title": "二、骨科护士中医护理技术培训公开资料分析设计",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（一）分析对象与范围",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（二）分析内容与评价维度",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（三）资料整理与质量控制",
+          "actual": 4,
+          "toc": 4,
+          "passed": true
+        },
+        {
+          "title": "三、公开资料反映的中医护理技术培训现状及问题",
+          "actual": 4,
+          "toc": 4,
+          "passed": true
+        },
+        {
+          "title": "（一）培训需求与课程设置",
+          "actual": 4,
+          "toc": 4,
+          "passed": true
+        },
+        {
+          "title": "（二）实操带教与操作安全",
+          "actual": 5,
+          "toc": 5,
+          "passed": true
+        },
+        {
+          "title": "（三）考核反馈与培训后支持",
+          "actual": 6,
+          "toc": 6,
+          "passed": true
+        },
+        {
+          "title": "（四）现有培训管理的主要问题",
+          "actual": 6,
+          "toc": 6,
+          "passed": true
+        },
+        {
+          "title": "四、骨科护士中医护理技术培训问题的原因分析",
+          "actual": 7,
+          "toc": 7,
+          "passed": true
+        },
+        {
+          "title": "（一）需求分析与课程更新机制不完善",
+          "actual": 7,
+          "toc": 7,
+          "passed": true
+        },
+        {
+          "title": "（二）实操带教和安全核查不够细化",
+          "actual": 7,
+          "toc": 7,
+          "passed": true
+        },
+        {
+          "title": "（三）考核结果与课程改进衔接不足",
+          "actual": 8,
+          "toc": 8,
+          "passed": true
+        },
+        {
+          "title": "五、改进骨科护士中医护理技术培训的对策",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "（一）依据岗位需求设置分层课程",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "（二）完善实操带教和安全核查清单",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "（三）建立过程考核与反馈改进机制",
+          "actual": 10,
+          "toc": 10,
+          "passed": true
+        },
+        {
+          "title": "（四）加强培训后的技术支持",
+          "actual": 11,
+          "toc": 11,
+          "passed": true
+        },
+        {
+          "title": "六、结论",
+          "actual": 12,
+          "toc": 12,
+          "passed": true
+        },
+        {
+          "title": "参考文献",
+          "actual": 13,
+          "toc": 13,
+          "passed": true
+        }
+      ]
+    },
+    "lo": {
+      "pages": 18,
+      "toc_passed": true,
+      "records": [
+        {
+          "title": "一、绪论",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（一）研究背景与意义",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（二）国内外研究现状",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（三）研究内容与方法",
+          "actual": 2,
+          "toc": 2,
+          "passed": true
+        },
+        {
+          "title": "二、骨科护士中医护理技术培训公开资料分析设计",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（一）分析对象与范围",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（二）分析内容与评价维度",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（三）资料整理与质量控制",
+          "actual": 4,
+          "toc": 4,
+          "passed": true
+        },
+        {
+          "title": "三、公开资料反映的中医护理技术培训现状及问题",
+          "actual": 5,
+          "toc": 5,
+          "passed": true
+        },
+        {
+          "title": "（一）培训需求与课程设置",
+          "actual": 5,
+          "toc": 5,
+          "passed": true
+        },
+        {
+          "title": "（二）实操带教与操作安全",
+          "actual": 5,
+          "toc": 5,
+          "passed": true
+        },
+        {
+          "title": "（三）考核反馈与培训后支持",
+          "actual": 6,
+          "toc": 6,
+          "passed": true
+        },
+        {
+          "title": "（四）现有培训管理的主要问题",
+          "actual": 7,
+          "toc": 7,
+          "passed": true
+        },
+        {
+          "title": "四、骨科护士中医护理技术培训问题的原因分析",
+          "actual": 7,
+          "toc": 7,
+          "passed": true
+        },
+        {
+          "title": "（一）需求分析与课程更新机制不完善",
+          "actual": 7,
+          "toc": 7,
+          "passed": true
+        },
+        {
+          "title": "（二）实操带教和安全核查不够细化",
+          "actual": 8,
+          "toc": 8,
+          "passed": true
+        },
+        {
+          "title": "（三）考核结果与课程改进衔接不足",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "五、改进骨科护士中医护理技术培训的对策",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "（一）依据岗位需求设置分层课程",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "（二）完善实操带教和安全核查清单",
+          "actual": 10,
+          "toc": 10,
+          "passed": true
+        },
+        {
+          "title": "（三）建立过程考核与反馈改进机制",
+          "actual": 11,
+          "toc": 11,
+          "passed": true
+        },
+        {
+          "title": "（四）加强培训后的技术支持",
+          "actual": 12,
+          "toc": 12,
+          "passed": true
+        },
+        {
+          "title": "六、结论",
+          "actual": 13,
+          "toc": 13,
+          "passed": true
+        },
+        {
+          "title": "参考文献",
+          "actual": 14,
+          "toc": 14,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "word_sha256": "31df2791cee2a39e9ac05eef3a2e1b1fb859fdac84952373c0b09787e951e0f5",
+  "formal_eligible": false,
+  "delivered_word": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\黄云\\黄云_护理学论文正文（公开资料分析修订稿）.docx",
+  "verified_at": "2026-09-07T04:11:13",
+  "status": "公开资料分析修订稿",
+  "visual_review": "已检查两套渲染页面，未发现文字裁切、重叠、缺字；两端页数不同但各自目录对应。",
+  "remaining_issue": "原题为匿名机构现状调查，正文采用公开资料分析，研究方法调整尚无导师确认，不能标为可提交终稿。",
+  "platform_upload_performed": false
+}

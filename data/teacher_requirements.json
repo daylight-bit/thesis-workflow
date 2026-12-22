@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "teachers": {
+    "李岸": {
+      "teacher_name": "李岸",
+      "requirements": [
+        {
+          "id": "teacher_d239eba07902c6",
+          "instruction": "建议调整框架结构，增加“隆安县高标准管护协同堵点成因分析”，形成“现状—问题—成因—对策”完整逻辑链。",
+          "category": "structure",
+          "prevention": {
+            "type": "required_body_terms",
+            "values": [
+              "现状",
+              "问题",
+              "成因",
+              "对策"
+            ]
+          },
+          "source_feedback_ids": [
+            "advisor_screenshot_20260806_01"
+          ],
+          "resolved_revision_ids": [
+            "proposal_2545001202073_20260806_01"
+          ],
+          "status": "active",
+          "updated_at": "2026-08-06T22:49:04+08:00"
+        }
+      ],
+      "updated_at": "2026-08-06T22:49:04+08:00"
+    }
+  }
+}

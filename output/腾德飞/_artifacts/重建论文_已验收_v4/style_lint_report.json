@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "issue_count": 0,
+  "issues": [],
+  "metrics": {
+    "paragraph_count": 60,
+    "average_paragraph_length": 151.6,
+    "transition_counts": {
+      "首先": 1,
+      "其次": 0,
+      "再次": 0,
+      "最后": 1,
+      "综上所述": 0,
+      "值得注意的是": 0,
+      "需要指出的是": 0,
+      "另外": 0,
+      "此外": 0,
+      "与此同时": 0,
+      "总体而言": 0,
+      "总体来看": 0
+    },
+    "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+    "anchor_average_paragraph_length": 149.33,
+    "protected_phrases": [
+      "乡村振兴",
+      "协同治理",
+      "建后管护",
+      "高标准农田"
+    ],
+    "required_context_terms": [],
+    "redline_hits": [],
+    "ignored_term_like_repetitions": [
+      {
+        "phrase": "高标准农田建",
+        "count": 18
+      },
+      {
+        "phrase": "南宁市隆安县",
+        "count": 15
+      },
+      {
+        "phrase": "标准农田建后",
+        "count": 10
+      },
+      {
+        "phrase": "准农田建后管",
+        "count": 10
+      },
+      {
+        "phrase": "农田建后管护",
+        "count": 10
+      }
+    ],
+    "external_linters": {
+      "zhlint": false,
+      "language_tool_python": false
+    }
+  }
+}

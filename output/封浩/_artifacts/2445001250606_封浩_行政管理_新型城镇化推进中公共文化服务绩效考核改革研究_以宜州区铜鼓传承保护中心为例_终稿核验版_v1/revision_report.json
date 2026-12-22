@@ -1,0 +1,34 @@
+{
+  "available": true,
+  "request": {
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_终稿_20260412_v5.docx",
+    "school_profile": "guokai_default",
+    "instruction_text": "1. 按国家开放大学非学位毕业论文格式复核全文排版；\n2. 参考文献按正文中首次出现的次序排序并统一编号；\n3. 正文中的参考文献引用统一使用右上角上标。",
+    "revision_type": "format_only",
+    "metadata": {
+      "school_name": "国家开放大学",
+      "branch_school": "贵港开放大学",
+      "college": "贵港开放大学",
+      "learning_center": "桂平市学习中心",
+      "student_name": "封浩",
+      "student_id": "2445001250606",
+      "major": "行政管理",
+      "thesis_title": "新型城镇化推进中公共文化服务绩效考核改革研究——以宜州区铜鼓传承保护中心为例",
+      "advisor": "王浩",
+      "output_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩",
+      "output_stem": "2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_终稿核验版",
+      "format_requirement_docx": "F:\\xwechat_files\\wxid_4l2l13085fgc22_96f6\\msg\\file\\2026-04\\附件4：国家开放大学非学位毕业论文（设计）写作规范.docx"
+    },
+    "generated_replacements": {},
+    "revision_instructions": [
+      "1. 按国家开放大学非学位毕业论文格式复核全文排版；",
+      "2. 参考文献按正文中首次出现的次序排序并统一编号；",
+      "3. 正文中的参考文献引用统一使用右上角上标。"
+    ]
+  },
+  "applied_steps": [],
+  "instruction_count": 3,
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_终稿核验版_v1.docx",
+  "style_lint_passed": true,
+  "verification_overall_result": "FAIL"
+}

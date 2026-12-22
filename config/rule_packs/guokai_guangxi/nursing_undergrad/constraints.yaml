@@ -1,0 +1,80 @@
+enforce_required_sections: true
+required_sections:
+  - 绪论
+  - 结论
+min_reference_count: 12
+min_chapter_count: 5
+min_abstract_length: 300
+max_title_characters: 25
+min_keyword_count: 3
+max_keyword_count: 5
+min_body_characters: 8000
+max_body_characters: 9000
+min_source_evidence: 12
+forbid_reference_urls: true
+fallback_body_title: 正文
+visual_content_policy:
+  enabled: true
+  decision_required: false
+  require_source_refs: true
+  require_visible_source: true
+  require_prior_body_reference: true
+
+# 附件4要求目录自动更新并标至三级。本项目以最终渲染分页重建可见目录，
+# 重写后必须重新计算标题、层级和页码，最多三轮；任一轮不收敛即不交付。
+toc_policy:
+  required_depth: 3
+  require_final_pagination_convergence: true
+  require_visible_title_level_page_match: true
+
+# 护理学正文只允许公开资料、规范、指南和已核验文献支持的主张。
+# 未提供合法原始资料时，禁止写入病例、样本量、疗效比较、满意度、随访率、
+# 访谈结论或科室内部指标；不能以“案例研究”为名编造临床实证结果。
+nursing_truth_policy:
+  prohibit_fabricated_clinical_data: true
+  prohibit_unverified_patient_cases: true
+  prohibit_unverified_effect_claims: true
+  allowed_methods_without_original_data:
+    - 文献研究法
+    - 指南与规范文本分析法
+    - 公开案例资料分析法
+  required_case_source_count: 2
+  require_named_real_healthcare_entity: true
+  # 默认仍要求真实可核验机构。只有导师原始意见明确要求匿名，并已在任务合同
+  # 中登记截图/批注意见证据时，才允许使用“某医院/某妇幼保健院”。
+  allow_anonymized_entity_when_advisor_requires: true
+  anonymized_entity_requires_evidence_case_entity: true
+
+# 护理默认只提供小切口、公开证据可支撑的题目。用户没有提供合法原始资料时，
+# 不能把病例比较、问卷、疗效或满意度分析作为论文研究设计。
+nursing_topic_complexity_policy:
+  default_level: low_public_evidence
+  required_focus_terms:
+    - 健康教育
+    - 宣教
+    - 培训
+    - 操作规范
+    - 服务流程
+    - 随访提醒
+    - 出院指导
+  prohibited_without_original_data:
+    - 疗效
+    - 干预效果
+    - 随机对照
+    - 满意度
+    - 生活质量
+    - 影响因素
+    - 风险预测
+    - 临床路径
+    - 并发症
+    - 效果评价
+  permitted_methods_without_original_data:
+    - 文献研究法
+    - 指南与规范文本分析法
+    - 公开案例资料分析法
+
+reference_diversity_policy:
+  min_distinct_issuers: 6
+  max_same_issuer_references: 3
+  max_same_publication_year_references: 5
+  min_academic_reference_count: 5

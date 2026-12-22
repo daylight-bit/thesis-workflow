@@ -1,0 +1,25 @@
+{
+  "task_id": "20260424_153225_revision_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例",
+  "memory_bucket": "国家开放大学__行政管理__thesis",
+  "memory_hits": [],
+  "observed_count": 2,
+  "observed_rule_ids": [
+    "rule_95aafa731478",
+    "rule_6d55d80f2cdb"
+  ],
+  "verification_gate_summary": {
+    "passed": false,
+    "overall_result": "FAIL",
+    "check_count": 37,
+    "failed_checks": [
+      "proposal_alignment_compliant"
+    ],
+    "render_validation_required": true,
+    "render_validation_passed": true,
+    "style_lint_passed": true,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "full_render_regression_confirmed": false
+  },
+  "updated_at": "2026-04-24T15:33:21"
+}

@@ -1,0 +1,32 @@
+student:
+  school: "国家开放大学"
+  branch_school: "贵港开放大学"
+  learning_center: "桂平市学习中心"
+  name: "封浩"
+  student_id: "2445001250606"
+  major: "行政管理"
+  education_level: "本科"
+  is_degree: false
+  supervisor: ""
+
+task:
+  topic: "新型城镇化推进中公共文化服务绩效考核改革研究——以宜州区铜鼓传承保护中心为例"
+  mode: "both"
+  strict_references: true
+  reference_threshold: 12
+  offline_mode: false
+
+user_references_path: ""   # 用户后续提供时填写
+user_content_path: ""      # 用户后续提供时填写
+
+generation:
+  mode: auto
+  use_topic_lit_finder: true
+  ai_engine: "codex"
+  subsection_word_count: [800, 1200]
+  abstract_word_count: [300, 500]
+  chapter_retry_limit: 3
+  offline_proposal_fallback: true
+  allow_partial_thesis: true
+  reference_threshold: 12
+  stage_timeout_seconds: 900

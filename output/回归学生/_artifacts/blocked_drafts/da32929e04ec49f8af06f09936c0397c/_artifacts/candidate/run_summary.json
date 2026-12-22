@@ -1,0 +1,2940 @@
+{
+  "generation_mode": "auto",
+  "mode": "thesis",
+  "trellis_task_id": "20260922_234642_thesis_基层治理视角下行政管理效能优化研究",
+  "memory_hits": [],
+  "promoted_rule_ids": [],
+  "use_topic_lit_finder": false,
+  "school_profile": "guokai_guangxi_administration_undergrad",
+  "request_summary": {
+    "mode": "thesis",
+    "school_profile": "guokai_guangxi_administration_undergrad",
+    "task_id": "20260922_234642_thesis_基层治理视角下行政管理效能优化研究",
+    "memory_bucket": "guokai_guangxi__administration__thesis",
+    "source_docx": "",
+    "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\candidate.docx",
+    "metadata": {
+      "school_name": "国家开放大学广西分部",
+      "branch_school": "国家开放大学广西分部",
+      "college": "国家开放大学广西分部",
+      "learning_center": "学习中心",
+      "student_name": "回归学生",
+      "student_id": "20260001",
+      "major": "行政管理",
+      "advisor": "回归导师",
+      "education_level": "本科",
+      "degree_type": "",
+      "is_degree": null,
+      "thesis_title": "基层治理视角下行政管理效能优化研究",
+      "keywords": [
+        "行政管理",
+        "基层治理",
+        "治理效能"
+      ],
+      "keywords_en": [],
+      "abstract_cn": "本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程冗余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基础上，结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨部门协同、强化数据治理、健全绩效评价与监督问责机制等对策，形成较为完整的基层治理效能分析框架。\n\n研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层服务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计数字作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基础，区分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅依赖单一部门压缩办理时限，还应建立职责清单、问题派单、限时处置、结果复核和群众评价相衔接的闭环机制。本文的结论可为县域政务服务优化和基层治理协同提供可操作的分析参考。",
+      "abstract_en": "",
+      "acknowledgement_text": "",
+      "advisor_title": "",
+      "require_proposal_teacher_approval": null,
+      "quality_profile": "demo",
+      "approval": {},
+      "research_scope": {},
+      "source_evidence": [],
+      "software_project_evidence": {},
+      "proposal_docx_path": "",
+      "similarity_audit": {
+        "schema_version": 1,
+        "scope": "internal_project_similarity_only",
+        "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+        "engine": "rapidfuzz",
+        "thresholds": {
+          "fuzzy_ratio": 92.0,
+          "shingle_overlap": 0.58
+        },
+        "audited_paragraph_count": 3,
+        "skipped_protected_or_short_count": 2,
+        "high_risk_count": 0,
+        "requires_rewrite_confirmation": false,
+        "passed": true,
+        "matches": []
+      },
+      "similarity_rewrite_confirmed": false
+    },
+    "content": {
+      "body_section_titles": [
+        "绪论",
+        "相关概念与理论基础",
+        "现状与问题分析",
+        "对策建议",
+        "结论"
+      ]
+    },
+    "references": [
+      "[1] 基层治理效能研究[J]. 公共管理研究, 2024(1): 1-3.",
+      "[2] 数字政府协同机制研究[J]. 行政论坛, 2024(2): 4-6.",
+      "[3] 政务服务流程再造研究[J]. 公共行政评论, 2023(3): 7-9.",
+      "[4] 县域公共服务供给研究[J]. 中国行政管理, 2022(4): 10-12.",
+      "[5] 基层治理现代化研究[J]. 社会治理, 2021(5): 13-15.",
+      "[1] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.",
+      "[2] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.",
+      "[3] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.",
+      "[4] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12.",
+      "[5] 公共服务评价研究[J]. 国家治理, 2023(5): 13-15.",
+      "[6] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.",
+      "[7] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.",
+      "[8] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.",
+      "[9] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.",
+      "[10] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.",
+      "[11] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.",
+      "[12] 县域治理现代化研究[J]. 社会治理, 2022(12): 34-36."
+    ],
+    "revision_instructions": [],
+    "rule_pack_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad",
+    "content_source_path": "E:\\Codex\\Generated\\Temp\\rule_pack_final_build_s24x8v5s\\content.md",
+    "rewrite_policy": {
+      "mode": "off",
+      "style_anchor_count": 1
+    },
+    "import_options": {
+      "source_type": "md",
+      "strict_scope": true
+    },
+    "truth_sources": {
+      "school_profile": "guokai_guangxi_administration_undergrad",
+      "official_template_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "source_docx": "E:\\Codex\\Generated\\Temp\\rule_pack_final_build_s24x8v5s\\content.md",
+      "proposal_docx_path": "",
+      "mentor_instructions": [],
+      "expected_output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\candidate.docx",
+      "official_baseline_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+      "official_baseline_signature": {
+        "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "table_count": 1,
+        "section_count": 4,
+        "toc_field_count": 14,
+        "page_number_field_count": 5,
+        "has_reference_page_break_before_title": true,
+        "first_table_shape": [
+          1,
+          6
+        ],
+        "first_table_texts": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "cover_table_key_labels": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "front_matter_titles": [
+          "目录",
+          "摘要",
+          "参考文献"
+        ],
+        "front_matter_positions": {
+          "目录": 0,
+          "摘要": 18,
+          "参考文献": 34
+        },
+        "section_page_number_formats": [
+          "",
+          "lowerRoman",
+          "",
+          ""
+        ],
+        "section_page_number_starts": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "section_layouts": [
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.54,
+            "bottom_margin_cm": 2.54,
+            "left_margin_cm": 3.17,
+            "right_margin_cm": 3.17,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 1.75
+          }
+        ],
+        "heading_titles": [
+          "目录",
+          "摘要",
+          "一、",
+          "（一）",
+          "二、",
+          "（一）",
+          "1.1 4级标题",
+          "参考文献"
+        ]
+      },
+      "runtime_template_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "runtime_template_signature": {
+        "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "table_count": 1,
+        "section_count": 4,
+        "toc_field_count": 14,
+        "page_number_field_count": 5,
+        "has_reference_page_break_before_title": true,
+        "first_table_shape": [
+          1,
+          6
+        ],
+        "first_table_texts": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "cover_table_key_labels": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "front_matter_titles": [
+          "目录",
+          "摘要",
+          "参考文献"
+        ],
+        "front_matter_positions": {
+          "目录": 0,
+          "摘要": 18,
+          "参考文献": 34
+        },
+        "section_page_number_formats": [
+          "",
+          "lowerRoman",
+          "",
+          ""
+        ],
+        "section_page_number_starts": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "section_layouts": [
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.54,
+            "bottom_margin_cm": 2.54,
+            "left_margin_cm": 3.17,
+            "right_margin_cm": 3.17,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 1.75
+          }
+        ],
+        "heading_titles": [
+          "目录",
+          "摘要",
+          "一、",
+          "（一）",
+          "二、",
+          "（一）",
+          "1.1 4级标题",
+          "参考文献"
+        ]
+      },
+      "official_template_baseline_check": true,
+      "official_template_baseline_mismatches": [],
+      "writing_spec_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\国家开放大学非学位毕业论文（设计）写作规范.docx",
+      "writing_spec_available": true,
+      "writing_spec_sha256": "b949f378555c29e69ccdeee90965d95bbc7acec3c6d101c2cb474e27d84a632e",
+      "writing_spec_mode": "writing_citation_reference_rules",
+      "metadata_path": "E:\\Codex\\Generated\\Temp\\rule_pack_final_build_s24x8v5s\\metadata.json",
+      "references_path": "E:\\Codex\\Generated\\Temp\\rule_pack_final_build_s24x8v5s\\references.json",
+      "rule_pack_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad"
+    },
+    "preloaded_rule_refs": [],
+    "material_manifest": {
+      "schema_version": 1,
+      "task_id": "",
+      "materials": [],
+      "conflicts": [],
+      "unclassified_paths": [],
+      "ready_for_final_build": false
+    },
+    "document_spec": {
+      "schema_version": 2,
+      "resolved": {
+        "page": {
+          "margins_cm": {
+            "top": 2.6,
+            "bottom": 2.6,
+            "left": 3.0,
+            "right": 3.0,
+            "header": 1.8,
+            "footer": 1.8
+          }
+        },
+        "body": {
+          "first_line_indent_cm": 0.74,
+          "line_spacing": 1.5,
+          "line_spacing_mode": "multiple"
+        },
+        "headings": {
+          "level_1": {
+            "font_size_pt": 18.0,
+            "bold": true,
+            "alignment": "left",
+            "font_east_asia": null
+          },
+          "level_2": {
+            "font_size_pt": 15.0,
+            "bold": true,
+            "alignment": "left",
+            "font_east_asia": null
+          },
+          "level_3": {
+            "font_size_pt": 12.0,
+            "bold": true,
+            "alignment": "left",
+            "font_east_asia": "黑体"
+          },
+          "level_4": {
+            "font_size_pt": 12.0,
+            "bold": true,
+            "alignment": "left",
+            "font_east_asia": "楷体"
+          }
+        },
+        "page_number": {
+          "front_matter_enabled": true,
+          "body_enabled": true,
+          "body_start": 1
+        },
+        "toc": {
+          "require_auto_field": true,
+          "page_break_after": true
+        },
+        "document_type": "thesis"
+      },
+      "provenance": {
+        "page.margins_cm.top": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page.margins_cm.bottom": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page.margins_cm.left": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page.margins_cm.right": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page.margins_cm.header": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page.margins_cm.footer": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "body.first_line_indent_cm": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "body.line_spacing": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "body.line_spacing_mode": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_1.font_size_pt": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_1.bold": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_1.alignment": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_1.font_east_asia": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_2.font_size_pt": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_2.bold": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_2.alignment": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_2.font_east_asia": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_3.font_size_pt": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_3.bold": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_3.alignment": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_3.font_east_asia": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_4.font_size_pt": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_4.bold": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_4.alignment": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_4.font_east_asia": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page_number.front_matter_enabled": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page_number.body_enabled": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page_number.body_start": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "toc.require_auto_field": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "toc.page_break_after": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "document_type": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_administration_undergrad",
+          "official": false,
+          "priority": 20
+        }
+      },
+      "reference_hints": {},
+      "conflicts": [],
+      "requires_confirmation": false,
+      "ready_for_final_build": true,
+      "profile_name": "guokai_guangxi_administration_undergrad",
+      "document_type": "thesis",
+      "layer_count": 1
+    },
+    "task_package": {
+      "schema_version": 1,
+      "task_id": "",
+      "mode": "thesis",
+      "user_request": "",
+      "scope": {
+        "school": "国家开放大学广西分部",
+        "major": "行政管理",
+        "document_type": "thesis"
+      },
+      "student": {
+        "school_name": "国家开放大学广西分部",
+        "branch_school": "国家开放大学广西分部",
+        "college": "国家开放大学广西分部",
+        "learning_center": "学习中心",
+        "student_name": "回归学生",
+        "student_id": "20260001",
+        "major": "行政管理",
+        "advisor": "回归导师",
+        "education_level": "本科",
+        "degree_type": "",
+        "is_degree": null,
+        "thesis_title": "基层治理视角下行政管理效能优化研究",
+        "keywords": [
+          "行政管理",
+          "基层治理",
+          "治理效能"
+        ],
+        "keywords_en": [],
+        "abstract_cn": "本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程冗余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基础上，结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨部门协同、强化数据治理、健全绩效评价与监督问责机制等对策，形成较为完整的基层治理效能分析框架。\n\n研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层服务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计数字作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基础，区分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅依赖单一部门压缩办理时限，还应建立职责清单、问题派单、限时处置、结果复核和群众评价相衔接的闭环机制。本文的结论可为县域政务服务优化和基层治理协同提供可操作的分析参考。",
+        "abstract_en": "",
+        "acknowledgement_text": "",
+        "advisor_title": "",
+        "require_proposal_teacher_approval": null,
+        "quality_profile": "demo",
+        "approval": {},
+        "research_scope": {},
+        "source_evidence": [],
+        "software_project_evidence": {},
+        "proposal_docx_path": "",
+        "similarity_audit": {
+          "schema_version": 1,
+          "scope": "internal_project_similarity_only",
+          "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+          "engine": "rapidfuzz",
+          "thresholds": {
+            "fuzzy_ratio": 92.0,
+            "shingle_overlap": 0.58
+          },
+          "audited_paragraph_count": 3,
+          "skipped_protected_or_short_count": 2,
+          "high_risk_count": 0,
+          "requires_rewrite_confirmation": false,
+          "passed": true,
+          "matches": []
+        },
+        "similarity_rewrite_confirmed": false
+      },
+      "material_manifest": {
+        "schema_version": 1,
+        "task_id": "",
+        "materials": [],
+        "conflicts": [],
+        "unclassified_paths": [],
+        "ready_for_final_build": false
+      },
+      "document_spec": {
+        "schema_version": 2,
+        "resolved": {
+          "page": {
+            "margins_cm": {
+              "top": 2.6,
+              "bottom": 2.6,
+              "left": 3.0,
+              "right": 3.0,
+              "header": 1.8,
+              "footer": 1.8
+            }
+          },
+          "body": {
+            "first_line_indent_cm": 0.74,
+            "line_spacing": 1.5,
+            "line_spacing_mode": "multiple"
+          },
+          "headings": {
+            "level_1": {
+              "font_size_pt": 18.0,
+              "bold": true,
+              "alignment": "left",
+              "font_east_asia": null
+            },
+            "level_2": {
+              "font_size_pt": 15.0,
+              "bold": true,
+              "alignment": "left",
+              "font_east_asia": null
+            },
+            "level_3": {
+              "font_size_pt": 12.0,
+              "bold": true,
+              "alignment": "left",
+              "font_east_asia": "黑体"
+            },
+            "level_4": {
+              "font_size_pt": 12.0,
+              "bold": true,
+              "alignment": "left",
+              "font_east_asia": "楷体"
+            }
+          },
+          "page_number": {
+            "front_matter_enabled": true,
+            "body_enabled": true,
+            "body_start": 1
+          },
+          "toc": {
+            "require_auto_field": true,
+            "page_break_after": true
+          },
+          "document_type": "thesis"
+        },
+        "provenance": {
+          "page.margins_cm.top": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page.margins_cm.bottom": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page.margins_cm.left": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page.margins_cm.right": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page.margins_cm.header": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page.margins_cm.footer": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "body.first_line_indent_cm": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "body.line_spacing": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "body.line_spacing_mode": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_1.font_size_pt": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_1.bold": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_1.alignment": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_1.font_east_asia": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_2.font_size_pt": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_2.bold": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_2.alignment": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_2.font_east_asia": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_3.font_size_pt": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_3.bold": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_3.alignment": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_3.font_east_asia": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_4.font_size_pt": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_4.bold": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_4.alignment": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_4.font_east_asia": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page_number.front_matter_enabled": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page_number.body_enabled": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page_number.body_start": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "toc.require_auto_field": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "toc.page_break_after": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "document_type": {
+            "scope": "school",
+            "source_id": "profile:guokai_guangxi_administration_undergrad",
+            "official": false,
+            "priority": 20
+          }
+        },
+        "reference_hints": {},
+        "conflicts": [],
+        "requires_confirmation": false,
+        "ready_for_final_build": true,
+        "profile_name": "guokai_guangxi_administration_undergrad",
+        "document_type": "thesis",
+        "layer_count": 1
+      },
+      "approvals": {},
+      "delivery_requirements": {},
+      "confirmation_policy": {
+        "formal_requested": false
+      },
+      "unresolved": {
+        "material_paths": [],
+        "rule_conflicts": [],
+        "confirmations_required": []
+      },
+      "formal_ready": false,
+      "ready_for_execution": true,
+      "compatibility_draft": true,
+      "task_package_hash": "bf5e9784a759d83f583b022cb9af851536896cc2146e91aa76eb1ff38e7948b8"
+    }
+  },
+  "stage_summary": {
+    "build_final_document": {
+      "status": "success",
+      "elapsed_sec": 34.382
+    },
+    "rule_pack": {
+      "status": "success",
+      "profile_name": "guokai_guangxi_administration_undergrad"
+    },
+    "import": {
+      "status": "success",
+      "source_type": "md"
+    },
+    "rewrite": {
+      "status": "success",
+      "mode": "off"
+    },
+    "document": {
+      "status": "success",
+      "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\candidate.docx"
+    },
+    "finalize_deliverable": {
+      "status": "success",
+      "report": {
+        "available": true,
+        "toc_sync": {
+          "available": true,
+          "entries": [
+            {
+              "title": "一、绪论",
+              "normalized_title": "绪论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "二、相关概念与理论基础",
+              "normalized_title": "相关概念与理论基础",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "三、现状与问题分析",
+              "normalized_title": "现状与问题分析",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "四、对策建议",
+              "normalized_title": "对策建议",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "五、结论",
+              "normalized_title": "结论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "参考文献",
+              "normalized_title": "参考文献",
+              "level": 1,
+              "page_number": 2,
+              "page_label": "2"
+            }
+          ],
+          "body_start_page_number": 1,
+          "pagination_backend": "wps_com",
+          "included_front_matter_titles_in_toc": []
+        },
+        "toc_rewrite": {
+          "available": true,
+          "entry_count": 6
+        },
+        "toc_visible_check": {
+          "available": true,
+          "passed": true,
+          "expected_entry_count": 6,
+          "visible_entry_count": 6,
+          "mismatches": [],
+          "expected_entries": [
+            {
+              "title": "一、绪论",
+              "normalized_title": "绪论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "二、相关概念与理论基础",
+              "normalized_title": "相关概念与理论基础",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "三、现状与问题分析",
+              "normalized_title": "现状与问题分析",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "四、对策建议",
+              "normalized_title": "对策建议",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "五、结论",
+              "normalized_title": "结论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "参考文献",
+              "normalized_title": "参考文献",
+              "level": 1,
+              "page_number": 2,
+              "page_label": "2"
+            }
+          ],
+          "visible_entries": [
+            {
+              "title": "一、绪论",
+              "normalized_title": "绪论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "二、相关概念与理论基础",
+              "normalized_title": "相关概念与理论基础",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "三、现状与问题分析",
+              "normalized_title": "现状与问题分析",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "四、对策建议",
+              "normalized_title": "对策建议",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "五、结论",
+              "normalized_title": "结论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "参考文献",
+              "normalized_title": "参考文献",
+              "level": 1,
+              "page_number": 2,
+              "page_label": "2"
+            }
+          ]
+        },
+        "toc_convergence": {
+          "available": true,
+          "passed": true,
+          "rounds": [
+            {
+              "round": 1,
+              "target_entry_count": 6,
+              "recomputed_entry_count": 6,
+              "pagination_backend": "wps_com",
+              "signatures_match": true,
+              "recompute_reason": ""
+            }
+          ],
+          "max_rounds": 3,
+          "reason": ""
+        },
+        "front_matter_boundary_cleanup": {
+          "available": true,
+          "removed_paragraph_count": 0,
+          "section_boundary_found": true,
+          "elapsed_sec": 0.017
+        },
+        "front_matter_cleanup": {
+          "available": true,
+          "removed_paragraph_count": 0,
+          "page_break_before_set": false
+        },
+        "citation_seed": {
+          "available": true,
+          "seeded": false,
+          "reason": "body_citations_already_present",
+          "existing_citation_count": 12,
+          "reference_count": 17
+        },
+        "citation_density_rewrite": {
+          "available": true,
+          "changed_paragraph_count": 0
+        },
+        "reference_order_normalization": {
+          "available": true,
+          "changed_body_paragraph_count": 4,
+          "changed_reference_count": 12,
+          "cited_numbers": [
+            6,
+            7,
+            1,
+            8,
+            9,
+            2,
+            10,
+            11,
+            3,
+            4,
+            12,
+            5
+          ],
+          "reference_numbers": [
+            6,
+            7,
+            1,
+            8,
+            9,
+            2,
+            10,
+            11,
+            3,
+            4,
+            12,
+            5
+          ],
+          "mapping": {
+            "6": 1,
+            "7": 2,
+            "1": 3,
+            "8": 4,
+            "9": 5,
+            "2": 6,
+            "10": 7,
+            "11": 8,
+            "3": 9,
+            "4": 10,
+            "12": 11,
+            "5": 12
+          },
+          "appendix_page_break_inserted": false
+        },
+        "heading_bridge_rewrite": {
+          "available": true,
+          "inserted_paragraph_count": 0,
+          "replaced_paragraph_count": 0,
+          "override_count": 0
+        },
+        "page_number_normalization": {
+          "available": true,
+          "changed_section_count": 0,
+          "changed_section_indexes": [],
+          "toc_present": true,
+          "abstract_present": true,
+          "first_front_matter_index": 1,
+          "body_section_index": 3,
+          "section_page_number_types": [
+            {
+              "format": "",
+              "start": null
+            },
+            {
+              "format": "upperRoman",
+              "start": 1
+            },
+            {
+              "format": "upperRoman",
+              "start": null
+            },
+            {
+              "format": "decimal",
+              "start": 1
+            }
+          ]
+        },
+        "proposal_alignment": {
+          "available": false,
+          "passed": true,
+          "message": "未检测到对应开题报告，跳过开题一致性校验。"
+        },
+        "static_toc_enabled": true,
+        "included_front_matter_titles_in_toc": [],
+        "phase_timings": {
+          "front_matter_boundary_preflight_sec": 0.017,
+          "word_fields_pre_finalize_sec": 2.33,
+          "word_fields_post_citation_normalization_sec": 2.214,
+          "word_fields_post_toc_rewrite_1_sec": 2.187,
+          "finalize_deliverable_sec": 17.13
+        },
+        "word_field_updates": [
+          {
+            "available": false,
+            "success": false,
+            "backend": "word_com",
+            "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+            "elapsed_sec": 2.33,
+            "timed_out_stage": "",
+            "phase_timings": {
+              "word_fields_update_sec": 2.33
+            },
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "returncode": 0,
+            "stage": "word_fields_pre_finalize"
+          },
+          {
+            "available": false,
+            "success": false,
+            "backend": "word_com",
+            "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+            "elapsed_sec": 2.214,
+            "timed_out_stage": "",
+            "phase_timings": {
+              "word_fields_update_sec": 2.214
+            },
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "returncode": 0,
+            "stage": "word_fields_post_citation_normalization"
+          },
+          {
+            "available": false,
+            "success": false,
+            "backend": "word_com",
+            "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+            "elapsed_sec": 2.187,
+            "timed_out_stage": "",
+            "phase_timings": {
+              "word_fields_update_sec": 2.187
+            },
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "returncode": 0,
+            "stage": "word_fields_post_toc_rewrite_1"
+          }
+        ]
+      }
+    },
+    "verification": {
+      "status": "success",
+      "overall_result": "PASS"
+    }
+  },
+  "reference_summary": {
+    "total_count": 17,
+    "recent_ratio": 0.0
+  },
+  "style_lint": {
+    "passed": true,
+    "issue_count": 0,
+    "issues": [],
+    "metrics": {
+      "paragraph_count": 5,
+      "average_paragraph_length": 69.6,
+      "transition_counts": {
+        "首先": 0,
+        "其次": 0,
+        "再次": 0,
+        "最后": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "需要指出的是": 0,
+        "另外": 0,
+        "此外": 0,
+        "与此同时": 0,
+        "总体而言": 0,
+        "总体来看": 0
+      },
+      "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+      "anchor_average_paragraph_length": 149.33,
+      "protected_phrases": [
+        "基层治理",
+        "治理效能",
+        "行政管理"
+      ],
+      "required_context_terms": [],
+      "redline_hits": [],
+      "ignored_term_like_repetitions": [],
+      "external_linters": {
+        "zhlint": false,
+        "language_tool_python": false
+      }
+    }
+  },
+  "layout_template": {
+    "layout_template_source": "guokaida_template.docx",
+    "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+    "layout_template_mode": "official_builder",
+    "runtime_template_name": "guokaida_template.docx",
+    "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "legacy_reference_sample_used": false,
+    "toc_delivery_mode": "static_sync",
+    "template_version": "official-v1",
+    "official_baseline_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+    "official_baseline_signature": {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "runtime_template_signature": {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "official_template_baseline_check": true,
+    "official_template_baseline_mismatches": []
+  },
+  "layout_template_source": "guokaida_template.docx",
+  "layout_template_mode": "official_builder",
+  "legacy_reference_sample_used": false,
+  "official_baseline_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+  "official_baseline_signature": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+    "table_count": 1,
+    "section_count": 4,
+    "toc_field_count": 14,
+    "page_number_field_count": 5,
+    "has_reference_page_break_before_title": true,
+    "first_table_shape": [
+      1,
+      6
+    ],
+    "first_table_texts": [
+      "国家开放大学 / 本科毕业论文",
+      "题目"
+    ],
+    "cover_table_key_labels": [
+      "国家开放大学 / 本科毕业论文",
+      "题目"
+    ],
+    "front_matter_titles": [
+      "目录",
+      "摘要",
+      "参考文献"
+    ],
+    "front_matter_positions": {
+      "目录": 0,
+      "摘要": 18,
+      "参考文献": 34
+    },
+    "section_page_number_formats": [
+      "",
+      "lowerRoman",
+      "",
+      ""
+    ],
+    "section_page_number_starts": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "section_layouts": [
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.54,
+        "bottom_margin_cm": 2.54,
+        "left_margin_cm": 3.17,
+        "right_margin_cm": 3.17,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 1.75
+      }
+    ],
+    "heading_titles": [
+      "目录",
+      "摘要",
+      "一、",
+      "（一）",
+      "二、",
+      "（一）",
+      "1.1 4级标题",
+      "参考文献"
+    ]
+  },
+  "runtime_template_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+  "runtime_template_signature": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "table_count": 1,
+    "section_count": 4,
+    "toc_field_count": 14,
+    "page_number_field_count": 5,
+    "has_reference_page_break_before_title": true,
+    "first_table_shape": [
+      1,
+      6
+    ],
+    "first_table_texts": [
+      "国家开放大学 / 本科毕业论文",
+      "题目"
+    ],
+    "cover_table_key_labels": [
+      "国家开放大学 / 本科毕业论文",
+      "题目"
+    ],
+    "front_matter_titles": [
+      "目录",
+      "摘要",
+      "参考文献"
+    ],
+    "front_matter_positions": {
+      "目录": 0,
+      "摘要": 18,
+      "参考文献": 34
+    },
+    "section_page_number_formats": [
+      "",
+      "lowerRoman",
+      "",
+      ""
+    ],
+    "section_page_number_starts": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "section_layouts": [
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.54,
+        "bottom_margin_cm": 2.54,
+        "left_margin_cm": 3.17,
+        "right_margin_cm": 3.17,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 1.75
+      }
+    ],
+    "heading_titles": [
+      "目录",
+      "摘要",
+      "一、",
+      "（一）",
+      "二、",
+      "（一）",
+      "1.1 4级标题",
+      "参考文献"
+    ]
+  },
+  "official_template_baseline_check": true,
+  "official_template_baseline_mismatches": [],
+  "writing_spec_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\国家开放大学非学位毕业论文（设计）写作规范.docx",
+  "writing_spec_sha256": "b949f378555c29e69ccdeee90965d95bbc7acec3c6d101c2cb474e27d84a632e",
+  "writing_spec_available": true,
+  "writing_spec_mode": "writing_citation_reference_rules",
+  "official_format_doc": "",
+  "official_format_mirror_docx": "",
+  "official_format_signature": {},
+  "format_baseline_check": "",
+  "optional_features": {
+    "docxtpl": true,
+    "docxcompose": true,
+    "docx2python": true,
+    "citeproc": true,
+    "language_tool_python": false,
+    "pandoc": true,
+    "zhlint": false,
+    "libreoffice": true,
+    "win32com": false
+  },
+  "phase_timings": {
+    "build_final_document_sec": 34.382
+  },
+  "full_render_regression_confirmed": false,
+  "render_validation": {
+    "available": true,
+    "passed": true,
+    "message": "WPS 主渲染与 LibreOffice 交叉渲染均通过。",
+    "pdf_export_succeeded": true,
+    "page_metrics": [
+      {
+        "page_number": 1,
+        "line_count": 21,
+        "text_length": 123,
+        "text": "国家开放大学\n本科毕业论文\n题目\n基层治理视角下行政管理效能优化研究\n姓名\n回归学生\n教育层次\n本科\n学号\n20260001\n分部\n国家开放大学广西分部\n专业\n行政管理\n学院\n（分校）\n国家开放大学广西分部\n指导教师\n回归导师\n学习中心\n学习中心",
+        "lines": [
+          "国家开放大学",
+          "本科毕业论文",
+          "题目",
+          "基层治理视角下行政管理效能优化研究",
+          "姓名",
+          "回归学生",
+          "教育层次",
+          "本科",
+          "学号",
+          "20260001",
+          "分部",
+          "国家开放大学广西分部"
+        ],
+        "image_count": 0
+      },
+      {
+        "page_number": 2,
+        "line_count": 7,
+        "text_length": 758,
+        "text": "目录\n一、绪论...............................................................................................................................1\n二、相关概念与理论基础...................................................................................................1\n三、现状与问题分析...........................................................................................................1\n四、对策建议.......................................................................................................................1\n五、结论...............................................................................................................................1\n参考文献...............................................................................................................................2",
+        "lines": [
+          "目录",
+          "一、绪论...............................................................................................................................1",
+          "二、相关概念与理论基础...................................................................................................1",
+          "三、现状与问题分析...........................................................................................................1",
+          "四、对策建议.......................................................................................................................1",
+          "五、结论...............................................................................................................................1",
+          "参考文献...............................................................................................................................2"
+        ],
+        "image_count": 0
+      },
+      {
+        "page_number": 3,
+        "line_count": 16,
+        "text_length": 451,
+        "text": "摘要\n本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府\n建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程冗\n余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基础上，\n结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨部门协同、\n强化数据治理、健全绩效评价与监督问责机制等对策，形成较为完整的基层\n治理效能分析框架。\n研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从\n事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层服\n务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计数字\n作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基础，区\n分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅依赖单一\n部门压缩办理时限，还应建立职责清单、问题派单、限时处置、结果复核和\n群众评价相衔接的闭环机制。本文的结论可为县域政务服务优化和基层治理\n协同提供可操作的分析参考。\n关键词：行政管理；基层治理；治理效能",
+        "lines": [
+          "摘要",
+          "本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府",
+          "建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程冗",
+          "余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基础上，",
+          "结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨部门协同、",
+          "强化数据治理、健全绩效评价与监督问责机制等对策，形成较为完整的基层",
+          "治理效能分析框架。",
+          "研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从",
+          "事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层服",
+          "务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计数字",
+          "作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基础，区",
+          "分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅依赖单一"
+        ],
+        "image_count": 0
+      },
+      {
+        "page_number": 4,
+        "line_count": 18,
+        "text_length": 447,
+        "text": "1\n一、绪论\n绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分析\n建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众感\n受维度。[2] 基层治理效能应同时观察公共服务结果。[3]\n二、相关概念与理论基础\n本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理与\n绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及性。\n[5] 部门协同是优化行政运行的重要条件。[6]\n三、现状与问题分析\n本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和反\n馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。[8] 流\n程再造需要纳入问题分析。[9] 县域服务供给同样需要观察。[10]\n四、对策建议\n本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建议。\n[11] 基层治理现代化需要形成持续改进机制。[12]\n五、结论\n结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。",
+        "lines": [
+          "1",
+          "一、绪论",
+          "绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分析",
+          "建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众感",
+          "受维度。[2] 基层治理效能应同时观察公共服务结果。[3]",
+          "二、相关概念与理论基础",
+          "本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理与",
+          "绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及性。",
+          "[5] 部门协同是优化行政运行的重要条件。[6]",
+          "三、现状与问题分析",
+          "本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和反",
+          "馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。[8] 流"
+        ],
+        "image_count": 0
+      },
+      {
+        "page_number": 5,
+        "line_count": 14,
+        "text_length": 485,
+        "text": "2\n参考文献\n[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.\n[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.\n[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.\n[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.\n[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.\n[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.\n[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.\n[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.\n[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.\n[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12.\n[11] 县域治理现代化研究[J]. 社会治理, 2022(12): 34-36.\n[12] 公共服务评价研究[J]. 国家治理, 2023(5): 13-15.",
+        "lines": [
+          "2",
+          "参考文献",
+          "[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.",
+          "[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.",
+          "[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.",
+          "[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.",
+          "[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.",
+          "[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.",
+          "[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.",
+          "[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.",
+          "[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.",
+          "[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12."
+        ],
+        "image_count": 0
+      }
+    ],
+    "backend": "wps_com_primary",
+    "dual_render": {
+      "schema_version": 1,
+      "passed": true,
+      "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\candidate.docx",
+      "source_sha256": "307edb77291f8001dba9cfc62a81c677e74ce08680b42a6e36e543c30b97b3c7",
+      "toc_visual_alignment": {
+        "available": true,
+        "passed": true,
+        "pages": [
+          {
+            "page": 2,
+            "entries": 6,
+            "right_edge_spread_pt": 0.0,
+            "isolated": false,
+            "passed": true
+          }
+        ],
+        "isolated_pages": []
+      },
+      "wps": {
+        "available": true,
+        "success": true,
+        "backend": "wps_com",
+        "pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\wps_render.pdf",
+        "size_bytes": 131509,
+        "message": "WPS COM PDF export succeeded.",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 21,
+            "text_length": 123,
+            "text": "国家开放大学\n本科毕业论文\n题目\n基层治理视角下行政管理效能优化研究\n姓名\n回归学生\n教育层次\n本科\n学号\n20260001\n分部\n国家开放大学广西分部\n专业\n行政管理\n学院\n（分校）\n国家开放大学广西分部\n指导教师\n回归导师\n学习中心\n学习中心",
+            "lines": [
+              "国家开放大学",
+              "本科毕业论文",
+              "题目",
+              "基层治理视角下行政管理效能优化研究",
+              "姓名",
+              "回归学生",
+              "教育层次",
+              "本科",
+              "学号",
+              "20260001",
+              "分部",
+              "国家开放大学广西分部"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 2,
+            "line_count": 7,
+            "text_length": 758,
+            "text": "目录\n一、绪论...............................................................................................................................1\n二、相关概念与理论基础...................................................................................................1\n三、现状与问题分析...........................................................................................................1\n四、对策建议.......................................................................................................................1\n五、结论...............................................................................................................................1\n参考文献...............................................................................................................................2",
+            "lines": [
+              "目录",
+              "一、绪论...............................................................................................................................1",
+              "二、相关概念与理论基础...................................................................................................1",
+              "三、现状与问题分析...........................................................................................................1",
+              "四、对策建议.......................................................................................................................1",
+              "五、结论...............................................................................................................................1",
+              "参考文献...............................................................................................................................2"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 3,
+            "line_count": 16,
+            "text_length": 451,
+            "text": "摘要\n本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府\n建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程冗\n余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基础上，\n结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨部门协同、\n强化数据治理、健全绩效评价与监督问责机制等对策，形成较为完整的基层\n治理效能分析框架。\n研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从\n事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层服\n务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计数字\n作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基础，区\n分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅依赖单一\n部门压缩办理时限，还应建立职责清单、问题派单、限时处置、结果复核和\n群众评价相衔接的闭环机制。本文的结论可为县域政务服务优化和基层治理\n协同提供可操作的分析参考。\n关键词：行政管理；基层治理；治理效能",
+            "lines": [
+              "摘要",
+              "本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府",
+              "建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程冗",
+              "余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基础上，",
+              "结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨部门协同、",
+              "强化数据治理、健全绩效评价与监督问责机制等对策，形成较为完整的基层",
+              "治理效能分析框架。",
+              "研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从",
+              "事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层服",
+              "务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计数字",
+              "作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基础，区",
+              "分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅依赖单一"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 4,
+            "line_count": 18,
+            "text_length": 447,
+            "text": "1\n一、绪论\n绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分析\n建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众感\n受维度。[2] 基层治理效能应同时观察公共服务结果。[3]\n二、相关概念与理论基础\n本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理与\n绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及性。\n[5] 部门协同是优化行政运行的重要条件。[6]\n三、现状与问题分析\n本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和反\n馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。[8] 流\n程再造需要纳入问题分析。[9] 县域服务供给同样需要观察。[10]\n四、对策建议\n本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建议。\n[11] 基层治理现代化需要形成持续改进机制。[12]\n五、结论\n结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。",
+            "lines": [
+              "1",
+              "一、绪论",
+              "绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分析",
+              "建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众感",
+              "受维度。[2] 基层治理效能应同时观察公共服务结果。[3]",
+              "二、相关概念与理论基础",
+              "本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理与",
+              "绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及性。",
+              "[5] 部门协同是优化行政运行的重要条件。[6]",
+              "三、现状与问题分析",
+              "本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和反",
+              "馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。[8] 流"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 5,
+            "line_count": 14,
+            "text_length": 485,
+            "text": "2\n参考文献\n[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.\n[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.\n[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.\n[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.\n[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.\n[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.\n[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.\n[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.\n[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.\n[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12.\n[11] 县域治理现代化研究[J]. 社会治理, 2022(12): 34-36.\n[12] 公共服务评价研究[J]. 国家治理, 2023(5): 13-15.",
+            "lines": [
+              "2",
+              "参考文献",
+              "[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.",
+              "[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.",
+              "[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.",
+              "[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.",
+              "[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.",
+              "[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.",
+              "[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.",
+              "[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.",
+              "[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.",
+              "[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12."
+            ],
+            "image_count": 0
+          }
+        ],
+        "pdf_sha256": "56aa2e89bf4e1187b9a0a186614b4252f7602da59edb3330fe1fd0d65a821f10"
+      },
+      "libreoffice": {
+        "available": true,
+        "passed": true,
+        "message": "未检测到空白编号页。",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 21,
+            "text_length": 123,
+            "lines": [
+              "国家开放大学",
+              "本科毕业论文",
+              "题目",
+              "基层治理视角下行政管理效能优化研究",
+              "姓名",
+              "回归学生",
+              "教育层次",
+              "本科",
+              "学号",
+              "20260001"
+            ],
+            "text": "国家开放大学\n本科毕业论文\n题目\n基层治理视角下行政管理效能优化研究\n姓名\n回归学生\n教育层次\n本科\n学号\n20260001\n分部\n国家开放大学广西分部\n专业\n行政管理\n学院\n（分校）\n国家开放大学广西分部\n指导教师\n回归导师\n学习中心\n学习中心",
+            "image_count": 0
+          },
+          {
+            "page_number": 2,
+            "line_count": 7,
+            "text_length": 759,
+            "lines": [
+              "目 录",
+              "一、绪论...............................................................................................................................1",
+              "二、相关概念与理论基础...................................................................................................1",
+              "三、现状与问题分析...........................................................................................................1",
+              "四、对策建议.......................................................................................................................1",
+              "五、结论...............................................................................................................................1",
+              "参考文献...............................................................................................................................2"
+            ],
+            "text": "目 录\n一、绪论...............................................................................................................................1\n二、相关概念与理论基础...................................................................................................1\n三、现状与问题分析...........................................................................................................1\n四、对策建议.......................................................................................................................1\n五、结论...............................................................................................................................1\n参考文献...............................................................................................................................2",
+            "image_count": 0
+          },
+          {
+            "page_number": 3,
+            "line_count": 15,
+            "text_length": 433,
+            "lines": [
+              "摘 要",
+              "本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府",
+              "建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程",
+              "冗余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基",
+              "础上，结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨",
+              "部门协同、强化数据治理、健全绩效评价与监督问责机制等对策，形成较",
+              "为完整的基层治理效能分析框架。",
+              "研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从",
+              "事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层",
+              "服务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计"
+            ],
+            "text": "摘 要\n本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府\n建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程\n冗余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基\n础上，结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨\n部门协同、强化数据治理、健全绩效评价与监督问责机制等对策，形成较\n为完整的基层治理效能分析框架。\n研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从\n事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层\n服务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计\n数字作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基\n础，区分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅\n依赖单一部门压缩办理时限，还应建立职责清单、问题派单、限时处置、\n结果复核和群众评价相衔接的闭环机制。本文的结论可为县域政务服务优\n化和基层治理协同提供可操作的分析参考。",
+            "image_count": 0
+          },
+          {
+            "page_number": 4,
+            "line_count": 1,
+            "text_length": 18,
+            "lines": [
+              "关键词：行政管理；基层治理；治理效能"
+            ],
+            "text": "关键词：行政管理；基层治理；治理效能",
+            "image_count": 0
+          },
+          {
+            "page_number": 5,
+            "line_count": 13,
+            "text_length": 338,
+            "lines": [
+              "1",
+              "一、绪论",
+              "绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分",
+              "析建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众",
+              "感受维度。[2] 基层治理效能应同时观察公共服务结果。[3]",
+              "二、相关概念与理论基础",
+              "本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理",
+              "与绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及",
+              "性。[5] 部门协同是优化行政运行的重要条件。[6]",
+              "三、现状与问题分析"
+            ],
+            "text": "1\n一、绪论\n绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分\n析建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众\n感受维度。[2] 基层治理效能应同时观察公共服务结果。[3]\n二、相关概念与理论基础\n本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理\n与绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及\n性。[5] 部门协同是优化行政运行的重要条件。[6]\n三、现状与问题分析\n本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和\n反馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。\n[8] 流程再造需要纳入问题分析。[9] 县域服务供给同样需要观察。[10]",
+            "image_count": 0
+          },
+          {
+            "page_number": 6,
+            "line_count": 6,
+            "text_length": 110,
+            "lines": [
+              "2",
+              "四、对策建议",
+              "本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建",
+              "议。[11] 基层治理现代化需要形成持续改进机制。[12]",
+              "五、结论",
+              "结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。"
+            ],
+            "text": "2\n四、对策建议\n本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建\n议。[11] 基层治理现代化需要形成持续改进机制。[12]\n五、结论\n结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。",
+            "image_count": 0
+          },
+          {
+            "page_number": 7,
+            "line_count": 14,
+            "text_length": 485,
+            "lines": [
+              "3",
+              "参考文献",
+              "[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.",
+              "[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.",
+              "[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.",
+              "[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.",
+              "[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.",
+              "[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.",
+              "[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.",
+              "[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33."
+            ],
+            "text": "3\n参考文献\n[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.\n[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.\n[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.\n[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.\n[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.\n[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.\n[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.\n[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.\n[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.\n[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12.\n[11] 县域治理现代化研究[J]. 社会治理, 2022(12): 34-36.\n[12] 公共服务评价研究[J]. 国家治理, 2023(5): 13-15.",
+            "image_count": 0
+          }
+        ],
+        "render_backend": "libreoffice",
+        "timed_out_stage": "",
+        "phase_timings": {
+          "soffice_convert_sec": 8.284,
+          "render_validation_sec": 9.469
+        },
+        "pdf_export_succeeded": true,
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\عѧ\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice_source.docx as a Writer document -> F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\عѧ\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+        "export_stderr": "Could not find platform independent libraries <prefix>\n",
+        "output_pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf",
+        "full_render_regression_confirmed": false,
+        "pdf_sha256": "4883cb36932dfbf50b456002275ba737676913e99eea1ec637c1e5921451fd84"
+      },
+      "wps_page_count": 5,
+      "libreoffice_page_count": 7,
+      "pagination_difference_mode": {
+        "allow_known_table_pagination_difference": false,
+        "allow_compatible_pagination_difference": true
+      },
+      "failures": [],
+      "warnings": [
+        "wps_libreoffice_page_count_difference_over_one_compatible_layout"
+      ]
+    },
+    "libreoffice_cross_check": {
+      "available": true,
+      "passed": true,
+      "message": "未检测到空白编号页。",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 21,
+          "text_length": 123,
+          "lines": [
+            "国家开放大学",
+            "本科毕业论文",
+            "题目",
+            "基层治理视角下行政管理效能优化研究",
+            "姓名",
+            "回归学生",
+            "教育层次",
+            "本科",
+            "学号",
+            "20260001"
+          ],
+          "text": "国家开放大学\n本科毕业论文\n题目\n基层治理视角下行政管理效能优化研究\n姓名\n回归学生\n教育层次\n本科\n学号\n20260001\n分部\n国家开放大学广西分部\n专业\n行政管理\n学院\n（分校）\n国家开放大学广西分部\n指导教师\n回归导师\n学习中心\n学习中心",
+          "image_count": 0
+        },
+        {
+          "page_number": 2,
+          "line_count": 7,
+          "text_length": 759,
+          "lines": [
+            "目 录",
+            "一、绪论...............................................................................................................................1",
+            "二、相关概念与理论基础...................................................................................................1",
+            "三、现状与问题分析...........................................................................................................1",
+            "四、对策建议.......................................................................................................................1",
+            "五、结论...............................................................................................................................1",
+            "参考文献...............................................................................................................................2"
+          ],
+          "text": "目 录\n一、绪论...............................................................................................................................1\n二、相关概念与理论基础...................................................................................................1\n三、现状与问题分析...........................................................................................................1\n四、对策建议.......................................................................................................................1\n五、结论...............................................................................................................................1\n参考文献...............................................................................................................................2",
+          "image_count": 0
+        },
+        {
+          "page_number": 3,
+          "line_count": 15,
+          "text_length": 433,
+          "lines": [
+            "摘 要",
+            "本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府",
+            "建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程",
+            "冗余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基",
+            "础上，结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨",
+            "部门协同、强化数据治理、健全绩效评价与监督问责机制等对策，形成较",
+            "为完整的基层治理效能分析框架。",
+            "研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从",
+            "事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层",
+            "服务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计"
+          ],
+          "text": "摘 要\n本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府\n建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程\n冗余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基\n础上，结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨\n部门协同、强化数据治理、健全绩效评价与监督问责机制等对策，形成较\n为完整的基层治理效能分析框架。\n研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从\n事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层\n服务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计\n数字作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基\n础，区分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅\n依赖单一部门压缩办理时限，还应建立职责清单、问题派单、限时处置、\n结果复核和群众评价相衔接的闭环机制。本文的结论可为县域政务服务优\n化和基层治理协同提供可操作的分析参考。",
+          "image_count": 0
+        },
+        {
+          "page_number": 4,
+          "line_count": 1,
+          "text_length": 18,
+          "lines": [
+            "关键词：行政管理；基层治理；治理效能"
+          ],
+          "text": "关键词：行政管理；基层治理；治理效能",
+          "image_count": 0
+        },
+        {
+          "page_number": 5,
+          "line_count": 13,
+          "text_length": 338,
+          "lines": [
+            "1",
+            "一、绪论",
+            "绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分",
+            "析建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众",
+            "感受维度。[2] 基层治理效能应同时观察公共服务结果。[3]",
+            "二、相关概念与理论基础",
+            "本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理",
+            "与绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及",
+            "性。[5] 部门协同是优化行政运行的重要条件。[6]",
+            "三、现状与问题分析"
+          ],
+          "text": "1\n一、绪论\n绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分\n析建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众\n感受维度。[2] 基层治理效能应同时观察公共服务结果。[3]\n二、相关概念与理论基础\n本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理\n与绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及\n性。[5] 部门协同是优化行政运行的重要条件。[6]\n三、现状与问题分析\n本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和\n反馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。\n[8] 流程再造需要纳入问题分析。[9] 县域服务供给同样需要观察。[10]",
+          "image_count": 0
+        },
+        {
+          "page_number": 6,
+          "line_count": 6,
+          "text_length": 110,
+          "lines": [
+            "2",
+            "四、对策建议",
+            "本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建",
+            "议。[11] 基层治理现代化需要形成持续改进机制。[12]",
+            "五、结论",
+            "结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。"
+          ],
+          "text": "2\n四、对策建议\n本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建\n议。[11] 基层治理现代化需要形成持续改进机制。[12]\n五、结论\n结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。",
+          "image_count": 0
+        },
+        {
+          "page_number": 7,
+          "line_count": 14,
+          "text_length": 485,
+          "lines": [
+            "3",
+            "参考文献",
+            "[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.",
+            "[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.",
+            "[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.",
+            "[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.",
+            "[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.",
+            "[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.",
+            "[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.",
+            "[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33."
+          ],
+          "text": "3\n参考文献\n[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.\n[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.\n[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.\n[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.\n[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.\n[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.\n[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.\n[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.\n[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.\n[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12.\n[11] 县域治理现代化研究[J]. 社会治理, 2022(12): 34-36.\n[12] 公共服务评价研究[J]. 国家治理, 2023(5): 13-15.",
+          "image_count": 0
+        }
+      ],
+      "render_backend": "libreoffice",
+      "timed_out_stage": "",
+      "phase_timings": {
+        "soffice_convert_sec": 8.284,
+        "render_validation_sec": 9.469
+      },
+      "pdf_export_succeeded": true,
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\عѧ\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice_source.docx as a Writer document -> F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\عѧ\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+      "export_stderr": "Could not find platform independent libraries <prefix>\n",
+      "output_pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf",
+      "full_render_regression_confirmed": false,
+      "pdf_sha256": "4883cb36932dfbf50b456002275ba737676913e99eea1ec637c1e5921451fd84"
+    },
+    "warnings": [
+      "wps_libreoffice_page_count_difference_over_one_compatible_layout"
+    ]
+  },
+  "verification": {
+    "overall_result": "PASS",
+    "check_count": 49
+  },
+  "semantic_model_overview": {
+    "body_section_count": 5,
+    "reference_count": 17,
+    "revision_mark_count": 0
+  },
+  "warnings": [],
+  "output": {
+    "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\candidate.docx",
+    "thesis_size_bytes": 20004
+  },
+  "rule_pack": {
+    "rule_pack_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad",
+    "profile_name": "guokai_guangxi_administration_undergrad",
+    "display_name": "国家开放大学广西分部行政管理本科论文",
+    "school_scope_name": "国家开放大学广西分部",
+    "major_scope_name": "行政管理",
+    "degree_level": "本科",
+    "document_type": "thesis",
+    "discipline_category": "管理类",
+    "strict_scope_match": true,
+    "style_anchor_count": 1
+  },
+  "scope_match": {
+    "passed": true,
+    "strict": true,
+    "expected": {
+      "school_name": "国家开放大学广西分部",
+      "major_name": "行政管理",
+      "education_level": "本科"
+    },
+    "actual": {
+      "school_name": "国家开放大学广西分部",
+      "major_name": "行政管理",
+      "education_level": "本科"
+    },
+    "checks": {
+      "school_name": true,
+      "major_name": true,
+      "education_level": true
+    }
+  },
+  "required_section_status": {
+    "required_sections": [
+      "绪论",
+      "结论"
+    ],
+    "present_sections": [
+      "绪论",
+      "相关概念与理论基础",
+      "现状与问题分析",
+      "对策建议",
+      "结论"
+    ],
+    "missing_sections": [],
+    "passed": true
+  },
+  "quality_gate": {
+    "quality_profile": "demo",
+    "body_character_count": 321,
+    "production_gate_required": false,
+    "approved_proposal_contract": {},
+    "title_length": {
+      "maximum": 25,
+      "actual": 17,
+      "over_limit": false,
+      "accepted_by_teacher_approved_proposal": false
+    },
+    "similarity_audit": {
+      "schema_version": 1,
+      "scope": "internal_project_similarity_only",
+      "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+      "engine": "rapidfuzz",
+      "thresholds": {
+        "fuzzy_ratio": 92.0,
+        "shingle_overlap": 0.58
+      },
+      "audited_paragraph_count": 3,
+      "skipped_protected_or_short_count": 2,
+      "high_risk_count": 0,
+      "requires_rewrite_confirmation": false,
+      "passed": true,
+      "matches": []
+    },
+    "visual_content_rendered": {
+      "available": true,
+      "required": false,
+      "passed": true,
+      "expected_figure_count": 0,
+      "actual_figure_count": 0,
+      "expected_table_count": 0,
+      "actual_table_count": 0,
+      "missing_titles": [],
+      "placeholder_count": 0,
+      "media_report": {
+        "available": true,
+        "figure_count": 0,
+        "body_image_count": 0,
+        "table_caption_count": 0,
+        "footnote_count": 0,
+        "caption_cross_references_required": false,
+        "figure_passed": true,
+        "table_passed": true,
+        "footnote_passed": true,
+        "failures": []
+      },
+      "failures": []
+    },
+    "unified_quality_gate": {
+      "available": true,
+      "passed": true,
+      "failures": [],
+      "warnings": [
+        "staging 文件名为 candidate.docx，预期交付名为 20260001_回归学生_行政管理_基层治理视角下行政管理效能优化研究.docx"
+      ],
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\candidate.docx",
+      "expected_filename": "20260001_回归学生_行政管理_基层治理视角下行政管理效能优化研究.docx",
+      "document_type": "thesis",
+      "quality_profile": "demo",
+      "reference": {
+        "available": true,
+        "passed": true,
+        "failures": [],
+        "entries": 12,
+        "explicit_sizes": [
+          "24"
+        ],
+        "superscript_entries": []
+      },
+      "toc": {
+        "available": true,
+        "passed": true,
+        "failures": [],
+        "entries": 6,
+        "right_tabs": [
+          {
+            "pos": "9185",
+            "leader": "dot"
+          }
+        ]
+      },
+      "fragmented_paragraphs": {
+        "passed": true,
+        "failures": [],
+        "fragmented_runs": []
+      },
+      "render_validation": {
+        "available": true,
+        "passed": true,
+        "message": "WPS 主渲染与 LibreOffice 交叉渲染均通过。",
+        "pdf_export_succeeded": true,
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 21,
+            "text_length": 123,
+            "text": "国家开放大学\n本科毕业论文\n题目\n基层治理视角下行政管理效能优化研究\n姓名\n回归学生\n教育层次\n本科\n学号\n20260001\n分部\n国家开放大学广西分部\n专业\n行政管理\n学院\n（分校）\n国家开放大学广西分部\n指导教师\n回归导师\n学习中心\n学习中心",
+            "lines": [
+              "国家开放大学",
+              "本科毕业论文",
+              "题目",
+              "基层治理视角下行政管理效能优化研究",
+              "姓名",
+              "回归学生",
+              "教育层次",
+              "本科",
+              "学号",
+              "20260001",
+              "分部",
+              "国家开放大学广西分部"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 2,
+            "line_count": 7,
+            "text_length": 758,
+            "text": "目录\n一、绪论...............................................................................................................................1\n二、相关概念与理论基础...................................................................................................1\n三、现状与问题分析...........................................................................................................1\n四、对策建议.......................................................................................................................1\n五、结论...............................................................................................................................1\n参考文献...............................................................................................................................2",
+            "lines": [
+              "目录",
+              "一、绪论...............................................................................................................................1",
+              "二、相关概念与理论基础...................................................................................................1",
+              "三、现状与问题分析...........................................................................................................1",
+              "四、对策建议.......................................................................................................................1",
+              "五、结论...............................................................................................................................1",
+              "参考文献...............................................................................................................................2"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 3,
+            "line_count": 16,
+            "text_length": 451,
+            "text": "摘要\n本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府\n建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程冗\n余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基础上，\n结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨部门协同、\n强化数据治理、健全绩效评价与监督问责机制等对策，形成较为完整的基层\n治理效能分析框架。\n研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从\n事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层服\n务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计数字\n作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基础，区\n分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅依赖单一\n部门压缩办理时限，还应建立职责清单、问题派单、限时处置、结果复核和\n群众评价相衔接的闭环机制。本文的结论可为县域政务服务优化和基层治理\n协同提供可操作的分析参考。\n关键词：行政管理；基层治理；治理效能",
+            "lines": [
+              "摘要",
+              "本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府",
+              "建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程冗",
+              "余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基础上，",
+              "结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨部门协同、",
+              "强化数据治理、健全绩效评价与监督问责机制等对策，形成较为完整的基层",
+              "治理效能分析框架。",
+              "研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从",
+              "事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层服",
+              "务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计数字",
+              "作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基础，区",
+              "分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅依赖单一"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 4,
+            "line_count": 18,
+            "text_length": 447,
+            "text": "1\n一、绪论\n绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分析\n建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众感\n受维度。[2] 基层治理效能应同时观察公共服务结果。[3]\n二、相关概念与理论基础\n本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理与\n绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及性。\n[5] 部门协同是优化行政运行的重要条件。[6]\n三、现状与问题分析\n本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和反\n馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。[8] 流\n程再造需要纳入问题分析。[9] 县域服务供给同样需要观察。[10]\n四、对策建议\n本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建议。\n[11] 基层治理现代化需要形成持续改进机制。[12]\n五、结论\n结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。",
+            "lines": [
+              "1",
+              "一、绪论",
+              "绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分析",
+              "建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众感",
+              "受维度。[2] 基层治理效能应同时观察公共服务结果。[3]",
+              "二、相关概念与理论基础",
+              "本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理与",
+              "绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及性。",
+              "[5] 部门协同是优化行政运行的重要条件。[6]",
+              "三、现状与问题分析",
+              "本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和反",
+              "馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。[8] 流"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 5,
+            "line_count": 14,
+            "text_length": 485,
+            "text": "2\n参考文献\n[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.\n[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.\n[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.\n[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.\n[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.\n[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.\n[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.\n[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.\n[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.\n[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12.\n[11] 县域治理现代化研究[J]. 社会治理, 2022(12): 34-36.\n[12] 公共服务评价研究[J]. 国家治理, 2023(5): 13-15.",
+            "lines": [
+              "2",
+              "参考文献",
+              "[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.",
+              "[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.",
+              "[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.",
+              "[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.",
+              "[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.",
+              "[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.",
+              "[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.",
+              "[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.",
+              "[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.",
+              "[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12."
+            ],
+            "image_count": 0
+          }
+        ],
+        "backend": "wps_com_primary",
+        "dual_render": {
+          "schema_version": 1,
+          "passed": true,
+          "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\candidate.docx",
+          "source_sha256": "307edb77291f8001dba9cfc62a81c677e74ce08680b42a6e36e543c30b97b3c7",
+          "toc_visual_alignment": {
+            "available": true,
+            "passed": true,
+            "pages": [
+              {
+                "page": 2,
+                "entries": 6,
+                "right_edge_spread_pt": 0.0,
+                "isolated": false,
+                "passed": true
+              }
+            ],
+            "isolated_pages": []
+          },
+          "wps": {
+            "available": true,
+            "success": true,
+            "backend": "wps_com",
+            "pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\wps_render.pdf",
+            "size_bytes": 131509,
+            "message": "WPS COM PDF export succeeded.",
+            "page_metrics": [
+              {
+                "page_number": 1,
+                "line_count": 21,
+                "text_length": 123,
+                "text": "国家开放大学\n本科毕业论文\n题目\n基层治理视角下行政管理效能优化研究\n姓名\n回归学生\n教育层次\n本科\n学号\n20260001\n分部\n国家开放大学广西分部\n专业\n行政管理\n学院\n（分校）\n国家开放大学广西分部\n指导教师\n回归导师\n学习中心\n学习中心",
+                "lines": [
+                  "国家开放大学",
+                  "本科毕业论文",
+                  "题目",
+                  "基层治理视角下行政管理效能优化研究",
+                  "姓名",
+                  "回归学生",
+                  "教育层次",
+                  "本科",
+                  "学号",
+                  "20260001",
+                  "分部",
+                  "国家开放大学广西分部"
+                ],
+                "image_count": 0
+              },
+              {
+                "page_number": 2,
+                "line_count": 7,
+                "text_length": 758,
+                "text": "目录\n一、绪论...............................................................................................................................1\n二、相关概念与理论基础...................................................................................................1\n三、现状与问题分析...........................................................................................................1\n四、对策建议.......................................................................................................................1\n五、结论...............................................................................................................................1\n参考文献...............................................................................................................................2",
+                "lines": [
+                  "目录",
+                  "一、绪论...............................................................................................................................1",
+                  "二、相关概念与理论基础...................................................................................................1",
+                  "三、现状与问题分析...........................................................................................................1",
+                  "四、对策建议.......................................................................................................................1",
+                  "五、结论...............................................................................................................................1",
+                  "参考文献...............................................................................................................................2"
+                ],
+                "image_count": 0
+              },
+              {
+                "page_number": 3,
+                "line_count": 16,
+                "text_length": 451,
+                "text": "摘要\n本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府\n建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程冗\n余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基础上，\n结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨部门协同、\n强化数据治理、健全绩效评价与监督问责机制等对策，形成较为完整的基层\n治理效能分析框架。\n研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从\n事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层服\n务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计数字\n作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基础，区\n分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅依赖单一\n部门压缩办理时限，还应建立职责清单、问题派单、限时处置、结果复核和\n群众评价相衔接的闭环机制。本文的结论可为县域政务服务优化和基层治理\n协同提供可操作的分析参考。\n关键词：行政管理；基层治理；治理效能",
+                "lines": [
+                  "摘要",
+                  "本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府",
+                  "建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程冗",
+                  "余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基础上，",
+                  "结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨部门协同、",
+                  "强化数据治理、健全绩效评价与监督问责机制等对策，形成较为完整的基层",
+                  "治理效能分析框架。",
+                  "研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从",
+                  "事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层服",
+                  "务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计数字",
+                  "作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基础，区",
+                  "分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅依赖单一"
+                ],
+                "image_count": 0
+              },
+              {
+                "page_number": 4,
+                "line_count": 18,
+                "text_length": 447,
+                "text": "1\n一、绪论\n绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分析\n建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众感\n受维度。[2] 基层治理效能应同时观察公共服务结果。[3]\n二、相关概念与理论基础\n本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理与\n绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及性。\n[5] 部门协同是优化行政运行的重要条件。[6]\n三、现状与问题分析\n本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和反\n馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。[8] 流\n程再造需要纳入问题分析。[9] 县域服务供给同样需要观察。[10]\n四、对策建议\n本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建议。\n[11] 基层治理现代化需要形成持续改进机制。[12]\n五、结论\n结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。",
+                "lines": [
+                  "1",
+                  "一、绪论",
+                  "绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分析",
+                  "建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众感",
+                  "受维度。[2] 基层治理效能应同时观察公共服务结果。[3]",
+                  "二、相关概念与理论基础",
+                  "本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理与",
+                  "绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及性。",
+                  "[5] 部门协同是优化行政运行的重要条件。[6]",
+                  "三、现状与问题分析",
+                  "本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和反",
+                  "馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。[8] 流"
+                ],
+                "image_count": 0
+              },
+              {
+                "page_number": 5,
+                "line_count": 14,
+                "text_length": 485,
+                "text": "2\n参考文献\n[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.\n[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.\n[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.\n[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.\n[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.\n[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.\n[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.\n[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.\n[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.\n[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12.\n[11] 县域治理现代化研究[J]. 社会治理, 2022(12): 34-36.\n[12] 公共服务评价研究[J]. 国家治理, 2023(5): 13-15.",
+                "lines": [
+                  "2",
+                  "参考文献",
+                  "[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.",
+                  "[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.",
+                  "[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.",
+                  "[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.",
+                  "[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.",
+                  "[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.",
+                  "[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.",
+                  "[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.",
+                  "[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.",
+                  "[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12."
+                ],
+                "image_count": 0
+              }
+            ],
+            "pdf_sha256": "56aa2e89bf4e1187b9a0a186614b4252f7602da59edb3330fe1fd0d65a821f10"
+          },
+          "libreoffice": {
+            "available": true,
+            "passed": true,
+            "message": "未检测到空白编号页。",
+            "page_metrics": [
+              {
+                "page_number": 1,
+                "line_count": 21,
+                "text_length": 123,
+                "lines": [
+                  "国家开放大学",
+                  "本科毕业论文",
+                  "题目",
+                  "基层治理视角下行政管理效能优化研究",
+                  "姓名",
+                  "回归学生",
+                  "教育层次",
+                  "本科",
+                  "学号",
+                  "20260001"
+                ],
+                "text": "国家开放大学\n本科毕业论文\n题目\n基层治理视角下行政管理效能优化研究\n姓名\n回归学生\n教育层次\n本科\n学号\n20260001\n分部\n国家开放大学广西分部\n专业\n行政管理\n学院\n（分校）\n国家开放大学广西分部\n指导教师\n回归导师\n学习中心\n学习中心",
+                "image_count": 0
+              },
+              {
+                "page_number": 2,
+                "line_count": 7,
+                "text_length": 759,
+                "lines": [
+                  "目 录",
+                  "一、绪论...............................................................................................................................1",
+                  "二、相关概念与理论基础...................................................................................................1",
+                  "三、现状与问题分析...........................................................................................................1",
+                  "四、对策建议.......................................................................................................................1",
+                  "五、结论...............................................................................................................................1",
+                  "参考文献...............................................................................................................................2"
+                ],
+                "text": "目 录\n一、绪论...............................................................................................................................1\n二、相关概念与理论基础...................................................................................................1\n三、现状与问题分析...........................................................................................................1\n四、对策建议.......................................................................................................................1\n五、结论...............................................................................................................................1\n参考文献...............................................................................................................................2",
+                "image_count": 0
+              },
+              {
+                "page_number": 3,
+                "line_count": 15,
+                "text_length": 433,
+                "lines": [
+                  "摘 要",
+                  "本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府",
+                  "建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程",
+                  "冗余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基",
+                  "础上，结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨",
+                  "部门协同、强化数据治理、健全绩效评价与监督问责机制等对策，形成较",
+                  "为完整的基层治理效能分析框架。",
+                  "研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从",
+                  "事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层",
+                  "服务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计"
+                ],
+                "text": "摘 要\n本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府\n建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程\n冗余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基\n础上，结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨\n部门协同、强化数据治理、健全绩效评价与监督问责机制等对策，形成较\n为完整的基层治理效能分析框架。\n研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从\n事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层\n服务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计\n数字作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基\n础，区分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅\n依赖单一部门压缩办理时限，还应建立职责清单、问题派单、限时处置、\n结果复核和群众评价相衔接的闭环机制。本文的结论可为县域政务服务优\n化和基层治理协同提供可操作的分析参考。",
+                "image_count": 0
+              },
+              {
+                "page_number": 4,
+                "line_count": 1,
+                "text_length": 18,
+                "lines": [
+                  "关键词：行政管理；基层治理；治理效能"
+                ],
+                "text": "关键词：行政管理；基层治理；治理效能",
+                "image_count": 0
+              },
+              {
+                "page_number": 5,
+                "line_count": 13,
+                "text_length": 338,
+                "lines": [
+                  "1",
+                  "一、绪论",
+                  "绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分",
+                  "析建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众",
+                  "感受维度。[2] 基层治理效能应同时观察公共服务结果。[3]",
+                  "二、相关概念与理论基础",
+                  "本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理",
+                  "与绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及",
+                  "性。[5] 部门协同是优化行政运行的重要条件。[6]",
+                  "三、现状与问题分析"
+                ],
+                "text": "1\n一、绪论\n绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分\n析建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众\n感受维度。[2] 基层治理效能应同时观察公共服务结果。[3]\n二、相关概念与理论基础\n本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理\n与绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及\n性。[5] 部门协同是优化行政运行的重要条件。[6]\n三、现状与问题分析\n本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和\n反馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。\n[8] 流程再造需要纳入问题分析。[9] 县域服务供给同样需要观察。[10]",
+                "image_count": 0
+              },
+              {
+                "page_number": 6,
+                "line_count": 6,
+                "text_length": 110,
+                "lines": [
+                  "2",
+                  "四、对策建议",
+                  "本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建",
+                  "议。[11] 基层治理现代化需要形成持续改进机制。[12]",
+                  "五、结论",
+                  "结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。"
+                ],
+                "text": "2\n四、对策建议\n本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建\n议。[11] 基层治理现代化需要形成持续改进机制。[12]\n五、结论\n结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。",
+                "image_count": 0
+              },
+              {
+                "page_number": 7,
+                "line_count": 14,
+                "text_length": 485,
+                "lines": [
+                  "3",
+                  "参考文献",
+                  "[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.",
+                  "[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.",
+                  "[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.",
+                  "[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.",
+                  "[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.",
+                  "[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.",
+                  "[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.",
+                  "[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33."
+                ],
+                "text": "3\n参考文献\n[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.\n[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.\n[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.\n[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.\n[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.\n[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.\n[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.\n[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.\n[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.\n[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12.\n[11] 县域治理现代化研究[J]. 社会治理, 2022(12): 34-36.\n[12] 公共服务评价研究[J]. 国家治理, 2023(5): 13-15.",
+                "image_count": 0
+              }
+            ],
+            "render_backend": "libreoffice",
+            "timed_out_stage": "",
+            "phase_timings": {
+              "soffice_convert_sec": 8.284,
+              "render_validation_sec": 9.469
+            },
+            "pdf_export_succeeded": true,
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\عѧ\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice_source.docx as a Writer document -> F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\عѧ\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+            "export_stderr": "Could not find platform independent libraries <prefix>\n",
+            "output_pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf",
+            "full_render_regression_confirmed": false,
+            "pdf_sha256": "4883cb36932dfbf50b456002275ba737676913e99eea1ec637c1e5921451fd84"
+          },
+          "wps_page_count": 5,
+          "libreoffice_page_count": 7,
+          "pagination_difference_mode": {
+            "allow_known_table_pagination_difference": false,
+            "allow_compatible_pagination_difference": true
+          },
+          "failures": [],
+          "warnings": [
+            "wps_libreoffice_page_count_difference_over_one_compatible_layout"
+          ]
+        },
+        "libreoffice_cross_check": {
+          "available": true,
+          "passed": true,
+          "message": "未检测到空白编号页。",
+          "page_metrics": [
+            {
+              "page_number": 1,
+              "line_count": 21,
+              "text_length": 123,
+              "lines": [
+                "国家开放大学",
+                "本科毕业论文",
+                "题目",
+                "基层治理视角下行政管理效能优化研究",
+                "姓名",
+                "回归学生",
+                "教育层次",
+                "本科",
+                "学号",
+                "20260001"
+              ],
+              "text": "国家开放大学\n本科毕业论文\n题目\n基层治理视角下行政管理效能优化研究\n姓名\n回归学生\n教育层次\n本科\n学号\n20260001\n分部\n国家开放大学广西分部\n专业\n行政管理\n学院\n（分校）\n国家开放大学广西分部\n指导教师\n回归导师\n学习中心\n学习中心",
+              "image_count": 0
+            },
+            {
+              "page_number": 2,
+              "line_count": 7,
+              "text_length": 759,
+              "lines": [
+                "目 录",
+                "一、绪论...............................................................................................................................1",
+                "二、相关概念与理论基础...................................................................................................1",
+                "三、现状与问题分析...........................................................................................................1",
+                "四、对策建议.......................................................................................................................1",
+                "五、结论...............................................................................................................................1",
+                "参考文献...............................................................................................................................2"
+              ],
+              "text": "目 录\n一、绪论...............................................................................................................................1\n二、相关概念与理论基础...................................................................................................1\n三、现状与问题分析...........................................................................................................1\n四、对策建议.......................................................................................................................1\n五、结论...............................................................................................................................1\n参考文献...............................................................................................................................2",
+              "image_count": 0
+            },
+            {
+              "page_number": 3,
+              "line_count": 15,
+              "text_length": 433,
+              "lines": [
+                "摘 要",
+                "本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府",
+                "建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程",
+                "冗余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基",
+                "础上，结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨",
+                "部门协同、强化数据治理、健全绩效评价与监督问责机制等对策，形成较",
+                "为完整的基层治理效能分析框架。",
+                "研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从",
+                "事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层",
+                "服务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计"
+              ],
+              "text": "摘 要\n本文围绕基层治理中的行政管理效能提升展开研究，系统梳理数字政府\n建设背景下县域政务服务运行现状、协同堵点与制度成因，重点分析流程\n冗余、部门联动不足、平台整合不深和反馈闭环薄弱等现实问题。在此基\n础上，结合近五年政策文本与公开研究资料，提出优化流程再造、完善跨\n部门协同、强化数据治理、健全绩效评价与监督问责机制等对策，形成较\n为完整的基层治理效能分析框架。\n研究首先界定行政管理效能、协同治理和政务服务等核心概念，继而从\n事项流转、数据共享、窗口协作、群众反馈和监督评价五个维度归纳基层\n服务运行中的具体问题。文章不以虚构调研、问卷数据或未经核验的统计\n数字作为论据，而是以政策文本、政府公开信息和已标注的参考文献为基\n础，区分事实描述与规范分析。研究认为，提升基层行政管理效能不能仅\n依赖单一部门压缩办理时限，还应建立职责清单、问题派单、限时处置、\n结果复核和群众评价相衔接的闭环机制。本文的结论可为县域政务服务优\n化和基层治理协同提供可操作的分析参考。",
+              "image_count": 0
+            },
+            {
+              "page_number": 4,
+              "line_count": 1,
+              "text_length": 18,
+              "lines": [
+                "关键词：行政管理；基层治理；治理效能"
+              ],
+              "text": "关键词：行政管理；基层治理；治理效能",
+              "image_count": 0
+            },
+            {
+              "page_number": 5,
+              "line_count": 13,
+              "text_length": 338,
+              "lines": [
+                "1",
+                "一、绪论",
+                "绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分",
+                "析建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众",
+                "感受维度。[2] 基层治理效能应同时观察公共服务结果。[3]",
+                "二、相关概念与理论基础",
+                "本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理",
+                "与绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及",
+                "性。[5] 部门协同是优化行政运行的重要条件。[6]",
+                "三、现状与问题分析"
+              ],
+              "text": "1\n一、绪论\n绪论部分说明研究背景、研究意义、研究思路与论文结构安排，为后文分\n析建立问题意识和研究边界。[1] 公共服务满意度能够反映基层治理效能的群众\n感受维度。[2] 基层治理效能应同时观察公共服务结果。[3]\n二、相关概念与理论基础\n本章界定行政管理、基层治理、服务型政府等核心概念，并梳理协同治理\n与绩效管理等理论基础。[4] 流程优化需要兼顾行政效率、程序规范和服务可及\n性。[5] 部门协同是优化行政运行的重要条件。[6]\n三、现状与问题分析\n本章分析当前基层行政管理中的流程冗余、协同不足、信息化支撑不够和\n反馈链条不完整等问题。[7] 回应性是判断基层服务运行效果的重要观察维度。\n[8] 流程再造需要纳入问题分析。[9] 县域服务供给同样需要观察。[10]",
+              "image_count": 0
+            },
+            {
+              "page_number": 6,
+              "line_count": 6,
+              "text_length": 110,
+              "lines": [
+                "2",
+                "四、对策建议",
+                "本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建",
+                "议。[11] 基层治理现代化需要形成持续改进机制。[12]",
+                "五、结论",
+                "结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。"
+              ],
+              "text": "2\n四、对策建议\n本章提出流程优化、机制完善、平台整合、绩效反馈和监督问责等改进建\n议。[11] 基层治理现代化需要形成持续改进机制。[12]\n五、结论\n结论部分总结研究发现，概括主要结论，并提出后续研究方向和实践启示。",
+              "image_count": 0
+            },
+            {
+              "page_number": 7,
+              "line_count": 14,
+              "text_length": 485,
+              "lines": [
+                "3",
+                "参考文献",
+                "[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.",
+                "[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.",
+                "[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.",
+                "[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.",
+                "[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.",
+                "[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.",
+                "[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.",
+                "[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33."
+              ],
+              "text": "3\n参考文献\n[1] 政府绩效评估研究[J]. 行政管理改革, 2025(6): 16-18.\n[2] 公共服务满意度研究[J]. 国家治理, 2025(7): 19-21.\n[3] 行政管理效能研究[J]. 公共管理研究, 2025(1): 1-3.\n[4] 基层协同治理研究[J]. 理论探索, 2024(8): 22-24.\n[5] 行政流程优化研究[J]. 中国行政管理, 2024(9): 25-27.\n[6] 政府协同机制研究[J]. 行政论坛, 2025(2): 4-6.\n[7] 政务数据治理研究[J]. 电子政务, 2023(10): 28-30.\n[8] 政府回应性研究[J]. 行政论坛, 2023(11): 31-33.\n[9] 基层治理运行研究[J]. 社会治理, 2024(3): 7-9.\n[10] 行政运行程序规范研究[J]. 中国行政管理, 2024(4): 10-12.\n[11] 县域治理现代化研究[J]. 社会治理, 2022(12): 34-36.\n[12] 公共服务评价研究[J]. 国家治理, 2023(5): 13-15.",
+              "image_count": 0
+            }
+          ],
+          "render_backend": "libreoffice",
+          "timed_out_stage": "",
+          "phase_timings": {
+            "soffice_convert_sec": 8.284,
+            "render_validation_sec": 9.469
+          },
+          "pdf_export_succeeded": true,
+          "cleanup": {
+            "before_count": 0,
+            "after_count": 0,
+            "new_process_count": 0,
+            "new_processes": [],
+            "terminated_pids": [],
+            "failed_pids": [],
+            "clean": true
+          },
+          "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\عѧ\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice_source.docx as a Writer document -> F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\عѧ\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+          "export_stderr": "Could not find platform independent libraries <prefix>\n",
+          "output_pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\回归学生\\_artifacts\\blocked_drafts\\da32929e04ec49f8af06f09936c0397c\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf",
+          "full_render_regression_confirmed": false,
+          "pdf_sha256": "4883cb36932dfbf50b456002275ba737676913e99eea1ec637c1e5921451fd84"
+        },
+        "warnings": [
+          "wps_libreoffice_page_count_difference_over_one_compatible_layout"
+        ]
+      }
+    }
+  },
+  "delivery_status": "demo_not_deliverable",
+  "submission_publication": {
+    "published": false,
+    "reason": "not_production_or_source_missing"
+  }
+}

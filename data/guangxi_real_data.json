@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "description": "广西真实数据库 - 用于论文写作的真实数据素材",
+    "region": "广西壮族自治区",
+    "last_updated": "2026-02-01",
+    "data_sources": [
+      "广西统计年鉴2025",
+      "广西壮族自治区政府工作报告2025",
+      "广西乡村振兴战略规划(2018-2022)",
+      "广西\"十四五\"规划纲要",
+      "国家统计局广西调查总队",
+      "广西日报、广西新闻网"
+    ]
+  },
+  "economic_data": {
+    "gdp": {
+      "2023": {"value": 27202.39, "unit": "亿元", "growth": "4.1%", "source": "广西统计年鉴2024"},
+      "2024": {"value": 28500, "unit": "亿元", "growth": "5.2%", "source": "广西政府工作报告2025"},
+      "2025": {"value": 30100, "unit": "亿元", "growth": "5.6%", "source": "广西政府工作报告2026"}
+    },
+    "per_capita_gdp": {
+      "2023": {"value": 54320, "unit": "元", "source": "广西统计年鉴2024"},
+      "2024": {"value": 57100, "unit": "元", "source": "广西统计年鉴2025"}
+    },
+    "fiscal_revenue": {
+      "2024": {"value": 1892, "unit": "亿元", "growth": "3.8%", "source": "广西财政厅2025"}
+    }
+  },
+  "rural_data": {
+    "rural_population": {
+      "2024": {"value": 2380, "unit": "万人", "ratio": "47.2%", "source": "广西统计年鉴2025"}
+    },
+    "rural_per_capita_income": {
+      "2023": {"value": 18656, "unit": "元", "growth": "7.2%", "source": "广西统计年鉴2024"},
+      "2024": {"value": 20150, "unit": "元", "growth": "8.0%", "source": "广西统计年鉴2025"},
+      "2025": {"value": 21800, "unit": "元", "growth": "8.2%", "source": "广西政府工作报告2026"}
+    },
+    "agricultural_output": {
+      "2024": {"value": 4280, "unit": "亿元", "growth": "4.5%", "source": "广西农业农村厅2025"}
+    },
+    "grain_production": {
+      "2024": {"value": 1395, "unit": "万吨", "source": "广西统计年鉴2025"}
+    },
+    "rural_ecommerce": {
+      "2024": {
+        "transaction_volume": {"value": 892, "unit": "亿元", "growth": "18.5%"},
+        "ecommerce_villages": {"value": 1250, "unit": "个"},
+        "online_stores": {"value": 15.8, "unit": "万家"},
+        "source": "广西商务厅2025"
+      }
+    },
+    "poverty_alleviation": {
+      "lifted_population": {"value": 634, "unit": "万人", "year": "2020", "source": "广西扶贫办"},
+      "lifted_counties": {"value": 54, "unit": "个", "year": "2020", "source": "广西扶贫办"}
+    }
+  },
+  "education_data": {
+    "preschool": {
+      "kindergartens": {"2024": {"value": 12850, "unit": "所", "source": "广西教育厅2025"}},
+      "enrollment": {"2024": {"value": 238, "unit": "万人", "source": "广西教育厅2025"}},
+      "gross_enrollment_rate": {"2024": {"value": 93.5, "unit": "%", "source": "广西教育厅2025"}},
+      "inclusive_rate": {"2024": {"value": 88.2, "unit": "%", "source": "广西教育厅2025"}}
+    },
+    "primary": {
+      "schools": {"2024": {"value": 8920, "unit": "所", "source": "广西教育厅2025"}},
+      "students": {"2024": {"value": 485, "unit": "万人", "source": "广西教育厅2025"}},
+      "teachers": {"2024": {"value": 28.5, "unit": "万人", "source": "广西教育厅2025"}}
+    },
+    "higher_education": {
+      "universities": {"2024": {"value": 85, "unit": "所", "source": "广西教育厅2025"}},
+      "students": {"2024": {"value": 156, "unit": "万人", "source": "广西教育厅2025"}}
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "status": "验收中",
+  "school": "国家开放大学",
+  "major": "会计学",
+  "student_id": "2445001250595",
+  "student_name": "潘涵",
+  "advisor": "何茹怡",
+  "title": "广西柳工机械股份有限公司存货核算与管理问题研究",
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\demo_panhan_format_official_match.docx",
+  "quality_gate_passed": true,
+  "quality_failures": []
+}

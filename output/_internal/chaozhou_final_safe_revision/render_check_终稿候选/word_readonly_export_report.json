@@ -1,0 +1,55 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_终稿候选_目录大纲修正版.docx",
+  "pdf": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\render_check_终稿候选\\终稿候选.pdf",
+  "word_stats_readonly": {
+    "pages": 63,
+    "paragraphs": 3621,
+    "tables": 43,
+    "sections": 12,
+    "inline_shapes": 75,
+    "shapes": 2,
+    "fields": 56
+  },
+  "targets": [
+    {
+      "text": "引言",
+      "page": 7
+    },
+    {
+      "text": "1工程简介",
+      "page": 7
+    },
+    {
+      "text": "2负荷计算",
+      "page": 9
+    },
+    {
+      "text": "4空气处理过程计算和设备选型",
+      "page": 19
+    },
+    {
+      "text": "5气流组织设计计算及校核",
+      "page": 24
+    },
+    {
+      "text": "根据图5-13曲线1取K1=1；由于只有一股射流，射流不会重合，故K2=1；本房间射流不属于垂直射流，因此不考虑K3。将各项数据代入式6-5[12]：",
+      "page": 28
+    },
+    {
+      "text": "6空调风系统设计及水力计算",
+      "page": 38
+    },
+    {
+      "text": "7空调水系统设计及水力计算",
+      "page": 44
+    },
+    {
+      "text": "结论",
+      "page": 62
+    },
+    {
+      "text": "参考文献",
+      "page": 63
+    }
+  ]
+}

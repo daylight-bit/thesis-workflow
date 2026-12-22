@@ -1,0 +1,14 @@
+{
+  "source_of_truth": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\.trellis\\spec",
+  "file_count": 7,
+  "files": [
+    "project/architecture.md",
+    "project/python-backend.md",
+    "thesis/citation-rules.md",
+    "thesis/guokai-format.md",
+    "thesis/humanization.md",
+    "thesis/proposal-alignment.md",
+    "thesis/revision-learning.md"
+  ],
+  "updated_at": "2026-09-29T00:54:26"
+}

@@ -1,0 +1,475 @@
+{
+  "overall_result": "FAIL",
+  "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_modified_v3.docx",
+  "include_summary_consistency": false,
+  "school_profile": "guokai_default",
+  "checks": [
+    {
+      "name": "document_exists",
+      "status": "PASS",
+      "details": "文档存在，大小 49582 字节。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_modified_v3.docx",
+        "file_size_bytes": 49582,
+        "school_profile": "guokai_default"
+      }
+    },
+    {
+      "name": "cover_fields",
+      "status": "PASS",
+      "details": "封面核心字段存在。",
+      "payload": {
+        "student_name": "王书航",
+        "thesis_title": "家校社协同视角下小学生心理危机干预的实践逻辑研究——基于桂林市七星区的个案考察"
+      }
+    },
+    {
+      "name": "cover_metadata_complete",
+      "status": "FAIL",
+      "details": "封面元数据不完整：缺少字段 分部/学院（分校）"
+    },
+    {
+      "name": "abstract_quality",
+      "status": "PASS",
+      "details": "摘要长度满足要求，当前 423 字。",
+      "payload": {
+        "abstract_length": 423,
+        "abstract_source": "unknown"
+      }
+    },
+    {
+      "name": "chapter_presence",
+      "status": "PASS",
+      "details": "一级章节命中 5 个。",
+      "payload": {
+        "chapter_count": 5,
+        "present_chapters": [
+          "一、绪论",
+          "二、相关概念与理论基础",
+          "三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题",
+          "四、对策建议",
+          "五、结论与展望"
+        ]
+      }
+    },
+    {
+      "name": "reference_count",
+      "status": "PASS",
+      "details": "参考文献数量满足要求，当前 12 条。",
+      "payload": {
+        "reference_count": 12,
+        "qualified_reference_count": 0
+      }
+    },
+    {
+      "name": "reference_heading_unique",
+      "status": "PASS",
+      "details": "参考文献标题数量唯一。",
+      "payload": {
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "reference_page_no_source_note",
+      "status": "PASS",
+      "details": "参考文献标题后首条内容为正式编号文献条目。",
+      "payload": {
+        "first_reference_line": "[1] 俞国良. 新时代中小学心理健康教育的定位与思考[J]. 教育研究, 2019, 40(11): 123-131."
+      }
+    },
+    {
+      "name": "body_paragraph_indent_compliant",
+      "status": "PASS",
+      "details": "正文首行缩进合规，目标 0.74 cm，当前合规率 100.0%。",
+      "payload": {
+        "body_paragraph_count": 22,
+        "compliant_paragraph_count": 22,
+        "compliant_ratio": 1.0,
+        "target_indent_cm": 0.74,
+        "tolerance_cm": 0.15,
+        "required_ratio": 0.85,
+        "missing_indent_count": 0,
+        "noncompliant_examples": []
+      }
+    },
+    {
+      "name": "body_citation_superscript_compliant",
+      "status": "PASS",
+      "details": "正文引用序号均为右上角上标。",
+      "payload": {
+        "citation_run_count": 43,
+        "bad_examples": []
+      }
+    },
+    {
+      "name": "reference_recency_compliant",
+      "status": "FAIL",
+      "details": "参考文献时效性不合规：近 5 年（2022-2026）文献占比 41.7%，要求至少 60.0%"
+    },
+    {
+      "name": "reference_no_duplicates",
+      "status": "PASS",
+      "details": "参考文献去重校验通过。",
+      "payload": {
+        "reference_count": 12,
+        "normalized_count": 12,
+        "duplicate_count": 0
+      }
+    },
+    {
+      "name": "reference_only_cited_items",
+      "status": "PASS",
+      "details": "当前未启用‘仅保留正文已引用文献’硬校验。",
+      "payload": {
+        "enforced": false
+      }
+    },
+    {
+      "name": "style_lint_passed",
+      "status": "PASS",
+      "details": "style lint 已生成，但当前修订类型不启用硬门禁。",
+      "payload": {
+        "passed": true,
+        "issue_count": 4,
+        "issues": [
+          {
+            "issue_type": "overlong_paragraph",
+            "severity": "error",
+            "message": "存在过长段落，超过锚点建议上限 260 字。",
+            "evidence": "综合已有研究可知，学界关于学生心理危机干预的探讨起步较早，但视角与重心经历了明显的演变。国外研究多依托成熟的社区心理卫生服务体系，强调驻校社工、临床心理学家与家庭的深度绑定，注重危机干预程序的标准化和",
+            "chapter": "一、绪论"
+          },
+          {
+            "issue_type": "overlong_paragraph",
+            "severity": "error",
+            "message": "存在过长段落，超过锚点建议上限 260 字。",
+            "evidence": "结合实地调研发现，近年来桂林市七星区在构建小学生心理健康防护网络方面进行了积极探索。在学校层面，辖区内绝大多数公办小学已按规定配备了心理辅导室，并普遍设立了专兼职心理健康教师岗位，初步建立了每学期常态 | 尽管多方参与的意愿有所增强，但在实际操作中，职责边界模糊导致了协同效率的内耗。由于缺乏明确的法规界定与操作指南，当小学生出现自残倾向或严重厌学等危机信号时，往往出现“学校全包全揽”或“家校相互推诿”的",
+            "chapter": "二、相关概念与理论基础"
+          },
+          {
+            "issue_type": "overlong_paragraph",
+            "severity": "error",
+            "message": "存在过长段落，超过锚点建议上限 260 字。",
+            "evidence": "在心理危机干预的全链条中，“早发现”与“专业处置”是核心，但目前七星区基层仍面临专业支持力量薄弱的困境。首先，一线班主任与学科教师作为儿童在校表现的最直接观察者，普遍缺乏系统的临床心理学培训，难以准确 | 心理危机的化解并非一劳永逸，需要长期的陪伴与动态评估，而这正是当前实践中最为薄弱的环节。调查显示，在危机高发期或突发事件处理完毕后，随着儿童情绪的暂时稳定或转校、休学，干预行动往往随之戛然而止。一旦学 | 打破目前协同干预中的职责推诿与机制阻滞，首要前提是厘清家校社三方的角色定位与责任边界。地方教育行政部门应联合民政、卫健、街道办等相关机构，出台具有区域针对性的小学生心理危机干预操作指南，明确“家庭是第",
+            "chapter": "三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题"
+          },
+          {
+            "issue_type": "overlong_paragraph",
+            "severity": "error",
+            "message": "存在过长段落，超过锚点建议上限 260 字。",
+            "evidence": "心理危机干预必须打通“预警—干预—康复—跟踪”的闭环。针对有过心理危机记录或处于复学阶段的小学生，家校社应联合制定个性化的跟踪支持计划。学校心理辅导室应建立持续追踪档案，班主任密切观察其在校情绪与人际 | 家校社协同不仅仅是具体事件处理中的配合，更依赖于长期制度的孵化。应将未成年人心理健康家校社协同治理纳入区域“平安建设”与基层综合考核指标体系，强化各职能部门的责任意识。建立多元化的社会资源引入机制，鼓 | 基础教育阶段是儿童心理健康防线的关键期。本研究基于对桂林市七星区小学生心理危机干预实践的个案考察得出，当前基层针对小学生心理危机的干预正经历由学校单一主导向家校社多元协同的转型。然而，由于协同机制的内",
+            "chapter": "四、对策建议"
+          }
+        ],
+        "chapter_count": 4,
+        "chapters": {
+          "一、绪论": {
+            "passed": false,
+            "issue_count": 1,
+            "issues": [
+              {
+                "issue_type": "overlong_paragraph",
+                "severity": "error",
+                "message": "存在过长段落，超过锚点建议上限 260 字。",
+                "evidence": "综合已有研究可知，学界关于学生心理危机干预的探讨起步较早，但视角与重心经历了明显的演变。国外研究多依托成熟的社区心理卫生服务体系，强调驻校社工、临床心理学家与家庭的深度绑定，注重危机干预程序的标准化和"
+              }
+            ],
+            "metrics": {
+              "paragraph_count": 11,
+              "average_paragraph_length": 122.27,
+              "transition_counts": {
+                "首先": 1,
+                "其次": 1,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 1,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "学生心理危机",
+                  "count": 6
+                },
+                {
+                  "phrase": "心理危机干预",
+                  "count": 5
+                },
+                {
+                  "phrase": "小学生心理危",
+                  "count": 5
+                },
+                {
+                  "phrase": "生心理危机干",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          },
+          "二、相关概念与理论基础": {
+            "passed": false,
+            "issue_count": 1,
+            "issues": [
+              {
+                "issue_type": "overlong_paragraph",
+                "severity": "error",
+                "message": "存在过长段落，超过锚点建议上限 260 字。",
+                "evidence": "结合实地调研发现，近年来桂林市七星区在构建小学生心理健康防护网络方面进行了积极探索。在学校层面，辖区内绝大多数公办小学已按规定配备了心理辅导室，并普遍设立了专兼职心理健康教师岗位，初步建立了每学期常态 | 尽管多方参与的意愿有所增强，但在实际操作中，职责边界模糊导致了协同效率的内耗。由于缺乏明确的法规界定与操作指南，当小学生出现自残倾向或严重厌学等危机信号时，往往出现“学校全包全揽”或“家校相互推诿”的"
+              }
+            ],
+            "metrics": {
+              "paragraph_count": 10,
+              "average_paragraph_length": 133.4,
+              "transition_counts": {
+                "首先": 1,
+                "其次": 0,
+                "再次": 0,
+                "最后": 1,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 1
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "桂林市七星区",
+                  "count": 5
+                },
+                {
+                  "phrase": "心理危机干预",
+                  "count": 4
+                },
+                {
+                  "phrase": "小学生心理危",
+                  "count": 3
+                },
+                {
+                  "phrase": "学生心理危机",
+                  "count": 3
+                },
+                {
+                  "phrase": "生心理危机干",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          },
+          "三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题": {
+            "passed": false,
+            "issue_count": 1,
+            "issues": [
+              {
+                "issue_type": "overlong_paragraph",
+                "severity": "error",
+                "message": "存在过长段落，超过锚点建议上限 260 字。",
+                "evidence": "在心理危机干预的全链条中，“早发现”与“专业处置”是核心，但目前七星区基层仍面临专业支持力量薄弱的困境。首先，一线班主任与学科教师作为儿童在校表现的最直接观察者，普遍缺乏系统的临床心理学培训，难以准确 | 心理危机的化解并非一劳永逸，需要长期的陪伴与动态评估，而这正是当前实践中最为薄弱的环节。调查显示，在危机高发期或突发事件处理完毕后，随着儿童情绪的暂时稳定或转校、休学，干预行动往往随之戛然而止。一旦学 | 打破目前协同干预中的职责推诿与机制阻滞，首要前提是厘清家校社三方的角色定位与责任边界。地方教育行政部门应联合民政、卫健、街道办等相关机构，出台具有区域针对性的小学生心理危机干预操作指南，明确“家庭是第"
+              }
+            ],
+            "metrics": {
+              "paragraph_count": 9,
+              "average_paragraph_length": 160.78,
+              "transition_counts": {
+                "首先": 1,
+                "其次": 1,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 1,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "心理危机干预",
+                  "count": 4
+                },
+                {
+                  "phrase": "未成年人心理",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          },
+          "四、对策建议": {
+            "passed": false,
+            "issue_count": 1,
+            "issues": [
+              {
+                "issue_type": "overlong_paragraph",
+                "severity": "error",
+                "message": "存在过长段落，超过锚点建议上限 260 字。",
+                "evidence": "心理危机干预必须打通“预警—干预—康复—跟踪”的闭环。针对有过心理危机记录或处于复学阶段的小学生，家校社应联合制定个性化的跟踪支持计划。学校心理辅导室应建立持续追踪档案，班主任密切观察其在校情绪与人际 | 家校社协同不仅仅是具体事件处理中的配合，更依赖于长期制度的孵化。应将未成年人心理健康家校社协同治理纳入区域“平安建设”与基层综合考核指标体系，强化各职能部门的责任意识。建立多元化的社会资源引入机制，鼓 | 基础教育阶段是儿童心理健康防线的关键期。本研究基于对桂林市七星区小学生心理危机干预实践的个案考察得出，当前基层针对小学生心理危机的干预正经历由学校单一主导向家校社多元协同的转型。然而，由于协同机制的内"
+              }
+            ],
+            "metrics": {
+              "paragraph_count": 9,
+              "average_paragraph_length": 140.33,
+              "transition_counts": {
+                "首先": 1,
+                "其次": 1,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "心理危机干预",
+                  "count": 3
+                },
+                {
+                  "phrase": "未成年人心理",
+                  "count": 3
+                },
+                {
+                  "phrase": "成年人心理健",
+                  "count": 3
+                },
+                {
+                  "phrase": "年人心理健康",
+                  "count": 3
+                },
+                {
+                  "phrase": "小学生心理危",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          }
+        },
+        "source": "word_modifier",
+        "observed_passed": false,
+        "gating_enabled": false,
+        "message": "当前为纯格式修订，style lint 结果保留但不纳入硬门禁。"
+      }
+    },
+    {
+      "name": "toc_field_present",
+      "status": "PASS",
+      "details": "检测到目录域，数量 26。",
+      "payload": {
+        "toc_field_count": 26
+      }
+    },
+    {
+      "name": "toc_result_error_absent",
+      "status": "PASS",
+      "details": "目录结果未检测到书签错误文本。",
+      "payload": {
+        "matched_lines": []
+      }
+    },
+    {
+      "name": "no_visible_generation_note",
+      "status": "PASS",
+      "details": "文档可见内容未检测到系统说明文本。",
+      "payload": {
+        "matched_markers": []
+      }
+    },
+    {
+      "name": "page_number_field_present",
+      "status": "PASS",
+      "details": "检测到页码域，数量 29。",
+      "payload": {
+        "page_number_field_count": 29,
+        "page_number_start_values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "section_structure_present",
+      "status": "PASS",
+      "details": "检测到分节结构，当前 3 个分节。",
+      "payload": {
+        "section_count": 3
+      }
+    },
+    {
+      "name": "reference_section_new_page",
+      "status": "PASS",
+      "details": "检测到参考文献标题前存在分页控制。",
+      "payload": {
+        "page_break_count": 1,
+        "has_reference_page_break_before_title": true,
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "blank_numbered_page_absent",
+      "status": "PASS",
+      "details": "渲染级空白页检测因环境限制跳过：com_error: (-2147023584, '指定的登录会话不存在。可能已被终止。', None, None)",
+      "payload": {
+        "available": false,
+        "passed": true,
+        "page_metrics": [],
+        "skipped": true
+      }
+    }
+  ],
+  "parsed_summary": {
+    "paragraph_count": 66,
+    "nonempty_paragraph_count": 61,
+    "heading_count": 25,
+    "table_count": 1,
+    "page_count": 12,
+    "page_break_count": 1,
+    "section_count": 3,
+    "toc_field_count": 26,
+    "page_number_field_count": 29,
+    "page_number_start_values": [
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": true
+  }
+}

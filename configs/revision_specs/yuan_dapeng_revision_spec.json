@@ -1,0 +1,67 @@
+{
+  "school_profile": "guokai_default",
+  "revision_type": "advisor_feedback",
+  "revision_instructions": [
+    "按国家开放大学非学位论文格式统一封面、目录、页码、正文首行缩进、三级标题和四级标题格式。",
+    "第一章研究方法下面的各种方法统一调整为四级标题，四级标题目录页不显示。"
+  ],
+  "verify_cover_fields": [
+    "school_name",
+    "branch_school",
+    "college",
+    "learning_center",
+    "student_name",
+    "student_id",
+    "major",
+    "thesis_title",
+    "advisor"
+  ],
+  "required_heading_levels": [
+    {
+      "text": "（1）文献分析法",
+      "level": 4
+    },
+    {
+      "text": "（2）案例研究法",
+      "level": 4
+    },
+    {
+      "text": "（3）比较分析法",
+      "level": 4
+    },
+    {
+      "text": "（4）归纳总结法",
+      "level": 4
+    }
+  ],
+  "required_heading_contains": [
+    {
+      "text": "绪论",
+      "level": 1
+    },
+    {
+      "text": "理论基础与文献综述",
+      "level": 1
+    },
+    {
+      "text": "现状与问题分析",
+      "level": 1
+    },
+    {
+      "text": "对策建议",
+      "level": 1
+    },
+    {
+      "text": "结论",
+      "level": 1
+    }
+  ],
+  "forbid_toc_entries": [
+    "（1）文献分析法",
+    "（2）案例研究法",
+    "（3）比较分析法",
+    "（4）归纳总结法"
+  ],
+  "require_citation_superscript": true,
+  "forbid_question_marks_in_cover": true
+}

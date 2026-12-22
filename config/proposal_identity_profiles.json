@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "guokai_guangxi_administration": {
+      "school_profile": "guokai_default",
+      "major": "行政管理",
+      "header_prefix": "桂平开放大学、学习中心",
+      "branch_school": "贵港开放大学",
+      "learning_center": "桂平市学习中心"
+    }
+  },
+  "teachers": {
+    "李岸": {
+      "teacher_name": "李岸",
+      "teacher_title": "讲师"
+    }
+  },
+  "student_assignments": [
+    {
+      "student_name": "岳河川",
+      "student_id": "2545001202074",
+      "major": "行政管理",
+      "teacher_name": "李岸"
+    },
+    {
+      "student_name": "腾德飞",
+      "student_id": "2545001202073",
+      "major": "行政管理",
+      "teacher_name": "李岸"
+    }
+  ],
+  "approved_format_baselines": [
+    {
+      "path": "output/腾德飞/2545001202073_腾德飞_行政管理_乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例（开题报告).docx",
+      "role": "exemplar",
+      "allowed_dimensions": [
+        "top_heading_positioning",
+        "identity_text_arrangement",
+        "identity_table_structure",
+        "table_widths",
+        "page_margins",
+        "fonts",
+        "font_sizes",
+        "alignment",
+        "content_table_transition"
+      ]
+    },
+    {
+      "path": "output/岳河川/2545001202074_岳河川_行政管理_乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例（开题报告).docx",
+      "role": "exemplar",
+      "allowed_dimensions": [
+        "top_heading_positioning",
+        "identity_text_arrangement",
+        "identity_table_structure",
+        "table_widths",
+        "page_margins",
+        "fonts",
+        "font_sizes",
+        "alignment",
+        "content_table_transition"
+      ]
+    }
+  ]
+}

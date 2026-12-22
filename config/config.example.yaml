@@ -35,6 +35,10 @@ thesis:
     margin_right: 3.17
     line_spacing: 1.5    # 1.5倍行距
 
+# 文档生成配置
+generation:
+  school_profile: "guokai_default"  # 可填内置名称，或填 config/school_profiles/*.json|yaml 路径
+
 # 输出配置
 output:
   directory: "./output"

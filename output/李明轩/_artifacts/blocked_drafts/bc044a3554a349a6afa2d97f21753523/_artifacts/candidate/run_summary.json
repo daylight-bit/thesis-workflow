@@ -1,0 +1,2976 @@
+{
+  "generation_mode": "auto",
+  "mode": "thesis",
+  "trellis_task_id": "20260922_232715_thesis_校园综合楼暖通空调系统设计与节能优化研究",
+  "memory_hits": [],
+  "promoted_rule_ids": [],
+  "use_topic_lit_finder": false,
+  "school_profile": "guet_building_environment_2024_undergrad",
+  "request_summary": {
+    "mode": "thesis",
+    "school_profile": "guet_building_environment_2024_undergrad",
+    "task_id": "20260922_232715_thesis_校园综合楼暖通空调系统设计与节能优化研究",
+    "memory_bucket": "guet__building_environment__thesis",
+    "source_docx": "",
+    "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\candidate.docx",
+    "metadata": {
+      "school_name": "桂林电子科技大学",
+      "branch_school": "",
+      "college": "建筑与交通工程学院",
+      "learning_center": "",
+      "student_name": "李明轩",
+      "student_id": "2024001001",
+      "major": "建筑环境与能源应用工程",
+      "advisor": "张建华",
+      "education_level": "本科",
+      "degree_type": "",
+      "is_degree": null,
+      "thesis_title": "校园综合楼暖通空调系统设计与节能优化研究",
+      "keywords": [
+        "建筑环境",
+        "暖通空调",
+        "节能优化"
+      ],
+      "keywords_en": [
+        "Building Environment",
+        "HVAC",
+        "Energy Optimization"
+      ],
+      "abstract_cn": "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参数优化措施。",
+      "abstract_en": "This thesis studies the design and operation of a campus building environment system for a\nteaching complex in Guilin. The topic is framed around practical undergraduate engineering\nwork rather than a purely theoretical description.\n\nThe opening analysis clarifies local climate features, occupancy patterns, room functions,\nand the environmental targets that influence cooling, heating, ventilation, and indoor air\nquality in university buildings.\n\nSeveral HVAC schemes are then compared from the angles of load response, equipment layout,\ncontrol flexibility, maintenance effort, and yearly energy performance. The comparison keeps\nengineering feasibility in view at each step.\n\nParticular attention is given to whether a chosen scheme can support later adjustment,\nstaged renewal, and routine management on a real campus. This makes the discussion closer to\npractical thesis design conditions.\n\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal\narrangement, water-side organization, air-side coordination, and supervisory control logic.\nEach design layer is connected to a clear operational consequence.\n\nRather than listing calculations in isolation, the thesis explains how separate decisions\ninfluence comfort, system stability, construction coordination, and the balance between\ninitial investment and long-term operating efficiency.\n\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and\npartial-load weather conditions are introduced to test the robustness of the proposed\nsystem. These scenarios provide a realistic basis for later optimization.\n\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from\ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable\nenergy use in educational buildings.\n\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal\nparameter resetting, and routine performance monitoring. Each measure is described with a\nclear implementation path instead of a vague recommendation.\n\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation\nreliability, and daily management workload. This helps the abstract maintain a direct link\nbetween design decisions and engineering outcomes.\n\nResults indicate that a coordinated building environment scheme can improve indoor thermal\nconditions while reducing unnecessary energy waste. The proposed route is suitable for\ncampus projects that need both technical reliability and manageable operating cost.\n\nThe study concludes that demand-based scheduling and continuous commissioning should be\ncombined with design-stage equipment selection. This conclusion gives the campus project a\nclearer path for maintaining comfort while controlling operating cost after completion.",
+      "acknowledgement_text": "感谢指导教师张建华教授在课题确定、系统方案分析、论文修改和工程表达规范方面给予的帮助。感谢建筑与交通工程学院老师的专业指导。",
+      "advisor_title": "教授",
+      "require_proposal_teacher_approval": null,
+      "quality_profile": "demo",
+      "approval": {},
+      "research_scope": {},
+      "source_evidence": [],
+      "software_project_evidence": {},
+      "proposal_docx_path": "",
+      "similarity_audit": {
+        "schema_version": 1,
+        "scope": "internal_project_similarity_only",
+        "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+        "engine": "rapidfuzz",
+        "thresholds": {
+          "fuzzy_ratio": 92.0,
+          "shingle_overlap": 0.58
+        },
+        "audited_paragraph_count": 1,
+        "skipped_protected_or_short_count": 3,
+        "high_risk_count": 0,
+        "requires_rewrite_confirmation": false,
+        "passed": true,
+        "matches": []
+      },
+      "similarity_rewrite_confirmed": false
+    },
+    "content": {
+      "body_section_titles": [
+        "引言",
+        "建筑环境方案设计",
+        "运行优化与节能分析",
+        "结论"
+      ]
+    },
+    "references": [
+      "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+      "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+      "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+      "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+      "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+      "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+      "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+      "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.",
+      "[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.",
+      "[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.",
+      "[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and Environment, 2024, 256: 111245.",
+      "[12] Miller A, Wilson P. Thermal comfort evaluation in educational buildings[J]. Energy and Buildings, 2023, 285: 112930.",
+      "[13] 唐宇. 既有建筑空调节能改造研究[J]. 建筑节能, 2024(10): 20-27.",
+      "[14] 邓琳. 建筑环境监测与控制集成[J]. 建筑电气, 2025(3): 33-39.",
+      "[15] 何涛. 空调末端系统运行评价[J]. 暖通空调, 2024(12): 90-96."
+    ],
+    "revision_instructions": [],
+    "rule_pack_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad",
+    "content_source_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_d48u4ncd\\content.md",
+    "rewrite_policy": {
+      "mode": "off",
+      "style_anchor_count": 1
+    },
+    "import_options": {
+      "source_type": "md",
+      "strict_scope": true
+    },
+    "truth_sources": {
+      "school_profile": "guet_building_environment_2024_undergrad",
+      "official_template_docx": "thesis_template_standard.docx",
+      "source_docx": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_d48u4ncd\\content.md",
+      "proposal_docx_path": "",
+      "mentor_instructions": [],
+      "expected_output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\candidate.docx",
+      "metadata_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_d48u4ncd\\metadata.json",
+      "references_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_d48u4ncd\\references.json",
+      "rule_pack_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad",
+      "official_format_doc": "F:\\Downloads\\Browser\\毕业设计（论文）撰写格式要求(建环2024年版）.doc",
+      "official_format_mirror_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad\\templates\\official_format_mirror.docx",
+      "official_format_signature": {
+        "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad\\templates\\official_format_mirror.docx",
+        "table_count": 2,
+        "section_count": 5,
+        "paragraph_count": 139,
+        "toc_field_count": 0,
+        "page_number_field_count": 2,
+        "first_table_shape": [
+          2
+        ],
+        "first_table_texts": [
+          "题目：",
+          "三号宋体居中"
+        ],
+        "section_page_number_formats": [
+          "decimal",
+          "decimal",
+          "upperRoman",
+          "decimal",
+          "decimal"
+        ],
+        "section_layouts": [
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.5,
+            "left_margin_cm": 2.5,
+            "right_margin_cm": 2.5,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 0.0
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.5,
+            "left_margin_cm": 2.5,
+            "right_margin_cm": 2.5,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 0.0
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.5,
+            "left_margin_cm": 2.5,
+            "right_margin_cm": 2.5,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 0.0
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.5,
+            "left_margin_cm": 2.5,
+            "right_margin_cm": 2.5,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 0.0
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.5,
+            "left_margin_cm": 2.5,
+            "right_margin_cm": 2.5,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 0.0
+          }
+        ],
+        "required_text_checks": {
+          "cover": true,
+          "abstract_cn": true,
+          "abstract_en": true,
+          "toc": true,
+          "body": true,
+          "header_image": true,
+          "tables_figures": true,
+          "acknowledgement": true,
+          "references": true,
+          "reference_count": true,
+          "appendix": true,
+          "binding_order": true
+        }
+      },
+      "format_baseline_check": "PASS"
+    },
+    "preloaded_rule_refs": [],
+    "material_manifest": {
+      "schema_version": 1,
+      "task_id": "",
+      "materials": [],
+      "conflicts": [],
+      "unclassified_paths": [],
+      "ready_for_final_build": false
+    },
+    "document_spec": {
+      "schema_version": 2,
+      "resolved": {
+        "page": {
+          "margins_cm": {
+            "top": 2.5,
+            "bottom": 2.5,
+            "left": 2.5,
+            "right": 2.5,
+            "header": 1.5,
+            "footer": 1.5
+          }
+        },
+        "body": {
+          "first_line_indent_cm": 0.74,
+          "line_spacing": 1.5,
+          "line_spacing_mode": "exact"
+        },
+        "headings": {
+          "level_1": {
+            "font_size_pt": 14.0,
+            "bold": true,
+            "alignment": "left",
+            "font_east_asia": null
+          },
+          "level_2": {
+            "font_size_pt": 12.0,
+            "bold": true,
+            "alignment": "left",
+            "font_east_asia": null
+          },
+          "level_3": {
+            "font_size_pt": 12.0,
+            "bold": false,
+            "alignment": "left",
+            "font_east_asia": "楷体"
+          },
+          "level_4": {
+            "font_size_pt": 12.0,
+            "bold": false,
+            "alignment": "left",
+            "font_east_asia": "宋体"
+          }
+        },
+        "page_number": {
+          "front_matter_enabled": true,
+          "body_enabled": true,
+          "body_start": 1
+        },
+        "toc": {
+          "require_auto_field": true,
+          "page_break_after": true
+        },
+        "document_type": "thesis"
+      },
+      "provenance": {
+        "page.margins_cm.top": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page.margins_cm.bottom": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page.margins_cm.left": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page.margins_cm.right": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page.margins_cm.header": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page.margins_cm.footer": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "body.first_line_indent_cm": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "body.line_spacing": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "body.line_spacing_mode": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_1.font_size_pt": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_1.bold": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_1.alignment": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_1.font_east_asia": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_2.font_size_pt": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_2.bold": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_2.alignment": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_2.font_east_asia": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_3.font_size_pt": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_3.bold": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_3.alignment": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_3.font_east_asia": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_4.font_size_pt": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_4.bold": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_4.alignment": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "headings.level_4.font_east_asia": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page_number.front_matter_enabled": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page_number.body_enabled": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "page_number.body_start": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "toc.require_auto_field": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "toc.page_break_after": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "document_type": {
+          "scope": "school",
+          "source_id": "profile:guet_building_environment_2024_undergrad",
+          "official": false,
+          "priority": 20
+        }
+      },
+      "reference_hints": {},
+      "conflicts": [],
+      "requires_confirmation": false,
+      "ready_for_final_build": true,
+      "profile_name": "guet_building_environment_2024_undergrad",
+      "document_type": "thesis",
+      "layer_count": 1
+    },
+    "task_package": {
+      "schema_version": 1,
+      "task_id": "",
+      "mode": "thesis",
+      "user_request": "",
+      "scope": {
+        "school": "桂林电子科技大学",
+        "major": "建筑环境与能源应用工程",
+        "document_type": "thesis"
+      },
+      "student": {
+        "school_name": "桂林电子科技大学",
+        "branch_school": "",
+        "college": "建筑与交通工程学院",
+        "learning_center": "",
+        "student_name": "李明轩",
+        "student_id": "2024001001",
+        "major": "建筑环境与能源应用工程",
+        "advisor": "张建华",
+        "education_level": "本科",
+        "degree_type": "",
+        "is_degree": null,
+        "thesis_title": "校园综合楼暖通空调系统设计与节能优化研究",
+        "keywords": [
+          "建筑环境",
+          "暖通空调",
+          "节能优化"
+        ],
+        "keywords_en": [
+          "Building Environment",
+          "HVAC",
+          "Energy Optimization"
+        ],
+        "abstract_cn": "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参数优化措施。",
+        "abstract_en": "This thesis studies the design and operation of a campus building environment system for a\nteaching complex in Guilin. The topic is framed around practical undergraduate engineering\nwork rather than a purely theoretical description.\n\nThe opening analysis clarifies local climate features, occupancy patterns, room functions,\nand the environmental targets that influence cooling, heating, ventilation, and indoor air\nquality in university buildings.\n\nSeveral HVAC schemes are then compared from the angles of load response, equipment layout,\ncontrol flexibility, maintenance effort, and yearly energy performance. The comparison keeps\nengineering feasibility in view at each step.\n\nParticular attention is given to whether a chosen scheme can support later adjustment,\nstaged renewal, and routine management on a real campus. This makes the discussion closer to\npractical thesis design conditions.\n\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal\narrangement, water-side organization, air-side coordination, and supervisory control logic.\nEach design layer is connected to a clear operational consequence.\n\nRather than listing calculations in isolation, the thesis explains how separate decisions\ninfluence comfort, system stability, construction coordination, and the balance between\ninitial investment and long-term operating efficiency.\n\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and\npartial-load weather conditions are introduced to test the robustness of the proposed\nsystem. These scenarios provide a realistic basis for later optimization.\n\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from\ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable\nenergy use in educational buildings.\n\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal\nparameter resetting, and routine performance monitoring. Each measure is described with a\nclear implementation path instead of a vague recommendation.\n\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation\nreliability, and daily management workload. This helps the abstract maintain a direct link\nbetween design decisions and engineering outcomes.\n\nResults indicate that a coordinated building environment scheme can improve indoor thermal\nconditions while reducing unnecessary energy waste. The proposed route is suitable for\ncampus projects that need both technical reliability and manageable operating cost.\n\nThe study concludes that demand-based scheduling and continuous commissioning should be\ncombined with design-stage equipment selection. This conclusion gives the campus project a\nclearer path for maintaining comfort while controlling operating cost after completion.",
+        "acknowledgement_text": "感谢指导教师张建华教授在课题确定、系统方案分析、论文修改和工程表达规范方面给予的帮助。感谢建筑与交通工程学院老师的专业指导。",
+        "advisor_title": "教授",
+        "require_proposal_teacher_approval": null,
+        "quality_profile": "demo",
+        "approval": {},
+        "research_scope": {},
+        "source_evidence": [],
+        "software_project_evidence": {},
+        "proposal_docx_path": "",
+        "similarity_audit": {
+          "schema_version": 1,
+          "scope": "internal_project_similarity_only",
+          "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+          "engine": "rapidfuzz",
+          "thresholds": {
+            "fuzzy_ratio": 92.0,
+            "shingle_overlap": 0.58
+          },
+          "audited_paragraph_count": 1,
+          "skipped_protected_or_short_count": 3,
+          "high_risk_count": 0,
+          "requires_rewrite_confirmation": false,
+          "passed": true,
+          "matches": []
+        },
+        "similarity_rewrite_confirmed": false
+      },
+      "material_manifest": {
+        "schema_version": 1,
+        "task_id": "",
+        "materials": [],
+        "conflicts": [],
+        "unclassified_paths": [],
+        "ready_for_final_build": false
+      },
+      "document_spec": {
+        "schema_version": 2,
+        "resolved": {
+          "page": {
+            "margins_cm": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5,
+              "header": 1.5,
+              "footer": 1.5
+            }
+          },
+          "body": {
+            "first_line_indent_cm": 0.74,
+            "line_spacing": 1.5,
+            "line_spacing_mode": "exact"
+          },
+          "headings": {
+            "level_1": {
+              "font_size_pt": 14.0,
+              "bold": true,
+              "alignment": "left",
+              "font_east_asia": null
+            },
+            "level_2": {
+              "font_size_pt": 12.0,
+              "bold": true,
+              "alignment": "left",
+              "font_east_asia": null
+            },
+            "level_3": {
+              "font_size_pt": 12.0,
+              "bold": false,
+              "alignment": "left",
+              "font_east_asia": "楷体"
+            },
+            "level_4": {
+              "font_size_pt": 12.0,
+              "bold": false,
+              "alignment": "left",
+              "font_east_asia": "宋体"
+            }
+          },
+          "page_number": {
+            "front_matter_enabled": true,
+            "body_enabled": true,
+            "body_start": 1
+          },
+          "toc": {
+            "require_auto_field": true,
+            "page_break_after": true
+          },
+          "document_type": "thesis"
+        },
+        "provenance": {
+          "page.margins_cm.top": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page.margins_cm.bottom": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page.margins_cm.left": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page.margins_cm.right": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page.margins_cm.header": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page.margins_cm.footer": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "body.first_line_indent_cm": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "body.line_spacing": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "body.line_spacing_mode": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_1.font_size_pt": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_1.bold": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_1.alignment": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_1.font_east_asia": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_2.font_size_pt": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_2.bold": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_2.alignment": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_2.font_east_asia": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_3.font_size_pt": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_3.bold": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_3.alignment": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_3.font_east_asia": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_4.font_size_pt": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_4.bold": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_4.alignment": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "headings.level_4.font_east_asia": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page_number.front_matter_enabled": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page_number.body_enabled": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "page_number.body_start": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "toc.require_auto_field": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "toc.page_break_after": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          },
+          "document_type": {
+            "scope": "school",
+            "source_id": "profile:guet_building_environment_2024_undergrad",
+            "official": false,
+            "priority": 20
+          }
+        },
+        "reference_hints": {},
+        "conflicts": [],
+        "requires_confirmation": false,
+        "ready_for_final_build": true,
+        "profile_name": "guet_building_environment_2024_undergrad",
+        "document_type": "thesis",
+        "layer_count": 1
+      },
+      "approvals": {},
+      "delivery_requirements": {},
+      "confirmation_policy": {
+        "formal_requested": false
+      },
+      "unresolved": {
+        "material_paths": [],
+        "rule_conflicts": [],
+        "confirmations_required": []
+      },
+      "formal_ready": false,
+      "ready_for_execution": true,
+      "compatibility_draft": true,
+      "task_package_hash": "4a2f486faed38ee36e447d6d7e5199bcfdaf23f1ae84a6f0ea8fff2b2ba6ee5d"
+    }
+  },
+  "stage_summary": {
+    "build_final_document": {
+      "status": "success",
+      "elapsed_sec": 47.496
+    },
+    "rule_pack": {
+      "status": "success",
+      "profile_name": "guet_building_environment_2024_undergrad"
+    },
+    "import": {
+      "status": "success",
+      "source_type": "md"
+    },
+    "rewrite": {
+      "status": "success",
+      "mode": "off"
+    },
+    "document": {
+      "status": "success",
+      "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\candidate.docx"
+    },
+    "finalize_deliverable": {
+      "status": "success",
+      "report": {
+        "available": true,
+        "toc_sync": {
+          "available": true,
+          "entries": [
+            {
+              "title": "引言",
+              "normalized_title": "引言",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "1  建筑环境方案设计",
+              "normalized_title": "建筑环境方案设计",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "2  运行优化与节能分析",
+              "normalized_title": "运行优化与节能分析",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "3  结论",
+              "normalized_title": "结论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "参考文献",
+              "normalized_title": "参考文献",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            }
+          ],
+          "body_start_page_number": 1,
+          "pagination_backend": "wps_com",
+          "included_front_matter_titles_in_toc": []
+        },
+        "toc_rewrite": {
+          "available": true,
+          "entry_count": 5
+        },
+        "toc_visible_check": {
+          "available": true,
+          "passed": true,
+          "expected_entry_count": 5,
+          "visible_entry_count": 5,
+          "mismatches": [],
+          "expected_entries": [
+            {
+              "title": "引言",
+              "normalized_title": "引言",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "1  建筑环境方案设计",
+              "normalized_title": "建筑环境方案设计",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "2  运行优化与节能分析",
+              "normalized_title": "运行优化与节能分析",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "3  结论",
+              "normalized_title": "结论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "参考文献",
+              "normalized_title": "参考文献",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            }
+          ],
+          "visible_entries": [
+            {
+              "title": "引言",
+              "normalized_title": "引言",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "1  建筑环境方案设计",
+              "normalized_title": "建筑环境方案设计",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "2  运行优化与节能分析",
+              "normalized_title": "运行优化与节能分析",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "3  结论",
+              "normalized_title": "结论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "参考文献",
+              "normalized_title": "参考文献",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            }
+          ]
+        },
+        "toc_convergence": {
+          "available": true,
+          "passed": true,
+          "rounds": [
+            {
+              "round": 1,
+              "target_entry_count": 5,
+              "recomputed_entry_count": 5,
+              "pagination_backend": "wps_com",
+              "signatures_match": false,
+              "recompute_reason": ""
+            },
+            {
+              "round": 2,
+              "target_entry_count": 5,
+              "recomputed_entry_count": 5,
+              "pagination_backend": "wps_com",
+              "signatures_match": true,
+              "recompute_reason": ""
+            }
+          ],
+          "max_rounds": 3,
+          "reason": ""
+        },
+        "front_matter_boundary_cleanup": {
+          "available": true,
+          "removed_paragraph_count": 0,
+          "section_boundary_found": true,
+          "elapsed_sec": 0.028
+        },
+        "front_matter_cleanup": {
+          "available": true,
+          "removed_paragraph_count": 0,
+          "page_break_before_set": false
+        },
+        "citation_seed": {
+          "available": true,
+          "seeded": true,
+          "assigned_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "reference_count": 15,
+          "eligible_paragraph_count": 5
+        },
+        "citation_density_rewrite": {
+          "available": true,
+          "changed_paragraph_count": 0
+        },
+        "reference_order_normalization": {
+          "available": true,
+          "changed_body_paragraph_count": 5,
+          "changed_reference_count": 15,
+          "cited_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "reference_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "mapping": {
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 4,
+            "5": 5
+          },
+          "appendix_page_break_inserted": true
+        },
+        "heading_bridge_rewrite": {
+          "available": true,
+          "inserted_paragraph_count": 0,
+          "replaced_paragraph_count": 0,
+          "override_count": 0
+        },
+        "page_number_normalization": {
+          "available": true,
+          "changed_section_count": 0,
+          "changed_section_indexes": [],
+          "toc_present": true,
+          "abstract_present": true,
+          "first_front_matter_index": 1,
+          "body_section_index": 3,
+          "section_page_number_types": [
+            {
+              "format": "",
+              "start": null
+            },
+            {
+              "format": "upperRoman",
+              "start": 1
+            },
+            {
+              "format": "upperRoman",
+              "start": null
+            },
+            {
+              "format": "decimal",
+              "start": 1
+            }
+          ]
+        },
+        "proposal_alignment": {
+          "available": false,
+          "passed": true,
+          "message": "未检测到对应开题报告，跳过开题一致性校验。"
+        },
+        "static_toc_enabled": true,
+        "included_front_matter_titles_in_toc": [],
+        "phase_timings": {
+          "front_matter_boundary_preflight_sec": 0.028,
+          "word_fields_pre_finalize_sec": 2.17,
+          "word_fields_post_citation_normalization_sec": 2.162,
+          "word_fields_post_toc_rewrite_1_sec": 2.211,
+          "word_fields_post_toc_rewrite_2_sec": 2.14,
+          "finalize_deliverable_sec": 23.931
+        },
+        "word_field_updates": [
+          {
+            "available": false,
+            "success": false,
+            "backend": "word_com",
+            "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+            "elapsed_sec": 2.17,
+            "timed_out_stage": "",
+            "phase_timings": {
+              "word_fields_update_sec": 2.17
+            },
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "returncode": 0,
+            "stage": "word_fields_pre_finalize"
+          },
+          {
+            "available": false,
+            "success": false,
+            "backend": "word_com",
+            "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+            "elapsed_sec": 2.162,
+            "timed_out_stage": "",
+            "phase_timings": {
+              "word_fields_update_sec": 2.162
+            },
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "returncode": 0,
+            "stage": "word_fields_post_citation_normalization"
+          },
+          {
+            "available": false,
+            "success": false,
+            "backend": "word_com",
+            "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+            "elapsed_sec": 2.211,
+            "timed_out_stage": "",
+            "phase_timings": {
+              "word_fields_update_sec": 2.211
+            },
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "returncode": 0,
+            "stage": "word_fields_post_toc_rewrite_1"
+          },
+          {
+            "available": false,
+            "success": false,
+            "backend": "word_com",
+            "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+            "elapsed_sec": 2.14,
+            "timed_out_stage": "",
+            "phase_timings": {
+              "word_fields_update_sec": 2.14
+            },
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "returncode": 0,
+            "stage": "word_fields_post_toc_rewrite_2"
+          }
+        ]
+      }
+    },
+    "verification": {
+      "status": "failed",
+      "overall_result": "FAIL"
+    }
+  },
+  "reference_summary": {
+    "total_count": 15,
+    "recent_ratio": 0.0
+  },
+  "style_lint": {
+    "passed": true,
+    "issue_count": 0,
+    "issues": [],
+    "metrics": {
+      "paragraph_count": 8,
+      "average_paragraph_length": 49,
+      "transition_counts": {
+        "首先": 0,
+        "其次": 0,
+        "再次": 0,
+        "最后": 0,
+        "综上所述": 0,
+        "值得注意的是": 0,
+        "需要指出的是": 0,
+        "另外": 0,
+        "此外": 0,
+        "与此同时": 0,
+        "总体而言": 0,
+        "总体来看": 0
+      },
+      "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+      "anchor_average_paragraph_length": 149.33,
+      "protected_phrases": [
+        "建筑环境",
+        "暖通空调",
+        "节能优化"
+      ],
+      "required_context_terms": [],
+      "redline_hits": [],
+      "ignored_term_like_repetitions": [],
+      "external_linters": {
+        "zhlint": false,
+        "language_tool_python": false
+      }
+    }
+  },
+  "layout_template": {
+    "layout_template_source": "thesis_template_standard.docx",
+    "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\thesis_template_standard.docx",
+    "layout_template_sha256": "c6e89a17020b5b9955bd9de93ff8fa86356247fbe6d0f7be09e6f8e539894b11",
+    "layout_template_mode": "official_builder",
+    "runtime_template_name": "thesis_template_standard.docx",
+    "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\thesis_template_standard.docx",
+    "legacy_reference_sample_used": false,
+    "toc_delivery_mode": "auto_field",
+    "template_version": ""
+  },
+  "layout_template_source": "thesis_template_standard.docx",
+  "layout_template_mode": "official_builder",
+  "legacy_reference_sample_used": false,
+  "official_baseline_docx": "",
+  "official_baseline_signature": {},
+  "runtime_template_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\thesis_template_standard.docx",
+  "runtime_template_signature": {},
+  "official_template_baseline_check": false,
+  "official_template_baseline_mismatches": [],
+  "writing_spec_docx": "",
+  "writing_spec_sha256": "",
+  "writing_spec_available": false,
+  "writing_spec_mode": "",
+  "official_format_doc": "F:\\Downloads\\Browser\\毕业设计（论文）撰写格式要求(建环2024年版）.doc",
+  "official_format_mirror_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad\\templates\\official_format_mirror.docx",
+  "official_format_signature": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad\\templates\\official_format_mirror.docx",
+    "table_count": 2,
+    "section_count": 5,
+    "paragraph_count": 139,
+    "toc_field_count": 0,
+    "page_number_field_count": 2,
+    "first_table_shape": [
+      2
+    ],
+    "first_table_texts": [
+      "题目：",
+      "三号宋体居中"
+    ],
+    "section_page_number_formats": [
+      "decimal",
+      "decimal",
+      "upperRoman",
+      "decimal",
+      "decimal"
+    ],
+    "section_layouts": [
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.5,
+        "left_margin_cm": 2.5,
+        "right_margin_cm": 2.5,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 0.0
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.5,
+        "left_margin_cm": 2.5,
+        "right_margin_cm": 2.5,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 0.0
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.5,
+        "left_margin_cm": 2.5,
+        "right_margin_cm": 2.5,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 0.0
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.5,
+        "left_margin_cm": 2.5,
+        "right_margin_cm": 2.5,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 0.0
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.5,
+        "left_margin_cm": 2.5,
+        "right_margin_cm": 2.5,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 0.0
+      }
+    ],
+    "required_text_checks": {
+      "cover": true,
+      "abstract_cn": true,
+      "abstract_en": true,
+      "toc": true,
+      "body": true,
+      "header_image": true,
+      "tables_figures": true,
+      "acknowledgement": true,
+      "references": true,
+      "reference_count": true,
+      "appendix": true,
+      "binding_order": true
+    }
+  },
+  "format_baseline_check": "PASS",
+  "optional_features": {
+    "docxtpl": true,
+    "docxcompose": true,
+    "docx2python": true,
+    "citeproc": true,
+    "language_tool_python": false,
+    "pandoc": true,
+    "zhlint": false,
+    "libreoffice": true,
+    "win32com": false
+  },
+  "phase_timings": {
+    "build_final_document_sec": 47.496
+  },
+  "full_render_regression_confirmed": false,
+  "render_validation": {
+    "available": true,
+    "passed": true,
+    "message": "WPS 主渲染与 LibreOffice 交叉渲染均通过。",
+    "pdf_export_succeeded": true,
+    "page_metrics": [
+      {
+        "page_number": 1,
+        "line_count": 24,
+        "text_length": 132,
+        "text": "本科毕业设计（论文）\n题\n目：\n校园综合楼暖通空调系统设计与节能优化研究\n学\n号：\n2024001001\n姓\n名：\n李明轩\n学\n院：\n建筑与交通工程学院\n专\n业：\n建筑环境与能源应用工程\n指\n导\n教\n师：\n张建华\n指导教师职称：\n教授\n2026 年09 月22 日",
+        "lines": [
+          "本科毕业设计（论文）",
+          "题",
+          "目：",
+          "校园综合楼暖通空调系统设计与节能优化研究",
+          "学",
+          "号：",
+          "2024001001",
+          "姓",
+          "名：",
+          "李明轩",
+          "学",
+          "院："
+        ],
+        "image_count": 0
+      },
+      {
+        "page_number": 2,
+        "line_count": 7,
+        "text_length": 179,
+        "text": "摘要\n本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、\n系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中\n文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种\n系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参\n数优化措施。\n关键词：建筑环境；暖通空调；节能优化",
+        "lines": [
+          "摘要",
+          "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、",
+          "系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中",
+          "文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种",
+          "系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参",
+          "数优化措施。",
+          "关键词：建筑环境；暖通空调；节能优化"
+        ],
+        "image_count": 0
+      },
+      {
+        "page_number": 3,
+        "line_count": 31,
+        "text_length": 2320,
+        "text": "Abstract\nThis thesis studies the design and operation of a campus building environment system for a\nteaching complex in Guilin. The topic is framed around practical undergraduate engineering\nwork rather than a purely theoretical description.\nThe opening analysis clarifies local climate features, occupancy patterns, room functions, and\nthe environmental targets that influence cooling, heating, ventilation, and indoor air quality in\nuniversity buildings.\nSeveral HVAC schemes are then compared from the angles of load response, equipment\nlayout, control flexibility, maintenance effort, and yearly energy performance. The\ncomparison keeps engineering feasibility in view at each step.\nParticular attention is given to whether a chosen scheme can support later adjustment, staged\nrenewal, and routine management on a real campus. This makes the discussion closer to\npractical thesis design conditions.\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal\narrangement, water-side organization, air-side coordination, and supervisory control logic.\nEach design layer is connected to a clear operational consequence.\nRather than listing calculations in isolation, the thesis explains how separate decisions\ninfluence comfort, system stability, construction coordination, and the balance between initial\ninvestment and long-term operating efficiency.\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and partial-\nload weather conditions are introduced to test the robustness of the proposed system. These\nscenarios provide a realistic basis for later optimization.\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from\ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable\nenergy use in educational buildings.\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal\nparameter resetting, and routine performance monitoring. Each measure is described with a\nclear implementation path instead of a vague recommendation.\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation\nreliability, and daily management workload. This helps the abstract maintain a direct link\nbetween design decisions and engineering outcomes.",
+        "lines": [
+          "Abstract",
+          "This thesis studies the design and operation of a campus building environment system for a",
+          "teaching complex in Guilin. The topic is framed around practical undergraduate engineering",
+          "work rather than a purely theoretical description.",
+          "The opening analysis clarifies local climate features, occupancy patterns, room functions, and",
+          "the environmental targets that influence cooling, heating, ventilation, and indoor air quality in",
+          "university buildings.",
+          "Several HVAC schemes are then compared from the angles of load response, equipment",
+          "layout, control flexibility, maintenance effort, and yearly energy performance. The",
+          "comparison keeps engineering feasibility in view at each step.",
+          "Particular attention is given to whether a chosen scheme can support later adjustment, staged",
+          "renewal, and routine management on a real campus. This makes the discussion closer to"
+        ],
+        "image_count": 0
+      },
+      {
+        "page_number": 4,
+        "line_count": 7,
+        "text_length": 586,
+        "text": "Results indicate that a coordinated building environment scheme can improve indoor thermal\nconditions while reducing unnecessary energy waste. The proposed route is suitable for\ncampus projects that need both technical reliability and manageable operating cost.\nThe study concludes that demand-based scheduling and continuous commissioning should be\ncombined with design-stage equipment selection. This conclusion gives the campus project a\nclearer path for maintaining comfort while controlling operating cost after completion.\nKeywords: Building Environment; HVAC; Energy Optimization",
+        "lines": [
+          "Results indicate that a coordinated building environment scheme can improve indoor thermal",
+          "conditions while reducing unnecessary energy waste. The proposed route is suitable for",
+          "campus projects that need both technical reliability and manageable operating cost.",
+          "The study concludes that demand-based scheduling and continuous commissioning should be",
+          "combined with design-stage equipment selection. This conclusion gives the campus project a",
+          "clearer path for maintaining comfort while controlling operating cost after completion.",
+          "Keywords: Building Environment; HVAC; Energy Optimization"
+        ],
+        "image_count": 0
+      },
+      {
+        "page_number": 5,
+        "line_count": 8,
+        "text_length": 680,
+        "text": "IV\n目\n录\n引言.............................................................................................................................................1\n1 建筑环境方案设计.................................................................................................................1\n2 运行优化与节能分析.............................................................................................................1\n3 结论.........................................................................................................................................1\n参考文献.....................................................................................................................................1",
+        "lines": [
+          "IV",
+          "目",
+          "录",
+          "引言.............................................................................................................................................1",
+          "1 建筑环境方案设计.................................................................................................................1",
+          "2 运行优化与节能分析.............................................................................................................1",
+          "3 结论.........................................................................................................................................1",
+          "参考文献.....................................................................................................................................1"
+        ],
+        "image_count": 1
+      },
+      {
+        "page_number": 6,
+        "line_count": 12,
+        "text_length": 288,
+        "text": "引言\n建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内\n外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热\n气候、教学空间高峰使用和设备运维条件展开论证[1]。\n1 建筑环境方案设计\n本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论\n述，补充设计边界条件、负荷分析和系统协同原则[2]。\n2 运行优化与节能分析\n本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办\n公室和公共走廊在不同时段的负荷差异及控制响应[3]。\n3 结论\n结论部分总结设计要点、运行优化结论和后续研究方向[4]。",
+        "lines": [
+          "引言",
+          "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内",
+          "外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热",
+          "气候、教学空间高峰使用和设备运维条件展开论证[1]。",
+          "1 建筑环境方案设计",
+          "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论",
+          "述，补充设计边界条件、负荷分析和系统协同原则[2]。",
+          "2 运行优化与节能分析",
+          "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办",
+          "公室和公共走廊在不同时段的负荷差异及控制响应[3]。",
+          "3 结论",
+          "结论部分总结设计要点、运行优化结论和后续研究方向[4]。"
+        ],
+        "image_count": 1
+      },
+      {
+        "page_number": 7,
+        "line_count": 3,
+        "text_length": 72,
+        "text": "谢辞\n感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持\n续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。",
+        "lines": [
+          "谢辞",
+          "感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持",
+          "续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。"
+        ],
+        "image_count": 1
+      },
+      {
+        "page_number": 8,
+        "line_count": 18,
+        "text_length": 859,
+        "text": "参考文献\n[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.\n[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.\n[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.\n[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.\n[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.\n[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.\n[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.\n[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.\n[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.\n[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.\n[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and\nEnvironment, 2024, 256: 111245.\n[12] Miller A, Wilson P. Thermal comfort evaluation in educational buildings[J]. Energy and Buildings,\n2023, 285: 112930.\n[13] 唐宇. 既有建筑空调节能改造研究[J]. 建筑节能, 2024(10): 20-27.\n[14] 邓琳. 建筑环境监测与控制集成[J]. 建筑电气, 2025(3): 33-39.\n[15] 何涛. 空调末端系统运行评价[J]. 暖通空调, 2024(12): 90-96.",
+        "lines": [
+          "参考文献",
+          "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+          "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+          "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+          "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+          "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+          "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+          "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+          "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.",
+          "[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.",
+          "[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.",
+          "[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and"
+        ],
+        "image_count": 1
+      },
+      {
+        "page_number": 9,
+        "line_count": 4,
+        "text_length": 94,
+        "text": "附录\n附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。\n附录二补充负荷计算的输入条件、使用时段和室内设计参数。\n附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。",
+        "lines": [
+          "附录",
+          "附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。",
+          "附录二补充负荷计算的输入条件、使用时段和室内设计参数。",
+          "附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。"
+        ],
+        "image_count": 1
+      }
+    ],
+    "backend": "wps_com_primary",
+    "dual_render": {
+      "schema_version": 1,
+      "passed": true,
+      "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\candidate.docx",
+      "source_sha256": "681b043c6856e148aabe0363f3861b2944169d5cedf70fdab62aae32364bc029",
+      "toc_visual_alignment": {
+        "available": true,
+        "passed": true,
+        "pages": [
+          {
+            "page": 5,
+            "entries": 5,
+            "right_edge_spread_pt": 0.0,
+            "isolated": false,
+            "passed": true
+          }
+        ],
+        "isolated_pages": []
+      },
+      "wps": {
+        "available": true,
+        "success": true,
+        "backend": "wps_com",
+        "pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\wps_render.pdf",
+        "size_bytes": 187326,
+        "message": "WPS COM PDF export succeeded.",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 24,
+            "text_length": 132,
+            "text": "本科毕业设计（论文）\n题\n目：\n校园综合楼暖通空调系统设计与节能优化研究\n学\n号：\n2024001001\n姓\n名：\n李明轩\n学\n院：\n建筑与交通工程学院\n专\n业：\n建筑环境与能源应用工程\n指\n导\n教\n师：\n张建华\n指导教师职称：\n教授\n2026 年09 月22 日",
+            "lines": [
+              "本科毕业设计（论文）",
+              "题",
+              "目：",
+              "校园综合楼暖通空调系统设计与节能优化研究",
+              "学",
+              "号：",
+              "2024001001",
+              "姓",
+              "名：",
+              "李明轩",
+              "学",
+              "院："
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 2,
+            "line_count": 7,
+            "text_length": 179,
+            "text": "摘要\n本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、\n系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中\n文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种\n系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参\n数优化措施。\n关键词：建筑环境；暖通空调；节能优化",
+            "lines": [
+              "摘要",
+              "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、",
+              "系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中",
+              "文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种",
+              "系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参",
+              "数优化措施。",
+              "关键词：建筑环境；暖通空调；节能优化"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 3,
+            "line_count": 31,
+            "text_length": 2320,
+            "text": "Abstract\nThis thesis studies the design and operation of a campus building environment system for a\nteaching complex in Guilin. The topic is framed around practical undergraduate engineering\nwork rather than a purely theoretical description.\nThe opening analysis clarifies local climate features, occupancy patterns, room functions, and\nthe environmental targets that influence cooling, heating, ventilation, and indoor air quality in\nuniversity buildings.\nSeveral HVAC schemes are then compared from the angles of load response, equipment\nlayout, control flexibility, maintenance effort, and yearly energy performance. The\ncomparison keeps engineering feasibility in view at each step.\nParticular attention is given to whether a chosen scheme can support later adjustment, staged\nrenewal, and routine management on a real campus. This makes the discussion closer to\npractical thesis design conditions.\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal\narrangement, water-side organization, air-side coordination, and supervisory control logic.\nEach design layer is connected to a clear operational consequence.\nRather than listing calculations in isolation, the thesis explains how separate decisions\ninfluence comfort, system stability, construction coordination, and the balance between initial\ninvestment and long-term operating efficiency.\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and partial-\nload weather conditions are introduced to test the robustness of the proposed system. These\nscenarios provide a realistic basis for later optimization.\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from\ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable\nenergy use in educational buildings.\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal\nparameter resetting, and routine performance monitoring. Each measure is described with a\nclear implementation path instead of a vague recommendation.\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation\nreliability, and daily management workload. This helps the abstract maintain a direct link\nbetween design decisions and engineering outcomes.",
+            "lines": [
+              "Abstract",
+              "This thesis studies the design and operation of a campus building environment system for a",
+              "teaching complex in Guilin. The topic is framed around practical undergraduate engineering",
+              "work rather than a purely theoretical description.",
+              "The opening analysis clarifies local climate features, occupancy patterns, room functions, and",
+              "the environmental targets that influence cooling, heating, ventilation, and indoor air quality in",
+              "university buildings.",
+              "Several HVAC schemes are then compared from the angles of load response, equipment",
+              "layout, control flexibility, maintenance effort, and yearly energy performance. The",
+              "comparison keeps engineering feasibility in view at each step.",
+              "Particular attention is given to whether a chosen scheme can support later adjustment, staged",
+              "renewal, and routine management on a real campus. This makes the discussion closer to"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 4,
+            "line_count": 7,
+            "text_length": 586,
+            "text": "Results indicate that a coordinated building environment scheme can improve indoor thermal\nconditions while reducing unnecessary energy waste. The proposed route is suitable for\ncampus projects that need both technical reliability and manageable operating cost.\nThe study concludes that demand-based scheduling and continuous commissioning should be\ncombined with design-stage equipment selection. This conclusion gives the campus project a\nclearer path for maintaining comfort while controlling operating cost after completion.\nKeywords: Building Environment; HVAC; Energy Optimization",
+            "lines": [
+              "Results indicate that a coordinated building environment scheme can improve indoor thermal",
+              "conditions while reducing unnecessary energy waste. The proposed route is suitable for",
+              "campus projects that need both technical reliability and manageable operating cost.",
+              "The study concludes that demand-based scheduling and continuous commissioning should be",
+              "combined with design-stage equipment selection. This conclusion gives the campus project a",
+              "clearer path for maintaining comfort while controlling operating cost after completion.",
+              "Keywords: Building Environment; HVAC; Energy Optimization"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 5,
+            "line_count": 8,
+            "text_length": 680,
+            "text": "IV\n目\n录\n引言.............................................................................................................................................1\n1 建筑环境方案设计.................................................................................................................1\n2 运行优化与节能分析.............................................................................................................1\n3 结论.........................................................................................................................................1\n参考文献.....................................................................................................................................1",
+            "lines": [
+              "IV",
+              "目",
+              "录",
+              "引言.............................................................................................................................................1",
+              "1 建筑环境方案设计.................................................................................................................1",
+              "2 运行优化与节能分析.............................................................................................................1",
+              "3 结论.........................................................................................................................................1",
+              "参考文献.....................................................................................................................................1"
+            ],
+            "image_count": 1
+          },
+          {
+            "page_number": 6,
+            "line_count": 12,
+            "text_length": 288,
+            "text": "引言\n建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内\n外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热\n气候、教学空间高峰使用和设备运维条件展开论证[1]。\n1 建筑环境方案设计\n本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论\n述，补充设计边界条件、负荷分析和系统协同原则[2]。\n2 运行优化与节能分析\n本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办\n公室和公共走廊在不同时段的负荷差异及控制响应[3]。\n3 结论\n结论部分总结设计要点、运行优化结论和后续研究方向[4]。",
+            "lines": [
+              "引言",
+              "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内",
+              "外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热",
+              "气候、教学空间高峰使用和设备运维条件展开论证[1]。",
+              "1 建筑环境方案设计",
+              "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论",
+              "述，补充设计边界条件、负荷分析和系统协同原则[2]。",
+              "2 运行优化与节能分析",
+              "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办",
+              "公室和公共走廊在不同时段的负荷差异及控制响应[3]。",
+              "3 结论",
+              "结论部分总结设计要点、运行优化结论和后续研究方向[4]。"
+            ],
+            "image_count": 1
+          },
+          {
+            "page_number": 7,
+            "line_count": 3,
+            "text_length": 72,
+            "text": "谢辞\n感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持\n续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。",
+            "lines": [
+              "谢辞",
+              "感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持",
+              "续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。"
+            ],
+            "image_count": 1
+          },
+          {
+            "page_number": 8,
+            "line_count": 18,
+            "text_length": 859,
+            "text": "参考文献\n[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.\n[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.\n[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.\n[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.\n[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.\n[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.\n[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.\n[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.\n[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.\n[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.\n[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and\nEnvironment, 2024, 256: 111245.\n[12] Miller A, Wilson P. Thermal comfort evaluation in educational buildings[J]. Energy and Buildings,\n2023, 285: 112930.\n[13] 唐宇. 既有建筑空调节能改造研究[J]. 建筑节能, 2024(10): 20-27.\n[14] 邓琳. 建筑环境监测与控制集成[J]. 建筑电气, 2025(3): 33-39.\n[15] 何涛. 空调末端系统运行评价[J]. 暖通空调, 2024(12): 90-96.",
+            "lines": [
+              "参考文献",
+              "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+              "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+              "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+              "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+              "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+              "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+              "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+              "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.",
+              "[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.",
+              "[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.",
+              "[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and"
+            ],
+            "image_count": 1
+          },
+          {
+            "page_number": 9,
+            "line_count": 4,
+            "text_length": 94,
+            "text": "附录\n附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。\n附录二补充负荷计算的输入条件、使用时段和室内设计参数。\n附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。",
+            "lines": [
+              "附录",
+              "附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。",
+              "附录二补充负荷计算的输入条件、使用时段和室内设计参数。",
+              "附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。"
+            ],
+            "image_count": 1
+          }
+        ],
+        "pdf_sha256": "3678c83e7265bbb369b555447a67ff0bba6c1f2ecdaba9091c78baa59e9a8c31"
+      },
+      "libreoffice": {
+        "available": true,
+        "passed": true,
+        "message": "未检测到空白编号页。",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 24,
+            "text_length": 134,
+            "lines": [
+              "本科毕业设计（论文）",
+              "题",
+              "目：",
+              "校园综合楼暖通空调系统设计与节能优化研究",
+              "学",
+              "号：",
+              "2024001001",
+              "姓",
+              "名：",
+              "李明轩"
+            ],
+            "text": "本科毕业设计（论文）\n题\n目：\n校园综合楼暖通空调系统设计与节能优化研究\n学\n号：\n2024001001\n姓\n名：\n李明轩\n学\n院：\n建筑与交通工程学院\n专\n业：\n建筑环境与能源应用工程\n指\n导\n教\n师：\n张建华\n指导教师职称：\n教授\n2026 年 09 月 22 日",
+            "image_count": 1
+          },
+          {
+            "page_number": 2,
+            "line_count": 7,
+            "text_length": 181,
+            "lines": [
+              "摘  要",
+              "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、",
+              "系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中",
+              "文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种",
+              "系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参",
+              "数优化措施。",
+              "关键词：建筑环境；暖通空调；节能优化"
+            ],
+            "text": "摘  要\n本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、\n系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中\n文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种\n系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参\n数优化措施。\n关键词：建筑环境；暖通空调；节能优化",
+            "image_count": 1
+          },
+          {
+            "page_number": 3,
+            "line_count": 31,
+            "text_length": 2339,
+            "lines": [
+              "Abstract",
+              "This thesis studies the design and operation of a campus building environment system for a",
+              "teaching complex in Guilin. The topic is framed around practical undergraduate engineering",
+              "work rather than a purely theoretical description.",
+              "The opening analysis clarifies local climate features, occupancy patterns, room functions, and",
+              "the environmental targets that influence cooling, heating, ventilation, and indoor air quality in",
+              "university buildings.",
+              "Several HVAC schemes are then compared from the angles of load response, equipment",
+              "layout, control flexibility, maintenance effort, and yearly energy performance. The",
+              "comparison keeps engineering feasibility in view at each step."
+            ],
+            "text": "Abstract\nThis thesis studies the design and operation of a campus building environment system for a \nteaching complex in Guilin. The topic is framed around practical undergraduate engineering \nwork rather than a purely theoretical description.\nThe opening analysis clarifies local climate features, occupancy patterns, room functions, and \nthe environmental targets that influence cooling, heating, ventilation, and indoor air quality in \nuniversity buildings.\nSeveral HVAC schemes are then compared from the angles of load response, equipment \nlayout, control flexibility, maintenance effort, and yearly energy performance. The \ncomparison keeps engineering feasibility in view at each step.\nParticular attention is given to whether a chosen scheme can support later adjustment, staged \nrenewal, and routine management on a real campus. This makes the discussion closer to \npractical thesis design conditions.\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal \narrangement, water-side organization, air-side coordination, and supervisory control logic. \nEach design layer is connected to a clear operational consequence.\nRather than listing calculations in isolation, the thesis explains how separate decisions \ninfluence comfort, system stability, construction coordination, and the balance between initial \ninvestment and long-term operating efficiency.\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and partial-\nload weather conditions are introduced to test the robustness of the proposed system. These \nscenarios provide a realistic basis for later optimization.\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from \ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable \nenergy use in educational buildings.\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal \nparameter resetting, and routine performance monitoring. Each measure is described with a \nclear implementation path instead of a vague recommendation.\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation \nreliability, and daily management workload. This helps the abstract maintain a direct link \nbetween design decisions and engineering outcomes.",
+            "image_count": 1
+          },
+          {
+            "page_number": 4,
+            "line_count": 7,
+            "text_length": 590,
+            "lines": [
+              "Results indicate that a coordinated building environment scheme can improve indoor thermal",
+              "conditions while reducing unnecessary energy waste. The proposed route is suitable for",
+              "campus projects that need both technical reliability and manageable operating cost.",
+              "The study concludes that demand-based scheduling and continuous commissioning should be",
+              "combined with design-stage equipment selection. This conclusion gives the campus project a",
+              "clearer path for maintaining comfort while controlling operating cost after completion.",
+              "Keywords: Building Environment; HVAC; Energy Optimization"
+            ],
+            "text": "Results indicate that a coordinated building environment scheme can improve indoor thermal \nconditions while reducing unnecessary energy waste. The proposed route is suitable for \ncampus projects that need both technical reliability and manageable operating cost.\nThe study concludes that demand-based scheduling and continuous commissioning should be \ncombined with design-stage equipment selection. This conclusion gives the campus project a \nclearer path for maintaining comfort while controlling operating cost after completion.\nKeywords: Building Environment; HVAC; Energy Optimization",
+            "image_count": 1
+          },
+          {
+            "page_number": 5,
+            "line_count": 7,
+            "text_length": 686,
+            "lines": [
+              "IV",
+              "目    录",
+              "引言.............................................................................................................................................1",
+              "1  建筑环境方案设计.................................................................................................................1",
+              "2  运行优化与节能分析.............................................................................................................1",
+              "3  结论.........................................................................................................................................1",
+              "参考文献.....................................................................................................................................1"
+            ],
+            "text": "IV\n目    录\n引言.............................................................................................................................................1\n1  建筑环境方案设计.................................................................................................................1\n2  运行优化与节能分析.............................................................................................................1\n3  结论.........................................................................................................................................1\n参考文献.....................................................................................................................................1",
+            "image_count": 1
+          },
+          {
+            "page_number": 6,
+            "line_count": 12,
+            "text_length": 291,
+            "lines": [
+              "引言",
+              "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内",
+              "外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热",
+              "气候、教学空间高峰使用和设备运维条件展开论证[1]。",
+              "1  建筑环境方案设计",
+              "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论",
+              "述，补充设计边界条件、负荷分析和系统协同原则[2]。",
+              "2  运行优化与节能分析",
+              "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办",
+              "公室和公共走廊在不同时段的负荷差异及控制响应[3]。"
+            ],
+            "text": "引言\n建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内\n外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热\n气候、教学空间高峰使用和设备运维条件展开论证[1]。\n1  建筑环境方案设计\n本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论\n述，补充设计边界条件、负荷分析和系统协同原则[2]。\n2  运行优化与节能分析\n本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办\n公室和公共走廊在不同时段的负荷差异及控制响应[3]。\n3  结论\n结论部分总结设计要点、运行优化结论和后续研究方向[4]。",
+            "image_count": 1
+          },
+          {
+            "page_number": 7,
+            "line_count": 3,
+            "text_length": 74,
+            "lines": [
+              "谢  辞",
+              "感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持",
+              "续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。"
+            ],
+            "text": "谢  辞\n感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持\n续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。",
+            "image_count": 1
+          },
+          {
+            "page_number": 8,
+            "line_count": 18,
+            "text_length": 861,
+            "lines": [
+              "参考文献",
+              "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+              "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+              "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+              "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+              "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+              "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+              "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+              "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.",
+              "[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88."
+            ],
+            "text": "参考文献\n[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.\n[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.\n[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.\n[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.\n[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.\n[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.\n[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.\n[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.\n[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.\n[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.\n[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and \nEnvironment, 2024, 256: 111245.\n[12] Miller A, Wilson P. Thermal comfort evaluation in educational buildings[J]. Energy and Buildings, \n2023, 285: 112930.\n[13] 唐宇. 既有建筑空调节能改造研究[J]. 建筑节能, 2024(10): 20-27.\n[14] 邓琳. 建筑环境监测与控制集成[J]. 建筑电气, 2025(3): 33-39.\n[15] 何涛. 空调末端系统运行评价[J]. 暖通空调, 2024(12): 90-96.",
+            "image_count": 1
+          },
+          {
+            "page_number": 9,
+            "line_count": 4,
+            "text_length": 94,
+            "lines": [
+              "附录",
+              "附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。",
+              "附录二补充负荷计算的输入条件、使用时段和室内设计参数。",
+              "附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。"
+            ],
+            "text": "附录\n附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。\n附录二补充负荷计算的输入条件、使用时段和室内设计参数。\n附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。",
+            "image_count": 1
+          }
+        ],
+        "render_backend": "libreoffice",
+        "timed_out_stage": "",
+        "phase_timings": {
+          "soffice_convert_sec": 7.896,
+          "render_validation_sec": 8.881
+        },
+        "pdf_export_succeeded": true,
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice_source.docx as a Writer document -> F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+        "export_stderr": "Could not find platform independent libraries <prefix>\n",
+        "output_pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf",
+        "full_render_regression_confirmed": false,
+        "pdf_sha256": "0483e0428db52057bf444ae65705154575616ec6447628af77dc92b65cb037c8"
+      },
+      "wps_page_count": 9,
+      "libreoffice_page_count": 9,
+      "pagination_difference_mode": {
+        "allow_known_table_pagination_difference": false,
+        "allow_compatible_pagination_difference": true
+      },
+      "failures": [],
+      "warnings": []
+    },
+    "libreoffice_cross_check": {
+      "available": true,
+      "passed": true,
+      "message": "未检测到空白编号页。",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 24,
+          "text_length": 134,
+          "lines": [
+            "本科毕业设计（论文）",
+            "题",
+            "目：",
+            "校园综合楼暖通空调系统设计与节能优化研究",
+            "学",
+            "号：",
+            "2024001001",
+            "姓",
+            "名：",
+            "李明轩"
+          ],
+          "text": "本科毕业设计（论文）\n题\n目：\n校园综合楼暖通空调系统设计与节能优化研究\n学\n号：\n2024001001\n姓\n名：\n李明轩\n学\n院：\n建筑与交通工程学院\n专\n业：\n建筑环境与能源应用工程\n指\n导\n教\n师：\n张建华\n指导教师职称：\n教授\n2026 年 09 月 22 日",
+          "image_count": 1
+        },
+        {
+          "page_number": 2,
+          "line_count": 7,
+          "text_length": 181,
+          "lines": [
+            "摘  要",
+            "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、",
+            "系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中",
+            "文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种",
+            "系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参",
+            "数优化措施。",
+            "关键词：建筑环境；暖通空调；节能优化"
+          ],
+          "text": "摘  要\n本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、\n系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中\n文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种\n系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参\n数优化措施。\n关键词：建筑环境；暖通空调；节能优化",
+          "image_count": 1
+        },
+        {
+          "page_number": 3,
+          "line_count": 31,
+          "text_length": 2339,
+          "lines": [
+            "Abstract",
+            "This thesis studies the design and operation of a campus building environment system for a",
+            "teaching complex in Guilin. The topic is framed around practical undergraduate engineering",
+            "work rather than a purely theoretical description.",
+            "The opening analysis clarifies local climate features, occupancy patterns, room functions, and",
+            "the environmental targets that influence cooling, heating, ventilation, and indoor air quality in",
+            "university buildings.",
+            "Several HVAC schemes are then compared from the angles of load response, equipment",
+            "layout, control flexibility, maintenance effort, and yearly energy performance. The",
+            "comparison keeps engineering feasibility in view at each step."
+          ],
+          "text": "Abstract\nThis thesis studies the design and operation of a campus building environment system for a \nteaching complex in Guilin. The topic is framed around practical undergraduate engineering \nwork rather than a purely theoretical description.\nThe opening analysis clarifies local climate features, occupancy patterns, room functions, and \nthe environmental targets that influence cooling, heating, ventilation, and indoor air quality in \nuniversity buildings.\nSeveral HVAC schemes are then compared from the angles of load response, equipment \nlayout, control flexibility, maintenance effort, and yearly energy performance. The \ncomparison keeps engineering feasibility in view at each step.\nParticular attention is given to whether a chosen scheme can support later adjustment, staged \nrenewal, and routine management on a real campus. This makes the discussion closer to \npractical thesis design conditions.\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal \narrangement, water-side organization, air-side coordination, and supervisory control logic. \nEach design layer is connected to a clear operational consequence.\nRather than listing calculations in isolation, the thesis explains how separate decisions \ninfluence comfort, system stability, construction coordination, and the balance between initial \ninvestment and long-term operating efficiency.\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and partial-\nload weather conditions are introduced to test the robustness of the proposed system. These \nscenarios provide a realistic basis for later optimization.\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from \ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable \nenergy use in educational buildings.\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal \nparameter resetting, and routine performance monitoring. Each measure is described with a \nclear implementation path instead of a vague recommendation.\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation \nreliability, and daily management workload. This helps the abstract maintain a direct link \nbetween design decisions and engineering outcomes.",
+          "image_count": 1
+        },
+        {
+          "page_number": 4,
+          "line_count": 7,
+          "text_length": 590,
+          "lines": [
+            "Results indicate that a coordinated building environment scheme can improve indoor thermal",
+            "conditions while reducing unnecessary energy waste. The proposed route is suitable for",
+            "campus projects that need both technical reliability and manageable operating cost.",
+            "The study concludes that demand-based scheduling and continuous commissioning should be",
+            "combined with design-stage equipment selection. This conclusion gives the campus project a",
+            "clearer path for maintaining comfort while controlling operating cost after completion.",
+            "Keywords: Building Environment; HVAC; Energy Optimization"
+          ],
+          "text": "Results indicate that a coordinated building environment scheme can improve indoor thermal \nconditions while reducing unnecessary energy waste. The proposed route is suitable for \ncampus projects that need both technical reliability and manageable operating cost.\nThe study concludes that demand-based scheduling and continuous commissioning should be \ncombined with design-stage equipment selection. This conclusion gives the campus project a \nclearer path for maintaining comfort while controlling operating cost after completion.\nKeywords: Building Environment; HVAC; Energy Optimization",
+          "image_count": 1
+        },
+        {
+          "page_number": 5,
+          "line_count": 7,
+          "text_length": 686,
+          "lines": [
+            "IV",
+            "目    录",
+            "引言.............................................................................................................................................1",
+            "1  建筑环境方案设计.................................................................................................................1",
+            "2  运行优化与节能分析.............................................................................................................1",
+            "3  结论.........................................................................................................................................1",
+            "参考文献.....................................................................................................................................1"
+          ],
+          "text": "IV\n目    录\n引言.............................................................................................................................................1\n1  建筑环境方案设计.................................................................................................................1\n2  运行优化与节能分析.............................................................................................................1\n3  结论.........................................................................................................................................1\n参考文献.....................................................................................................................................1",
+          "image_count": 1
+        },
+        {
+          "page_number": 6,
+          "line_count": 12,
+          "text_length": 291,
+          "lines": [
+            "引言",
+            "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内",
+            "外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热",
+            "气候、教学空间高峰使用和设备运维条件展开论证[1]。",
+            "1  建筑环境方案设计",
+            "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论",
+            "述，补充设计边界条件、负荷分析和系统协同原则[2]。",
+            "2  运行优化与节能分析",
+            "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办",
+            "公室和公共走廊在不同时段的负荷差异及控制响应[3]。"
+          ],
+          "text": "引言\n建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内\n外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热\n气候、教学空间高峰使用和设备运维条件展开论证[1]。\n1  建筑环境方案设计\n本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论\n述，补充设计边界条件、负荷分析和系统协同原则[2]。\n2  运行优化与节能分析\n本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办\n公室和公共走廊在不同时段的负荷差异及控制响应[3]。\n3  结论\n结论部分总结设计要点、运行优化结论和后续研究方向[4]。",
+          "image_count": 1
+        },
+        {
+          "page_number": 7,
+          "line_count": 3,
+          "text_length": 74,
+          "lines": [
+            "谢  辞",
+            "感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持",
+            "续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。"
+          ],
+          "text": "谢  辞\n感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持\n续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。",
+          "image_count": 1
+        },
+        {
+          "page_number": 8,
+          "line_count": 18,
+          "text_length": 861,
+          "lines": [
+            "参考文献",
+            "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+            "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+            "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+            "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+            "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+            "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+            "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+            "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.",
+            "[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88."
+          ],
+          "text": "参考文献\n[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.\n[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.\n[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.\n[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.\n[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.\n[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.\n[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.\n[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.\n[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.\n[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.\n[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and \nEnvironment, 2024, 256: 111245.\n[12] Miller A, Wilson P. Thermal comfort evaluation in educational buildings[J]. Energy and Buildings, \n2023, 285: 112930.\n[13] 唐宇. 既有建筑空调节能改造研究[J]. 建筑节能, 2024(10): 20-27.\n[14] 邓琳. 建筑环境监测与控制集成[J]. 建筑电气, 2025(3): 33-39.\n[15] 何涛. 空调末端系统运行评价[J]. 暖通空调, 2024(12): 90-96.",
+          "image_count": 1
+        },
+        {
+          "page_number": 9,
+          "line_count": 4,
+          "text_length": 94,
+          "lines": [
+            "附录",
+            "附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。",
+            "附录二补充负荷计算的输入条件、使用时段和室内设计参数。",
+            "附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。"
+          ],
+          "text": "附录\n附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。\n附录二补充负荷计算的输入条件、使用时段和室内设计参数。\n附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。",
+          "image_count": 1
+        }
+      ],
+      "render_backend": "libreoffice",
+      "timed_out_stage": "",
+      "phase_timings": {
+        "soffice_convert_sec": 7.896,
+        "render_validation_sec": 8.881
+      },
+      "pdf_export_succeeded": true,
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice_source.docx as a Writer document -> F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+      "export_stderr": "Could not find platform independent libraries <prefix>\n",
+      "output_pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf",
+      "full_render_regression_confirmed": false,
+      "pdf_sha256": "0483e0428db52057bf444ae65705154575616ec6447628af77dc92b65cb037c8"
+    },
+    "warnings": []
+  },
+  "verification": {
+    "overall_result": "FAIL",
+    "check_count": 49
+  },
+  "semantic_model_overview": {
+    "body_section_count": 4,
+    "reference_count": 15,
+    "revision_mark_count": 0
+  },
+  "warnings": [],
+  "output": {
+    "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\candidate.docx",
+    "thesis_size_bytes": 59054
+  },
+  "rule_pack": {
+    "rule_pack_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad",
+    "profile_name": "guet_building_environment_2024_undergrad",
+    "display_name": "桂林电子科技大学-建筑环境与能源应用工程-本科论文（2024）",
+    "school_scope_name": "桂林电子科技大学",
+    "major_scope_name": "建筑环境与能源应用工程",
+    "degree_level": "本科",
+    "document_type": "thesis",
+    "discipline_category": "工学",
+    "strict_scope_match": true,
+    "style_anchor_count": 1
+  },
+  "scope_match": {
+    "passed": true,
+    "strict": true,
+    "expected": {
+      "school_name": "桂林电子科技大学",
+      "major_name": "建筑环境与能源应用工程",
+      "education_level": "本科"
+    },
+    "actual": {
+      "school_name": "桂林电子科技大学",
+      "major_name": "建筑环境与能源应用工程",
+      "education_level": "本科"
+    },
+    "checks": {
+      "school_name": true,
+      "major_name": true,
+      "education_level": true
+    }
+  },
+  "required_section_status": {
+    "required_sections": [
+      "引言",
+      "结论"
+    ],
+    "present_sections": [
+      "引言",
+      "建筑环境方案设计",
+      "运行优化与节能分析",
+      "结论"
+    ],
+    "missing_sections": [],
+    "passed": true
+  },
+  "quality_gate": {
+    "quality_profile": "demo",
+    "body_character_count": 218,
+    "production_gate_required": false,
+    "approved_proposal_contract": {},
+    "title_length": {
+      "maximum": 0,
+      "actual": 20,
+      "over_limit": false,
+      "accepted_by_teacher_approved_proposal": false
+    },
+    "similarity_audit": {
+      "schema_version": 1,
+      "scope": "internal_project_similarity_only",
+      "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+      "engine": "rapidfuzz",
+      "thresholds": {
+        "fuzzy_ratio": 92.0,
+        "shingle_overlap": 0.58
+      },
+      "audited_paragraph_count": 1,
+      "skipped_protected_or_short_count": 3,
+      "high_risk_count": 0,
+      "requires_rewrite_confirmation": false,
+      "passed": true,
+      "matches": []
+    },
+    "visual_content_rendered": {
+      "available": true,
+      "required": false,
+      "passed": true,
+      "expected_figure_count": 0,
+      "actual_figure_count": 0,
+      "expected_table_count": 0,
+      "actual_table_count": 0,
+      "missing_titles": [],
+      "placeholder_count": 0,
+      "media_report": {
+        "available": true,
+        "figure_count": 0,
+        "body_image_count": 0,
+        "table_caption_count": 0,
+        "footnote_count": 0,
+        "caption_cross_references_required": false,
+        "figure_passed": true,
+        "table_passed": true,
+        "footnote_passed": true,
+        "failures": []
+      },
+      "failures": []
+    },
+    "unified_quality_gate": {
+      "available": true,
+      "passed": false,
+      "failures": [
+        "目录条目含疑似手动空格，不能用空格代替统一制表位"
+      ],
+      "warnings": [
+        "staging 文件名为 candidate.docx，预期交付名为 2024001001_李明轩_建筑环境与能源应用工程_校园综合楼暖通空调系统设计与节能优化研究.docx"
+      ],
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\candidate.docx",
+      "expected_filename": "2024001001_李明轩_建筑环境与能源应用工程_校园综合楼暖通空调系统设计与节能优化研究.docx",
+      "document_type": "thesis",
+      "quality_profile": "demo",
+      "reference": {
+        "available": true,
+        "passed": true,
+        "failures": [],
+        "entries": 15,
+        "explicit_sizes": [
+          "21"
+        ],
+        "superscript_entries": []
+      },
+      "toc": {
+        "available": true,
+        "passed": false,
+        "failures": [
+          "目录条目含疑似手动空格，不能用空格代替统一制表位"
+        ],
+        "entries": 5,
+        "right_tabs": [
+          {
+            "pos": "9072",
+            "leader": "dot"
+          }
+        ]
+      },
+      "fragmented_paragraphs": {
+        "passed": true,
+        "failures": [],
+        "fragmented_runs": []
+      },
+      "render_validation": {
+        "available": true,
+        "passed": true,
+        "message": "WPS 主渲染与 LibreOffice 交叉渲染均通过。",
+        "pdf_export_succeeded": true,
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 24,
+            "text_length": 132,
+            "text": "本科毕业设计（论文）\n题\n目：\n校园综合楼暖通空调系统设计与节能优化研究\n学\n号：\n2024001001\n姓\n名：\n李明轩\n学\n院：\n建筑与交通工程学院\n专\n业：\n建筑环境与能源应用工程\n指\n导\n教\n师：\n张建华\n指导教师职称：\n教授\n2026 年09 月22 日",
+            "lines": [
+              "本科毕业设计（论文）",
+              "题",
+              "目：",
+              "校园综合楼暖通空调系统设计与节能优化研究",
+              "学",
+              "号：",
+              "2024001001",
+              "姓",
+              "名：",
+              "李明轩",
+              "学",
+              "院："
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 2,
+            "line_count": 7,
+            "text_length": 179,
+            "text": "摘要\n本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、\n系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中\n文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种\n系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参\n数优化措施。\n关键词：建筑环境；暖通空调；节能优化",
+            "lines": [
+              "摘要",
+              "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、",
+              "系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中",
+              "文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种",
+              "系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参",
+              "数优化措施。",
+              "关键词：建筑环境；暖通空调；节能优化"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 3,
+            "line_count": 31,
+            "text_length": 2320,
+            "text": "Abstract\nThis thesis studies the design and operation of a campus building environment system for a\nteaching complex in Guilin. The topic is framed around practical undergraduate engineering\nwork rather than a purely theoretical description.\nThe opening analysis clarifies local climate features, occupancy patterns, room functions, and\nthe environmental targets that influence cooling, heating, ventilation, and indoor air quality in\nuniversity buildings.\nSeveral HVAC schemes are then compared from the angles of load response, equipment\nlayout, control flexibility, maintenance effort, and yearly energy performance. The\ncomparison keeps engineering feasibility in view at each step.\nParticular attention is given to whether a chosen scheme can support later adjustment, staged\nrenewal, and routine management on a real campus. This makes the discussion closer to\npractical thesis design conditions.\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal\narrangement, water-side organization, air-side coordination, and supervisory control logic.\nEach design layer is connected to a clear operational consequence.\nRather than listing calculations in isolation, the thesis explains how separate decisions\ninfluence comfort, system stability, construction coordination, and the balance between initial\ninvestment and long-term operating efficiency.\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and partial-\nload weather conditions are introduced to test the robustness of the proposed system. These\nscenarios provide a realistic basis for later optimization.\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from\ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable\nenergy use in educational buildings.\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal\nparameter resetting, and routine performance monitoring. Each measure is described with a\nclear implementation path instead of a vague recommendation.\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation\nreliability, and daily management workload. This helps the abstract maintain a direct link\nbetween design decisions and engineering outcomes.",
+            "lines": [
+              "Abstract",
+              "This thesis studies the design and operation of a campus building environment system for a",
+              "teaching complex in Guilin. The topic is framed around practical undergraduate engineering",
+              "work rather than a purely theoretical description.",
+              "The opening analysis clarifies local climate features, occupancy patterns, room functions, and",
+              "the environmental targets that influence cooling, heating, ventilation, and indoor air quality in",
+              "university buildings.",
+              "Several HVAC schemes are then compared from the angles of load response, equipment",
+              "layout, control flexibility, maintenance effort, and yearly energy performance. The",
+              "comparison keeps engineering feasibility in view at each step.",
+              "Particular attention is given to whether a chosen scheme can support later adjustment, staged",
+              "renewal, and routine management on a real campus. This makes the discussion closer to"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 4,
+            "line_count": 7,
+            "text_length": 586,
+            "text": "Results indicate that a coordinated building environment scheme can improve indoor thermal\nconditions while reducing unnecessary energy waste. The proposed route is suitable for\ncampus projects that need both technical reliability and manageable operating cost.\nThe study concludes that demand-based scheduling and continuous commissioning should be\ncombined with design-stage equipment selection. This conclusion gives the campus project a\nclearer path for maintaining comfort while controlling operating cost after completion.\nKeywords: Building Environment; HVAC; Energy Optimization",
+            "lines": [
+              "Results indicate that a coordinated building environment scheme can improve indoor thermal",
+              "conditions while reducing unnecessary energy waste. The proposed route is suitable for",
+              "campus projects that need both technical reliability and manageable operating cost.",
+              "The study concludes that demand-based scheduling and continuous commissioning should be",
+              "combined with design-stage equipment selection. This conclusion gives the campus project a",
+              "clearer path for maintaining comfort while controlling operating cost after completion.",
+              "Keywords: Building Environment; HVAC; Energy Optimization"
+            ],
+            "image_count": 0
+          },
+          {
+            "page_number": 5,
+            "line_count": 8,
+            "text_length": 680,
+            "text": "IV\n目\n录\n引言.............................................................................................................................................1\n1 建筑环境方案设计.................................................................................................................1\n2 运行优化与节能分析.............................................................................................................1\n3 结论.........................................................................................................................................1\n参考文献.....................................................................................................................................1",
+            "lines": [
+              "IV",
+              "目",
+              "录",
+              "引言.............................................................................................................................................1",
+              "1 建筑环境方案设计.................................................................................................................1",
+              "2 运行优化与节能分析.............................................................................................................1",
+              "3 结论.........................................................................................................................................1",
+              "参考文献.....................................................................................................................................1"
+            ],
+            "image_count": 1
+          },
+          {
+            "page_number": 6,
+            "line_count": 12,
+            "text_length": 288,
+            "text": "引言\n建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内\n外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热\n气候、教学空间高峰使用和设备运维条件展开论证[1]。\n1 建筑环境方案设计\n本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论\n述，补充设计边界条件、负荷分析和系统协同原则[2]。\n2 运行优化与节能分析\n本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办\n公室和公共走廊在不同时段的负荷差异及控制响应[3]。\n3 结论\n结论部分总结设计要点、运行优化结论和后续研究方向[4]。",
+            "lines": [
+              "引言",
+              "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内",
+              "外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热",
+              "气候、教学空间高峰使用和设备运维条件展开论证[1]。",
+              "1 建筑环境方案设计",
+              "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论",
+              "述，补充设计边界条件、负荷分析和系统协同原则[2]。",
+              "2 运行优化与节能分析",
+              "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办",
+              "公室和公共走廊在不同时段的负荷差异及控制响应[3]。",
+              "3 结论",
+              "结论部分总结设计要点、运行优化结论和后续研究方向[4]。"
+            ],
+            "image_count": 1
+          },
+          {
+            "page_number": 7,
+            "line_count": 3,
+            "text_length": 72,
+            "text": "谢辞\n感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持\n续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。",
+            "lines": [
+              "谢辞",
+              "感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持",
+              "续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。"
+            ],
+            "image_count": 1
+          },
+          {
+            "page_number": 8,
+            "line_count": 18,
+            "text_length": 859,
+            "text": "参考文献\n[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.\n[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.\n[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.\n[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.\n[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.\n[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.\n[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.\n[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.\n[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.\n[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.\n[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and\nEnvironment, 2024, 256: 111245.\n[12] Miller A, Wilson P. Thermal comfort evaluation in educational buildings[J]. Energy and Buildings,\n2023, 285: 112930.\n[13] 唐宇. 既有建筑空调节能改造研究[J]. 建筑节能, 2024(10): 20-27.\n[14] 邓琳. 建筑环境监测与控制集成[J]. 建筑电气, 2025(3): 33-39.\n[15] 何涛. 空调末端系统运行评价[J]. 暖通空调, 2024(12): 90-96.",
+            "lines": [
+              "参考文献",
+              "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+              "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+              "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+              "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+              "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+              "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+              "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+              "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.",
+              "[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.",
+              "[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.",
+              "[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and"
+            ],
+            "image_count": 1
+          },
+          {
+            "page_number": 9,
+            "line_count": 4,
+            "text_length": 94,
+            "text": "附录\n附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。\n附录二补充负荷计算的输入条件、使用时段和室内设计参数。\n附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。",
+            "lines": [
+              "附录",
+              "附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。",
+              "附录二补充负荷计算的输入条件、使用时段和室内设计参数。",
+              "附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。"
+            ],
+            "image_count": 1
+          }
+        ],
+        "backend": "wps_com_primary",
+        "dual_render": {
+          "schema_version": 1,
+          "passed": true,
+          "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\candidate.docx",
+          "source_sha256": "681b043c6856e148aabe0363f3861b2944169d5cedf70fdab62aae32364bc029",
+          "toc_visual_alignment": {
+            "available": true,
+            "passed": true,
+            "pages": [
+              {
+                "page": 5,
+                "entries": 5,
+                "right_edge_spread_pt": 0.0,
+                "isolated": false,
+                "passed": true
+              }
+            ],
+            "isolated_pages": []
+          },
+          "wps": {
+            "available": true,
+            "success": true,
+            "backend": "wps_com",
+            "pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\wps_render.pdf",
+            "size_bytes": 187326,
+            "message": "WPS COM PDF export succeeded.",
+            "page_metrics": [
+              {
+                "page_number": 1,
+                "line_count": 24,
+                "text_length": 132,
+                "text": "本科毕业设计（论文）\n题\n目：\n校园综合楼暖通空调系统设计与节能优化研究\n学\n号：\n2024001001\n姓\n名：\n李明轩\n学\n院：\n建筑与交通工程学院\n专\n业：\n建筑环境与能源应用工程\n指\n导\n教\n师：\n张建华\n指导教师职称：\n教授\n2026 年09 月22 日",
+                "lines": [
+                  "本科毕业设计（论文）",
+                  "题",
+                  "目：",
+                  "校园综合楼暖通空调系统设计与节能优化研究",
+                  "学",
+                  "号：",
+                  "2024001001",
+                  "姓",
+                  "名：",
+                  "李明轩",
+                  "学",
+                  "院："
+                ],
+                "image_count": 0
+              },
+              {
+                "page_number": 2,
+                "line_count": 7,
+                "text_length": 179,
+                "text": "摘要\n本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、\n系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中\n文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种\n系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参\n数优化措施。\n关键词：建筑环境；暖通空调；节能优化",
+                "lines": [
+                  "摘要",
+                  "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、",
+                  "系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中",
+                  "文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种",
+                  "系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参",
+                  "数优化措施。",
+                  "关键词：建筑环境；暖通空调；节能优化"
+                ],
+                "image_count": 0
+              },
+              {
+                "page_number": 3,
+                "line_count": 31,
+                "text_length": 2320,
+                "text": "Abstract\nThis thesis studies the design and operation of a campus building environment system for a\nteaching complex in Guilin. The topic is framed around practical undergraduate engineering\nwork rather than a purely theoretical description.\nThe opening analysis clarifies local climate features, occupancy patterns, room functions, and\nthe environmental targets that influence cooling, heating, ventilation, and indoor air quality in\nuniversity buildings.\nSeveral HVAC schemes are then compared from the angles of load response, equipment\nlayout, control flexibility, maintenance effort, and yearly energy performance. The\ncomparison keeps engineering feasibility in view at each step.\nParticular attention is given to whether a chosen scheme can support later adjustment, staged\nrenewal, and routine management on a real campus. This makes the discussion closer to\npractical thesis design conditions.\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal\narrangement, water-side organization, air-side coordination, and supervisory control logic.\nEach design layer is connected to a clear operational consequence.\nRather than listing calculations in isolation, the thesis explains how separate decisions\ninfluence comfort, system stability, construction coordination, and the balance between initial\ninvestment and long-term operating efficiency.\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and partial-\nload weather conditions are introduced to test the robustness of the proposed system. These\nscenarios provide a realistic basis for later optimization.\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from\ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable\nenergy use in educational buildings.\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal\nparameter resetting, and routine performance monitoring. Each measure is described with a\nclear implementation path instead of a vague recommendation.\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation\nreliability, and daily management workload. This helps the abstract maintain a direct link\nbetween design decisions and engineering outcomes.",
+                "lines": [
+                  "Abstract",
+                  "This thesis studies the design and operation of a campus building environment system for a",
+                  "teaching complex in Guilin. The topic is framed around practical undergraduate engineering",
+                  "work rather than a purely theoretical description.",
+                  "The opening analysis clarifies local climate features, occupancy patterns, room functions, and",
+                  "the environmental targets that influence cooling, heating, ventilation, and indoor air quality in",
+                  "university buildings.",
+                  "Several HVAC schemes are then compared from the angles of load response, equipment",
+                  "layout, control flexibility, maintenance effort, and yearly energy performance. The",
+                  "comparison keeps engineering feasibility in view at each step.",
+                  "Particular attention is given to whether a chosen scheme can support later adjustment, staged",
+                  "renewal, and routine management on a real campus. This makes the discussion closer to"
+                ],
+                "image_count": 0
+              },
+              {
+                "page_number": 4,
+                "line_count": 7,
+                "text_length": 586,
+                "text": "Results indicate that a coordinated building environment scheme can improve indoor thermal\nconditions while reducing unnecessary energy waste. The proposed route is suitable for\ncampus projects that need both technical reliability and manageable operating cost.\nThe study concludes that demand-based scheduling and continuous commissioning should be\ncombined with design-stage equipment selection. This conclusion gives the campus project a\nclearer path for maintaining comfort while controlling operating cost after completion.\nKeywords: Building Environment; HVAC; Energy Optimization",
+                "lines": [
+                  "Results indicate that a coordinated building environment scheme can improve indoor thermal",
+                  "conditions while reducing unnecessary energy waste. The proposed route is suitable for",
+                  "campus projects that need both technical reliability and manageable operating cost.",
+                  "The study concludes that demand-based scheduling and continuous commissioning should be",
+                  "combined with design-stage equipment selection. This conclusion gives the campus project a",
+                  "clearer path for maintaining comfort while controlling operating cost after completion.",
+                  "Keywords: Building Environment; HVAC; Energy Optimization"
+                ],
+                "image_count": 0
+              },
+              {
+                "page_number": 5,
+                "line_count": 8,
+                "text_length": 680,
+                "text": "IV\n目\n录\n引言.............................................................................................................................................1\n1 建筑环境方案设计.................................................................................................................1\n2 运行优化与节能分析.............................................................................................................1\n3 结论.........................................................................................................................................1\n参考文献.....................................................................................................................................1",
+                "lines": [
+                  "IV",
+                  "目",
+                  "录",
+                  "引言.............................................................................................................................................1",
+                  "1 建筑环境方案设计.................................................................................................................1",
+                  "2 运行优化与节能分析.............................................................................................................1",
+                  "3 结论.........................................................................................................................................1",
+                  "参考文献.....................................................................................................................................1"
+                ],
+                "image_count": 1
+              },
+              {
+                "page_number": 6,
+                "line_count": 12,
+                "text_length": 288,
+                "text": "引言\n建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内\n外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热\n气候、教学空间高峰使用和设备运维条件展开论证[1]。\n1 建筑环境方案设计\n本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论\n述，补充设计边界条件、负荷分析和系统协同原则[2]。\n2 运行优化与节能分析\n本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办\n公室和公共走廊在不同时段的负荷差异及控制响应[3]。\n3 结论\n结论部分总结设计要点、运行优化结论和后续研究方向[4]。",
+                "lines": [
+                  "引言",
+                  "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内",
+                  "外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热",
+                  "气候、教学空间高峰使用和设备运维条件展开论证[1]。",
+                  "1 建筑环境方案设计",
+                  "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论",
+                  "述，补充设计边界条件、负荷分析和系统协同原则[2]。",
+                  "2 运行优化与节能分析",
+                  "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办",
+                  "公室和公共走廊在不同时段的负荷差异及控制响应[3]。",
+                  "3 结论",
+                  "结论部分总结设计要点、运行优化结论和后续研究方向[4]。"
+                ],
+                "image_count": 1
+              },
+              {
+                "page_number": 7,
+                "line_count": 3,
+                "text_length": 72,
+                "text": "谢辞\n感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持\n续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。",
+                "lines": [
+                  "谢辞",
+                  "感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持",
+                  "续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。"
+                ],
+                "image_count": 1
+              },
+              {
+                "page_number": 8,
+                "line_count": 18,
+                "text_length": 859,
+                "text": "参考文献\n[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.\n[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.\n[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.\n[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.\n[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.\n[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.\n[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.\n[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.\n[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.\n[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.\n[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and\nEnvironment, 2024, 256: 111245.\n[12] Miller A, Wilson P. Thermal comfort evaluation in educational buildings[J]. Energy and Buildings,\n2023, 285: 112930.\n[13] 唐宇. 既有建筑空调节能改造研究[J]. 建筑节能, 2024(10): 20-27.\n[14] 邓琳. 建筑环境监测与控制集成[J]. 建筑电气, 2025(3): 33-39.\n[15] 何涛. 空调末端系统运行评价[J]. 暖通空调, 2024(12): 90-96.",
+                "lines": [
+                  "参考文献",
+                  "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+                  "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+                  "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+                  "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+                  "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+                  "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+                  "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+                  "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.",
+                  "[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.",
+                  "[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.",
+                  "[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and"
+                ],
+                "image_count": 1
+              },
+              {
+                "page_number": 9,
+                "line_count": 4,
+                "text_length": 94,
+                "text": "附录\n附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。\n附录二补充负荷计算的输入条件、使用时段和室内设计参数。\n附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。",
+                "lines": [
+                  "附录",
+                  "附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。",
+                  "附录二补充负荷计算的输入条件、使用时段和室内设计参数。",
+                  "附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。"
+                ],
+                "image_count": 1
+              }
+            ],
+            "pdf_sha256": "3678c83e7265bbb369b555447a67ff0bba6c1f2ecdaba9091c78baa59e9a8c31"
+          },
+          "libreoffice": {
+            "available": true,
+            "passed": true,
+            "message": "未检测到空白编号页。",
+            "page_metrics": [
+              {
+                "page_number": 1,
+                "line_count": 24,
+                "text_length": 134,
+                "lines": [
+                  "本科毕业设计（论文）",
+                  "题",
+                  "目：",
+                  "校园综合楼暖通空调系统设计与节能优化研究",
+                  "学",
+                  "号：",
+                  "2024001001",
+                  "姓",
+                  "名：",
+                  "李明轩"
+                ],
+                "text": "本科毕业设计（论文）\n题\n目：\n校园综合楼暖通空调系统设计与节能优化研究\n学\n号：\n2024001001\n姓\n名：\n李明轩\n学\n院：\n建筑与交通工程学院\n专\n业：\n建筑环境与能源应用工程\n指\n导\n教\n师：\n张建华\n指导教师职称：\n教授\n2026 年 09 月 22 日",
+                "image_count": 1
+              },
+              {
+                "page_number": 2,
+                "line_count": 7,
+                "text_length": 181,
+                "lines": [
+                  "摘  要",
+                  "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、",
+                  "系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中",
+                  "文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种",
+                  "系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参",
+                  "数优化措施。",
+                  "关键词：建筑环境；暖通空调；节能优化"
+                ],
+                "text": "摘  要\n本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、\n系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中\n文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种\n系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参\n数优化措施。\n关键词：建筑环境；暖通空调；节能优化",
+                "image_count": 1
+              },
+              {
+                "page_number": 3,
+                "line_count": 31,
+                "text_length": 2339,
+                "lines": [
+                  "Abstract",
+                  "This thesis studies the design and operation of a campus building environment system for a",
+                  "teaching complex in Guilin. The topic is framed around practical undergraduate engineering",
+                  "work rather than a purely theoretical description.",
+                  "The opening analysis clarifies local climate features, occupancy patterns, room functions, and",
+                  "the environmental targets that influence cooling, heating, ventilation, and indoor air quality in",
+                  "university buildings.",
+                  "Several HVAC schemes are then compared from the angles of load response, equipment",
+                  "layout, control flexibility, maintenance effort, and yearly energy performance. The",
+                  "comparison keeps engineering feasibility in view at each step."
+                ],
+                "text": "Abstract\nThis thesis studies the design and operation of a campus building environment system for a \nteaching complex in Guilin. The topic is framed around practical undergraduate engineering \nwork rather than a purely theoretical description.\nThe opening analysis clarifies local climate features, occupancy patterns, room functions, and \nthe environmental targets that influence cooling, heating, ventilation, and indoor air quality in \nuniversity buildings.\nSeveral HVAC schemes are then compared from the angles of load response, equipment \nlayout, control flexibility, maintenance effort, and yearly energy performance. The \ncomparison keeps engineering feasibility in view at each step.\nParticular attention is given to whether a chosen scheme can support later adjustment, staged \nrenewal, and routine management on a real campus. This makes the discussion closer to \npractical thesis design conditions.\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal \narrangement, water-side organization, air-side coordination, and supervisory control logic. \nEach design layer is connected to a clear operational consequence.\nRather than listing calculations in isolation, the thesis explains how separate decisions \ninfluence comfort, system stability, construction coordination, and the balance between initial \ninvestment and long-term operating efficiency.\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and partial-\nload weather conditions are introduced to test the robustness of the proposed system. These \nscenarios provide a realistic basis for later optimization.\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from \ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable \nenergy use in educational buildings.\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal \nparameter resetting, and routine performance monitoring. Each measure is described with a \nclear implementation path instead of a vague recommendation.\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation \nreliability, and daily management workload. This helps the abstract maintain a direct link \nbetween design decisions and engineering outcomes.",
+                "image_count": 1
+              },
+              {
+                "page_number": 4,
+                "line_count": 7,
+                "text_length": 590,
+                "lines": [
+                  "Results indicate that a coordinated building environment scheme can improve indoor thermal",
+                  "conditions while reducing unnecessary energy waste. The proposed route is suitable for",
+                  "campus projects that need both technical reliability and manageable operating cost.",
+                  "The study concludes that demand-based scheduling and continuous commissioning should be",
+                  "combined with design-stage equipment selection. This conclusion gives the campus project a",
+                  "clearer path for maintaining comfort while controlling operating cost after completion.",
+                  "Keywords: Building Environment; HVAC; Energy Optimization"
+                ],
+                "text": "Results indicate that a coordinated building environment scheme can improve indoor thermal \nconditions while reducing unnecessary energy waste. The proposed route is suitable for \ncampus projects that need both technical reliability and manageable operating cost.\nThe study concludes that demand-based scheduling and continuous commissioning should be \ncombined with design-stage equipment selection. This conclusion gives the campus project a \nclearer path for maintaining comfort while controlling operating cost after completion.\nKeywords: Building Environment; HVAC; Energy Optimization",
+                "image_count": 1
+              },
+              {
+                "page_number": 5,
+                "line_count": 7,
+                "text_length": 686,
+                "lines": [
+                  "IV",
+                  "目    录",
+                  "引言.............................................................................................................................................1",
+                  "1  建筑环境方案设计.................................................................................................................1",
+                  "2  运行优化与节能分析.............................................................................................................1",
+                  "3  结论.........................................................................................................................................1",
+                  "参考文献.....................................................................................................................................1"
+                ],
+                "text": "IV\n目    录\n引言.............................................................................................................................................1\n1  建筑环境方案设计.................................................................................................................1\n2  运行优化与节能分析.............................................................................................................1\n3  结论.........................................................................................................................................1\n参考文献.....................................................................................................................................1",
+                "image_count": 1
+              },
+              {
+                "page_number": 6,
+                "line_count": 12,
+                "text_length": 291,
+                "lines": [
+                  "引言",
+                  "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内",
+                  "外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热",
+                  "气候、教学空间高峰使用和设备运维条件展开论证[1]。",
+                  "1  建筑环境方案设计",
+                  "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论",
+                  "述，补充设计边界条件、负荷分析和系统协同原则[2]。",
+                  "2  运行优化与节能分析",
+                  "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办",
+                  "公室和公共走廊在不同时段的负荷差异及控制响应[3]。"
+                ],
+                "text": "引言\n建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内\n外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热\n气候、教学空间高峰使用和设备运维条件展开论证[1]。\n1  建筑环境方案设计\n本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论\n述，补充设计边界条件、负荷分析和系统协同原则[2]。\n2  运行优化与节能分析\n本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办\n公室和公共走廊在不同时段的负荷差异及控制响应[3]。\n3  结论\n结论部分总结设计要点、运行优化结论和后续研究方向[4]。",
+                "image_count": 1
+              },
+              {
+                "page_number": 7,
+                "line_count": 3,
+                "text_length": 74,
+                "lines": [
+                  "谢  辞",
+                  "感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持",
+                  "续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。"
+                ],
+                "text": "谢  辞\n感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持\n续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。",
+                "image_count": 1
+              },
+              {
+                "page_number": 8,
+                "line_count": 18,
+                "text_length": 861,
+                "lines": [
+                  "参考文献",
+                  "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+                  "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+                  "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+                  "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+                  "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+                  "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+                  "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+                  "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.",
+                  "[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88."
+                ],
+                "text": "参考文献\n[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.\n[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.\n[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.\n[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.\n[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.\n[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.\n[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.\n[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.\n[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.\n[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.\n[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and \nEnvironment, 2024, 256: 111245.\n[12] Miller A, Wilson P. Thermal comfort evaluation in educational buildings[J]. Energy and Buildings, \n2023, 285: 112930.\n[13] 唐宇. 既有建筑空调节能改造研究[J]. 建筑节能, 2024(10): 20-27.\n[14] 邓琳. 建筑环境监测与控制集成[J]. 建筑电气, 2025(3): 33-39.\n[15] 何涛. 空调末端系统运行评价[J]. 暖通空调, 2024(12): 90-96.",
+                "image_count": 1
+              },
+              {
+                "page_number": 9,
+                "line_count": 4,
+                "text_length": 94,
+                "lines": [
+                  "附录",
+                  "附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。",
+                  "附录二补充负荷计算的输入条件、使用时段和室内设计参数。",
+                  "附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。"
+                ],
+                "text": "附录\n附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。\n附录二补充负荷计算的输入条件、使用时段和室内设计参数。\n附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。",
+                "image_count": 1
+              }
+            ],
+            "render_backend": "libreoffice",
+            "timed_out_stage": "",
+            "phase_timings": {
+              "soffice_convert_sec": 7.896,
+              "render_validation_sec": 8.881
+            },
+            "pdf_export_succeeded": true,
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice_source.docx as a Writer document -> F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+            "export_stderr": "Could not find platform independent libraries <prefix>\n",
+            "output_pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf",
+            "full_render_regression_confirmed": false,
+            "pdf_sha256": "0483e0428db52057bf444ae65705154575616ec6447628af77dc92b65cb037c8"
+          },
+          "wps_page_count": 9,
+          "libreoffice_page_count": 9,
+          "pagination_difference_mode": {
+            "allow_known_table_pagination_difference": false,
+            "allow_compatible_pagination_difference": true
+          },
+          "failures": [],
+          "warnings": []
+        },
+        "libreoffice_cross_check": {
+          "available": true,
+          "passed": true,
+          "message": "未检测到空白编号页。",
+          "page_metrics": [
+            {
+              "page_number": 1,
+              "line_count": 24,
+              "text_length": 134,
+              "lines": [
+                "本科毕业设计（论文）",
+                "题",
+                "目：",
+                "校园综合楼暖通空调系统设计与节能优化研究",
+                "学",
+                "号：",
+                "2024001001",
+                "姓",
+                "名：",
+                "李明轩"
+              ],
+              "text": "本科毕业设计（论文）\n题\n目：\n校园综合楼暖通空调系统设计与节能优化研究\n学\n号：\n2024001001\n姓\n名：\n李明轩\n学\n院：\n建筑与交通工程学院\n专\n业：\n建筑环境与能源应用工程\n指\n导\n教\n师：\n张建华\n指导教师职称：\n教授\n2026 年 09 月 22 日",
+              "image_count": 1
+            },
+            {
+              "page_number": 2,
+              "line_count": 7,
+              "text_length": 181,
+              "lines": [
+                "摘  要",
+                "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、",
+                "系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中",
+                "文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种",
+                "系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参",
+                "数优化措施。",
+                "关键词：建筑环境；暖通空调；节能优化"
+              ],
+              "text": "摘  要\n本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、\n系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中\n文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种\n系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参\n数优化措施。\n关键词：建筑环境；暖通空调；节能优化",
+              "image_count": 1
+            },
+            {
+              "page_number": 3,
+              "line_count": 31,
+              "text_length": 2339,
+              "lines": [
+                "Abstract",
+                "This thesis studies the design and operation of a campus building environment system for a",
+                "teaching complex in Guilin. The topic is framed around practical undergraduate engineering",
+                "work rather than a purely theoretical description.",
+                "The opening analysis clarifies local climate features, occupancy patterns, room functions, and",
+                "the environmental targets that influence cooling, heating, ventilation, and indoor air quality in",
+                "university buildings.",
+                "Several HVAC schemes are then compared from the angles of load response, equipment",
+                "layout, control flexibility, maintenance effort, and yearly energy performance. The",
+                "comparison keeps engineering feasibility in view at each step."
+              ],
+              "text": "Abstract\nThis thesis studies the design and operation of a campus building environment system for a \nteaching complex in Guilin. The topic is framed around practical undergraduate engineering \nwork rather than a purely theoretical description.\nThe opening analysis clarifies local climate features, occupancy patterns, room functions, and \nthe environmental targets that influence cooling, heating, ventilation, and indoor air quality in \nuniversity buildings.\nSeveral HVAC schemes are then compared from the angles of load response, equipment \nlayout, control flexibility, maintenance effort, and yearly energy performance. The \ncomparison keeps engineering feasibility in view at each step.\nParticular attention is given to whether a chosen scheme can support later adjustment, staged \nrenewal, and routine management on a real campus. This makes the discussion closer to \npractical thesis design conditions.\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal \narrangement, water-side organization, air-side coordination, and supervisory control logic. \nEach design layer is connected to a clear operational consequence.\nRather than listing calculations in isolation, the thesis explains how separate decisions \ninfluence comfort, system stability, construction coordination, and the balance between initial \ninvestment and long-term operating efficiency.\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and partial-\nload weather conditions are introduced to test the robustness of the proposed system. These \nscenarios provide a realistic basis for later optimization.\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from \ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable \nenergy use in educational buildings.\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal \nparameter resetting, and routine performance monitoring. Each measure is described with a \nclear implementation path instead of a vague recommendation.\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation \nreliability, and daily management workload. This helps the abstract maintain a direct link \nbetween design decisions and engineering outcomes.",
+              "image_count": 1
+            },
+            {
+              "page_number": 4,
+              "line_count": 7,
+              "text_length": 590,
+              "lines": [
+                "Results indicate that a coordinated building environment scheme can improve indoor thermal",
+                "conditions while reducing unnecessary energy waste. The proposed route is suitable for",
+                "campus projects that need both technical reliability and manageable operating cost.",
+                "The study concludes that demand-based scheduling and continuous commissioning should be",
+                "combined with design-stage equipment selection. This conclusion gives the campus project a",
+                "clearer path for maintaining comfort while controlling operating cost after completion.",
+                "Keywords: Building Environment; HVAC; Energy Optimization"
+              ],
+              "text": "Results indicate that a coordinated building environment scheme can improve indoor thermal \nconditions while reducing unnecessary energy waste. The proposed route is suitable for \ncampus projects that need both technical reliability and manageable operating cost.\nThe study concludes that demand-based scheduling and continuous commissioning should be \ncombined with design-stage equipment selection. This conclusion gives the campus project a \nclearer path for maintaining comfort while controlling operating cost after completion.\nKeywords: Building Environment; HVAC; Energy Optimization",
+              "image_count": 1
+            },
+            {
+              "page_number": 5,
+              "line_count": 7,
+              "text_length": 686,
+              "lines": [
+                "IV",
+                "目    录",
+                "引言.............................................................................................................................................1",
+                "1  建筑环境方案设计.................................................................................................................1",
+                "2  运行优化与节能分析.............................................................................................................1",
+                "3  结论.........................................................................................................................................1",
+                "参考文献.....................................................................................................................................1"
+              ],
+              "text": "IV\n目    录\n引言.............................................................................................................................................1\n1  建筑环境方案设计.................................................................................................................1\n2  运行优化与节能分析.............................................................................................................1\n3  结论.........................................................................................................................................1\n参考文献.....................................................................................................................................1",
+              "image_count": 1
+            },
+            {
+              "page_number": 6,
+              "line_count": 12,
+              "text_length": 291,
+              "lines": [
+                "引言",
+                "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内",
+                "外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热",
+                "气候、教学空间高峰使用和设备运维条件展开论证[1]。",
+                "1  建筑环境方案设计",
+                "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论",
+                "述，补充设计边界条件、负荷分析和系统协同原则[2]。",
+                "2  运行优化与节能分析",
+                "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办",
+                "公室和公共走廊在不同时段的负荷差异及控制响应[3]。"
+              ],
+              "text": "引言\n建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内\n外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热\n气候、教学空间高峰使用和设备运维条件展开论证[1]。\n1  建筑环境方案设计\n本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论\n述，补充设计边界条件、负荷分析和系统协同原则[2]。\n2  运行优化与节能分析\n本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办\n公室和公共走廊在不同时段的负荷差异及控制响应[3]。\n3  结论\n结论部分总结设计要点、运行优化结论和后续研究方向[4]。",
+              "image_count": 1
+            },
+            {
+              "page_number": 7,
+              "line_count": 3,
+              "text_length": 74,
+              "lines": [
+                "谢  辞",
+                "感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持",
+                "续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。"
+              ],
+              "text": "谢  辞\n感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持\n续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。",
+              "image_count": 1
+            },
+            {
+              "page_number": 8,
+              "line_count": 18,
+              "text_length": 861,
+              "lines": [
+                "参考文献",
+                "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+                "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+                "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+                "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+                "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+                "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+                "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+                "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.",
+                "[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88."
+              ],
+              "text": "参考文献\n[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.\n[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.\n[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.\n[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.\n[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.\n[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.\n[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.\n[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.\n[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.\n[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.\n[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and \nEnvironment, 2024, 256: 111245.\n[12] Miller A, Wilson P. Thermal comfort evaluation in educational buildings[J]. Energy and Buildings, \n2023, 285: 112930.\n[13] 唐宇. 既有建筑空调节能改造研究[J]. 建筑节能, 2024(10): 20-27.\n[14] 邓琳. 建筑环境监测与控制集成[J]. 建筑电气, 2025(3): 33-39.\n[15] 何涛. 空调末端系统运行评价[J]. 暖通空调, 2024(12): 90-96.",
+              "image_count": 1
+            },
+            {
+              "page_number": 9,
+              "line_count": 4,
+              "text_length": 94,
+              "lines": [
+                "附录",
+                "附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。",
+                "附录二补充负荷计算的输入条件、使用时段和室内设计参数。",
+                "附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。"
+              ],
+              "text": "附录\n附录一列出主要设备参数及其选型边界，用于对应正文中的系统方案说明。\n附录二补充负荷计算的输入条件、使用时段和室内设计参数。\n附录三汇总施工协调、设备检修空间和运行管理等工程约束条件。",
+              "image_count": 1
+            }
+          ],
+          "render_backend": "libreoffice",
+          "timed_out_stage": "",
+          "phase_timings": {
+            "soffice_convert_sec": 7.896,
+            "render_validation_sec": 8.881
+          },
+          "pdf_export_succeeded": true,
+          "cleanup": {
+            "before_count": 0,
+            "after_count": 0,
+            "new_process_count": 0,
+            "new_processes": [],
+            "terminated_pids": [],
+            "failed_pids": [],
+            "clean": true
+          },
+          "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice_source.docx as a Writer document -> F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+          "export_stderr": "Could not find platform independent libraries <prefix>\n",
+          "output_pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\dual_render\\libreoffice\\libreoffice_source.pdf",
+          "full_render_regression_confirmed": false,
+          "pdf_sha256": "0483e0428db52057bf444ae65705154575616ec6447628af77dc92b65cb037c8"
+        },
+        "warnings": []
+      }
+    }
+  },
+  "delivery_status": "demo_not_deliverable",
+  "guet_format_baseline_mismatches": [],
+  "guet_cover_visual_report": {
+    "available": true,
+    "passed": true,
+    "pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\guet_cover_visual\\candidate.pdf",
+    "page_01_png_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\_artifacts\\candidate\\guet_cover_visual\\page_01.png",
+    "issues": []
+  },
+  "verification_gate_summary": {
+    "passed": false,
+    "overall_result": "FAIL",
+    "check_count": 49,
+    "failed_checks": [
+      "body_paragraph_indent_compliant"
+    ],
+    "render_validation_required": true,
+    "render_validation_passed": true,
+    "style_lint_passed": true,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "final_candidate_integrity": {
+      "passed": true,
+      "issues": [],
+      "artifact_complete": true,
+      "missing_artifacts": [],
+      "final_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\candidate.docx",
+      "final_docx_exists": true,
+      "final_docx_suffix_ok": true,
+      "final_docx_size_bytes": 59054,
+      "final_docx_size_ok": true,
+      "final_docx_parseable": true,
+      "parse_summary": {
+        "paragraph_count": 77,
+        "nonempty_paragraph_count": 55,
+        "heading_count": 6,
+        "table_count": 2,
+        "section_count": 4
+      },
+      "path_mismatches": []
+    },
+    "full_render_regression_confirmed": false
+  }
+}

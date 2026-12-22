@@ -1,0 +1,43 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成.docx",
+  "backup": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成_摘要修正前备份.docx",
+  "start": 28,
+  "end": 34,
+  "changed": [
+    {
+      "index": 28,
+      "text": "摘  要",
+      "action": "title_center_hei_3hao"
+    },
+    {
+      "index": 29,
+      "text": "[blank]",
+      "action": "blank_line_20pt"
+    },
+    {
+      "index": 33,
+      "text": "[blank]",
+      "action": "blank_line_20pt"
+    },
+    {
+      "index": 30,
+      "text": "本次研究设计项目为潮州智联大厦工程设计，建筑为广东潮州的办公楼，建筑分为一期和二期，一期建筑有四层，首层层高为4.2m，二到四层层高为3.6m，总高度为15m，",
+      "action": "abstract_body_song_xiaosi_20pt_firstline2"
+    },
+    {
+      "index": 31,
+      "text": "潮州智联大厦，拥有多种不同的功能房间。一期建筑一层至三层为营业大厅，业务洽谈室，电化教研室，办公室，总经理室，四层为会议室，二期建筑首层的房间类型有会客室，办公",
+      "action": "abstract_body_song_xiaosi_20pt_firstline2"
+    },
+    {
+      "index": 32,
+      "text": "在风管和水管设计中,本文结合潮州夏季湿热的气候条件,对管道保温、保冷和防潮措施进行了考虑。冷热源方案选用两台特灵RTAG系列螺杆式风冷冷水机组,以满足建筑供冷需",
+      "action": "abstract_body_song_xiaosi_20pt_firstline2"
+    },
+    {
+      "index": 34,
+      "text": "关键词：办公楼；空调系统；数值模拟；冷热源设计",
+      "action": "keywords_prefix_hei_content_song_topgrid"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "catalog_version": "2026-09-06",
+  "school_scope_name": "国家开放大学广西分部",
+  "degree_level": "本科",
+  "required_core_files": [
+    "profile.yaml",
+    "constraints.yaml",
+    "mapping.yaml",
+    "official_template_manifest.json"
+  ],
+  "majors": [
+    {
+      "major_id": "accounting",
+      "display_name": "会计学",
+      "aliases": [
+        "会计",
+        "会计专业"
+      ],
+      "rule_pack": "config/rule_packs/guokai_guangxi/accounting_undergrad",
+      "content_support_enabled": true,
+      "formal_build_enabled": false,
+      "formal_build_block_reason": "会计专用官方模板和模板指纹尚未登记，当前仅开放内容分析、选题和大纲。",
+      "portable_required": true,
+      "required_template_roles": [],
+      "evidence_gates": [
+        "真实企业及具体财务问题",
+        "财务数据表注明年度、单位、口径和来源",
+        "企业主体关系与财务指标结论一致"
+      ]
+    },
+    {
+      "major_id": "administration",
+      "display_name": "行政管理",
+      "aliases": [
+        "行政管理学"
+      ],
+      "rule_pack": "config/rule_packs/guokai_guangxi/administration_undergrad",
+      "formal_build_enabled": true,
+      "portable_required": true,
+      "required_template_roles": [
+        "writing_specification",
+        "format_sample",
+        "thesis_layout_baseline",
+        "proposal_layout_baseline"
+      ],
+      "evidence_gates": [
+        "真实县区或具体公共治理对象",
+        "至少12条可核验来源卡",
+        "行政管理问题链与案例对象一致"
+      ]
+    },
+    {
+      "major_id": "nursing",
+      "display_name": "护理学",
+      "aliases": [
+        "护理",
+        "护理专业"
+      ],
+      "rule_pack": "config/rule_packs/guokai_guangxi/nursing_undergrad",
+      "formal_build_enabled": true,
+      "portable_required": true,
+      "required_template_roles": [
+        "official_proposal_template",
+        "official_writing_specification"
+      ],
+      "evidence_gates": [
+        "真实医疗机构与具体护理环节",
+        "无原始临床资料时禁止疗效或满意度结论",
+        "至少12条可核验来源卡"
+      ]
+    },
+    {
+      "major_id": "computer_science_and_technology",
+      "display_name": "计算机科学与技术",
+      "aliases": [
+        "计算机科学技术",
+        "计算机专业"
+      ],
+      "rule_pack": "config/rule_packs/guokai_guangxi/computer_science_undergrad",
+      "formal_build_enabled": true,
+      "portable_required": true,
+      "required_template_roles": [
+        "proposal_template",
+        "writing_specification",
+        "official_layout_baseline"
+      ],
+      "evidence_gates": [
+        "真实源代码与核心模块",
+        "运行截图和真实测试记录",
+        "数据库适用时提供E-R图与数据库设计表"
+      ]
+    },
+    {
+      "major_id": "chinese_literature",
+      "display_name": "汉语言文学（师范方向）",
+      "aliases": [
+        "汉语言文学(师范方向)",
+        "汉语言文学",
+        "汉语言专业"
+      ],
+      "rule_pack": "config/rule_packs/guokai_guangxi/chinese_literature_undergrad",
+      "formal_build_enabled": true,
+      "portable_required": true,
+      "required_template_roles": [
+        "official_proposal_template",
+        "official_writing_specification",
+        "official_thesis_baseline",
+        "official_format_sample"
+      ],
+      "evidence_gates": [
+        "明确作家、作品或文学问题",
+        "必须包含文本细读",
+        "至少12条可核验来源卡"
+      ]
+    },
+    {
+      "major_id": "law",
+      "display_name": "法学",
+      "aliases": [
+        "法律事务",
+        "法律专业"
+      ],
+      "rule_pack": "config/rule_packs/guokai_guangxi/law_undergrad",
+      "formal_build_enabled": true,
+      "portable_required": true,
+      "required_template_roles": [
+        "official_proposal_template",
+        "official_writing_specification",
+        "official_thesis_baseline",
+        "official_format_sample"
+      ],
+      "evidence_gates": [
+        "明确法律争点与现行法依据",
+        "声明案例研究时必须有真实案例证据",
+        "至少12条可核验来源卡"
+      ]
+    },
+    {
+      "major_id": "water_resources_engineering",
+      "display_name": "水利水电工程",
+      "aliases": [
+        "水利工程",
+        "水电工程"
+      ],
+      "rule_pack": "config/rule_packs/guokai_guangxi/water_resources_engineering_undergrad",
+      "formal_build_enabled": true,
+      "portable_required": true,
+      "required_template_roles": [
+        "official_proposal_template",
+        "official_writing_specification",
+        "official_thesis_baseline",
+        "official_format_sample"
+      ],
+      "evidence_gates": [
+        "真实枢纽、水库、灌区或具体工程",
+        "区分大型枢纽与小型农田水利场景",
+        "合同类论文包含真实履约或变更结算场景"
+      ]
+    },
+    {
+      "major_id": "civil_engineering",
+      "display_name": "土木工程",
+      "aliases": [
+        "建筑工程",
+        "土建专业"
+      ],
+      "rule_pack": "config/rule_packs/guokai_guangxi/civil_engineering_undergrad",
+      "formal_build_enabled": true,
+      "portable_required": true,
+      "required_template_roles": [
+        "official_proposal_template",
+        "official_writing_specification",
+        "official_thesis_baseline",
+        "official_format_sample"
+      ],
+      "evidence_gates": [
+        "真实具体工程或标段",
+        "工程概况与施工环节证据",
+        "技术参数和现场数据必须有来源"
+      ]
+    },
+    {
+      "major_id": "engineering_management",
+      "display_name": "工程管理",
+      "aliases": [
+        "建设工程管理"
+      ],
+      "rule_pack": "config/rule_packs/guokai_guangxi/engineering_management_undergrad",
+      "formal_build_enabled": true,
+      "portable_required": true,
+      "required_template_roles": [
+        "official_proposal_template",
+        "official_writing_specification",
+        "official_thesis_baseline",
+        "official_format_sample"
+      ],
+      "evidence_gates": [
+        "真实具体建设项目",
+        "进度、成本、合同、质量或安全流程证据",
+        "合同类论文包含履约、变更结算或索赔场景"
+      ]
+    },
+    {
+      "major_id": "business_administration",
+      "display_name": "工商管理",
+      "aliases": [
+        "工商管理专业"
+      ],
+      "rule_pack": "config/rule_packs/guokai_guangxi/business_administration_undergrad",
+      "formal_build_enabled": true,
+      "portable_required": true,
+      "required_template_roles": [
+        "proposal_layout_baseline",
+        "writing_specification",
+        "thesis_layout_baseline",
+        "format_sample"
+      ],
+      "evidence_gates": [
+        "明确企业或经营管理对象",
+        "研究对象与题目一致",
+        "至少中文来源可核验"
+      ]
+    }
+  ]
+}

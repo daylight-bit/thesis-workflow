@@ -1,0 +1,45 @@
+{
+  "change_count": 5,
+  "changes": [
+    {
+      "idx": 137,
+      "kind": "restore_area_math_position",
+      "old_text": "本课题研究对象为广东省潮州市智联大厦。该建筑分为两期：一期为地上四层，主要设置营业大厅、业务洽谈室、接待室、总经理室、秘书室、电化教研室和会议室；二期为地上五层，首层包括会客室、办公室、董事长办公室、休息室、餐厅食堂、厨房及辅助用房，二至四层主要为软件制作室、办公室、休息厅、总工办公室和档案室，顶层为计算机房。不同房间的人员数量、设备发热和使用时间差别较大，因此空调系统设计需要兼顾室内环境要求、分区调节和运行管理[2,6,17]。1345m21288m2",
+      "new_text": "本课题研究对象为广东省潮州市智联大厦，工程位于广东省潮州市。该建筑分为两期：一期建筑地上面积为1345m2，共四层，主要设置营业大厅、业务洽谈室、接待室、总经理室、秘书室、电化教研室和会议室；二期建筑地上面积为1288m2，共五层，首层包括会客室、办公室、董事长办公室、休息室、餐厅食堂、厨房及辅助用房，二至四层主要为软件制作室、办公室、休息厅、总工办公室和档案室，顶层为计算机房。不同房间的人员数量、设备发热和使用时间差别较大，因此空调系统设计需要兼顾室内环境要求、分区调节和运行管理[2,6,17]。"
+    },
+    {
+      "idx": 163,
+      "kind": "picture_only_spacing_auto",
+      "old_line": "4733",
+      "old_lineRule": "exact",
+      "picture_height_twips": 2991,
+      "text": ""
+    },
+    {
+      "idx": 609,
+      "kind": "picture_only_spacing_auto",
+      "old_line": "4192",
+      "old_lineRule": "exact",
+      "picture_height_twips": 3479,
+      "text": ""
+    },
+    {
+      "idx": 733,
+      "kind": "picture_only_spacing_auto",
+      "old_line": "3885",
+      "old_lineRule": "exact",
+      "picture_height_twips": 2793,
+      "text": ""
+    },
+    {
+      "idx": 784,
+      "kind": "picture_only_spacing_auto",
+      "old_line": "4704",
+      "old_lineRule": "exact",
+      "picture_height_twips": 4034,
+      "text": ""
+    }
+  ],
+  "src": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_终稿候选_图形版式修正版.docx",
+  "dst": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_终稿候选_版式内容细修版.docx"
+}

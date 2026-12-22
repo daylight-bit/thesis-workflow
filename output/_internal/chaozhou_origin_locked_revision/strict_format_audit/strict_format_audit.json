@@ -1,0 +1,1119 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\潮州智联大厦空调工程设计_原稿冻结式修订版.docx",
+  "orig_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 393,
+    "等线": 5395,
+    "Calibri": 0,
+    "bad_terms": {
+      "上海达顺": 3,
+      "达顺办公楼": 5,
+      "测送": 8,
+      "图13 -": 0,
+      "[27]": 0,
+      "[28]": 0,
+      "[29]": 0,
+      "[30]": 0
+    }
+  },
+  "counts": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 0,
+    "等线": 0,
+    "Calibri": 0,
+    "bad_terms": {
+      "上海达顺": 0,
+      "达顺办公楼": 0,
+      "测送": 0,
+      "图13 -": 0,
+      "[27]": 0,
+      "[28]": 0,
+      "[29]": 0,
+      "[30]": 0
+    }
+  },
+  "object_counts_match_original": {
+    "media": true,
+    "embeddings": true,
+    "drawings": true,
+    "objects": true,
+    "omml": true
+  },
+  "paragraphs": 922,
+  "tables": 43,
+  "sections": 10,
+  "section_audit": [
+    {
+      "index": 1,
+      "top_cm": 2.52,
+      "bottom_cm": null,
+      "left_cm": 3.15,
+      "right_cm": 3.15,
+      "header_cm": null,
+      "footer_cm": null
+    },
+    {
+      "index": 2,
+      "top_cm": 2.52,
+      "bottom_cm": null,
+      "left_cm": 2.5,
+      "right_cm": 2.36,
+      "header_cm": null,
+      "footer_cm": null
+    },
+    {
+      "index": 3,
+      "top_cm": 2.18,
+      "bottom_cm": null,
+      "left_cm": 2.31,
+      "right_cm": 2.31,
+      "header_cm": 1.45,
+      "footer_cm": null
+    },
+    {
+      "index": 4,
+      "top_cm": 2.18,
+      "bottom_cm": null,
+      "left_cm": 2.31,
+      "right_cm": 2.31,
+      "header_cm": 1.45,
+      "footer_cm": null
+    },
+    {
+      "index": 5,
+      "top_cm": 2.18,
+      "bottom_cm": null,
+      "left_cm": 2.31,
+      "right_cm": 2.31,
+      "header_cm": 1.45,
+      "footer_cm": null
+    },
+    {
+      "index": 6,
+      "top_cm": 2.18,
+      "bottom_cm": null,
+      "left_cm": 2.31,
+      "right_cm": 1.98,
+      "header_cm": 1.45,
+      "footer_cm": null
+    },
+    {
+      "index": 7,
+      "top_cm": 2.18,
+      "bottom_cm": null,
+      "left_cm": 2.31,
+      "right_cm": 2.31,
+      "header_cm": 1.45,
+      "footer_cm": null
+    },
+    {
+      "index": 8,
+      "top_cm": 2.18,
+      "bottom_cm": null,
+      "left_cm": 2.5,
+      "right_cm": 2.39,
+      "header_cm": 1.45,
+      "footer_cm": null
+    },
+    {
+      "index": 9,
+      "top_cm": 2.5,
+      "bottom_cm": 2.5,
+      "left_cm": 2.5,
+      "right_cm": 2.5,
+      "header_cm": 1.5,
+      "footer_cm": 1.75
+    },
+    {
+      "index": 10,
+      "top_cm": 2.54,
+      "bottom_cm": 2.54,
+      "left_cm": 3.17,
+      "right_cm": 3.17,
+      "header_cm": 1.5,
+      "footer_cm": 1.75
+    }
+  ],
+  "section_bad": [
+    {
+      "section": 1,
+      "field": "left_cm",
+      "value": 3.15,
+      "expected": 2.5
+    },
+    {
+      "section": 1,
+      "field": "right_cm",
+      "value": 3.15,
+      "expected": 2.5
+    },
+    {
+      "section": 2,
+      "field": "right_cm",
+      "value": 2.36,
+      "expected": 2.5
+    },
+    {
+      "section": 3,
+      "field": "top_cm",
+      "value": 2.18,
+      "expected": 2.5
+    },
+    {
+      "section": 3,
+      "field": "left_cm",
+      "value": 2.31,
+      "expected": 2.5
+    },
+    {
+      "section": 3,
+      "field": "right_cm",
+      "value": 2.31,
+      "expected": 2.5
+    },
+    {
+      "section": 4,
+      "field": "top_cm",
+      "value": 2.18,
+      "expected": 2.5
+    },
+    {
+      "section": 4,
+      "field": "left_cm",
+      "value": 2.31,
+      "expected": 2.5
+    },
+    {
+      "section": 4,
+      "field": "right_cm",
+      "value": 2.31,
+      "expected": 2.5
+    },
+    {
+      "section": 5,
+      "field": "top_cm",
+      "value": 2.18,
+      "expected": 2.5
+    },
+    {
+      "section": 5,
+      "field": "left_cm",
+      "value": 2.31,
+      "expected": 2.5
+    },
+    {
+      "section": 5,
+      "field": "right_cm",
+      "value": 2.31,
+      "expected": 2.5
+    },
+    {
+      "section": 6,
+      "field": "top_cm",
+      "value": 2.18,
+      "expected": 2.5
+    },
+    {
+      "section": 6,
+      "field": "left_cm",
+      "value": 2.31,
+      "expected": 2.5
+    },
+    {
+      "section": 6,
+      "field": "right_cm",
+      "value": 1.98,
+      "expected": 2.5
+    },
+    {
+      "section": 7,
+      "field": "top_cm",
+      "value": 2.18,
+      "expected": 2.5
+    },
+    {
+      "section": 7,
+      "field": "left_cm",
+      "value": 2.31,
+      "expected": 2.5
+    },
+    {
+      "section": 7,
+      "field": "right_cm",
+      "value": 2.31,
+      "expected": 2.5
+    },
+    {
+      "section": 8,
+      "field": "top_cm",
+      "value": 2.18,
+      "expected": 2.5
+    },
+    {
+      "section": 8,
+      "field": "right_cm",
+      "value": 2.39,
+      "expected": 2.5
+    },
+    {
+      "section": 9,
+      "field": "footer_cm",
+      "value": 1.75,
+      "expected": 1.5
+    },
+    {
+      "section": 10,
+      "field": "left_cm",
+      "value": 3.17,
+      "expected": 2.5
+    },
+    {
+      "section": 10,
+      "field": "right_cm",
+      "value": 3.17,
+      "expected": 2.5
+    },
+    {
+      "section": 10,
+      "field": "footer_cm",
+      "value": 1.75,
+      "expected": 1.5
+    }
+  ],
+  "xml_audit": {
+    "font_bad_count": 78,
+    "font_bad_sample": [
+      {
+        "p": 25,
+        "region": "heading1",
+        "text": "2026",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 25,
+        "region": "heading1",
+        "text": "年",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 25,
+        "region": "heading1",
+        "text": "5",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 25,
+        "region": "heading1",
+        "text": "月",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 25,
+        "region": "heading1",
+        "text": "20",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 25,
+        "region": "heading1",
+        "text": "日",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 41,
+        "region": "heading1",
+        "text": "1工程简介\t8",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 42,
+        "region": "heading1",
+        "text": "1.1建筑概况\t8",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 43,
+        "region": "heading1",
+        "text": "1.2室外的设计相关参数\t9",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 44,
+        "region": "heading1",
+        "text": "1.3室内的设计相关参数\t9",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 45,
+        "region": "heading1",
+        "text": "2负荷计算\t10",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 46,
+        "region": "heading1",
+        "text": "2.1建筑围护结构资料\t10",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 47,
+        "region": "heading1",
+        "text": "2.2冷、湿负荷的计算\t10",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 48,
+        "region": "heading1",
+        "text": "2.2.1外墙瞬变传热形成的逐时冷负荷\t11",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 49,
+        "region": "heading1",
+        "text": "2.2.5设备冷负荷\t11",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 50,
+        "region": "heading1",
+        "text": "2.2.2外窗温差传热形成的逐时冷负荷\t12",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 51,
+        "region": "heading1",
+        "text": "2.2.3人体负荷\t13",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 52,
+        "region": "heading1",
+        "text": "2.2.4照明冷负荷\t14",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 53,
+        "region": "heading1",
+        "text": "2.2.6新风冷负荷\t15",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 54,
+        "region": "heading1",
+        "text": "2.3一期2001电化教研室冷负荷汇总\t15",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 55,
+        "region": "heading1",
+        "text": "3空调系统方案\t17",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 56,
+        "region": "heading1",
+        "text": "4空气处理过程计算和设备选型\t18",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 57,
+        "region": "heading1",
+        "text": "4.1风机盘管加独立新风系统\t18",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 58,
+        "region": "heading1",
+        "text": "4.1.1夏季处理过程\t18",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 59,
+        "region": "heading1",
+        "text": "4.1.2风机盘管供冷量校核\t20",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 60,
+        "region": "heading1",
+        "text": "4.2一次回风系统\t21",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 61,
+        "region": "heading1",
+        "text": "4.2.1夏季处理过程\t21",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 62,
+        "region": "heading1",
+        "text": "4.2.2 1001营业大厅空气处理机组选择\t22",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 63,
+        "region": "heading1",
+        "text": "4.3选取新风机\t22",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 64,
+        "region": "heading1",
+        "text": "5气流组织设计计算及校核\t23",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 65,
+        "region": "heading1",
+        "text": "5.1房间送、回风方式的确定\t23",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 66,
+        "region": "heading1",
+        "text": "5.2气流组织设计与校核\t24",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 67,
+        "region": "heading1",
+        "text": "5.2.1风机盘管加新风系统的双层百叶侧送风气流组织校核计算\t24",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 68,
+        "region": "heading1",
+        "text": "5.2.2一次回风系统使用的散流器气流组织的校核计算\t27",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 69,
+        "region": "heading1",
+        "text": "5.3Fluent气流组织模拟计算分析\t29",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 70,
+        "region": "heading1",
+        "text": "5.3.1模拟方案与边界条件设定\t29",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 71,
+        "region": "heading1",
+        "text": "5.3.2网格划分与计算方法\t29",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 72,
+        "region": "heading1",
+        "text": "5.3.3模拟结果分析与对比\t30",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 73,
+        "region": "heading1",
+        "text": "5.3.4结论\t35",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      },
+      {
+        "p": 74,
+        "region": "heading1",
+        "text": "6空调风系统设计及水力计算\t35",
+        "east": "宋体",
+        "expected": "黑体",
+        "size": "24"
+      }
+    ],
+    "spacing_bad_count": 281,
+    "spacing_bad_sample": [
+      {
+        "p": 6,
+        "region": "body",
+        "text": "本科毕业设计（论文）",
+        "line": "222",
+        "lineRule": "auto"
+      },
+      {
+        "p": 12,
+        "region": "body",
+        "text": "题目：潮州智联大厦空调工程设计",
+        "line": "225",
+        "lineRule": "auto"
+      },
+      {
+        "p": 30,
+        "region": "body",
+        "text": "本次研究设计项目为潮州智联大厦工程设计，建筑为广东潮州的办公楼，建筑分为一期和二期，一期建筑有四层，首层层高为4.2m，二到四层层高为3.6m，总高度为15m，",
+        "line": "307",
+        "lineRule": "auto"
+      },
+      {
+        "p": 32,
+        "region": "body",
+        "text": "此外，本设计对办公楼的风管与水管进行了合理规划。结合潮州的气候特点及特定环境因素，风管与水管均需采取保温、保冷及防潮措施。冷热源系统选用螺杆式风冷冷水机组，具体",
+        "line": "308",
+        "lineRule": "auto"
+      },
+      {
+        "p": 34,
+        "region": "body",
+        "text": "关键词：办公楼；空调系统；数值模拟；冷热源设计",
+        "line": "222",
+        "lineRule": "auto"
+      },
+      {
+        "p": 131,
+        "region": "body",
+        "text": "查询文献[5]查得，潮州市的室外设计参数如下表1-1所示：",
+        "line": "219",
+        "lineRule": "auto"
+      },
+      {
+        "p": 132,
+        "region": "caption",
+        "text": "表1-1潮州市室外设计参数[5]",
+        "line": "228",
+        "lineRule": "auto"
+      },
+      {
+        "p": 137,
+        "region": "body",
+        "text": "基于潮州智联大厦的所属情况，根据文献[5]表3.0.2，查得潮州市室内设计参数，确定潮州智联大厦各功能室的室内设计参数如下表1-2所示：",
+        "line": "310",
+        "lineRule": "auto"
+      },
+      {
+        "p": 138,
+        "region": "caption",
+        "text": "表1-2各功能室室内设计参数[5]",
+        "line": "228",
+        "lineRule": "auto"
+      },
+      {
+        "p": 146,
+        "region": "body",
+        "text": "本设计潮州智联大厦属于甲类公共建筑[4]，地处潮州市，属于夏热冬暖地区，根据文献[6]相关要求，选取各围护结构的热工参数[7]如下表2-1所示：",
+        "line": "310",
+        "lineRule": "auto"
+      },
+      {
+        "p": 147,
+        "region": "caption",
+        "text": "表2-1围护结构热工参数[7]",
+        "line": "228",
+        "lineRule": "auto"
+      },
+      {
+        "p": 153,
+        "region": "body",
+        "text": "根据文献[8]，房间上层和下层均为空调房间，因此计算时不考虑楼板的传热负荷。根据文献[6]，房间工作时间为每日的7：00-18：00。",
+        "line": "308",
+        "lineRule": "auto"
+      },
+      {
+        "p": 155,
+        "region": "caption",
+        "text": "图2-1 一期建筑2001电化教研室结构图",
+        "line": "228",
+        "lineRule": "auto"
+      },
+      {
+        "p": 159,
+        "region": "body",
+        "text": "此房间有朝南和朝西的外墙，南墙面积为43.16，西墙面积为21.6。在此处采用冷负荷系数。",
+        "line": "308",
+        "lineRule": "auto"
+      },
+      {
+        "p": 160,
+        "region": "body",
+        "text": "（2-1）",
+        "line": "308",
+        "lineRule": "auto"
+      },
+      {
+        "p": 161,
+        "region": "body",
+        "text": "式中,K——外墙传热系数，W/(m2.℃)，K=0.86W/(m2.℃)",
+        "line": "212",
+        "lineRule": "auto"
+      },
+      {
+        "p": 162,
+        "region": "body",
+        "text": "F——外墙计算面积，，南外墙的面积为，西外墙的面积为21.6；",
+        "line": "218",
+        "lineRule": "auto"
+      },
+      {
+        "p": 163,
+        "region": "body",
+        "text": "——作用时刻下的冷负荷计算温度；",
+        "line": "220",
+        "lineRule": "auto"
+      },
+      {
+        "p": 164,
+        "region": "body",
+        "text": "Δ——负荷温度的地点修正值，根据文献[7]取Δ=0；",
+        "line": "212",
+        "lineRule": "auto"
+      },
+      {
+        "p": 165,
+        "region": "body",
+        "text": "tn——室内计算温度，tn=26℃。",
+        "line": "217",
+        "lineRule": "auto"
+      },
+      {
+        "p": 167,
+        "region": "body",
+        "text": "根据文献[7]，因为外墙的衰减系数β为0.68，所以可得，建筑外墙、架空楼板或屋面传热形成计算时刻冷负荷Qτ（W）按照公式（2-1）计算：",
+        "line": "299",
+        "lineRule": "auto"
+      },
+      {
+        "p": 169,
+        "region": "caption",
+        "text": "表2-2 外墙传热逐时冷负荷(W)",
+        "line": "221",
+        "lineRule": "auto"
+      },
+      {
+        "p": 174,
+        "region": "body",
+        "text": "根据文献[7]，办公室空调电器设备散热量按照公式（2-8）计算：",
+        "line": "219",
+        "lineRule": "auto"
+      },
+      {
+        "p": 175,
+        "region": "body",
+        "text": "（2−8）",
+        "line": "210",
+        "lineRule": "auto"
+      },
+      {
+        "p": 176,
+        "region": "body",
+        "text": "根据文献[7]，办公楼内设备通过显热散热形成的冷负荷按照公式（2-9）计算：",
+        "line": "219",
+        "lineRule": "auto"
+      },
+      {
+        "p": 177,
+        "region": "body",
+        "text": "（2−9）",
+        "line": "210",
+        "lineRule": "auto"
+      },
+      {
+        "p": 178,
+        "region": "body",
+        "text": "式中F——空调区域面积，，；",
+        "line": "323",
+        "lineRule": "exact"
+      },
+      {
+        "p": 179,
+        "region": "body",
+        "text": "qf——电器设备功率密度，W/m2，根据文献[5]取；",
+        "line": "334",
+        "lineRule": "exact"
+      },
+      {
+        "p": 180,
+        "region": "body",
+        "text": "qs=Fqf=67.49×20=1349.8W。",
+        "line": "323",
+        "lineRule": "exact"
+      },
+      {
+        "p": 182,
+        "region": "body",
+        "text": "根据文献[7]可计算得，设备冷负荷如下表2-12所示：",
+        "line": "219",
+        "lineRule": "auto"
+      },
+      {
+        "p": 183,
+        "region": "caption",
+        "text": "表2-12 设备冷负荷（W）",
+        "line": "228",
+        "lineRule": "auto"
+      },
+      {
+        "p": 188,
+        "region": "body",
+        "text": "（1）建筑外窗的温差传热冷负荷",
+        "line": "219",
+        "lineRule": "auto"
+      },
+      {
+        "p": 189,
+        "region": "body",
+        "text": "该房间在南端有4个相同外窗，面积均为2.25，总面积9，为根据文献[7],经过外窗温差传热所形成的冷负荷可按照公式（2-2）计算：",
+        "line": "210",
+        "lineRule": "auto"
+      },
+      {
+        "p": 191,
+        "region": "body",
+        "text": "式中,tτ——计算时刻下的冷负荷温度；",
+        "line": "217",
+        "lineRule": "auto"
+      },
+      {
+        "p": 192,
+        "region": "body",
+        "text": "K——传热系数，,K=2.6;",
+        "line": "323",
+        "lineRule": "exact"
+      },
+      {
+        "p": 193,
+        "region": "body",
+        "text": "F——外窗计算面积，；",
+        "line": "219",
+        "lineRule": "auto"
+      },
+      {
+        "p": 194,
+        "region": "body",
+        "text": "a——窗框修正系数，根据文献[7]取a=1.24；",
+        "line": "322",
+        "lineRule": "exact"
+      },
+      {
+        "p": 195,
+        "region": "body",
+        "text": "δ——地点修正系数，根据文献[7]取δ=0。",
+        "line": "323",
+        "lineRule": "exact"
+      },
+      {
+        "p": 198,
+        "region": "caption",
+        "text": "表2-3 南外窗的逐时冷负荷（W）",
+        "line": "228",
+        "lineRule": "auto"
+      },
+      {
+        "p": 201,
+        "region": "body",
+        "text": "（2）外窗太阳辐射形成的逐时冷负荷",
+        "line": "219",
+        "lineRule": "auto"
+      }
+    ]
+  },
+  "citation_audit": {
+    "cited_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_reference_numbers": [],
+    "uncited_reference_numbers": [],
+    "bad_superscript_count": 0,
+    "bad_sample": []
+  },
+  "render_toc_audit": {
+    "pdf": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\strict_format_audit\\strict_render_temp.pdf",
+    "pages": 60,
+    "word_pages": 60,
+    "blank_pages": [],
+    "toc_entries": 74,
+    "toc_mismatch_count": 72,
+    "toc_mismatch_sample": [
+      {
+        "title": "1工程简介",
+        "toc_page": 8,
+        "actual_page": 9
+      },
+      {
+        "title": "1.1建筑概况",
+        "toc_page": 8,
+        "actual_page": 9
+      },
+      {
+        "title": "1.3室内的设计相关参数",
+        "toc_page": 9,
+        "actual_page": 10
+      },
+      {
+        "title": "2负荷计算",
+        "toc_page": 10,
+        "actual_page": 11
+      },
+      {
+        "title": "2.1建筑围护结构资料",
+        "toc_page": 10,
+        "actual_page": 11
+      },
+      {
+        "title": "2.2冷、湿负荷的计算",
+        "toc_page": 10,
+        "actual_page": 11
+      },
+      {
+        "title": "2.2.1外墙瞬变传热形成的逐时冷负荷",
+        "toc_page": 11,
+        "actual_page": 12
+      },
+      {
+        "title": "2.2.5设备冷负荷",
+        "toc_page": 11,
+        "actual_page": 12
+      },
+      {
+        "title": "2.2.2外窗温差传热形成的逐时冷负荷",
+        "toc_page": 12,
+        "actual_page": 13
+      },
+      {
+        "title": "2.2.3人体负荷",
+        "toc_page": 13,
+        "actual_page": 14
+      },
+      {
+        "title": "2.2.4照明冷负荷",
+        "toc_page": 14,
+        "actual_page": 15
+      },
+      {
+        "title": "2.2.6新风冷负荷",
+        "toc_page": 15,
+        "actual_page": 16
+      },
+      {
+        "title": "2.3一期2001电化教研室冷负荷汇总",
+        "toc_page": 15,
+        "actual_page": 16
+      },
+      {
+        "title": "3空调系统方案",
+        "toc_page": 17,
+        "actual_page": 18
+      },
+      {
+        "title": "4空气处理过程计算和设备选型",
+        "toc_page": 18,
+        "actual_page": 19
+      },
+      {
+        "title": "4.1风机盘管加独立新风系统",
+        "toc_page": 18,
+        "actual_page": 19
+      },
+      {
+        "title": "4.1.1夏季处理过程",
+        "toc_page": 18,
+        "actual_page": 19
+      },
+      {
+        "title": "4.1.2风机盘管供冷量校核",
+        "toc_page": 20,
+        "actual_page": 21
+      },
+      {
+        "title": "4.2一次回风系统",
+        "toc_page": 21,
+        "actual_page": 22
+      },
+      {
+        "title": "4.2.1夏季处理过程",
+        "toc_page": 21,
+        "actual_page": 22
+      },
+      {
+        "title": "4.2.2 1001营业大厅空气处理机组选择",
+        "toc_page": 22,
+        "actual_page": 23
+      },
+      {
+        "title": "4.3选取新风机",
+        "toc_page": 22,
+        "actual_page": 23
+      },
+      {
+        "title": "5气流组织设计计算及校核",
+        "toc_page": 23,
+        "actual_page": 24
+      },
+      {
+        "title": "5.1房间送、回风方式的确定",
+        "toc_page": 23,
+        "actual_page": 24
+      },
+      {
+        "title": "5.2气流组织设计与校核",
+        "toc_page": 24,
+        "actual_page": 25
+      },
+      {
+        "title": "5.2.1风机盘管加新风系统的双层百叶侧送风气流组织校核计算",
+        "toc_page": 24,
+        "actual_page": 25
+      },
+      {
+        "title": "5.2.2一次回风系统使用的散流器气流组织的校核计算",
+        "toc_page": 27,
+        "actual_page": 28
+      },
+      {
+        "title": "5.3Fluent气流组织模拟计算分析",
+        "toc_page": 29,
+        "actual_page": 30
+      },
+      {
+        "title": "5.3.1模拟方案与边界条件设定",
+        "toc_page": 29,
+        "actual_page": 30
+      },
+      {
+        "title": "5.3.2网格划分与计算方法",
+        "toc_page": 29,
+        "actual_page": 30
+      }
+    ],
+    "contains": {
+      "图4-1": true,
+      "图2-1": true,
+      "参考文献": true,
+      "摘要": true,
+      "Abstract": true,
+      "目录": true,
+      "引言": true,
+      "结论": true
+    }
+  }
+}

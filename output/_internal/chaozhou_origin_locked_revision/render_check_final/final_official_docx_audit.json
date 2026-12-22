@@ -1,0 +1,209 @@
+{
+  "official_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\潮州智联大厦空调工程设计_原稿冻结式修订版.docx",
+  "official_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 0,
+    "等线": 0,
+    "Calibri": 0,
+    "上海达顺": 0,
+    "达顺办公楼": 0,
+    "测送": 0,
+    "图13 -": 0
+  },
+  "object_counts_match_original": {
+    "media": true,
+    "embeddings": true,
+    "drawings": true,
+    "objects": true,
+    "omml": true
+  },
+  "paragraphs": 922,
+  "tables": 43,
+  "sections": 10,
+  "toc_index": 39,
+  "toc_sample": [
+    {
+      "i": 39,
+      "text": "目    录"
+    },
+    {
+      "i": 40,
+      "text": "引言\t8"
+    },
+    {
+      "i": 41,
+      "text": "1工程简介\t8"
+    },
+    {
+      "i": 42,
+      "text": "1.1建筑概况\t8"
+    },
+    {
+      "i": 43,
+      "text": "1.2室外的设计相关参数\t9"
+    },
+    {
+      "i": 44,
+      "text": "1.3室内的设计相关参数\t9"
+    },
+    {
+      "i": 45,
+      "text": "2负荷计算\t10"
+    },
+    {
+      "i": 46,
+      "text": "2.1建筑围护结构资料\t10"
+    },
+    {
+      "i": 47,
+      "text": "2.2冷、湿负荷的计算\t10"
+    },
+    {
+      "i": 48,
+      "text": "2.2.1外墙瞬变传热形成的逐时冷负荷\t11"
+    },
+    {
+      "i": 49,
+      "text": "2.2.5设备冷负荷\t11"
+    },
+    {
+      "i": 50,
+      "text": "2.2.2外窗温差传热形成的逐时冷负荷\t12"
+    },
+    {
+      "i": 51,
+      "text": "2.2.3人体负荷\t13"
+    },
+    {
+      "i": 52,
+      "text": "2.2.4照明冷负荷\t14"
+    },
+    {
+      "i": 53,
+      "text": "2.2.6新风冷负荷\t15"
+    },
+    {
+      "i": 54,
+      "text": "2.3一期2001电化教研室冷负荷汇总\t15"
+    },
+    {
+      "i": 55,
+      "text": "3空调系统方案\t17"
+    },
+    {
+      "i": 56,
+      "text": "4空气处理过程计算和设备选型\t18"
+    },
+    {
+      "i": 57,
+      "text": "4.1风机盘管加独立新风系统\t18"
+    },
+    {
+      "i": 58,
+      "text": "4.1.1夏季处理过程\t18"
+    },
+    {
+      "i": 59,
+      "text": "4.1.2风机盘管供冷量校核\t20"
+    },
+    {
+      "i": 60,
+      "text": "4.2一次回风系统\t21"
+    },
+    {
+      "i": 61,
+      "text": "4.2.1夏季处理过程\t21"
+    },
+    {
+      "i": 62,
+      "text": "4.2.2 1001营业大厅空气处理机组选择\t22"
+    },
+    {
+      "i": 63,
+      "text": "4.3选取新风机\t22"
+    }
+  ],
+  "citation": {
+    "cited_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_reference_numbers": [],
+    "uncited_reference_numbers": [],
+    "bad_superscript_count": 0,
+    "bad_sample": []
+  },
+  "render_temp_pdf": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\render_temp.pdf",
+  "render_pages": 60,
+  "blank_pages": [],
+  "contains": {
+    "图4-1": true,
+    "图2-1": true,
+    "参考文献": true,
+    "摘要": true,
+    "Abstract": true,
+    "目录": true,
+    "引言": true,
+    "结论": true
+  },
+  "render_pngs": [
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p001.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p002.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p003.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p004.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p005.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p006.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p007.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p008.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p009.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p011.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p015.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p021.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p022.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p036.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p058.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check_final\\p060.png"
+  ]
+}

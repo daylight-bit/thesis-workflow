@@ -1,0 +1,16 @@
+本次使用全自动抓取流程生成。
+生成时间：2026-04-06T18:20:12
+论文题目：广西平陆运河沿线水土保持措施在水利工程建设中的应用研究
+学生姓名：原达鹏
+学号：2445001250583
+当前运行模式：auto
+user_input_used=False
+use_topic_lit_finder=False
+文献来源说明：全自动抓取
+用户文献路径：未提供
+用户参考内容路径：未提供
+qualified_count=13
+reference_threshold=12
+allow_partial_thesis=False
+开题报告：F:\论文监控\thesis-workflow-new-2026-3-9\thesis-workflow-new-2026-1-29\output\原达鹏\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究（开题报告）.docx
+论文正文：F:\论文监控\thesis-workflow-new-2026-3-9\thesis-workflow-new-2026-1-29\output\原达鹏\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究.docx

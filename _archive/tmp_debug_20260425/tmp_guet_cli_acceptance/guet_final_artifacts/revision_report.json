@@ -1,0 +1,12 @@
+{
+  "available": true,
+  "mode": "final_build",
+  "rewrite_trace": [
+    {
+      "target": "document",
+      "mode": "off",
+      "changed": false
+    }
+  ],
+  "rewrite_mode": "off"
+}

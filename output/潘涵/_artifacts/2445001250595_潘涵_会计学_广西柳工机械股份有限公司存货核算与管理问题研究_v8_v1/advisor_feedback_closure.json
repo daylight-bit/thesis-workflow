@@ -1,0 +1,115 @@
+{
+  "available": true,
+  "passed": false,
+  "item_count": 6,
+  "resolved_count": 1,
+  "unresolved_count": 5,
+  "items": [
+    {
+      "id": "literature_review",
+      "instruction": "补充5—8篇中文期刊并重写研究现状",
+      "category": "content",
+      "target": "1.2",
+      "expected_evidence": [],
+      "required_document_checks": [
+        "citation_alignment"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [],
+      "status": "resolved",
+      "prevention": {}
+    },
+    {
+      "id": "evidence_boundary",
+      "instruction": "区分可证实问题与待内部资料验证风险",
+      "category": "content",
+      "target": "第四章",
+      "expected_evidence": [],
+      "required_document_checks": [
+        "paragraph_content"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [
+        "paragraph_content"
+      ],
+      "status": "unresolved",
+      "prevention": {}
+    },
+    {
+      "id": "calculation_basis",
+      "instruction": "说明平均存货、周转率和周转天数口径",
+      "category": "content",
+      "target": "表3",
+      "expected_evidence": [],
+      "required_document_checks": [
+        "paragraph_content"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [
+        "paragraph_content"
+      ],
+      "status": "unresolved",
+      "prevention": {}
+    },
+    {
+      "id": "abstract_conclusion",
+      "instruction": "压缩摘要并补充结论局限和经营启示",
+      "category": "structure",
+      "target": "摘要与结论",
+      "expected_evidence": [],
+      "required_document_checks": [
+        "paragraph_content"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [
+        "paragraph_content"
+      ],
+      "status": "unresolved",
+      "prevention": {}
+    },
+    {
+      "id": "theory_mapping",
+      "instruction": "补充理论与问题、对策的对应",
+      "category": "content",
+      "target": "第二、四、六章",
+      "expected_evidence": [],
+      "required_document_checks": [
+        "paragraph_content"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [
+        "paragraph_content"
+      ],
+      "status": "unresolved",
+      "prevention": {}
+    },
+    {
+      "id": "quantified_actions",
+      "instruction": "对策结合柳工数据和组织环节量化落地",
+      "category": "content",
+      "target": "第六章",
+      "expected_evidence": [],
+      "required_document_checks": [
+        "paragraph_content"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [
+        "paragraph_content"
+      ],
+      "status": "unresolved",
+      "prevention": {}
+    }
+  ]
+}

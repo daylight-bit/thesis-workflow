@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "source": "微信原稿修订",
+  "output_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\2545001202073_腾德飞_行政管理_乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例（论文).docx",
+  "body_chinese_chars": 8868,
+  "changes": [
+    "删除初稿与待补资料表述",
+    "以公开资料边界重写无本地证据表述",
+    "替换为已检索的学术文献",
+    "统一固定行距并补齐字体映射",
+    "重新同步静态目录"
+  ],
+  "proposal_alignment_passed": true,
+  "toc_alignment_passed": true,
+  "dual_render_passed": true,
+  "wps_pages": 14,
+  "libreoffice_pages": 15,
+  "status": "formal_revision_ready"
+}

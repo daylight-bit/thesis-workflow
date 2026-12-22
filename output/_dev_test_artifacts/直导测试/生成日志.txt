@@ -1,0 +1,16 @@
+本次使用用户提供文献与参考内容生成。
+生成时间：2026-04-08T12:16:38
+论文题目：县域基层供水工程运行管理优化研究——以广西某县为例
+学生姓名：直导测试
+学号：202600000001
+当前运行模式：semi_auto
+user_input_used=True
+use_topic_lit_finder=False
+文献来源说明：用户提供材料
+用户文献路径：F:\论文监控\thesis-workflow-new-2026-3-9\thesis-workflow-new-2026-1-29\user_supplied_references\direct_import_demo_refs.txt
+用户参考内容路径：未提供
+qualified_count=13
+reference_threshold=12
+allow_partial_thesis=True
+开题报告：F:\论文监控\thesis-workflow-new-2026-3-9\thesis-workflow-new-2026-1-29\output\直导测试\202600000001_直导测试_水利水电工程_县域基层供水工程运行管理优化研究_以广西某县为例（开题报告）.docx
+论文正文：F:\论文监控\thesis-workflow-new-2026-3-9\thesis-workflow-new-2026-1-29\output\直导测试\202600000001_直导测试_水利水电工程_县域基层供水工程运行管理优化研究_以广西某县为例.docx

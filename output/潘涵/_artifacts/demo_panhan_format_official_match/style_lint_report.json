@@ -1,0 +1,74 @@
+{
+  "passed": false,
+  "issue_count": 2,
+  "issues": [
+    {
+      "issue_type": "repetition",
+      "severity": "error",
+      "message": "检测到重复短语，说明叙述存在模板化倾向。",
+      "evidence": "价准备和周转:4; 、生产和销售:3; 信息不对称理:3; 息不对称理论:3; 成本与可变现:3"
+    },
+    {
+      "issue_type": "overlong_paragraph",
+      "severity": "error",
+      "message": "存在过长段落，超过锚点建议上限 260 字。",
+      "evidence": "工程机械制造具有产品型号多、生产周期较长、零部件层级复杂和市场需求波动明显等特点。存货既包括钢材、发动机、液压件等原材料，也包括处于不同装配阶段的在产品、整机库存和售后备件。存货从采购入库到生产领用， | 国内研究大致形成三条线索。第一条关注会计计量与减值判断，研究认为存货发出计价、成本结转和可变现净值估计应与业务流程相互印证，不能只依据期末余额判断核算质量。第二条关注内部控制与岗位协同，相关研究把采购 | 本文首先界定存货核算、存货管理和存货内部控制的含义，并说明信息不对称理论、供应链管理思想和内部控制理论对本文的启示；随后依据柳工年度报告梳理存货类别、计价政策、盘存制度、跌价准备和周转状况；在此基础上"
+    }
+  ],
+  "metrics": {
+    "paragraph_count": 25,
+    "average_paragraph_length": 397.04,
+    "transition_counts": {
+      "首先": 1,
+      "其次": 0,
+      "再次": 0,
+      "最后": 1,
+      "综上所述": 0,
+      "值得注意的是": 0,
+      "需要指出的是": 0,
+      "另外": 0,
+      "此外": 1,
+      "与此同时": 0,
+      "总体而言": 0,
+      "总体来看": 0
+    },
+    "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+    "anchor_average_paragraph_length": 149.33,
+    "protected_phrases": [
+      "存货周转",
+      "存货核算",
+      "存货管理",
+      "广西柳工",
+      "跌价准备"
+    ],
+    "required_context_terms": [],
+    "redline_hits": [],
+    "ignored_term_like_repetitions": [
+      {
+        "phrase": "—2025年",
+        "count": 15
+      },
+      {
+        "phrase": "2021—2",
+        "count": 13
+      },
+      {
+        "phrase": "021—20",
+        "count": 13
+      },
+      {
+        "phrase": "21—202",
+        "count": 13
+      },
+      {
+        "phrase": "1—2025",
+        "count": 13
+      }
+    ],
+    "external_linters": {
+      "zhlint": false,
+      "language_tool_python": false
+    }
+  },
+  "warning": "demo 模式保留样式问题，不影响演示稿生成"
+}

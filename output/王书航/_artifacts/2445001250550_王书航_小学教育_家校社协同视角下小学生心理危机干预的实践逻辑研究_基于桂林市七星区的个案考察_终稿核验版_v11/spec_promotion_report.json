@@ -1,0 +1,68 @@
+{
+  "task_id": "20260424_200828_revision_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察",
+  "memory_bucket": "国家开放大学__小学教育__thesis",
+  "promoted_rules": [
+    {
+      "rule_id": "rule_51c2267de6f1",
+      "task_id": "20260424_200828_revision_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察",
+      "memory_bucket": "国家开放大学__小学教育__thesis",
+      "promoted_to": "verified",
+      "reason": "终稿通过结构化验收、渲染验收和 style lint，自动晋升为 verified 规则。",
+      "artifact_refs": {
+        "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\run_summary.json",
+        "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\reference_pool.json",
+        "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\style_lint_report.json",
+        "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\docx_verification.json",
+        "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\render_validation.json",
+        "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\semantic_model.json",
+        "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\revision_report.json",
+        "memory_ingest_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\memory_ingest_report.json",
+        "spec_promotion_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\spec_promotion_report.json",
+        "trellis_task_snapshot_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\trellis_task_snapshot.json"
+      },
+      "created_at": "2026-04-24T20:09:10"
+    },
+    {
+      "rule_id": "rule_099d31e6df5d",
+      "task_id": "20260424_200828_revision_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察",
+      "memory_bucket": "国家开放大学__小学教育__thesis",
+      "promoted_to": "verified",
+      "reason": "终稿通过结构化验收、渲染验收和 style lint，自动晋升为 verified 规则。",
+      "artifact_refs": {
+        "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\run_summary.json",
+        "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\reference_pool.json",
+        "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\style_lint_report.json",
+        "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\docx_verification.json",
+        "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\render_validation.json",
+        "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\semantic_model.json",
+        "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\revision_report.json",
+        "memory_ingest_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\memory_ingest_report.json",
+        "spec_promotion_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\spec_promotion_report.json",
+        "trellis_task_snapshot_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\trellis_task_snapshot.json"
+      },
+      "created_at": "2026-04-24T20:09:10"
+    },
+    {
+      "rule_id": "rule_2c6f3594b34a",
+      "task_id": "20260424_200828_revision_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察",
+      "memory_bucket": "国家开放大学__小学教育__thesis",
+      "promoted_to": "verified",
+      "reason": "终稿通过结构化验收、渲染验收和 style lint，自动晋升为 verified 规则。",
+      "artifact_refs": {
+        "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\run_summary.json",
+        "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\reference_pool.json",
+        "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\style_lint_report.json",
+        "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\docx_verification.json",
+        "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\render_validation.json",
+        "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\semantic_model.json",
+        "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\revision_report.json",
+        "memory_ingest_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\memory_ingest_report.json",
+        "spec_promotion_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\spec_promotion_report.json",
+        "trellis_task_snapshot_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11_artifacts\\trellis_task_snapshot.json"
+      },
+      "created_at": "2026-04-24T20:09:10"
+    }
+  ],
+  "regressed_rules": [],
+  "updated_at": "2026-04-24T20:09:10"
+}

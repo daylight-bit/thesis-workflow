@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "student_name": "腾德飞",
+  "student_id": "2545001202073",
+  "major": "行政管理",
+  "thesis_title": "乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例",
+  "local_stage": "开题报告导师意见修订完成",
+  "local_status": "修订版已生成，待老师确认",
+  "last_local_update_at": "2026-08-06T22:49:04+08:00",
+  "submission_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\2545001202073_腾德飞_行政管理_乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例（开题报告).docx",
+  "blocking_reasons": [
+    "等待老师确认本次开题框架修订"
+  ],
+  "platform_status": "抓取失败",
+  "last_platform_refresh_at": "2026-08-11T02:15:27.203Z",
+  "platform_feedback": [],
+  "platform_feedback_source": "",
+  "rejection_count": 0,
+  "revision_round": 0,
+  "proposal_approval_status": "修订后待老师确认",
+  "thesis_release_status": "未放行",
+  "created_at": "2026-07-20T16:00:42+08:00"
+}

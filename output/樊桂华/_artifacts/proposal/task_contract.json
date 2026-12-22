@@ -1,0 +1,324 @@
+{
+  "schema_version": 2,
+  "document_type": "proposal",
+  "created_at": "2026-09-02T22:50:39+08:00",
+  "identity": {
+    "student_id": "2545001200669",
+    "student_name": "樊桂华",
+    "major": "护理学",
+    "branch_school": "贵港开放大学",
+    "learning_center": "桂平市学习中心",
+    "teacher_name": "刘舒静",
+    "teacher_title": "讲师",
+    "thesis_title": "门诊糖尿病患者健康教育现状调查与对策——以某医院为例"
+  },
+  "identity_sources": {
+    "student_id": "chat_or_task_input",
+    "student_name": "chat_or_task_input",
+    "major": "chat_or_task_input",
+    "thesis_title": "chat_or_task_input",
+    "branch_school": "school_major_profile",
+    "learning_center": "school_major_profile",
+    "teacher_name": "chat_or_task_input",
+    "teacher_title": "chat_or_task_input",
+    "proposal_header_prefix": "school_major_profile"
+  },
+  "approvals": {
+    "topic_confirmed": true,
+    "outline_confirmed": true,
+    "approval_note": "根据刘舒静老师2026-08-21平台进度安排意见，保留已认可内容，仅更新学校四阶段进度安排。"
+  },
+  "official_baseline": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guangxi_open_university_proposal_official_baseline.docx",
+    "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08"
+  },
+  "school_profile": "guokai_guangxi_nursing_undergrad",
+  "rule_priority": [
+    "official_materials",
+    "school_major_document_rule_pack",
+    "current_user_requirements",
+    "approved_exemplar_hints",
+    "project_defaults"
+  ],
+  "approved_exemplars": [
+    {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\2545001202073_腾德飞_行政管理_乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例（开题报告).docx",
+      "sha256": "43409d5b84ccff92d584603f1ab0288e71aadd9fc76647da84ffc0f296c5e214",
+      "allowed_dimensions": [
+        "top_heading_positioning",
+        "identity_text_arrangement",
+        "identity_table_structure",
+        "table_widths",
+        "page_margins",
+        "fonts",
+        "font_sizes",
+        "alignment",
+        "content_table_transition"
+      ]
+    },
+    {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\2545001202074_岳河川_行政管理_乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例（开题报告).docx",
+      "sha256": "8fd870df3a768d882847d6ed7a5c68cfc1b1067c772a5b6e3e578885456675c2",
+      "allowed_dimensions": [
+        "top_heading_positioning",
+        "identity_text_arrangement",
+        "identity_table_structure",
+        "table_widths",
+        "page_margins",
+        "fonts",
+        "font_sizes",
+        "alignment",
+        "content_table_transition"
+      ]
+    }
+  ],
+  "teacher_requirements": [
+    {
+      "id": "teacher_2cf26be5839bb5",
+      "instruction": "题目不出现真实妇幼保健院全称，改用某妇幼保健院。",
+      "category": "content",
+      "prevention": {
+        "type": "forbidden_body_terms",
+        "values": [
+          "南宁市妇幼保健院"
+        ]
+      },
+      "scope": {},
+      "source_feedback_ids": [
+        "platform_2545001200671_20260818_143340"
+      ],
+      "resolved_revision_ids": [
+        "proposal_2545001200671_20260818"
+      ],
+      "status": "active",
+      "updated_at": "2026-08-27T20:51:28+08:00"
+    },
+    {
+      "id": "teacher_8149cd983f8244",
+      "instruction": "将研究型题目改为现状调查与对策。",
+      "category": "structure",
+      "prevention": {
+        "type": "required_body_terms",
+        "values": [
+          "现状调查",
+          "对策"
+        ]
+      },
+      "scope": {},
+      "source_feedback_ids": [
+        "platform_2545001200672_20260818_144210"
+      ],
+      "resolved_revision_ids": [
+        "proposal_2545001200671_20260818",
+        "proposal_2545001200669_20260818",
+        "proposal_2545001200672_20260818"
+      ],
+      "status": "active",
+      "updated_at": "2026-08-27T20:51:28+08:00"
+    },
+    {
+      "id": "teacher_1061854e75ee6d",
+      "instruction": "题目不出现真实医院全称，改用某医院。",
+      "category": "content",
+      "prevention": {
+        "type": "forbidden_body_terms",
+        "values": [
+          "南宁市第一人民医院"
+        ]
+      },
+      "scope": {},
+      "source_feedback_ids": [
+        "platform_2545001200669_20260818_142829"
+      ],
+      "resolved_revision_ids": [
+        "proposal_2545001200669_20260818"
+      ],
+      "status": "active",
+      "updated_at": "2026-08-27T20:51:28+08:00"
+    },
+    {
+      "id": "teacher_8a494d3de8c542",
+      "instruction": "题目不出现真实医院全称，改用某医院。",
+      "category": "content",
+      "prevention": {
+        "type": "forbidden_body_terms",
+        "values": [
+          "玉林市中西医结合骨科医院"
+        ]
+      },
+      "scope": {},
+      "source_feedback_ids": [
+        "platform_2545001200672_20260818_144210"
+      ],
+      "resolved_revision_ids": [
+        "proposal_2545001200672_20260818"
+      ],
+      "status": "active",
+      "updated_at": "2026-08-27T20:51:28+08:00"
+    },
+    {
+      "id": "teacher_9e4def341a1573",
+      "instruction": "进度安排与学校安排不符，按导师给出的四阶段时间节点修改。题目、框架、研究方法和内容质量均合格，本轮不作其他改动。",
+      "category": "format",
+      "prevention": {
+        "type": "required_schedule_terms",
+        "values": [
+          "8月上旬—8月21日",
+          "8月下旬—9月22日",
+          "9月下旬—10月24日",
+          "10月下旬—12月6日"
+        ]
+      },
+      "scope": {},
+      "source_feedback_ids": [
+        "platform_2545001200672_20260821_20260821_204413"
+      ],
+      "resolved_revision_ids": [
+        "proposal_2545001200671_20260818",
+        "proposal_2545001200669_20260818",
+        "proposal_2545001200672_20260818"
+      ],
+      "status": "active",
+      "updated_at": "2026-09-02T22:50:27+08:00"
+    },
+    {
+      "id": "teacher_c6b44bb58eca68",
+      "instruction": "护理学开题报告属于研究计划，研究目的、研究内容和背景不得预设调查结论；应使用拟调查、拟分析、可能存在等中性表述。",
+      "category": "content",
+      "prevention": {
+        "type": "nursing_plan_language",
+        "values": []
+      },
+      "scope": {
+        "major": "护理学",
+        "document_type": "proposal"
+      },
+      "source_feedback_ids": [
+        "advisor_screenshot_20260827_nursing"
+      ],
+      "resolved_revision_ids": [
+        "rule_fix_20260827"
+      ],
+      "status": "active",
+      "updated_at": "2026-08-27T20:17:57+08:00"
+    },
+    {
+      "id": "teacher_487cae6f17fced",
+      "instruction": "护理学非学位论文前言不单列（四）论文结构安排，结构由目录体现。",
+      "category": "structure",
+      "prevention": {
+        "type": "forbidden_headings",
+        "values": [
+          "（四）论文结构安排"
+        ]
+      },
+      "scope": {
+        "major": "护理学",
+        "document_type": "proposal"
+      },
+      "source_feedback_ids": [
+        "advisor_screenshot_20260827_nursing"
+      ],
+      "resolved_revision_ids": [
+        "rule_fix_20260827"
+      ],
+      "status": "active",
+      "updated_at": "2026-08-27T20:17:57+08:00"
+    }
+  ],
+  "portable_governance": {
+    "package_version": "2.3.3-sample-aligned-visuals-runtime",
+    "manifest_sha256": "c79bf4bb12c3bec2dc040b574850e73efe6203bd0c11a1f2fe54ba4834a9757a",
+    "public_rule_summary": [
+      "国开广西行政管理、护理学、计算机科学与技术、法学、汉语言文学、土木工程、工程管理和水利水电工程的正式论文与开题报告必须走任务合同、材料清单、官方模板和双渲染验收。",
+      "用户指出的项目性问题必须完成当前稿修复、根因修复、失败回归和正常样本回放后才能晋升。",
+      "所有Python和pytest回归必须经过项目统一运行入口；pytest缺失时自动安装到private_state/runtime，禁止把依赖安装或命令执行推给用户，也禁止以桌面Python缺依赖为由跳过测试。",
+      "教师要求只能按教师姓名隔离保存，不得跨教师或跨学生自动推广。",
+      "论文正文必须使用真实可核验来源；不得编造案例、数据、访谈、比例或项目成效。",
+      "行政管理、护理学、土木工程、工程管理和水利水电工程候选题展示前必须落实到真实县区、机构或具体工程对象；法学和汉语言文学允许具体法律争点、作家或作品研究，但仍须有真实、可核验来源。护理学至少一张公开资料必须直接点名该实体，并以至少两张公开来源卡通过题目展示门禁。",
+      "工程类论文必须分析真实具体工程或标段；合同管理应覆盖合同条款、签订履行、变更结算或索赔场景，水利论文必须区分大型枢纽与小型农田水利的真实工程特征。",
+      "计算机系统论文必须使用当前项目真实源代码、系统功能图、数据库适用时的 E-R 图与数据库设计表、运行截图和测试记录；图表须连续编号、位置正确且正文先行引用，禁止自动生成通用假图；数据图只能依据已登记来源在本地确定性绘制，缺少来源或数值不完整时阻断。",
+      "每篇正式论文必须生成图表需求计划；计算机系统论文执行真实项目图件硬要求，其他专业以用户确认的同专业范文为基准，不能仅因流程、机制、管理、协同、护理或施工等关键词强制加图；只有明确要求或正文确有具体图表时才执行来源、题注、编号、正文先行引用和双渲染验收。",
+      "目录必须标至三级标题；正文、字体、行距、图表或分页变化后，目录必须重新按最终分页同步标题、层级和页码，未收敛不得交付。",
+      "内部相似度审计不等于知网、维普、万方或 AI 检测结果，禁止承诺固定检测比例。",
+      "正式 Word 必须取得真实 WPS/LibreOffice 分页结果；渲染器不可用时显示环境阻塞，不得伪造目录页码或空白页通过。",
+      "外发包必须通过正式支持专业清单验收；行政管理、护理学、计算机科学与技术、法学、汉语言文学（师范方向）、水利水电工程、土木工程和工程管理任一规则包、别名路由或官方模板缺失时禁止打包。"
+    ],
+    "required_template_hashes": {
+      "config/supported_majors.json": "11715bae316fdb9bab020fe4cd3b17dfc5f9ea9b41867f67654c91cf5a27873b",
+      "templates/guokaida_template.docx": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+      "templates/guangxi_open_university_proposal_official_baseline.docx": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+      "config/rule_packs/guokai_guangxi/administration_undergrad/official_template_manifest.json": "15878d24de385d15cf875f946fe9cc170b86b7b9173163cb64041f4fdb621bec",
+      "config/rule_packs/guokai_guangxi/nursing_undergrad/official_template_manifest.json": "2d845fde8f05336073a7f90738d43a79beeb6147ee35997c31db50dfe09ace4d",
+      "config/rule_packs/guokai_guangxi/computer_science_undergrad/official_template_manifest.json": "09ce0773f20140d22c19c1a75d0146742141e888a5a9fec6c223156df3fb5953",
+      "config/rule_packs/guokai_guangxi/law_undergrad/official_template_manifest.json": "5704bad621c980f07553383e1db3d20be6b0722a92ccdd2489a84e0e8125e313",
+      "config/rule_packs/guokai_guangxi/chinese_literature_undergrad/official_template_manifest.json": "5704bad621c980f07553383e1db3d20be6b0722a92ccdd2489a84e0e8125e313",
+      "config/rule_packs/guokai_guangxi/civil_engineering_undergrad/official_template_manifest.json": "5704bad621c980f07553383e1db3d20be6b0722a92ccdd2489a84e0e8125e313",
+      "config/rule_packs/guokai_guangxi/engineering_management_undergrad/official_template_manifest.json": "5704bad621c980f07553383e1db3d20be6b0722a92ccdd2489a84e0e8125e313",
+      "config/rule_packs/guokai_guangxi/water_resources_engineering_undergrad/official_template_manifest.json": "5704bad621c980f07553383e1db3d20be6b0722a92ccdd2489a84e0e8125e313"
+    },
+    "teacher_requirements_digest": "0d06f56a753ee620656509669417075e5c3a75a3588a6256c5e3ae2389b6243a",
+    "teacher_requirement_count": 7,
+    "unresolved_issue_ids": [],
+    "similarity_audit": {
+      "status": "not_run"
+    },
+    "snapshot_sha256": "b0af472ca324e2cffc743b06e4bb094417e24d3a9fede1a8705e4efecad3a600"
+  },
+  "unresolved_issue_ids": [],
+  "similarity_audit": {
+    "required": false,
+    "rewrite_confirmed": false,
+    "report": {
+      "status": "not_run"
+    }
+  },
+  "topic_quality_gate": {
+    "required": true,
+    "advisor_anonymization_required": true,
+    "passed": true,
+    "report": {
+      "is_valid": true,
+      "reasons": [],
+      "topic": "门诊糖尿病患者健康教育现状调查与对策——以某医院为例",
+      "case_text": "某医院",
+      "case_city": "",
+      "case_district": "",
+      "case_entity": "某医院",
+      "nursing_named_entity": false,
+      "nursing_advisor_anonymized": true,
+      "advisor_anonymization_required": true,
+      "case_required": true
+    }
+  },
+  "registered_topic_assignment": {
+    "exists": true,
+    "student_id": "2545001200669",
+    "student_name": "樊桂华",
+    "major": "护理学",
+    "topic": "门诊糖尿病患者健康教育现状调查与对策——以某医院为例",
+    "topic_confirmed": true,
+    "conflict": false
+  },
+  "material_manifest_digest": "f015585e73bc45ba7553af9d067e12ad476bf86456ca0ec9b785e382f10ba3e1",
+  "document_spec_digest": "0f197827486f001cc56322e3c46805889136feb73968caf174575f48da080c28",
+  "task_package_digest": "8870bfaa487418a6e6f4441bda41f7a58ec3229d36da05181f85083ed6e37347",
+  "quality_gates": {
+    "identity_complete": true,
+    "task_contract_required": true,
+    "wps_render_required": true,
+    "libreoffice_cross_check_required": true,
+    "user_issues_must_be_closed": true,
+    "reference_facts_must_be_verifiable": true,
+    "portable_governance_required": true,
+    "internal_similarity_audit_required": false,
+    "specific_topic_case_required": true,
+    "registered_topic_consistency_required_when_present": true
+  },
+  "release_state": {
+    "proposal": "待重新提交",
+    "thesis": "未放行"
+  },
+  "ready_for_formal_build": true,
+  "contract_hash": "9655de67343629b50a483ec0fbca548491fd0903aa067280052b63fc7ee1a5a0"
+}

@@ -1,0 +1,50 @@
+{
+  "task_id": "20260720_045757_thesis_乡村振兴背景下特色农产品质量安全监管协同机制研究_以玉林市北流市荔枝产业为例",
+  "memory_bucket": "guokai_guangxi__administration__thesis",
+  "memory_hits": [],
+  "observed_count": 4,
+  "observed_rule_ids": [
+    "rule_e8e221a244b3",
+    "rule_afe4a402822e",
+    "rule_42ba412f6862",
+    "rule_394521ea9bef"
+  ],
+  "verification_gate_summary": {
+    "passed": false,
+    "overall_result": "FAIL",
+    "check_count": 47,
+    "failed_checks": [
+      "cover_fields",
+      "cover_metadata_complete",
+      "reference_recency_compliant",
+      "blank_numbered_page_absent"
+    ],
+    "render_validation_required": true,
+    "render_validation_passed": false,
+    "style_lint_passed": true,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "final_candidate_integrity": {
+      "passed": true,
+      "issues": [],
+      "artifact_complete": true,
+      "missing_artifacts": [],
+      "final_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\岳河川_行政管理_北流荔枝质量安全监管协同机制研究.docx",
+      "final_docx_exists": true,
+      "final_docx_suffix_ok": true,
+      "final_docx_size_bytes": 41208,
+      "final_docx_size_ok": true,
+      "final_docx_parseable": true,
+      "parse_summary": {
+        "paragraph_count": 118,
+        "nonempty_paragraph_count": 114,
+        "heading_count": 27,
+        "table_count": 1,
+        "section_count": 3
+      },
+      "path_mismatches": []
+    },
+    "full_render_regression_confirmed": false
+  },
+  "updated_at": "2026-07-20T04:57:57"
+}

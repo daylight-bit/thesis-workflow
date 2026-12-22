@@ -1,0 +1,89 @@
+{
+  "school_profile": "guokai_default",
+  "revision_type": "advisor_feedback",
+  "instruction_text": "按导师意见重建国开论文封面，补充指导教师卢先程，统一目录页码右对齐、摘要关键词、正文标题层级、段落行距和参考文献格式，并将正文参考文献角标放在句号前。",
+  "revision_instructions": [
+    "按国家开放大学非学位论文官方模板统一封面、目录、摘要、关键词、标题层级、正文段落、页码和参考文献排版。",
+    "封面指导教师填写卢先程，题目、学号、姓名、专业和指导教师字段不得缺失。",
+    "目录一级、二级条目统一使用右对齐制表位和点引导符，禁止用手动空格推页码。",
+    "摘要关键词标签加粗；正文一、二、三级标题按官方样式统一字体和字号。",
+    "正文段落统一行距和段前段后；正文引用角标保持右上角，并放在句号前。",
+    "参考文献另起一页，条目统一宋体、小四、1.5倍行距，清除上标和下标。"
+  ],
+  "include_front_matter_titles_in_toc": ["摘 要"],
+  "required_toc_entries": ["摘 要", "一、绪论", "参考文献"],
+  "verify_cover_fields": [
+    "school_name",
+    "branch_school",
+    "college",
+    "learning_center",
+    "student_name",
+    "student_id",
+    "major",
+    "thesis_title",
+    "advisor"
+  ],
+  "require_citation_superscript": true,
+  "require_citation_alignment_report": true,
+  "required_body_citation_numbers": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+  "paragraph_replacements": [
+    {
+      "contains": "公开招标资料显示，桂平市罗贤水库除险加固工程位于桂平市木乐镇罗贤村",
+      "blocks": [
+        "公开招标资料显示，桂平市罗贤水库除险加固工程位于桂平市木乐镇罗贤村，距木乐圩镇约6km、距桂平城区约40km，坐落于珠江流域浔江支流寺背河上游。水库自身控制集雨面积25km²，外引集雨面积19.46km²，设计引水流量4m³/s，注册登记总库容2260万m³、兴利库容1517万m³、死库容13万m³[2]。",
+        "水库主要承担灌溉和供水任务，并兼有发电、防洪综合效益。工程于1956年10月开工，1957年6月建成投运，原设计灌溉面积3万亩，有效灌溉面积2.5万亩，设计供水规模1.6万m³/d，上述信息均来自广西公共资源交易平台招标公告[2]。"
+      ]
+    }
+  ],
+  "forbid_question_marks_in_cover": true,
+  "advisor_feedback_items": [
+    {
+      "id": "cover_format_and_advisor",
+      "instruction": "首页标题页字体大小不对，补充指导老师姓名。",
+      "category": "format",
+      "target": "封面",
+      "expected_evidence": ["卢先程", "桂平市罗贤水库除险加固工程施工管理研究"],
+      "required_document_checks": ["cover_fields", "render_validation"]
+    },
+    {
+      "id": "toc_alignment",
+      "instruction": "目录页页码没对齐。",
+      "category": "format",
+      "target": "目录",
+      "expected_evidence": ["目 录", "参考文献"],
+      "required_document_checks": ["toc_entries", "render_validation"]
+    },
+    {
+      "id": "paragraph_spacing",
+      "instruction": "行间距段前段后不一致。",
+      "category": "format",
+      "target": "正文",
+      "expected_evidence": ["一、绪论", "七、结论"],
+      "required_document_checks": ["style_lint", "render_validation"]
+    },
+    {
+      "id": "abstract_keywords",
+      "instruction": "摘要关键词没加粗。",
+      "category": "format",
+      "target": "摘要",
+      "expected_evidence": ["关键词："],
+      "required_document_checks": ["style_lint", "render_validation"]
+    },
+    {
+      "id": "citation_position",
+      "instruction": "正文参考文献角标在句号前面。",
+      "category": "citation",
+      "target": "正文引用",
+      "expected_evidence": ["[1]", "[15]"],
+      "required_document_checks": ["citation_alignment", "render_validation"]
+    },
+    {
+      "id": "heading_sizes",
+      "instruction": "正文一二三级标题的字体大小不对。",
+      "category": "format",
+      "target": "正文标题",
+      "expected_evidence": ["一、绪论", "（一）研究背景与意义"],
+      "required_document_checks": ["heading_levels", "style_lint", "render_validation"]
+    }
+  ]
+}

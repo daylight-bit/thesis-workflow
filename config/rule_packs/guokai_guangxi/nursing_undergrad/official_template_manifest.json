@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "official_materials": [
+    {
+      "role": "official_proposal_template",
+      "file": "assets/official/附件3：广西开放大学毕业论文开题报告.docx",
+      "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+      "required_structure": "7x4 主表、固定栏目、注：不够可另加附页"
+    },
+    {
+      "role": "official_writing_specification",
+      "file": "assets/official/附件4：国家开放大学非学位毕业论文（设计）写作规范.docx",
+      "sha256": "d14ed997a8a3ab0dd994d000f8dfb4e45c07ebc2aea1a3e96368075ea7d610a4",
+      "required_rules": "目录自动更新至三级、正文小四宋体、1.5倍行距、摘要不少于300字、参考文献按GB/T 7714"
+    }
+  ]
+}

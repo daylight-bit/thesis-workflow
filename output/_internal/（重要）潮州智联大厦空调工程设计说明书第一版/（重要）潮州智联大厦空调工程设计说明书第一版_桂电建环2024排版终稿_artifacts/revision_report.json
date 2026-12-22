@@ -1,0 +1,497 @@
+{
+  "available": true,
+  "mode": "final_build",
+  "rewrite_trace": [
+    {
+      "target": "引言",
+      "mode": "polish",
+      "before_chars": 4970,
+      "after_chars": 4970,
+      "changed": false
+    },
+    {
+      "target": "空调系统方案",
+      "mode": "polish",
+      "before_chars": 3236,
+      "after_chars": 3236,
+      "changed": false
+    },
+    {
+      "target": "气流组织设计计算及校核",
+      "mode": "polish",
+      "before_chars": 6038,
+      "after_chars": 6036,
+      "changed": true
+    },
+    {
+      "target": "结论",
+      "mode": "polish",
+      "before_chars": 8698,
+      "after_chars": 8688,
+      "changed": true
+    },
+    {
+      "target": "空调系统的消音设计",
+      "mode": "polish",
+      "before_chars": 2155,
+      "after_chars": 2159,
+      "changed": true
+    },
+    {
+      "target": "空调系统自动化设计",
+      "mode": "polish",
+      "before_chars": 2437,
+      "after_chars": 2437,
+      "changed": false
+    },
+    {
+      "target": "空调冷热源的经济性分析",
+      "mode": "polish",
+      "before_chars": 1972,
+      "after_chars": 1972,
+      "changed": false
+    },
+    {
+      "target": "结论",
+      "mode": "polish",
+      "before_chars": 879,
+      "after_chars": 879,
+      "changed": false
+    },
+    {
+      "target": "摘要",
+      "mode": "polish",
+      "before_chars": 796,
+      "after_chars": 800,
+      "changed": true
+    }
+  ],
+  "rewrite_mode": "polish",
+  "finalization_report": {
+    "available": true,
+    "toc_sync": {
+      "available": true,
+      "entries": [
+        {
+          "title": "引言",
+          "normalized_title": "引言",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "1  空调系统方案",
+          "normalized_title": "空调系统方案",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "2  气流组织设计计算及校核",
+          "normalized_title": "气流组织设计计算及校核",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "3  结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "4  空调系统的消音设计",
+          "normalized_title": "空调系统的消音设计",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "5  空调系统自动化设计",
+          "normalized_title": "空调系统自动化设计",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "6  空调冷热源的经济性分析",
+          "normalized_title": "空调冷热源的经济性分析",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "7  结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "参考文献",
+          "normalized_title": "参考文献",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        }
+      ],
+      "body_start_page_number": 1,
+      "included_front_matter_titles_in_toc": []
+    },
+    "toc_rewrite": {
+      "available": true,
+      "entry_count": 9
+    },
+    "toc_visible_check": {
+      "available": true,
+      "passed": true,
+      "expected_entry_count": 9,
+      "visible_entry_count": 9,
+      "mismatches": [],
+      "expected_entries": [
+        {
+          "title": "引言",
+          "normalized_title": "引言",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "1  空调系统方案",
+          "normalized_title": "空调系统方案",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "2  气流组织设计计算及校核",
+          "normalized_title": "气流组织设计计算及校核",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "3  结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "4  空调系统的消音设计",
+          "normalized_title": "空调系统的消音设计",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "5  空调系统自动化设计",
+          "normalized_title": "空调系统自动化设计",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "6  空调冷热源的经济性分析",
+          "normalized_title": "空调冷热源的经济性分析",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "7  结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "参考文献",
+          "normalized_title": "参考文献",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        }
+      ],
+      "visible_entries": [
+        {
+          "title": "引言",
+          "normalized_title": "引言",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "1  空调系统方案",
+          "normalized_title": "空调系统方案",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "2  气流组织设计计算及校核",
+          "normalized_title": "气流组织设计计算及校核",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "3  结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "4  空调系统的消音设计",
+          "normalized_title": "空调系统的消音设计",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "5  空调系统自动化设计",
+          "normalized_title": "空调系统自动化设计",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "6  空调冷热源的经济性分析",
+          "normalized_title": "空调冷热源的经济性分析",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "7  结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "参考文献",
+          "normalized_title": "参考文献",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        }
+      ]
+    },
+    "front_matter_cleanup": {
+      "available": true,
+      "removed_paragraph_count": 0,
+      "page_break_before_set": false
+    },
+    "citation_seed": {
+      "available": true,
+      "seeded": false,
+      "reason": "body_citations_already_present",
+      "existing_citation_count": 116,
+      "reference_count": 18
+    },
+    "citation_density_rewrite": {
+      "available": true,
+      "changed_paragraph_count": 1
+    },
+    "reference_order_normalization": {
+      "available": true,
+      "changed_body_paragraph_count": 114,
+      "changed_reference_count": 18,
+      "cited_numbers": [
+        5,
+        7,
+        8,
+        6,
+        13,
+        10,
+        9,
+        12,
+        14,
+        16,
+        17,
+        18,
+        22,
+        27,
+        28,
+        29,
+        30
+      ],
+      "reference_numbers": [
+        5,
+        7,
+        8,
+        6,
+        13,
+        10,
+        9,
+        12,
+        14,
+        16,
+        17,
+        18,
+        1,
+        2,
+        3,
+        4,
+        11,
+        15
+      ],
+      "mapping": {
+        "5": 1,
+        "7": 2,
+        "8": 3,
+        "6": 4,
+        "13": 5,
+        "10": 6,
+        "9": 7,
+        "12": 8,
+        "14": 9,
+        "16": 10,
+        "17": 11,
+        "18": 12,
+        "22": 13,
+        "27": 14,
+        "28": 15,
+        "29": 16,
+        "30": 17
+      },
+      "appendix_page_break_inserted": false
+    },
+    "heading_bridge_rewrite": {
+      "available": true,
+      "inserted_paragraph_count": 3,
+      "replaced_paragraph_count": 0,
+      "override_count": 0
+    },
+    "page_number_normalization": {
+      "available": true,
+      "changed_section_count": 1,
+      "changed_section_indexes": [
+        2
+      ],
+      "toc_present": true,
+      "abstract_present": true,
+      "first_front_matter_index": 1,
+      "body_section_index": 2,
+      "section_page_number_types": [
+        {
+          "format": "",
+          "start": null
+        },
+        {
+          "format": "upperRoman",
+          "start": 1
+        },
+        {
+          "format": "decimal",
+          "start": 1
+        }
+      ]
+    },
+    "proposal_alignment": {
+      "available": false,
+      "passed": true,
+      "message": "未检测到对应开题报告，跳过开题一致性校验。"
+    },
+    "static_toc_enabled": true,
+    "included_front_matter_titles_in_toc": [],
+    "phase_timings": {
+      "word_fields_pre_finalize_sec": 13.01,
+      "word_fields_post_citation_normalization_sec": 12.977,
+      "word_fields_post_toc_rewrite_sec": 10.884,
+      "finalize_deliverable_sec": 61.971
+    },
+    "word_field_updates": [
+      {
+        "available": true,
+        "success": true,
+        "backend": "word_com",
+        "message": "Word 字段更新完成。",
+        "elapsed_sec": 13.01,
+        "timed_out_stage": "",
+        "phase_timings": {
+          "word_fields_update_sec": 13.01
+        },
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 1,
+          "new_process_count": 1,
+          "new_processes": [
+            {
+              "image_name": "WINWORD.EXE",
+              "pid": 21972
+            }
+          ],
+          "terminated_pids": [
+            21972
+          ],
+          "failed_pids": [],
+          "clean": true
+        },
+        "returncode": 0,
+        "stage": "word_fields_pre_finalize"
+      },
+      {
+        "available": true,
+        "success": true,
+        "backend": "word_com",
+        "message": "Word 字段更新完成。",
+        "elapsed_sec": 12.977,
+        "timed_out_stage": "",
+        "phase_timings": {
+          "word_fields_update_sec": 12.977
+        },
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 1,
+          "new_process_count": 1,
+          "new_processes": [
+            {
+              "image_name": "WINWORD.EXE",
+              "pid": 17996
+            }
+          ],
+          "terminated_pids": [
+            17996
+          ],
+          "failed_pids": [],
+          "clean": true
+        },
+        "returncode": 0,
+        "stage": "word_fields_post_citation_normalization"
+      },
+      {
+        "available": true,
+        "success": true,
+        "backend": "word_com",
+        "message": "Word 字段更新完成。",
+        "elapsed_sec": 10.884,
+        "timed_out_stage": "",
+        "phase_timings": {
+          "word_fields_update_sec": 10.884
+        },
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 1,
+          "new_process_count": 1,
+          "new_processes": [
+            {
+              "image_name": "WINWORD.EXE",
+              "pid": 5708
+            }
+          ],
+          "terminated_pids": [
+            5708
+          ],
+          "failed_pids": [],
+          "clean": true
+        },
+        "returncode": 0,
+        "stage": "word_fields_post_toc_rewrite"
+      }
+    ]
+  }
+}

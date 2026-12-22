@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-09-13T01:55:14",
+  "purpose": "历史专项脚本归档，不进入默认论文流程",
+  "items": [
+    {
+      "source": "scripts/build_final_word_toc.py",
+      "archived": "archive/legacy_scripts/20260913/build_final_word_toc.py",
+      "sha256": "fc3feba919465fab735445024af273fb6b75221808d7d86e835721b989e477f7",
+      "size_bytes": 11734
+    },
+    {
+      "source": "scripts/build_safe_static_final.py",
+      "archived": "archive/legacy_scripts/20260913/build_safe_static_final.py",
+      "sha256": "591f942325ee0878ffad64ad606f6bfaf35d3fa78cd44977028e238af43822c1",
+      "size_bytes": 15118
+    },
+    {
+      "source": "scripts/chaozhou_preserve_layout_final.py",
+      "archived": "archive/legacy_scripts/20260913/chaozhou_preserve_layout_final.py",
+      "sha256": "c4172aee95cb3a470453e72a079c25c63c94cf0f0fc42472fe2e1467f31a3c28",
+      "size_bytes": 38251
+    },
+    {
+      "source": "scripts/close_nursing_plan_language_issue.py",
+      "archived": "archive/legacy_scripts/20260913/close_nursing_plan_language_issue.py",
+      "sha256": "e7fe4c6cecbb677129f5d65b5efd5fa97d61159742091506dd5cdef42ea8f863",
+      "size_bytes": 2248
+    },
+    {
+      "source": "scripts/complete_lxml_toc_and_content_fix.py",
+      "archived": "archive/legacy_scripts/20260913/complete_lxml_toc_and_content_fix.py",
+      "sha256": "d866ca44bb70f1898b25b69d34f27a07bccd859dd4697082ee63fb176900f723",
+      "size_bytes": 12976
+    },
+    {
+      "source": "scripts/complete_static_toc_and_content_fix.py",
+      "archived": "archive/legacy_scripts/20260913/complete_static_toc_and_content_fix.py",
+      "sha256": "697612ac0e62bbc8eb3c126d7310f3effe763759e2bd9222956584e42e960675",
+      "size_bytes": 13146
+    },
+    {
+      "source": "scripts/deep_format_caption_xref_fix.py",
+      "archived": "archive/legacy_scripts/20260913/deep_format_caption_xref_fix.py",
+      "sha256": "775b453f742f4f39a3d41a90156b276b6d07e600d842db54383ecec0fe8fe01d",
+      "size_bytes": 23023
+    },
+    {
+      "source": "scripts/deep_format_cleanup_pass.py",
+      "archived": "archive/legacy_scripts/20260913/deep_format_cleanup_pass.py",
+      "sha256": "6b1bf309ee6294d53808b0c2f38dc3269531ea1d8c8c069323762878f49b0ddd",
+      "size_bytes": 6975
+    },
+    {
+      "source": "scripts/final_chaozhou_safe_revision.py",
+      "archived": "archive/legacy_scripts/20260913/final_chaozhou_safe_revision.py",
+      "sha256": "8f2fecbb3069d9a19c4cef456d0368de541aa6ec6b6b234169b089739a2cb42a",
+      "size_bytes": 49160
+    },
+    {
+      "source": "scripts/finalize_chaozhou_toc_and_verify.py",
+      "archived": "archive/legacy_scripts/20260913/finalize_chaozhou_toc_and_verify.py",
+      "sha256": "5fad42b234b8f28047c67f47987fda45d5ca7c12fa8ab5e21ded274391bccb38",
+      "size_bytes": 11183
+    },
+    {
+      "source": "scripts/fix_chaozhou_all_region_fonts.py",
+      "archived": "archive/legacy_scripts/20260913/fix_chaozhou_all_region_fonts.py",
+      "sha256": "d6979dae8bed20d660d0ac980e149318ce990ee024c8091aeae0025d9480c285",
+      "size_bytes": 17263
+    },
+    {
+      "source": "scripts/fix_chaozhou_brace_citation.py",
+      "archived": "archive/legacy_scripts/20260913/fix_chaozhou_brace_citation.py",
+      "sha256": "2feb22ad2b7faacd1399df922d5c82da522e1105ba36f072f7bb39187c5e69cd",
+      "size_bytes": 4867
+    },
+    {
+      "source": "scripts/fix_chaozhou_citation_positions.py",
+      "archived": "archive/legacy_scripts/20260913/fix_chaozhou_citation_positions.py",
+      "sha256": "3aef1ae4117f30343f8a7e3fbbc8219ba0675dfac89d167a7dab837a968858aa",
+      "size_bytes": 31181
+    },
+    {
+      "source": "scripts/fix_chaozhou_figure_layout_clipping.py",
+      "archived": "archive/legacy_scripts/20260913/fix_chaozhou_figure_layout_clipping.py",
+      "sha256": "b46b97e19552650f9ab4541d51bb46c4f8c85f94b7e573d51a6331bb0051b4f2",
+      "size_bytes": 6459
+    },
+    {
+      "source": "scripts/fix_chaozhou_final_header_and_toc.py",
+      "archived": "archive/legacy_scripts/20260913/fix_chaozhou_final_header_and_toc.py",
+      "sha256": "f0ab970ed230150de2d9086faaed808700aaeb39ffa71410a8b4a17589fafa7b",
+      "size_bytes": 10598
+    },
+    {
+      "source": "scripts/fix_chaozhou_fonts_and_refs.py",
+      "archived": "archive/legacy_scripts/20260913/fix_chaozhou_fonts_and_refs.py",
+      "sha256": "5e1edd708ab01b3b3a4c610e9dee8e83a0d8cff73eecfa651ce246ca2153a7db",
+      "size_bytes": 12524
+    },
+    {
+      "source": "scripts/fix_chaozhou_headings_toc.py",
+      "archived": "archive/legacy_scripts/20260913/fix_chaozhou_headings_toc.py",
+      "sha256": "e379d159f6b258d92a579c92c4512f76dff4802b8c01246cc17833e2539bf60e",
+      "size_bytes": 15853
+    },
+    {
+      "source": "scripts/fix_chaozhou_orphan_math_and_picture_spacing.py",
+      "archived": "archive/legacy_scripts/20260913/fix_chaozhou_orphan_math_and_picture_spacing.py",
+      "sha256": "ffb24bc5120a53683733f029c00e9a7faed0cc16189f49e7b8de7f59b2837367",
+      "size_bytes": 8581
+    },
+    {
+      "source": "scripts/fix_chaozhou_static_toc_safe.py",
+      "archived": "archive/legacy_scripts/20260913/fix_chaozhou_static_toc_safe.py",
+      "sha256": "069fb80739900dd7d38bc91f44ce7b3c15366ab0b10822a67fc6b397cf87ff61",
+      "size_bytes": 15542
+    },
+    {
+      "source": "scripts/fix_chaozhou_toc_outline_only.py",
+      "archived": "archive/legacy_scripts/20260913/fix_chaozhou_toc_outline_only.py",
+      "sha256": "cf0bfae15196c1ad7f64f0f6b0d11d548135eda2a7c5b6e332ae613fae9661f8",
+      "size_bytes": 5477
+    },
+    {
+      "source": "scripts/fix_content_and_build_toc.py",
+      "archived": "archive/legacy_scripts/20260913/fix_content_and_build_toc.py",
+      "sha256": "cdce4864cd34b366d752448ce0c92dca60c13beec904758f3f42ee077b745114",
+      "size_bytes": 11660
+    },
+    {
+      "source": "scripts/fix_content_and_static_toc.py",
+      "archived": "archive/legacy_scripts/20260913/fix_content_and_static_toc.py",
+      "sha256": "c6fc2f8c2a127cc8896eec39d452439bc420a517345ab5d20cf84254d333de80",
+      "size_bytes": 12591
+    },
+    {
+      "source": "scripts/fix_generated_table_figure_titles.py",
+      "archived": "archive/legacy_scripts/20260913/fix_generated_table_figure_titles.py",
+      "sha256": "29f6570d5d8f381c8e99464e1ff20e07f5b39123591d8de2010a5092208433a2",
+      "size_bytes": 6467
+    },
+    {
+      "source": "scripts/fix_headers_dynamic_page_numbers.py",
+      "archived": "archive/legacy_scripts/20260913/fix_headers_dynamic_page_numbers.py",
+      "sha256": "16cc8bc814e715589542f7380d2610b9560d4cef24673f874c8edfd28a980939",
+      "size_bytes": 5540
+    },
+    {
+      "source": "scripts/fix_heading_toc_citation_structure.py",
+      "archived": "archive/legacy_scripts/20260913/fix_heading_toc_citation_structure.py",
+      "sha256": "d3c8245836f07b3c19c4f94676177fbae66a4d4816f80a56acfcd857501991e3",
+      "size_bytes": 19145
+    },
+    {
+      "source": "scripts/fix_page_sections_and_toc_pages.py",
+      "archived": "archive/legacy_scripts/20260913/fix_page_sections_and_toc_pages.py",
+      "sha256": "6eb070f8992fb870369609e21f2a6de63cee3c99f7042d11e921a97f5744fef7",
+      "size_bytes": 18506
+    },
+    {
+      "source": "scripts/fix_remaining_caption_refs.py",
+      "archived": "archive/legacy_scripts/20260913/fix_remaining_caption_refs.py",
+      "sha256": "c26ee85c3deffe22e11106ee0c2b620b9c49bed3254870b7e141839562b11c6c",
+      "size_bytes": 15366
+    },
+    {
+      "source": "scripts/fix_split_hyperlink_citation.py",
+      "archived": "archive/legacy_scripts/20260913/fix_split_hyperlink_citation.py",
+      "sha256": "46f73aba18f386a3f748073fd54ee2062fc3f0a3c29de1c8706fe3737b583546",
+      "size_bytes": 3074
+    },
+    {
+      "source": "scripts/fix_split_hyperlink_citation_lxml.py",
+      "archived": "archive/legacy_scripts/20260913/fix_split_hyperlink_citation_lxml.py",
+      "sha256": "2791a0cbb35190c05e088cd8cf5dc5209d64500f377d3b3ae17aa3353bebf2fc",
+      "size_bytes": 4119
+    },
+    {
+      "source": "scripts/guet_import_chaozhou_draft.py",
+      "archived": "archive/legacy_scripts/20260913/guet_import_chaozhou_draft.py",
+      "sha256": "2092d82724145572a8c96f32f2062bf1767ac3794b373d99d48f5931f175f9a8",
+      "size_bytes": 31614
+    },
+    {
+      "source": "scripts/insert_chaozhou_static_toc_from_pages.py",
+      "archived": "archive/legacy_scripts/20260913/insert_chaozhou_static_toc_from_pages.py",
+      "sha256": "6d581a9a29ec5f239b251a287a0e21a675a81e3f209bb3cadc291dc8deccadf4",
+      "size_bytes": 9485
+    },
+    {
+      "source": "scripts/inspect_chaozhou_figures.py",
+      "archived": "archive/legacy_scripts/20260913/inspect_chaozhou_figures.py",
+      "sha256": "e7bbc437e165d1073948de5c5b8d32b3d96bd1d46aa925fd12be2176a8e0803c",
+      "size_bytes": 4497
+    },
+    {
+      "source": "scripts/natural_similarity_reduction_pass.py",
+      "archived": "archive/legacy_scripts/20260913/natural_similarity_reduction_pass.py",
+      "sha256": "7f5997781263d6e64c91d892103a97ae8642f44c19888f829683c0b10fdfd1d4",
+      "size_bytes": 52128
+    },
+    {
+      "source": "scripts/record_nursing_advisor_feedback.py",
+      "archived": "archive/legacy_scripts/20260913/record_nursing_advisor_feedback.py",
+      "sha256": "fc37be0088af2eeb25dced6f172d92e67aa8220535e8c8d4acfcfd74dfe066fc",
+      "size_bytes": 1540
+    },
+    {
+      "source": "scripts/render_and_audit_chaozhou_docx.py",
+      "archived": "archive/legacy_scripts/20260913/render_and_audit_chaozhou_docx.py",
+      "sha256": "aeed343e630f3f6cc0e55b2c28adb9e62e455a78d4bc9a941813b19927df2268",
+      "size_bytes": 10695
+    },
+    {
+      "source": "scripts/revise_chaozhou_in_place.py",
+      "archived": "archive/legacy_scripts/20260913/revise_chaozhou_in_place.py",
+      "sha256": "d919fbbf170aa5daa37dab54f09edf584ad4777c8c56eb2332990f034a748d62",
+      "size_bytes": 17012
+    },
+    {
+      "source": "scripts/revise_chaozhou_ooxml_safe.py",
+      "archived": "archive/legacy_scripts/20260913/revise_chaozhou_ooxml_safe.py",
+      "sha256": "c70fa94a4f43c069feeebaf142ca0162c49f6f748764e861122096b32ab8477d",
+      "size_bytes": 9025
+    },
+    {
+      "source": "scripts/revise_chaozhou_word_com.py",
+      "archived": "archive/legacy_scripts/20260913/revise_chaozhou_word_com.py",
+      "sha256": "b48660cab589e8442c630afb4e033c3278078af9a27c7706c1602ed8f1691de3",
+      "size_bytes": 11989
+    },
+    {
+      "source": "scripts/revise_nursing_proposals_from_advisor_20260818.py",
+      "archived": "archive/legacy_scripts/20260913/revise_nursing_proposals_from_advisor_20260818.py",
+      "sha256": "03e466303baaf30f6de09a64e9e266a43a1ff1df5662a0a56eee403bba214515",
+      "size_bytes": 37952
+    },
+    {
+      "source": "scripts/revise_nursing_proposals_from_advisor_20260822.py",
+      "archived": "archive/legacy_scripts/20260913/revise_nursing_proposals_from_advisor_20260822.py",
+      "sha256": "beb1dba446a0f393d8831a775f2e4f3184e823b31d8ed5852303892faeb97d1d",
+      "size_bytes": 3861
+    },
+    {
+      "source": "scripts/sync_chaozhou_toc_header_from_pdf.py",
+      "archived": "archive/legacy_scripts/20260913/sync_chaozhou_toc_header_from_pdf.py",
+      "sha256": "ff8047659c4e0100660fb0cec5b3804af1fdac10f51be8d7d75c95155a33b790",
+      "size_bytes": 9012
+    }
+  ],
+  "deletion": "本次未删除任何源文件；删除需另行确认。"
+}

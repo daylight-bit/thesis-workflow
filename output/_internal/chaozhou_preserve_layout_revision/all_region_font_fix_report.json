@@ -1,0 +1,73 @@
+{
+  "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成.docx",
+  "before_counts": {
+    "paragraphs_xml": 8873,
+    "tables_xml": 43,
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "after_counts": {
+    "paragraphs_xml": 8873,
+    "tables_xml": 43,
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "core_counts_preserved": {
+    "tables_xml": true,
+    "media": true,
+    "embeddings": true,
+    "objects": true,
+    "drawings": true,
+    "omml": true,
+    "error_refs": true
+  },
+  "fix_counts": {
+    "document": {
+      "run_fonts_fixed": 2768,
+      "paragraph_default_fonts_fixed": 3012,
+      "table_runs_fixed": 2458,
+      "toc_runs_fixed": 277,
+      "caption_spaces_fixed": 42,
+      "body_spacing_fixed": 0,
+      "body_indent_fixed": 0,
+      "toc_control_fonts_fixed": 8,
+      "math_cs_fonts_fixed": 37
+    },
+    "word/footer1.xml": 1,
+    "word/header1.xml": 11,
+    "word/header10.xml": 23,
+    "word/header11.xml": 11,
+    "word/header2.xml": 11,
+    "word/header3.xml": 11,
+    "word/header4.xml": 11,
+    "word/header5.xml": 11,
+    "word/header6.xml": 11,
+    "word/header7.xml": 8,
+    "word/header8.xml": 11,
+    "word/header9.xml": 11,
+    "styles": 2
+  },
+  "font_audit_after": {
+    "document_bad_visible_runs": [],
+    "xml_name_hits": {
+      "word/fontTable.xml": {
+        "Calibri": 1,
+        "Arial": 2,
+        "等线": 1
+      },
+      "word/theme/theme1.xml": {
+        "Calibri": 2,
+        "Arial": 3
+      }
+    },
+    "document_bad_visible_run_count_sampled": 0
+  }
+}

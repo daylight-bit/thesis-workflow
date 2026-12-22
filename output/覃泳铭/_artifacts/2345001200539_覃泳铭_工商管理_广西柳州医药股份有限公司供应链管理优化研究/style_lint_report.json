@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "issue_count": 2,
+  "issues": [
+    {
+      "issue_type": "transition_overuse",
+      "severity": "error",
+      "message": "连接词堆叠过多，当前 5 次，建议不超过 4 次。",
+      "evidence": "首先:1, 其次:1, 再次:1, 最后:1, 此外:1"
+    },
+    {
+      "issue_type": "repetition",
+      "severity": "error",
+      "message": "检测到重复短语，说明叙述存在模板化倾向。",
+      "evidence": "应商分级与采:3; 商分级与采购:3"
+    }
+  ],
+  "metrics": {
+    "paragraph_count": 65,
+    "average_paragraph_length": 140.98,
+    "transition_counts": {
+      "首先": 1,
+      "其次": 1,
+      "再次": 1,
+      "最后": 1,
+      "综上所述": 0,
+      "值得注意的是": 0,
+      "需要指出的是": 0,
+      "另外": 0,
+      "此外": 1,
+      "与此同时": 0,
+      "总体而言": 0,
+      "总体来看": 0
+    },
+    "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+    "anchor_average_paragraph_length": 149.33,
+    "protected_phrases": [
+      "仓储配送",
+      "供应链管理",
+      "信息协同",
+      "医药流通",
+      "库存控制"
+    ],
+    "required_context_terms": [],
+    "redline_hits": [],
+    "ignored_term_like_repetitions": [
+      {
+        "phrase": "医药流通企业",
+        "count": 16
+      },
+      {
+        "phrase": "供应链管理的",
+        "count": 6
+      },
+      {
+        "phrase": "广西柳州医药",
+        "count": 6
+      },
+      {
+        "phrase": "西柳州医药股",
+        "count": 6
+      },
+      {
+        "phrase": "柳州医药股份",
+        "count": 6
+      }
+    ],
+    "external_linters": {
+      "zhlint": false,
+      "language_tool_python": false
+    }
+  },
+  "warning": "连接词堆叠过多，当前 5 次，建议不超过 4 次。"
+}

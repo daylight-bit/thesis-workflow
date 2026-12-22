@@ -1,0 +1,22 @@
+student:
+  name: 龚锡基
+  student_id: 2345001200531
+  password: Ouchn@19940427
+  major: 计算机科学与技术
+  level: 本科
+  is_degree: false
+  school: 广西开放大学
+  branch: 贵港开放大学
+  center: 桂平市学习中心
+  supervisor: ""
+
+thesis:
+  topic: 基于Python的跨区域旅游客流数据分析与可视化系统设计——以崇左市大新县德天瀑布为例
+  keywords: Python, 旅游客流数据, 数据分析, 可视化系统, 德天瀑布, 跨区域旅游
+
+generation:
+  mode: semi_auto
+  use_topic_lit_finder: false
+  offline_proposal_fallback: true
+  allow_partial_thesis: true
+  reference_threshold: 12

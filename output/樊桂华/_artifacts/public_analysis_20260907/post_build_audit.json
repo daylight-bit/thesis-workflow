@@ -1,0 +1,103 @@
+{
+  "major_route": {
+    "major_id": "nursing",
+    "display_name": "护理学",
+    "aliases": [
+      "护理",
+      "护理专业"
+    ],
+    "rule_pack": "config/rule_packs/guokai_guangxi/nursing_undergrad",
+    "formal_build_enabled": true,
+    "portable_required": true,
+    "required_template_roles": [
+      "official_proposal_template",
+      "official_writing_specification"
+    ],
+    "evidence_gates": [
+      "真实医疗机构与具体护理环节",
+      "无原始临床资料时禁止疗效或满意度结论",
+      "至少12条可核验来源卡"
+    ]
+  },
+  "source_checks": [
+    {
+      "reference_number": 1,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 2,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 3,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 4,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 5,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 6,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 7,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 8,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 9,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 10,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 11,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 12,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    }
+  ],
+  "source_checks_passed": true,
+  "expected_paragraph_count": 49,
+  "actual_body_paragraph_count": 49,
+  "missing_body_paragraphs": [],
+  "short_body_paragraphs": [],
+  "body_hanzi": 8152,
+  "word_sha256": "8aaf59406e5872f98a7ba0ff4b954c173e91fa7358f3d324f2b586e2cc816c03"
+}

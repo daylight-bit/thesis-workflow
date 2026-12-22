@@ -1,0 +1,204 @@
+name: guet_building_environment_2024_undergrad
+display_name: 桂林电子科技大学-建筑环境与能源应用工程-本科论文（2024）
+school_name: 桂林电子科技大学
+school_scope_key: guet
+school_scope_name: 桂林电子科技大学
+major_scope_key: building_environment
+major_scope_name: 建筑环境与能源应用工程
+discipline_category: 工学
+degree_level: 本科
+document_type: thesis
+strict_scope_match: true
+thesis_render_mode: builder
+thesis_college_default: 建筑与交通工程学院
+official_format_doc: F:\Downloads\Browser\毕业设计（论文）撰写格式要求(建环2024年版）.doc
+official_format_mirror_docx: templates/official_format_mirror.docx
+page_margin_top_cm: 2.5
+page_margin_bottom_cm: 2.5
+page_margin_left_cm: 2.5
+page_margin_right_cm: 2.5
+page_header_distance_cm: 1.5
+page_footer_distance_cm: 1.5
+required_cover_fields:
+  college: 学院
+  major: 专业
+  student_name: 姓名
+  student_id: 学号
+  thesis_title: 题目
+  advisor: 指导教师
+  advisor_title: 指导教师职称
+cover_field_order:
+  - student_id
+  - student_name
+  - college
+  - major
+  - advisor
+  - advisor_title
+thesis_document_title: 本科毕业设计（论文）
+thesis_cover_layout: guet_building_environment_2024
+thesis_cover_show_school_name: false
+thesis_cover_title_label: "题目："
+thesis_cover_document_font_size_pt: 26.0
+thesis_cover_document_space_before_pt: 72.0
+thesis_cover_document_space_after_pt: 48.0
+thesis_cover_title_font_size_pt: 16.0
+thesis_cover_title_space_before_pt: 18.0
+thesis_cover_title_space_after_pt: 36.0
+thesis_cover_field_font_size_pt: 15.0
+thesis_cover_label_width_cm: 4.0
+thesis_cover_value_width_cm: 10.5
+thesis_cover_date_enabled: true
+thesis_cover_date_format: "%Y 年 %m 月 %d 日"
+thesis_cover_date_alignment: center
+thesis_cover_date_space_before_pt: 36.0
+thesis_cover_labels:
+  student_id: 学号
+  student_name: 姓名
+  college: 学院
+  major: 专业
+  advisor: 指导教师
+  advisor_title: 指导教师职称
+thesis_front_matter_order:
+  - abstract_cn
+  - abstract_en
+  - toc
+thesis_toc_section_start: new_page
+thesis_front_matter_has_page_number: true
+thesis_front_matter_page_number_start: 1
+thesis_front_matter_page_number_format: upperRoman
+thesis_body_section_start: odd_page
+thesis_body_page_number_enabled: true
+thesis_body_page_number_start: 1
+body_page_number_format: decimal
+body_page_number_alignment: center
+toc_title: 目    录
+toc_title_spaced: false
+toc_title_font_size_pt: 16.0
+toc_title_bold: true
+toc_title_alignment: center
+toc_update_hint_enabled: false
+toc_page_break_after: true
+toc_entry_line_spacing_mode: exact
+toc_entry_line_spacing_exact_pt: 20.0
+toc_depth_policy: 1
+abstract_title: 摘  要
+abstract_title_spaced: false
+abstract_title_alignment: center
+abstract_title_font_size_pt: 16.0
+abstract_title_space_before_pt: 24.0
+abstract_title_space_after_pt: 24.0
+abstract_body_font_size_pt: 12.0
+abstract_body_first_line_indent_cm: 0.74
+abstract_body_line_spacing: 1.5
+abstract_body_line_spacing_mode: exact
+abstract_body_line_spacing_exact_pt: 20.0
+abstract_en_title: Abstract
+abstract_en_title_alignment: center
+abstract_en_title_font_size_pt: 16.0
+abstract_en_title_bold: true
+abstract_en_body_font_size_pt: 12.0
+abstract_en_body_first_line_indent_cm: 0.0
+abstract_en_body_line_spacing: 1.5
+abstract_en_body_line_spacing_mode: exact
+abstract_en_body_line_spacing_exact_pt: 20.0
+keywords_label: 关键词：
+keywords_label_font_size_pt: 12.0
+keywords_value_font_size_pt: 12.0
+keywords_first_line_indent_cm: 0.0
+keywords_line_spacing: 1.5
+keywords_line_spacing_mode: exact
+keywords_line_spacing_exact_pt: 20.0
+keywords_en_label: "Keywords: "
+introduction_titles:
+  - 引言
+introduction_auto_number: false
+body_first_line_indent_cm: 0.74
+body_line_spacing: 1.5
+body_line_spacing_mode: exact
+body_line_spacing_exact_pt: 20.0
+body_space_before_pt: 0.0
+body_space_after_pt: 0.0
+heading1_numbering_style: arabic_double_space
+heading1_alignment: left
+heading1_font_size_pt: 14.0
+heading1_bold: true
+heading1_first_line_indent_cm: 0.0
+heading1_space_before_pt: 12.0
+heading1_space_after_pt: 12.0
+heading1_line_spacing: 1.0
+heading2_numbering_style: decimal
+heading2_alignment: left
+heading2_font_size_pt: 12.0
+heading2_bold: true
+heading2_first_line_indent_cm: 0.0
+heading2_space_before_pt: 6.0
+heading2_space_after_pt: 6.0
+heading2_line_spacing: 1.0
+heading3_numbering_style: decimal_tight
+heading3_alignment: left
+heading3_font_size_pt: 12.0
+heading3_bold: false
+heading3_font_east_asia: 楷体
+heading3_left_indent_cm: 0.0
+heading3_first_line_indent_cm: 0.0
+heading3_space_before_pt: 0.0
+heading3_space_after_pt: 0.0
+heading3_line_spacing: 1.5
+heading4_numbering_style: ascii_paren_arabic
+heading4_alignment: left
+heading4_font_size_pt: 12.0
+heading4_bold: false
+heading4_font_east_asia: 宋体
+heading4_left_indent_cm: 0.0
+heading4_first_line_indent_cm: 0.0
+heading4_space_before_pt: 0.0
+heading4_space_after_pt: 0.0
+heading4_line_spacing: 1.5
+acknowledgement_title: 谢  辞
+acknowledgement_title_spaced: false
+acknowledgement_title_alignment: center
+acknowledgement_title_font_size_pt: 14.0
+acknowledgement_title_bold: true
+acknowledgement_body_font_size_pt: 12.0
+acknowledgement_body_line_spacing: 1.5
+acknowledgement_body_line_spacing_mode: exact
+acknowledgement_body_line_spacing_exact_pt: 20.0
+references_title: 参考文献
+references_title_alignment: center
+references_title_font_size_pt: 14.0
+references_title_bold: true
+references_title_space_before_pt: 12.0
+references_title_space_after_pt: 12.0
+references_new_page: true
+references_body_font_size_pt: 10.5
+references_line_spacing: 1.5
+references_line_spacing_mode: exact
+references_line_spacing_exact_pt: 20.0
+references_hanging_indent_cm: 0.74
+appendix_title: 附  录
+appendix_title_spaced: false
+appendix_title_alignment: center
+appendix_title_font_size_pt: 14.0
+appendix_title_bold: true
+appendix_body_font_size_pt: 12.0
+appendix_body_line_spacing: 1.5
+appendix_body_line_spacing_mode: exact
+appendix_body_line_spacing_exact_pt: 20.0
+appendix_page_number_enabled: false
+appendix_page_number_format: decimal
+appendix_section_start: new_page
+toc_header_image: assets/body_header.png
+body_header_image: assets/body_header.png
+body_header_image_required: true
+header_image_width_cm: 16.24
+figure_number_by_chapter: true
+table_number_by_chapter: true
+table_three_line_style: true
+reference_policy:
+  recent_years_window: 5
+  min_recent_ratio: 0.0
+  dedupe: true
+  require_cited_only: false
+thesis_required_sections:
+  - 引言
+  - 结论

@@ -1,0 +1,52 @@
+{
+  "task_id": "20260906_183552_thesis_校园综合楼暖通空调系统设计与节能优化研究",
+  "mode": "thesis",
+  "status": "completed",
+  "memory_bucket": "guet__building_environment__thesis",
+  "task_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\.trellis\\tasks\\20260906_183552_thesis_校园综合楼暖通空调系统设计与节能优化研究",
+  "truth_sources": {
+    "school_profile": "guet_building_environment_2024_undergrad",
+    "official_template_docx": "thesis_template_standard.docx",
+    "source_docx": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\content.md",
+    "proposal_docx_path": "",
+    "mentor_instructions": [],
+    "expected_output_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\guet_final.docx",
+    "metadata_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\metadata.json",
+    "references_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\references.json",
+    "rule_pack_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad"
+  },
+  "source_inputs": {
+    "content_source_type": "md",
+    "rewrite_mode": "off",
+    "strict_scope": true,
+    "source_docx": "",
+    "output_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\guet_final.docx",
+    "revision_instructions": []
+  },
+  "artifact_paths": {
+    "run_summary_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\run_summary.json",
+    "reference_pool_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\reference_pool.json",
+    "style_lint_report_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\style_lint_report.json",
+    "docx_verification_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\docx_verification.json",
+    "render_validation_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\render_validation.json",
+    "citation_alignment_report_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\citation_alignment_report.json",
+    "semantic_model_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\semantic_model.json",
+    "revision_report_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\revision_report.json",
+    "memory_ingest_report_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\memory_ingest_report.json",
+    "spec_promotion_report_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\spec_promotion_report.json",
+    "trellis_task_snapshot_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\trellis_task_snapshot.json",
+    "task_package_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\task_package.json",
+    "material_manifest_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\material_manifest.json",
+    "document_spec_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\document_spec.json",
+    "visual_requirement_plan_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\visual_requirement_plan.json",
+    "guet_format_baseline_report_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\guet_format_baseline_report.json",
+    "guet_cover_visual_report_path": "E:\\Codex\\Generated\\Temp\\guet_rule_pack_yfrtzaka\\_artifacts\\guet_final\\guet_cover_visual_report.json"
+  },
+  "memory_hits": [],
+  "promoted_rule_ids": [],
+  "mirror_paths": {
+    "workflow_state": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\workflow_states\\trellis_tasks\\20260906_183552_thesis_校园综合楼暖通空调系统设计与节能优化研究.json"
+  },
+  "full_render_regression_confirmed": false,
+  "updated_at": "2026-09-06T18:35:53"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "number": 1,
+    "before": "[1] WORLD HEALTH ORGANIZATION. Global patient safety action plan 2021-2030[EB/OL]. (2021)[2026-09-07].",
+    "after": "[1] WORLD HEALTH ORGANIZATION. Global patient safety action plan 2021-2030[EB/OL]. (2021)[2026-09-07]. https://www.who.int/publications/i/item/9789240032705."
+  },
+  {
+    "number": 10,
+    "before": "[10] WORLD HEALTH ORGANIZATION. WHO guidelines on hand hygiene in health care[EB/OL]. (2009)[2026-09-07].",
+    "after": "[10] WORLD HEALTH ORGANIZATION. WHO guidelines on hand hygiene in health care[EB/OL]. (2009)[2026-09-07]. https://www.who.int/publications/i/item/9789241597906."
+  },
+  {
+    "number": 12,
+    "before": "[12] WORLD HEALTH ORGANIZATION. Global strategic directions for nursing and midwifery 2021-2025[EB/OL]. (2021)[2026-09-07].",
+    "after": "[12] WORLD HEALTH ORGANIZATION. Global strategic directions for nursing and midwifery 2021-2025[EB/OL]. (2021)[2026-09-07]. https://www.who.int/publications/i/item/9789240033863."
+  }
+]

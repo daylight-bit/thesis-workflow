@@ -1,0 +1,214 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_安全终稿_目录题注引用完成版.docx",
+  "package_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "toc_entry_count": 76,
+  "toc_first_15": [
+    "目    录",
+    "引言1",
+    "1工程简介2",
+    "1.1建筑概况2",
+    "1.2室外的设计相关参数2",
+    "1.3室内的设计相关参数2",
+    "2负荷计算3",
+    "2.1建筑围护结构资料3",
+    "2.2冷、湿负荷的计算3",
+    "2.2.1外墙瞬变传热形成的逐时冷负荷4",
+    "2.2.2设备冷负荷4",
+    "2.2.3外窗温差传热形成的逐时冷负荷4",
+    "2.2.4人体负荷6",
+    "2.2.5照明冷负荷6",
+    "2.2.6新风冷负荷7",
+    "2.3一期2001电化教研室冷负荷汇总7"
+  ],
+  "toc_last_10": [
+    "11  空调系统自动化设计39",
+    "12空调冷热源的经济性分析43",
+    "12.1系统方案对比选择44",
+    "12.2制冷机组COP分析44",
+    "12.3三种方案初投资分析45",
+    "12.4运行效益分析45",
+    "12.5 综合经济性对比45",
+    "12.6总结46",
+    "结论47",
+    "参考文献48"
+  ],
+  "heading_count": 76,
+  "heading_first_20": [
+    {
+      "text": "引言",
+      "style": "Heading1",
+      "outline": "0"
+    },
+    {
+      "text": "1工程简介",
+      "style": "Heading1",
+      "outline": "0"
+    },
+    {
+      "text": "1.1建筑概况",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "1.2室外的设计相关参数",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "1.3室内的设计相关参数",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "2负荷计算",
+      "style": "Heading1",
+      "outline": "0"
+    },
+    {
+      "text": "2.1建筑围护结构资料",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "2.2冷、湿负荷的计算",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "2.2.1外墙瞬变传热形成的逐时冷负荷",
+      "style": "Heading3",
+      "outline": "2"
+    },
+    {
+      "text": "2.2.2设备冷负荷",
+      "style": "Heading3",
+      "outline": "2"
+    },
+    {
+      "text": "2.2.3外窗温差传热形成的逐时冷负荷",
+      "style": "Heading3",
+      "outline": "2"
+    },
+    {
+      "text": "2.2.4人体负荷",
+      "style": "Heading3",
+      "outline": "2"
+    },
+    {
+      "text": "2.2.5照明冷负荷",
+      "style": "Heading3",
+      "outline": "2"
+    },
+    {
+      "text": "2.2.6新风冷负荷",
+      "style": "Heading3",
+      "outline": "2"
+    },
+    {
+      "text": "2.3一期2001电化教研室冷负荷汇总",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "3空调系统方案",
+      "style": "Heading1",
+      "outline": "0"
+    },
+    {
+      "text": "4空气处理过程计算和设备选型",
+      "style": "Heading1",
+      "outline": "0"
+    },
+    {
+      "text": "4.1风机盘管加独立新风系统",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "4.1.1夏季处理过程",
+      "style": "Heading3",
+      "outline": "2"
+    },
+    {
+      "text": "4.1.2风机盘管供冷量校核",
+      "style": "Heading3",
+      "outline": "2"
+    }
+  ],
+  "heading_last_10": [
+    {
+      "text": "11  空调系统自动化设计",
+      "style": "Heading1",
+      "outline": "0"
+    },
+    {
+      "text": "12空调冷热源的经济性分析",
+      "style": "Heading1",
+      "outline": "0"
+    },
+    {
+      "text": "12.1系统方案对比选择",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "12.2制冷机组COP分析",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "12.3三种方案初投资分析",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "12.4运行效益分析",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "12.5 综合经济性对比",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "12.6总结",
+      "style": "Heading2",
+      "outline": "1"
+    },
+    {
+      "text": "结论",
+      "style": "Heading1",
+      "outline": "0"
+    },
+    {
+      "text": "参考文献",
+      "style": "Heading1",
+      "outline": "0"
+    }
+  ],
+  "caption_count": 60,
+  "caption_duplicates": [
+    "表2-1"
+  ],
+  "caption_not_centered": [],
+  "body_refs_missing_caption": [],
+  "bad_strings": {
+    "图2-1是": 0,
+    "测送": 0,
+    "表6-1中：": 0,
+    "如下表7-2所示": 0,
+    "下表9-3": 0,
+    "[22]": 0,
+    "[30]": 0,
+    "错误未找到引用源": 0
+  }
+}

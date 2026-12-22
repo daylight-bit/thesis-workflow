@@ -1,0 +1,704 @@
+{
+  "quality_profile": "production",
+  "body_character_count": 8944,
+  "production_gate_required": true,
+  "approved_proposal_contract": {
+    "schema_version": 1,
+    "proposal_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\2545001202074_岳河川_行政管理_乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例（开题报告).docx",
+    "student_id": "2545001202074",
+    "student_name": "岳河川",
+    "thesis_title": "乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例",
+    "outline_lines": [
+      "一、绪论",
+      "（一）研究背景与问题提出",
+      "（二）研究目的与研究意义",
+      "（三）国内外研究现状",
+      "（四）研究内容与方法",
+      "二、相关概念与理论基础：北流荔枝质量安全协同监管的制度依据与分析框架",
+      "（一）荔枝产业链各环节的质量安全责任",
+      "（二）农业农村、市场监管与属地政府的职责分工",
+      "（三）协同监管的分析维度",
+      "三、现状与问题分析：北流市荔枝产业质量安全监管的运行情况",
+      "（一）生产与采收环节的投入品、标准化管理",
+      "（二）收购流通环节的检测、准出与监管衔接",
+      "（三）部门联动、风险排查与信息传递",
+      "四、北流荔枝质量安全协同监管中的问题及成因",
+      "（一）生产端与流通端监管衔接不紧密",
+      "（二）跨部门信息共享和整改反馈不足",
+      "（三）小规模经营主体责任落实不均衡",
+      "（四）检测、追溯与信用约束尚未形成闭环",
+      "五、对策建议：北流荔枝质量安全协同监管的优化路径",
+      "（一）建立覆盖产业链重点环节的协同监管清单",
+      "（二）完善风险分级、联合抽检和结果共享流程",
+      "（三）强化收购主体责任、追溯管理与技术服务",
+      "六、结论",
+      "（一）研究结论",
+      "（二）研究不足与后续研究方向"
+    ],
+    "normalized_outline": [
+      "1:一绪论",
+      "2:一研究背景与问题提出",
+      "2:二研究目的与研究意义",
+      "2:三国内外研究现状",
+      "2:四研究内容与方法",
+      "1:二相关概念与理论基础北流荔枝质量安全协同监管的制度依据与分析框架",
+      "2:一荔枝产业链各环节的质量安全责任",
+      "2:二农业农村市场监管与属地政府的职责分工",
+      "2:三协同监管的分析维度",
+      "1:三现状与问题分析北流市荔枝产业质量安全监管的运行情况",
+      "2:一生产与采收环节的投入品标准化管理",
+      "2:二收购流通环节的检测准出与监管衔接",
+      "2:三部门联动风险排查与信息传递",
+      "1:四北流荔枝质量安全协同监管中的问题及成因",
+      "2:一生产端与流通端监管衔接不紧密",
+      "2:二跨部门信息共享和整改反馈不足",
+      "2:三小规模经营主体责任落实不均衡",
+      "2:四检测追溯与信用约束尚未形成闭环",
+      "1:五对策建议北流荔枝质量安全协同监管的优化路径",
+      "2:一建立覆盖产业链重点环节的协同监管清单",
+      "2:二完善风险分级联合抽检和结果共享流程",
+      "2:三强化收购主体责任追溯管理与技术服务",
+      "1:六结论",
+      "2:一研究结论",
+      "2:二研究不足与后续研究方向"
+    ],
+    "passed": true,
+    "failures": [],
+    "expected_outline": [
+      "1:一绪论",
+      "2:一研究背景与问题提出",
+      "2:二研究目的与研究意义",
+      "2:三国内外研究现状",
+      "2:四研究内容与方法",
+      "1:二相关概念与理论基础北流荔枝质量安全协同监管的制度依据与分析框架",
+      "2:一荔枝产业链各环节的质量安全责任",
+      "2:二农业农村市场监管与属地政府的职责分工",
+      "2:三协同监管的分析维度",
+      "1:三现状与问题分析北流市荔枝产业质量安全监管的运行情况",
+      "2:一生产与采收环节的投入品标准化管理",
+      "2:二收购流通环节的检测准出与监管衔接",
+      "2:三部门联动风险排查与信息传递",
+      "1:四北流荔枝质量安全协同监管中的问题及成因",
+      "2:一生产端与流通端监管衔接不紧密",
+      "2:二跨部门信息共享和整改反馈不足",
+      "2:三小规模经营主体责任落实不均衡",
+      "2:四检测追溯与信用约束尚未形成闭环",
+      "1:五对策建议北流荔枝质量安全协同监管的优化路径",
+      "2:一建立覆盖产业链重点环节的协同监管清单",
+      "2:二完善风险分级联合抽检和结果共享流程",
+      "2:三强化收购主体责任追溯管理与技术服务",
+      "1:六结论",
+      "2:一研究结论",
+      "2:二研究不足与后续研究方向"
+    ]
+  },
+  "title_length": {
+    "maximum": 25,
+    "actual": 39,
+    "over_limit": true,
+    "accepted_by_teacher_approved_proposal": true
+  },
+  "proposal_release": {
+    "schema_version": 2,
+    "student_name": "岳河川",
+    "student_id": "2545001202074",
+    "major": "行政管理",
+    "thesis_title": "乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例",
+    "local_stage": "论文终稿复核",
+    "local_status": "开题已通过，正在核对并重建论文终稿",
+    "last_local_update_at": "2026-08-06T00:02:20+08:00",
+    "submission_path": "",
+    "blocking_reasons": [
+      "正文Word本体缺失，正在根据原构建语义模型恢复并重新验收"
+    ],
+    "platform_status": "",
+    "last_platform_refresh_at": "",
+    "platform_feedback": [],
+    "platform_feedback_source": "",
+    "rejection_count": 0,
+    "revision_round": 0,
+    "proposal_approval_status": "老师确认通过",
+    "thesis_release_status": "已放行",
+    "created_at": "2026-07-20T03:47:36+08:00"
+  },
+  "approval": {
+    "approved": true,
+    "approved_title": "乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例",
+    "confirmed_at": "2026-08-05",
+    "confirmation_note": "用户确认该开题报告已提交并由老师顺利通过；论文题目、研究对象和逐级框架以该开题报告为唯一真值。",
+    "title_sha256": "a51df7045508d3bb4a79a04c622162d54502130a9e8f578b2432dbc116df205d",
+    "outline_sha256": "edd1d865dd900fc9a15af7529c04094d935fb03f0545f88e270c2331ad88afad",
+    "outline_headings": [
+      "1:一绪论",
+      "2:一研究背景与问题提出",
+      "2:二研究目的与研究意义",
+      "2:三国内外研究现状",
+      "2:四研究内容与方法",
+      "1:二相关概念与理论基础北流荔枝质量安全协同监管的制度依据与分析框架",
+      "2:一荔枝产业链各环节的质量安全责任",
+      "2:二农业农村市场监管与属地政府的职责分工",
+      "2:三协同监管的分析维度",
+      "1:三现状与问题分析北流市荔枝产业质量安全监管的运行情况",
+      "2:一生产与采收环节的投入品标准化管理",
+      "2:二收购流通环节的检测准出与监管衔接",
+      "2:三部门联动风险排查与信息传递",
+      "1:四北流荔枝质量安全协同监管中的问题及成因",
+      "2:一生产端与流通端监管衔接不紧密",
+      "2:二跨部门信息共享和整改反馈不足",
+      "2:三小规模经营主体责任落实不均衡",
+      "2:四检测追溯与信用约束尚未形成闭环",
+      "1:五对策建议北流荔枝质量安全协同监管的优化路径",
+      "2:一建立覆盖产业链重点环节的协同监管清单",
+      "2:二完善风险分级联合抽检和结果共享流程",
+      "2:三强化收购主体责任追溯管理与技术服务",
+      "1:六结论",
+      "2:一研究结论",
+      "2:二研究不足与后续研究方向"
+    ]
+  },
+  "outline_contract": {
+    "required": true,
+    "passed": true,
+    "approved_proposal_override": true,
+    "default_policy_conflict": "第一章必须使用标准标题“绪论”，不得添加案例副标题",
+    "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\2545001202074_岳河川_行政管理_乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例（开题报告).docx",
+    "outline_headings": [
+      "1:一绪论",
+      "2:一研究背景与问题提出",
+      "2:二研究目的与研究意义",
+      "2:三国内外研究现状",
+      "2:四研究内容与方法",
+      "1:二相关概念与理论基础北流荔枝质量安全协同监管的制度依据与分析框架",
+      "2:一荔枝产业链各环节的质量安全责任",
+      "2:二农业农村市场监管与属地政府的职责分工",
+      "2:三协同监管的分析维度",
+      "1:三现状与问题分析北流市荔枝产业质量安全监管的运行情况",
+      "2:一生产与采收环节的投入品标准化管理",
+      "2:二收购流通环节的检测准出与监管衔接",
+      "2:三部门联动风险排查与信息传递",
+      "1:四北流荔枝质量安全协同监管中的问题及成因",
+      "2:一生产端与流通端监管衔接不紧密",
+      "2:二跨部门信息共享和整改反馈不足",
+      "2:三小规模经营主体责任落实不均衡",
+      "2:四检测追溯与信用约束尚未形成闭环",
+      "1:五对策建议北流荔枝质量安全协同监管的优化路径",
+      "2:一建立覆盖产业链重点环节的协同监管清单",
+      "2:二完善风险分级联合抽检和结果共享流程",
+      "2:三强化收购主体责任追溯管理与技术服务",
+      "1:六结论",
+      "2:一研究结论",
+      "2:二研究不足与后续研究方向"
+    ]
+  },
+  "batch_uniqueness": {
+    "passed": true,
+    "compared_record_count": 1,
+    "thresholds": {
+      "title_block": 0.78,
+      "outline_block": 0.72,
+      "evidence_overlap_block": 0.72,
+      "body_paragraph_overlap_block": 0.38
+    },
+    "top_comparisons": [
+      {
+        "registry_id": "ea2c19eacf301773",
+        "student_name": "腾德飞",
+        "title": "乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例",
+        "title_similarity": 0.5588,
+        "outline_similarity": 0.1694,
+        "evidence_overlap": 0.0,
+        "body_paragraph_overlap": 0.0
+      }
+    ],
+    "blockers": []
+  },
+  "teacher_requirements": {
+    "passed": true,
+    "teacher_name": "李岸",
+    "applied_requirement_ids": []
+  },
+  "truth_scope": {
+    "passed": true,
+    "entity_name": "北流市",
+    "entity_type": "县级市特色农产品质量安全治理场景",
+    "location": "广西壮族自治区玉林市北流市",
+    "timeframe": "2018-2025",
+    "scope_source_url_count": 2,
+    "matched_scope_source_url_count": 2
+  },
+  "source_evidence": {
+    "required": true,
+    "minimum_count": 12,
+    "valid_count": 12,
+    "covered_reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "uncovered_reference_numbers": [],
+    "reference_source_urls": {
+      "1": [
+        "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t1239343.shtml"
+      ],
+      "2": [
+        "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t4102137.shtml"
+      ],
+      "3": [
+        "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/smzj/t11044804.shtml"
+      ],
+      "4": [
+        "https://front-sci.com/journal/article?doi=10.32629/as.v9i2.3697"
+      ],
+      "5": [
+        "https://front-sci.com/journal/article?doi=10.32629/as.v9i1.3668"
+      ],
+      "6": [
+        "http://ojs.omniscient.sg/index.php/atd/article/view/73581"
+      ],
+      "7": [
+        "http://ojs.omniscient.sg/index.php/atd/article/view/38044"
+      ],
+      "8": [
+        "http://ojs.omniscient.sg/index.php/atd/article/view/22679/21661"
+      ],
+      "9": [
+        "https://api.crossref.org/works/10.64216/3080-1486.26.05.019"
+      ],
+      "10": [
+        "https://www.moa.gov.cn/govpublic/ncpzlaq/202304/t20230418_6425498.htm"
+      ],
+      "11": [
+        "http://www.beiliu.gov.cn/zfxxgk_1/xxgkml/zdjsxmpzhsslygk/xmpzjgxx/t13276474.shtml"
+      ],
+      "12": [
+        "https://www.gov.cn/zhengce/2023-02/13/content_5741370.htm"
+      ]
+    },
+    "records": [
+      {
+        "title": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t1239343.shtml",
+        "issuer": "北流市农业农村局",
+        "source_kind": "政策文件",
+        "published_year": "2018",
+        "claim": "北流荔枝农产品地理标志公共标识使用管理制度已经公开印发",
+        "body_anchor": "北流市已公开发布北流荔枝农产品地理标志公共标识使用管理制度，要求相关主体依规使用北流荔枝农产品地理标志公共标识[1]。这一制度说明北流荔枝并非仅以一般水果身份进入市场，而是具有需要维护产地信誉和公共标识秩序的特色农产品属性。北流市农业农村局、财政局还曾就北流荔枝广西特色农产品优势区项目成立实施工作领导小组办公室[2]，表明产业项目推进需要部门协同和组织保障。北流市民政局同意成立北流市荔枝产业协会，并明确其接受北流市农业农村局的业务指导和日常管理[3]，也为行业组织参与质量安全治理提供了公开可查的组织基础。",
+        "source_quote": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          1
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "北流荔枝农产品地理标志公共标识使用管理制度"
+        ]
+      },
+      {
+        "title": "关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t4102137.shtml",
+        "issuer": "北流市农业农村局、北流市财政局",
+        "source_kind": "政策文件",
+        "published_year": "2019",
+        "claim": "北流荔枝广西特色农产品优势区项目设立实施工作领导小组办公室",
+        "body_anchor": "北流市已公开发布北流荔枝农产品地理标志公共标识使用管理制度，要求相关主体依规使用北流荔枝农产品地理标志公共标识[1]。这一制度说明北流荔枝并非仅以一般水果身份进入市场，而是具有需要维护产地信誉和公共标识秩序的特色农产品属性。北流市农业农村局、财政局还曾就北流荔枝广西特色农产品优势区项目成立实施工作领导小组办公室[2]，表明产业项目推进需要部门协同和组织保障。北流市民政局同意成立北流市荔枝产业协会，并明确其接受北流市农业农村局的业务指导和日常管理[3]，也为行业组织参与质量安全治理提供了公开可查的组织基础。",
+        "source_quote": "北流市农业农村局 北流市财政局关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          2
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "北流荔枝广西特色农产品优势区项目",
+          "领导小组办公室"
+        ]
+      },
+      {
+        "title": "关于同意成立北流市荔枝产业协会的批文",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/smzj/t11044804.shtml",
+        "issuer": "北流市民政局",
+        "source_kind": "其他公开资料",
+        "published_year": "2021",
+        "claim": "北流市荔枝产业协会经北流市民政局批复同意成立",
+        "body_anchor": "北流市已公开发布北流荔枝农产品地理标志公共标识使用管理制度，要求相关主体依规使用北流荔枝农产品地理标志公共标识[1]。这一制度说明北流荔枝并非仅以一般水果身份进入市场，而是具有需要维护产地信誉和公共标识秩序的特色农产品属性。北流市农业农村局、财政局还曾就北流荔枝广西特色农产品优势区项目成立实施工作领导小组办公室[2]，表明产业项目推进需要部门协同和组织保障。北流市民政局同意成立北流市荔枝产业协会，并明确其接受北流市农业农村局的业务指导和日常管理[3]，也为行业组织参与质量安全治理提供了公开可查的组织基础。",
+        "source_quote": "关于同意成立北流市荔枝产业协会的批文",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          3
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "同意成立北流市荔枝产业协会"
+        ]
+      },
+      {
+        "title": "农产品质量安全追溯体系建设研究",
+        "url": "https://front-sci.com/journal/article?doi=10.32629/as.v9i2.3697",
+        "issuer": "杜静",
+        "source_kind": "学术期刊",
+        "published_year": "2026",
+        "claim": "杜静发表了农产品质量安全追溯体系建设研究",
+        "body_anchor": "已有研究从追溯体系、质量检测、合格证制度和区域品牌培育等角度讨论农产品质量安全问题。杜静围绕农产品质量安全追溯体系建设展开研究[4]；江初农布、李丽梅则将追溯体系与消费者信任关联起来讨论[5]。陈亮的研究聚焦肉牛产业链全程追溯系统与质量安全控制[6]。杨斌从农产品质量检测角度讨论质量安全保障[7]。申瑞杰关注农产品安全管理与质量提升[8]。谭伟、钟运昆以镇巴县为例讨论质量安全监管与品牌培育路径[9]。这些研究为本文理解生产记录、来源信息、检测和品牌信誉之间的关系提供了参考。",
+        "source_quote": "农产品质量安全追溯体系建设研究",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          4
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "农产品质量安全追溯体系建设研究"
+        ]
+      },
+      {
+        "title": "农产品质量安全追溯体系的构建与消费者信任度关联实证研究",
+        "url": "https://front-sci.com/journal/article?doi=10.32629/as.v9i1.3668",
+        "issuer": "江初农布、李丽梅",
+        "source_kind": "学术期刊",
+        "published_year": "2026",
+        "claim": "该研究讨论农产品质量安全追溯体系与消费者信任度的关联",
+        "body_anchor": "已有研究从追溯体系、质量检测、合格证制度和区域品牌培育等角度讨论农产品质量安全问题。杜静围绕农产品质量安全追溯体系建设展开研究[4]；江初农布、李丽梅则将追溯体系与消费者信任关联起来讨论[5]。陈亮的研究聚焦肉牛产业链全程追溯系统与质量安全控制[6]。杨斌从农产品质量检测角度讨论质量安全保障[7]。申瑞杰关注农产品安全管理与质量提升[8]。谭伟、钟运昆以镇巴县为例讨论质量安全监管与品牌培育路径[9]。这些研究为本文理解生产记录、来源信息、检测和品牌信誉之间的关系提供了参考。",
+        "source_quote": "农产品质量安全追溯体系的构建与消费者信任度关联实证研究",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          5
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "消费者信任度关联实证研究"
+        ]
+      },
+      {
+        "title": "肉牛产业链全程追溯系统设计与质量安全控制",
+        "url": "http://ojs.omniscient.sg/index.php/atd/article/view/73581",
+        "issuer": "陈亮",
+        "source_kind": "学术期刊",
+        "published_year": "2026",
+        "claim": "陈亮研究肉牛产业链全程追溯系统与质量安全控制",
+        "body_anchor": "已有研究从追溯体系、质量检测、合格证制度和区域品牌培育等角度讨论农产品质量安全问题。杜静围绕农产品质量安全追溯体系建设展开研究[4]；江初农布、李丽梅则将追溯体系与消费者信任关联起来讨论[5]。陈亮的研究聚焦肉牛产业链全程追溯系统与质量安全控制[6]。杨斌从农产品质量检测角度讨论质量安全保障[7]。申瑞杰关注农产品安全管理与质量提升[8]。谭伟、钟运昆以镇巴县为例讨论质量安全监管与品牌培育路径[9]。这些研究为本文理解生产记录、来源信息、检测和品牌信誉之间的关系提供了参考。",
+        "source_quote": "肉牛产业链全程追溯系统设计与质量安全控制",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          6
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "肉牛产业链全程追溯系统",
+          "质量安全控制"
+        ]
+      },
+      {
+        "title": "浅析农产品质量安全与质量检测",
+        "url": "http://ojs.omniscient.sg/index.php/atd/article/view/38044",
+        "issuer": "杨斌",
+        "source_kind": "学术期刊",
+        "published_year": "2024",
+        "claim": "杨斌从质量检测角度讨论农产品质量安全",
+        "body_anchor": "已有研究从追溯体系、质量检测、合格证制度和区域品牌培育等角度讨论农产品质量安全问题。杜静围绕农产品质量安全追溯体系建设展开研究[4]；江初农布、李丽梅则将追溯体系与消费者信任关联起来讨论[5]。陈亮的研究聚焦肉牛产业链全程追溯系统与质量安全控制[6]。杨斌从农产品质量检测角度讨论质量安全保障[7]。申瑞杰关注农产品安全管理与质量提升[8]。谭伟、钟运昆以镇巴县为例讨论质量安全监管与品牌培育路径[9]。这些研究为本文理解生产记录、来源信息、检测和品牌信誉之间的关系提供了参考。",
+        "source_quote": "浅析农产品质量安全与质量检测",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          7
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "农产品质量安全与质量检测"
+        ]
+      },
+      {
+        "title": "浅谈加强农产品安全管理提升农产品质量研究",
+        "url": "http://ojs.omniscient.sg/index.php/atd/article/view/22679/21661",
+        "issuer": "申瑞杰",
+        "source_kind": "学术期刊",
+        "published_year": "2023",
+        "claim": "申瑞杰研究农产品安全管理与质量提升",
+        "body_anchor": "已有研究从追溯体系、质量检测、合格证制度和区域品牌培育等角度讨论农产品质量安全问题。杜静围绕农产品质量安全追溯体系建设展开研究[4]；江初农布、李丽梅则将追溯体系与消费者信任关联起来讨论[5]。陈亮的研究聚焦肉牛产业链全程追溯系统与质量安全控制[6]。杨斌从农产品质量检测角度讨论质量安全保障[7]。申瑞杰关注农产品安全管理与质量提升[8]。谭伟、钟运昆以镇巴县为例讨论质量安全监管与品牌培育路径[9]。这些研究为本文理解生产记录、来源信息、检测和品牌信誉之间的关系提供了参考。",
+        "source_quote": "浅谈加强农产品安全管理提升农产品质量研究",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          8
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "加强农产品安全管理",
+          "提升农产品质量"
+        ]
+      },
+      {
+        "title": "镇巴县农产品质量安全监管及品牌培育路径探讨",
+        "url": "https://api.crossref.org/works/10.64216/3080-1486.26.05.019",
+        "issuer": "谭伟、钟运昆",
+        "source_kind": "学术期刊",
+        "published_year": "2026",
+        "claim": "谭伟、钟运昆以镇巴县为对象讨论质量安全监管与品牌培育",
+        "body_anchor": "已有研究从追溯体系、质量检测、合格证制度和区域品牌培育等角度讨论农产品质量安全问题。杜静围绕农产品质量安全追溯体系建设展开研究[4]；江初农布、李丽梅则将追溯体系与消费者信任关联起来讨论[5]。陈亮的研究聚焦肉牛产业链全程追溯系统与质量安全控制[6]。杨斌从农产品质量检测角度讨论质量安全保障[7]。申瑞杰关注农产品安全管理与质量提升[8]。谭伟、钟运昆以镇巴县为例讨论质量安全监管与品牌培育路径[9]。这些研究为本文理解生产记录、来源信息、检测和品牌信誉之间的关系提供了参考。",
+        "source_quote": "镇巴县农产品质量安全监管及品牌培育路径探讨",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          9
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "品牌培育路径",
+          "镇巴县农产品质量安全监管"
+        ]
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "https://www.moa.gov.cn/govpublic/ncpzlaq/202304/t20230418_6425498.htm",
+        "issuer": "农业农村部",
+        "source_kind": "法律",
+        "published_year": "2022",
+        "claim": "法律要求有关生产主体建立农产品生产记录",
+        "body_anchor": "生产端的责任首先表现为对投入品和生产过程的可记录、可说明。农产品质量安全法要求生产企业、农民专业合作社和农业社会化服务组织建立生产记录，如实记载农业投入品、病虫害防治和收获日期等事项[10]。这一规定对于北流荔枝具有直接含义：村级技术服务、合作社统一采购和果园日常管理，均应服务于生产主体能够说清“用了什么、何时使用、由谁管理”的基本要求。对于分散经营农户，监管不宜简单照搬企业化台账，而应由属地和服务组织提供可操作的简明记录方式，把投入品购进、使用和安全间隔提醒连接起来。",
+        "source_quote": "农产品生产企业、农民专业合作社、农业社会化服务组织应当建立农产品生产记录，如实记载下列事项",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          10
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "如实记载",
+          "建立农产品生产记录"
+        ]
+      },
+      {
+        "title": "关于北流市大罗荔枝品改项目建议书的批复",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/xxgkml/zdjsxmpzhsslygk/xmpzjgxx/t13276474.shtml",
+        "issuer": "北流市发展和改革局",
+        "source_kind": "其他公开资料",
+        "published_year": "2022",
+        "claim": "北流市大罗荔枝品改项目建议书获得公开批复",
+        "body_anchor": "从公开材料可以看到，北流围绕荔枝产业存在品种改良等项目事项。北流市发展改革部门对大罗荔枝品改项目建议书作出批复[11]，说明产业发展并非完全依赖分散主体自发行动。在更上位的政策背景中，中央一号文件提出要做好全面推进乡村振兴重点工作[12]。需要注意的是，项目获批并不能当然证明所有果园已经实现同一标准或同一管理水平。更稳妥的治理思路，是把项目建设形成的示范、技术培训和组织网络，用于推广投入品规范使用、采收前自查和生产记录，而非将项目文本直接等同为质量安全成效。",
+        "source_quote": "关于北流市大罗荔枝品改项目建议书的批复",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          11
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "北流市大罗荔枝品改项目建议书"
+        ]
+      },
+      {
+        "title": "关于做好2023年全面推进乡村振兴重点工作的意见",
+        "url": "https://www.gov.cn/zhengce/2023-02/13/content_5741370.htm",
+        "issuer": "中共中央、国务院",
+        "source_kind": "政策文件",
+        "published_year": "2023",
+        "claim": "中央文件部署全面推进乡村振兴重点工作",
+        "body_anchor": "从公开材料可以看到，北流围绕荔枝产业存在品种改良等项目事项。北流市发展改革部门对大罗荔枝品改项目建议书作出批复[11]，说明产业发展并非完全依赖分散主体自发行动。在更上位的政策背景中，中央一号文件提出要做好全面推进乡村振兴重点工作[12]。需要注意的是，项目获批并不能当然证明所有果园已经实现同一标准或同一管理水平。更稳妥的治理思路，是把项目建设形成的示范、技术培训和组织网络，用于推广投入品规范使用、采收前自查和生产记录，而非将项目文本直接等同为质量安全成效。",
+        "source_quote": "中共中央 国务院关于做好2023年全面推进乡村振兴重点工作的意见",
+        "accessed_on": "2026-08-05",
+        "reference_numbers": [
+          12
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "全面推进乡村振兴重点工作"
+        ]
+      }
+    ]
+  },
+  "reference_diversity": {
+    "passed": true,
+    "policy": {
+      "min_distinct_issuers": 6,
+      "max_same_issuer_references": 3,
+      "max_representative_reply_references": 2,
+      "max_same_publication_year_references": 5,
+      "min_academic_reference_count": 3
+    },
+    "reference_count": 12,
+    "distinct_issuer_count": 12,
+    "issuer_counts": {
+      "中共中央、国务院": 1,
+      "农业农村部": 1,
+      "北流市农业农村局": 1,
+      "北流市农业农村局、北流市财政局": 1,
+      "北流市发展和改革局": 1,
+      "北流市民政局": 1,
+      "杜静": 1,
+      "杨斌": 1,
+      "江初农布、李丽梅": 1,
+      "申瑞杰": 1,
+      "谭伟、钟运昆": 1,
+      "陈亮": 1
+    },
+    "source_kind_counts": {
+      "其他公开资料": 2,
+      "学术期刊": 6,
+      "政策文件": 3,
+      "法律": 1
+    },
+    "publication_year_counts": {
+      "2018": 1,
+      "2019": 1,
+      "2021": 1,
+      "2022": 2,
+      "2023": 2,
+      "2024": 1,
+      "2026": 4
+    },
+    "academic_reference_count": 6,
+    "failures": []
+  },
+  "numeric_fact_audit": {
+    "passed": true,
+    "numeric_fact_count": 0,
+    "matched_facts": [],
+    "unsupported_facts": []
+  },
+  "source_url_accessibility": {
+    "checked": true,
+    "checked_count": 12,
+    "results": [
+      {
+        "title": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t1239343.shtml",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "31a56315a51824191e1ab342296caa0aa07a091ca3b47a796ff8607b3c04826c",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t4102137.shtml",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "dfa2e6ee844ede3e1dd06048022585aada6bbe9b9df9884b4b46d4908e3398d7",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "关于同意成立北流市荔枝产业协会的批文",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/smzj/t11044804.shtml",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "c8b5aba58e4d7b028a88a6b2558281b44c1bdc821d3ef411c254a170d7bda82b",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "农产品质量安全追溯体系建设研究",
+        "url": "https://front-sci.com/journal/article?doi=10.32629/as.v9i2.3697",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "b2e9f348c9ea54a0804c8de1c2f373b8c8feed8e520965d0749d20dd0ec0dfd2",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "农产品质量安全追溯体系的构建与消费者信任度关联实证研究",
+        "url": "https://front-sci.com/journal/article?doi=10.32629/as.v9i1.3668",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "d7200c2f975cf9621f2215d67782b7b00c46cbd944d85867f27f6776773f1190",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "肉牛产业链全程追溯系统设计与质量安全控制",
+        "url": "http://ojs.omniscient.sg/index.php/atd/article/view/73581",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "e0d1a6dccb1524a6ee57323a7ac1c54e07d302d452185746de209aed3ef8bf52",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "浅析农产品质量安全与质量检测",
+        "url": "http://ojs.omniscient.sg/index.php/atd/article/view/38044",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "bd34a1fc6763cfb0af78299c6fe305b4ce0be531faf48e759a4cc289611e926f",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "浅谈加强农产品安全管理提升农产品质量研究",
+        "url": "http://ojs.omniscient.sg/index.php/atd/article/view/22679/21661",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "eff33fb8d7c284a4b97da61e1befebf9d0ff9d912ce3dcb78b34fee4b464f13c",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "镇巴县农产品质量安全监管及品牌培育路径探讨",
+        "url": "https://api.crossref.org/works/10.64216/3080-1486.26.05.019",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "5d0e76081ddfd23eaf3d6ebd8e8d3c3a787b041a77893a714b29ce5d2a73c448",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "https://www.moa.gov.cn/govpublic/ncpzlaq/202304/t20230418_6425498.htm",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "1bb578a5a85cef12ceb6874216904953434fed32db95e36175ddc611e95d32f1",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "关于北流市大罗荔枝品改项目建议书的批复",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/xxgkml/zdjsxmpzhsslygk/xmpzjgxx/t13276474.shtml",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "c28495002bf2bfc7efd89c517dd1d02e334caaf4da4d2beef886e5470824dc8d",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "关于做好2023年全面推进乡村振兴重点工作的意见",
+        "url": "https://www.gov.cn/zhengce/2023-02/13/content_5741370.htm",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "070fb7d73b791e8e03c59ea1644c24ed8b64b5f4424990f6227aa470fc0fa92d",
+        "attempts": 1,
+        "error": ""
+      }
+    ]
+  },
+  "task_contract_validation": {
+    "passed": true,
+    "failures": [],
+    "contract_hash": "044929957c7e1b329e4d65cf8ec5c7291469f7b82a48cdbbe2f3c644bca6591c"
+  },
+  "delivery_status": "quality_gate_passed_pending_publication",
+  "rule_pack": {
+    "rule_pack_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad",
+    "profile_name": "guokai_guangxi_administration_undergrad",
+    "display_name": "国家开放大学广西分部行政管理本科论文",
+    "school_scope_name": "国家开放大学广西分部",
+    "major_scope_name": "行政管理",
+    "degree_level": "本科",
+    "document_type": "thesis",
+    "discipline_category": "管理类",
+    "strict_scope_match": true,
+    "style_anchor_count": 1
+  },
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\岳河川_行政管理_北流荔枝质量安全监管协同机制研究_开题通过重建版.docx"
+}

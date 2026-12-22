@@ -1,0 +1,105 @@
+{
+  "stage": "topic_select",
+  "config_version": "2.0",
+  "major": "行政管理",
+  "direction": "",
+  "selected_topic": "",
+  "chapter_plan": "",
+  "chapters": [],
+  "completed_chapters": [],
+  "references": [],
+  "reference_details": [],
+  "outline": "",
+  "abstract": "",
+  "abstract_source": "",
+  "keywords": [],
+  "retrieval_keywords": [],
+  "retrieval_query_plan": {},
+  "sections": {},
+  "student_name": "封浩",
+  "student_id": "2445001250606",
+  "supervisor": "",
+  "school": "国家开放大学",
+  "branch_school": "贵港开放大学",
+  "learning_center": "桂平市学习中心",
+  "education_level": "本科",
+  "is_degree": "非学位",
+  "generate_mode": "both",
+  "proposal_content": "",
+  "proposal_path": "",
+  "thesis_path": "",
+  "research_background": "",
+  "research_purpose": "",
+  "research_methods": [],
+  "use_opendraft": false,
+  "opendraft_cache_dir": "",
+  "opendraft_chapters": {},
+  "generated_topics_history": [
+    "广西乡村振兴背景下县域基层网格化治理效能提升研究——以百色市田东县为例",
+    "数字政府建设背景下政务服务便民化路径研究——以南宁市青秀区“一网通办”实践为例",
+    "民族地区社区协商治理机制优化研究——以柳州市融水苗族自治县城镇社区为例",
+    "北部湾沿海城市生态环境协同治理研究——以防城港市港口周边区域为例",
+    "老龄化背景下城市社区养老服务供给优化研究——以桂林市象山区为例"
+  ],
+  "generated_figures": [],
+  "ai_engine": "codex",
+  "last_error": {
+    "stage": "topic_select",
+    "error_type": "EOFError",
+    "message": "EOF when reading a line",
+    "timestamp": "2026-04-04T02:38:56"
+  },
+  "retry_counts": {
+    "topic_select": 1
+  },
+  "stage_artifacts": {
+    "init": {
+      "config_loaded": true,
+      "student_info_loaded": false,
+      "topic_prefilled": false,
+      "mode": "automated",
+      "student_name": "封浩",
+      "major": "行政管理",
+      "selected_topic": "",
+      "generate_mode": "both"
+    },
+    "_stage_metrics": {
+      "init": {
+        "status": "success",
+        "duration_seconds": 0.02,
+        "updated_at": "2026-04-04T02:38:45"
+      },
+      "topic_select": {
+        "status": "failed",
+        "duration_seconds": 0.0,
+        "updated_at": "2026-04-04T02:38:56",
+        "error": "EOF when reading a line"
+      }
+    }
+  },
+  "reference_quality_summary": {},
+  "generation_profile": {
+    "stage_timeout_seconds": 900,
+    "config_version": "2.0",
+    "interactive": true,
+    "offline_mode": false,
+    "strict_references": true,
+    "reference_threshold": 12,
+    "ai_engine": "codex",
+    "config_path": "configs/feng_hao_student.yaml",
+    "student_info_file": "",
+    "log_file_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\logs\\thesis_assistant_20260404_023845.log",
+    "dry_run": false,
+    "auto_verify": false
+  },
+  "partial_result": {
+    "stage": "topic_select",
+    "selected_topic": "",
+    "completed_chapters": []
+  },
+  "offline_mode": false,
+  "strict_references": true,
+  "reference_threshold": 12,
+  "resume_from": "",
+  "chapter_summaries": {}
+}

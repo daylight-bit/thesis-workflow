@@ -1,0 +1,51 @@
+{
+  "task_id": "20260921_114638_rebuild_from_docx_广西柳工机械股份有限公司存货核算与管理问题研究",
+  "memory_bucket": "国家开放大学__会计学__thesis",
+  "memory_hits": [],
+  "observed_count": 5,
+  "observed_rule_ids": [
+    "rule_23f2755e6eb7",
+    "rule_bf0bae896a5a",
+    "rule_7f1c3df6ed44",
+    "rule_bd24d6541fc8",
+    "rule_bef5066e911e"
+  ],
+  "verification_gate_summary": {
+    "passed": false,
+    "overall_result": "FAIL",
+    "check_count": 49,
+    "failed_checks": [
+      "page_margins_compliant",
+      "media_and_footnotes_compliant",
+      "reference_recency_compliant",
+      "style_lint_passed"
+    ],
+    "render_validation_required": true,
+    "render_validation_passed": true,
+    "style_lint_passed": false,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "final_candidate_integrity": {
+      "passed": true,
+      "issues": [],
+      "artifact_complete": true,
+      "missing_artifacts": [],
+      "final_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿.docx",
+      "final_docx_exists": true,
+      "final_docx_suffix_ok": true,
+      "final_docx_size_bytes": 33331,
+      "final_docx_size_ok": true,
+      "final_docx_parseable": true,
+      "parse_summary": {
+        "paragraph_count": 157,
+        "nonempty_paragraph_count": 153,
+        "heading_count": 34,
+        "table_count": 1,
+        "section_count": 4
+      },
+      "path_mismatches": []
+    },
+    "full_render_regression_confirmed": false
+  },
+  "updated_at": "2026-09-21T11:47:12"
+}

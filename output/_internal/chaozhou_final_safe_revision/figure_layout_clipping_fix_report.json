@@ -1,0 +1,131 @@
+{
+  "changes": [
+    {
+      "idx": 352,
+      "kind": "picture_line_spacing_auto",
+      "text": "图4-1 一期建筑1001营业大厅一次回风夏季处理焓湿图",
+      "old_line": "300",
+      "old_lineRule": "exact",
+      "picture_height_twips": 3018
+    },
+    {
+      "idx": 408,
+      "kind": "picture_line_spacing_auto",
+      "text": "",
+      "old_line": "400",
+      "old_lineRule": "exact",
+      "picture_height_twips": 4303
+    },
+    {
+      "idx": 163,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 164,
+      "caption": "图2-1 一期建筑2001电化教研室结构图"
+    },
+    {
+      "idx": 285,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 286,
+      "caption": "图2-2 一期建筑2001电化教研室逐时冷负荷数据图"
+    },
+    {
+      "idx": 303,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 304,
+      "caption": "图4-2 一期2001电化教研室风机盘管加新风系统夏季空气处理焓湿图"
+    },
+    {
+      "idx": 470,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 471,
+      "caption": "图5-2 2003营业大厅散流器布置图"
+    },
+    {
+      "idx": 551,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 552,
+      "caption": "图5-5 侧送下回温度云图"
+    },
+    {
+      "idx": 556,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 557,
+      "caption": "图5-6 散流器上送上回温度云图"
+    },
+    {
+      "idx": 563,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 564,
+      "caption": "图5-7 侧送下回速度云图"
+    },
+    {
+      "idx": 566,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 567,
+      "caption": "图5-8 侧送下回速度矢量图"
+    },
+    {
+      "idx": 571,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 572,
+      "caption": "图5-9 侧送下回入口迹线图"
+    },
+    {
+      "idx": 576,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 577,
+      "caption": "图5-10 散流器上送上回速度云图"
+    },
+    {
+      "idx": 579,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 580,
+      "caption": "图5-11 散流器上送上回速度矢量图"
+    },
+    {
+      "idx": 582,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 583,
+      "caption": "图5-12 散流器上送上回迹线图"
+    },
+    {
+      "idx": 609,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 610,
+      "caption": "图6-1 2003营业大厅送风管的设计图"
+    },
+    {
+      "idx": 678,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 679,
+      "caption": "图7-1 二期一层空调水系统图"
+    },
+    {
+      "idx": 733,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 734,
+      "caption": "图8-1 二期一层厨房位置示意图"
+    },
+    {
+      "idx": 784,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 785,
+      "caption": "图9-1 管网与冷冻水泵工作特性曲线图"
+    },
+    {
+      "idx": 831,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 832,
+      "caption": "图11-1 风冷冷水机组控制原理图"
+    },
+    {
+      "idx": 841,
+      "kind": "keep_picture_with_caption",
+      "caption_idx": 842,
+      "caption": "图11-2 冷冻水泵一用一备控制原理图"
+    }
+  ],
+  "change_count": 20,
+  "src": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_终稿候选_引用残留修正版.docx",
+  "dst": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_终稿候选_图形版式修正版.docx"
+}

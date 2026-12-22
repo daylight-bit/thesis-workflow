@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "issue_id": "quality_e8c3c9e9d07232",
+  "user_report": "开题报告学生姓名和职称应与指导教师姓名一样，在各自方框内无缩进左对齐。",
+  "evidence_paths": [
+    "E:\\Codex\\Generated\\Temp\\codex-clipboard-894f23a6-9262-41d2-accd-4fcfc7780aab.png"
+  ],
+  "affected_file": "国开广西行政管理开题报告.docx",
+  "location": "主表第1行姓名值单元格和第2行职称值单元格",
+  "root_cause": "生成器替换文字时保留了官方模板值单元格的历史段落缩进和对齐属性。",
+  "impact_scope": "guokai_guangxi_administration_global",
+  "task_id": "proposal_identity_value_left_alignment_20260801",
+  "status": "已晋升",
+  "status_history": [
+    {
+      "status": "已记录",
+      "at": "2026-08-01T17:47:17+08:00"
+    },
+    {
+      "status": "已复现",
+      "at": "2026-08-01T17:52:17+08:00"
+    },
+    {
+      "status": "已修复",
+      "at": "2026-08-01T17:52:17+08:00"
+    },
+    {
+      "status": "回归通过",
+      "at": "2026-08-01T17:52:17+08:00"
+    },
+    {
+      "status": "已晋升",
+      "at": "2026-08-01T17:52:17+08:00"
+    }
+  ],
+  "updated_at": "2026-08-01T17:52:17+08:00",
+  "document_fix": {
+    "status": "verified",
+    "paths": [
+      "output\\岳河川\\2545001202074_岳河川_行政管理_乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例（开题报告).docx",
+      "output\\腾德飞\\2545001202073_腾德飞_行政管理_乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例（开题报告).docx"
+    ],
+    "evidence": "两份现有开题报告已原位修复；WPS 均为 3 页，第一页视觉复核确认姓名、教师和职称从单元格左边缘起排。"
+  },
+  "project_fix": {
+    "paths": [
+      "src/core/proposal_builder.py",
+      "src/core/proposal_verifier.py",
+      "tests/root_regression/test_proposal_official_baseline.py",
+      "AGENTS.md",
+      "docs/CODEX_START_HERE.md"
+    ],
+    "summary": "生成器清除身份值段落缩进并明确左对齐；验收器新增四个身份值无缩进左对齐硬门禁。"
+  },
+  "regression": {
+    "failed_before": true,
+    "passed_after": true,
+    "tests": [
+      "test_proposal_official_baseline.py",
+      "两份隐藏候选 WPS COM 渲染：3 页/份，formal_eligible",
+      "两份现有正式开题报告 OOXML 最小修复与 WPS 双渲染",
+      "F:\\CodexData\\Temp\\proposal_alignment_check\\岳河川_第一页.png",
+      "F:\\CodexData\\Temp\\proposal_alignment_check\\腾德飞_第一页.png"
+    ]
+  }
+}

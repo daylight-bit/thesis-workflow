@@ -1,0 +1,228 @@
+{
+  "task_id": "20260921_114638_rebuild_from_docx_广西柳工机械股份有限公司存货核算与管理问题研究",
+  "mode": "rebuild-from-docx",
+  "status": "check_failed",
+  "memory_bucket": "国家开放大学__会计学__thesis",
+  "task_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\.trellis\\tasks\\20260921_114638_rebuild_from_docx_广西柳工机械股份有限公司存货核算与管理问题研究",
+  "truth_sources": {
+    "school_profile": "guokai_default",
+    "official_template_docx": "guokaida_template.docx",
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿构建源稿.docx",
+    "proposal_docx_path": "",
+    "mentor_instructions": [],
+    "expected_output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿.docx",
+    "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+    "official_baseline_signature": {
+      "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "runtime_template_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "runtime_template_signature": {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "official_template_baseline_check": true,
+    "official_template_baseline_mismatches": [],
+    "writing_spec_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\国家开放大学非学位毕业论文（设计）写作规范.docx",
+    "writing_spec_available": true,
+    "writing_spec_sha256": "b949f378555c29e69ccdeee90965d95bbc7acec3c6d101c2cb474e27d84a632e",
+    "writing_spec_mode": "writing_citation_reference_rules",
+    "cover_metadata_override_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\configs\\revision_metadata\\panhan_revision_metadata.json",
+    "references_override_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\configs\\revision_specs\\panhan_final_references.txt"
+  },
+  "source_inputs": {
+    "reference_source_note": "",
+    "verification_title_count": 7,
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿构建源稿.docx",
+    "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿.docx",
+    "revision_instructions": []
+  },
+  "artifact_paths": {
+    "task_state_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\task_state.json",
+    "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\run_summary.json",
+    "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\reference_pool.json",
+    "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\style_lint_report.json",
+    "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\docx_verification.json",
+    "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\render_validation.json",
+    "citation_alignment_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\citation_alignment_report.json",
+    "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\semantic_model.json",
+    "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\revision_report.json",
+    "memory_ingest_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\memory_ingest_report.json",
+    "spec_promotion_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\spec_promotion_report.json",
+    "trellis_task_snapshot_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\trellis_task_snapshot.json",
+    "task_package_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\task_package.json",
+    "material_manifest_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\material_manifest.json",
+    "document_spec_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\_artifacts\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_终稿\\document_spec.json"
+  },
+  "memory_hits": [],
+  "promoted_rule_ids": [],
+  "mirror_paths": {
+    "workflow_state": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\workflow_states\\trellis_tasks\\20260921_114638_rebuild_from_docx_广西柳工机械股份有限公司存货核算与管理问题研究.json"
+  },
+  "full_render_regression_confirmed": false,
+  "updated_at": "2026-09-21T11:47:12"
+}

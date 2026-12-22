@@ -1,0 +1,211 @@
+{
+  "passed": true,
+  "issue_count": 0,
+  "issues": [],
+  "chapter_count": 5,
+  "chapters": {
+    "绪论": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 14,
+        "average_paragraph_length": 118.21,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 1,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+        "anchor_average_paragraph_length": 149.33,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "平陆运河沿线",
+            "count": 5
+          },
+          {
+            "phrase": "大型水利工程",
+            "count": 4
+          },
+          {
+            "phrase": "沿线水土保持",
+            "count": 4
+          },
+          {
+            "phrase": "陆运河沿线水",
+            "count": 3
+          },
+          {
+            "phrase": "运河沿线水土",
+            "count": 3
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "理论基础与文献综述": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 13,
+        "average_paragraph_length": 152.23,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+        "anchor_average_paragraph_length": 149.33,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "水土保持措施",
+            "count": 4
+          },
+          {
+            "phrase": "可持续发展理",
+            "count": 3
+          },
+          {
+            "phrase": "持续发展理论",
+            "count": 3
+          },
+          {
+            "phrase": "生态产品价值",
+            "count": 3
+          },
+          {
+            "phrase": "态产品价值转",
+            "count": 3
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "现状与问题分析": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 19,
+        "average_paragraph_length": 148.21,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 1,
+          "与此同时": 1,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+        "anchor_average_paragraph_length": 149.33,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "沿线水土保持",
+            "count": 3
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "对策建议": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 13,
+        "average_paragraph_length": 133.92,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+        "anchor_average_paragraph_length": 149.33,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "结论": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 5,
+        "average_paragraph_length": 134,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+        "anchor_average_paragraph_length": 149.33,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    }
+  },
+  "source": "manual_rebuild"
+}

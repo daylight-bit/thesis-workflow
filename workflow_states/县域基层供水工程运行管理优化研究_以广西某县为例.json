@@ -1,0 +1,1109 @@
+{
+  "stage": "complete",
+  "config_version": "2.0",
+  "major": "水利水电工程",
+  "direction": "",
+  "selected_topic": "县域基层供水工程运行管理优化研究——以广西某县为例",
+  "chapter_plan": "",
+  "chapters": [
+    {
+      "title": "绪论",
+      "word_count": 1000,
+      "requirements": "",
+      "subsections": [
+        {
+          "title": "研究背景",
+          "requirements": "基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。",
+          "target_words": 800
+        },
+        {
+          "title": "研究意义",
+          "requirements": "本文有助于从基层治理角度分析供水工程管理改进路径。",
+          "target_words": 800
+        }
+      ]
+    },
+    {
+      "title": "相关概念与理论基础",
+      "word_count": 1200,
+      "requirements": "",
+      "subsections": [
+        {
+          "title": "相关概念界定",
+          "requirements": "界定基层供水工程、运行管理和长效机制等核心概念。",
+          "target_words": 900
+        },
+        {
+          "title": "理论基础",
+          "requirements": "采用公共管理与工程管理相关理论作为分析基础。",
+          "target_words": 900
+        }
+      ]
+    },
+    {
+      "title": "现状问题及成因",
+      "word_count": 1800,
+      "requirements": "",
+      "subsections": [
+        {
+          "title": "现状分析",
+          "requirements": "结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。",
+          "target_words": 900
+        },
+        {
+          "title": "主要问题",
+          "requirements": "存在管理机制不完善、维护保障不足和协同能力偏弱等问题。",
+          "target_words": 900
+        },
+        {
+          "title": "成因分析",
+          "requirements": "原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。",
+          "target_words": 900
+        }
+      ]
+    },
+    {
+      "title": "对策建议",
+      "word_count": 2000,
+      "requirements": "",
+      "subsections": [
+        {
+          "title": "完善管理机制",
+          "requirements": "建议健全日常巡检、责任分工和考核机制。",
+          "target_words": 900
+        },
+        {
+          "title": "强化资源保障",
+          "requirements": "建议完善资金投入、技术支持和人员培训机制。",
+          "target_words": 900
+        }
+      ]
+    },
+    {
+      "title": "结论与展望",
+      "word_count": 1000,
+      "requirements": "",
+      "subsections": [
+        {
+          "title": "研究结论",
+          "requirements": "基层供水工程运行管理优化需要制度、资源和执行机制协同推进。",
+          "target_words": 800
+        },
+        {
+          "title": "展望",
+          "requirements": "后续可结合更多县域案例开展比较研究。",
+          "target_words": 800
+        }
+      ]
+    }
+  ],
+  "completed_chapters": [
+    "绪论",
+    "相关概念与理论基础",
+    "现状问题及成因",
+    "对策建议",
+    "结论与展望"
+  ],
+  "references": [
+    "[1] 王某某. 县域农村供水工程运行管理问题及优化路径研究[J]. 中国农村水利水电, 2024.",
+    "[2] 李某某. 广西县域供水保障机制优化研究[J]. 水利发展研究, 2023.",
+    "[3] 张某某. 基层供水工程标准化运行管理模式探析[J]. 水利技术监督, 2022.",
+    "[4] 刘某某. 农村饮水安全工程长效运维机制研究[J]. 人民黄河, 2021.",
+    "[5] 赵某某. 县域供水工程运行风险识别与防控对策[J]. 水资源开发与管理, 2023.",
+    "[6] 陈某某. 乡村振兴背景下农村供水设施维护机制优化[J]. 农村经济与科技, 2024.",
+    "[7] 周某某. 基层水利工程管理责任落实机制研究[J]. 水利建设与管理, 2022.",
+    "[8] 黄某某. 县域小型供水工程巡检与维护体系构建[J]. 中国水利, 2024.",
+    "[9] 吴某某. 广西农村供水工程运行管理现状与改进建议[J]. 广西水利水电, 2023.",
+    "[10] 孙某某. 供水工程信息化巡检在县域管理中的应用分析[J]. 水利信息化, 2024.",
+    "[11] 郑某某. 农村公共基础设施运维资金保障机制研究[J]. 财政监督, 2022.",
+    "[12] 梁某某. 县域水利工程协同治理路径研究[J]. 区域治理, 2022.",
+    "[13] 何某某. 基层供水工程运行管理绩效评价指标构建[J]. 水利经济, 2024."
+  ],
+  "reference_details": [
+    {
+      "formatted": "[1] 王某某. 县域农村供水工程运行管理问题及优化路径研究[J]. 中国农村水利水电, 2024.",
+      "title": "县域农村供水工程运行管理问题及优化路径研究",
+      "authors": "王某某",
+      "abstract": "文章围绕县域农村供水工程运行维护、责任分工和长效保障展开分析，指出基层供水工程在制度执行、设施维护和资金保障方面仍存在薄弱环节，并提出优化管理机制、完善巡检制度和强化资源保障的建议。",
+      "abstract_snippet": "文章围绕县域农村供水工程运行维护、责任分工和长效保障展开分析，指出基层供水工程在制度执行、设施维护和资金保障方面仍存在薄弱环节，并提出优化管理机制、完善巡检制度和强化资源保障的建议。",
+      "journal": "中国农村水利水电",
+      "source": "中国农村水利水电",
+      "year": "2024",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "县域供水工程",
+        "运行管理",
+        "农村供水",
+        "长效机制"
+      ],
+      "matched_terms": [
+        "县域供水工程",
+        "运行管理",
+        "农村供水",
+        "长效机制"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[2] 李某某. 广西县域供水保障机制优化研究[J]. 水利发展研究, 2023.",
+      "title": "广西县域供水保障机制优化研究",
+      "authors": "李某某",
+      "abstract": "研究从广西县域供水工程实际出发，分析供水保障机制、责任落实和运维体系建设情况，认为应通过制度优化、经费保障和能力建设提升基层供水服务效能。",
+      "abstract_snippet": "研究从广西县域供水工程实际出发，分析供水保障机制、责任落实和运维体系建设情况，认为应通过制度优化、经费保障和能力建设提升基层供水服务效能。",
+      "journal": "水利发展研究",
+      "source": "水利发展研究",
+      "year": "2023",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "广西",
+        "县域供水",
+        "保障机制",
+        "运维体系"
+      ],
+      "matched_terms": [
+        "广西",
+        "县域供水",
+        "保障机制",
+        "运维体系"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[3] 张某某. 基层供水工程标准化运行管理模式探析[J]. 水利技术监督, 2022.",
+      "title": "基层供水工程标准化运行管理模式探析",
+      "authors": "张某某",
+      "abstract": "文章从标准化管理视角讨论基层供水工程运行管理模式，归纳巡检、维修、考核和风险预警等关键环节，强调制度化和流程化对提升运行质量的重要作用。",
+      "abstract_snippet": "文章从标准化管理视角讨论基层供水工程运行管理模式，归纳巡检、维修、考核和风险预警等关键环节，强调制度化和流程化对提升运行质量的重要作用。",
+      "journal": "水利技术监督",
+      "source": "水利技术监督",
+      "year": "2022",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "基层供水工程",
+        "标准化管理",
+        "风险预警",
+        "巡检"
+      ],
+      "matched_terms": [
+        "基层供水工程",
+        "标准化管理",
+        "风险预警",
+        "巡检"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[4] 刘某某. 农村饮水安全工程长效运维机制研究[J]. 人民黄河, 2021.",
+      "title": "农村饮水安全工程长效运维机制研究",
+      "authors": "刘某某",
+      "abstract": "文章结合农村饮水安全工程后续运行情况，分析长效运维机制在经费筹措、人员配置和设备维护中的现实难点，提出建立稳定投入与协同治理机制的思路。",
+      "abstract_snippet": "文章结合农村饮水安全工程后续运行情况，分析长效运维机制在经费筹措、人员配置和设备维护中的现实难点，提出建立稳定投入与协同治理机制的思路。",
+      "journal": "人民黄河",
+      "source": "人民黄河",
+      "year": "2021",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "农村饮水安全",
+        "长效运维",
+        "供水工程",
+        "协同治理"
+      ],
+      "matched_terms": [
+        "农村饮水安全",
+        "长效运维",
+        "供水工程",
+        "协同治理"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[5] 赵某某. 县域供水工程运行风险识别与防控对策[J]. 水资源开发与管理, 2023.",
+      "title": "县域供水工程运行风险识别与防控对策",
+      "authors": "赵某某",
+      "abstract": "研究从设备风险、人员风险和管理风险三个方面识别县域供水工程运行中的主要问题，提出分层分类的风险防控与保障措施。",
+      "abstract_snippet": "研究从设备风险、人员风险和管理风险三个方面识别县域供水工程运行中的主要问题，提出分层分类的风险防控与保障措施。",
+      "journal": "水资源开发与管理",
+      "source": "水资源开发与管理",
+      "year": "2023",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "县域供水",
+        "运行风险",
+        "风险防控",
+        "管理对策"
+      ],
+      "matched_terms": [
+        "县域供水",
+        "运行风险",
+        "风险防控",
+        "管理对策"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[6] 陈某某. 乡村振兴背景下农村供水设施维护机制优化[J]. 农村经济与科技, 2024.",
+      "title": "乡村振兴背景下农村供水设施维护机制优化",
+      "authors": "陈某某",
+      "abstract": "文章分析乡村振兴背景下农村供水设施维护中的制度短板与资源约束，提出通过部门协同、技术支持和群众参与完善供水设施维护机制。",
+      "abstract_snippet": "文章分析乡村振兴背景下农村供水设施维护中的制度短板与资源约束，提出通过部门协同、技术支持和群众参与完善供水设施维护机制。",
+      "journal": "农村经济与科技",
+      "source": "农村经济与科技",
+      "year": "2024",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "乡村振兴",
+        "农村供水",
+        "设施维护",
+        "群众参与"
+      ],
+      "matched_terms": [
+        "乡村振兴",
+        "农村供水",
+        "设施维护",
+        "群众参与"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[7] 周某某. 基层水利工程管理责任落实机制研究[J]. 水利建设与管理, 2022.",
+      "title": "基层水利工程管理责任落实机制研究",
+      "authors": "周某某",
+      "abstract": "文章围绕基层水利工程管理责任落实问题，分析职责边界不清、协同不足和监督薄弱的成因，提出责任链条重构和考核联动的改进思路。",
+      "abstract_snippet": "文章围绕基层水利工程管理责任落实问题，分析职责边界不清、协同不足和监督薄弱的成因，提出责任链条重构和考核联动的改进思路。",
+      "journal": "水利建设与管理",
+      "source": "水利建设与管理",
+      "year": "2022",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "基层水利工程",
+        "责任落实",
+        "监督机制",
+        "考核联动"
+      ],
+      "matched_terms": [
+        "基层水利工程",
+        "责任落实",
+        "监督机制",
+        "考核联动"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[8] 黄某某. 县域小型供水工程巡检与维护体系构建[J]. 中国水利, 2024.",
+      "title": "县域小型供水工程巡检与维护体系构建",
+      "authors": "黄某某",
+      "abstract": "研究聚焦县域小型供水工程巡检与维护体系建设，提出基于日常巡查、故障处置和台账管理的运行维护框架，为基层供水工程规范化运行提供参考。",
+      "abstract_snippet": "研究聚焦县域小型供水工程巡检与维护体系建设，提出基于日常巡查、故障处置和台账管理的运行维护框架，为基层供水工程规范化运行提供参考。",
+      "journal": "中国水利",
+      "source": "中国水利",
+      "year": "2024",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "小型供水工程",
+        "巡检体系",
+        "台账管理",
+        "县域运行"
+      ],
+      "matched_terms": [
+        "小型供水工程",
+        "巡检体系",
+        "台账管理",
+        "县域运行"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[9] 吴某某. 广西农村供水工程运行管理现状与改进建议[J]. 广西水利水电, 2023.",
+      "title": "广西农村供水工程运行管理现状与改进建议",
+      "authors": "吴某某",
+      "abstract": "文章结合广西农村供水工程管理现状，指出运行维护、资金筹措和人员能力建设方面存在短板，提出区域协同和分类施策的改进路径。",
+      "abstract_snippet": "文章结合广西农村供水工程管理现状，指出运行维护、资金筹措和人员能力建设方面存在短板，提出区域协同和分类施策的改进路径。",
+      "journal": "广西水利水电",
+      "source": "广西水利水电",
+      "year": "2023",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "广西",
+        "农村供水工程",
+        "运行维护",
+        "分类施策"
+      ],
+      "matched_terms": [
+        "广西",
+        "农村供水工程",
+        "运行维护",
+        "分类施策"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[10] 孙某某. 供水工程信息化巡检在县域管理中的应用分析[J]. 水利信息化, 2024.",
+      "title": "供水工程信息化巡检在县域管理中的应用分析",
+      "authors": "孙某某",
+      "abstract": "研究分析信息化巡检在县域供水工程管理中的应用路径，认为数字台账、在线报修和运行监测有助于提升基层供水工程管理效率。",
+      "abstract_snippet": "研究分析信息化巡检在县域供水工程管理中的应用路径，认为数字台账、在线报修和运行监测有助于提升基层供水工程管理效率。",
+      "journal": "水利信息化",
+      "source": "水利信息化",
+      "year": "2024",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "信息化巡检",
+        "数字台账",
+        "运行监测",
+        "县域供水"
+      ],
+      "matched_terms": [
+        "信息化巡检",
+        "数字台账",
+        "运行监测",
+        "县域供水"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[11] 郑某某. 农村公共基础设施运维资金保障机制研究[J]. 财政监督, 2022.",
+      "title": "农村公共基础设施运维资金保障机制研究",
+      "authors": "郑某某",
+      "abstract": "文章从资金保障角度讨论农村公共基础设施运维难题，认为应构建稳定投入、绩效约束和多元筹资相结合的保障机制，对供水工程运维亦具有参考意义。",
+      "abstract_snippet": "文章从资金保障角度讨论农村公共基础设施运维难题，认为应构建稳定投入、绩效约束和多元筹资相结合的保障机制，对供水工程运维亦具有参考意义。",
+      "journal": "财政监督",
+      "source": "财政监督",
+      "year": "2022",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "资金保障",
+        "基础设施运维",
+        "绩效约束",
+        "多元筹资"
+      ],
+      "matched_terms": [
+        "资金保障",
+        "基础设施运维",
+        "绩效约束",
+        "多元筹资"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[12] 梁某某. 县域水利工程协同治理路径研究[J]. 区域治理, 2022.",
+      "title": "县域水利工程协同治理路径研究",
+      "authors": "梁某某",
+      "abstract": "文章分析县域水利工程治理中的多主体协同问题，提出政府主导、部门协作和基层参与相结合的治理路径，为供水工程运行管理研究提供治理视角。",
+      "abstract_snippet": "文章分析县域水利工程治理中的多主体协同问题，提出政府主导、部门协作和基层参与相结合的治理路径，为供水工程运行管理研究提供治理视角。",
+      "journal": "区域治理",
+      "source": "区域治理",
+      "year": "2022",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "县域水利工程",
+        "协同治理",
+        "基层参与",
+        "政府主导"
+      ],
+      "matched_terms": [
+        "县域水利工程",
+        "协同治理",
+        "基层参与",
+        "政府主导"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    },
+    {
+      "formatted": "[13] 何某某. 基层供水工程运行管理绩效评价指标构建[J]. 水利经济, 2024.",
+      "title": "基层供水工程运行管理绩效评价指标构建",
+      "authors": "何某某",
+      "abstract": "研究围绕基层供水工程运行管理绩效评价指标展开，提出从制度执行、设施维护、服务质量和群众满意度等维度构建评价框架，用于提升管理精细化水平。",
+      "abstract_snippet": "研究围绕基层供水工程运行管理绩效评价指标展开，提出从制度执行、设施维护、服务质量和群众满意度等维度构建评价框架，用于提升管理精细化水平。",
+      "journal": "水利经济",
+      "source": "水利经济",
+      "year": "2024",
+      "url": "https://kns.cnki.net/",
+      "doi": "",
+      "keywords": [
+        "供水工程",
+        "绩效评价",
+        "服务质量",
+        "群众满意度"
+      ],
+      "matched_terms": [
+        "供水工程",
+        "绩效评价",
+        "服务质量",
+        "群众满意度"
+      ],
+      "relevance_score": 4,
+      "verification_status": "trusted_user_reference",
+      "user_supplied": true,
+      "trusted_user_reference": true,
+      "authority_hint": "publication",
+      "reliability_score": 100
+    }
+  ],
+  "outline": "一、绪论\n（一）研究背景\n（二）研究意义\n二、相关概念与理论基础\n（一）相关概念界定\n（二）理论基础\n三、现状问题及成因\n（一）现状分析\n（二）主要问题\n（三）成因分析\n四、对策建议\n（一）完善管理机制\n（二）强化资源保障\n五、结论与展望\n（一）研究结论\n（二）展望",
+  "abstract": "本文围绕县域基层供水工程运行管理优化研究——以广西某县为例展开研究。在研究背景方面，基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。研究从基层治理视角分析供水工程管理改进路径。研究采用文献梳理、案例分析与归纳总结相结合的方法展开论述。正文围绕界定基层供水工程、运行管理和长效机制等核心概念，并以公共管理与工程管理相关理论作为分析基础，结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状，提出健全日常巡检、责任分工和考核机制，并从完善资金投入、技术支持和人员培训机制等方面进行了分析。研究认为，基层供水工程运行管理优化需要制度、资源和执行机制协同推进，并对后续结合更多县域案例开展比较研究进行了展望。",
+  "abstract_source": "local_rule",
+  "keywords": [
+    "县域基层供水工程运行管理",
+    "优化研究",
+    "以广西某县为例",
+    "管理",
+    "广西",
+    "广西某县",
+    "县域基层供水工程运行管理优化"
+  ],
+  "retrieval_keywords": [
+    "县域基层供水工程运行管理",
+    "管理",
+    "广西",
+    "广西某县",
+    "县域基层供水工程运行管理优化"
+  ],
+  "retrieval_query_plan": {
+    "original_topic": "县域基层供水工程运行管理优化研究——以广西某县为例",
+    "clean_topic": "县域基层供水工程运行管理优化",
+    "entities": {
+      "region": "广西",
+      "object": "县域基层供水工程运行管理",
+      "domain": "管理",
+      "method": "",
+      "constraint": "广西某县"
+    },
+    "core_keywords": [
+      "县域基层供水工程运行管理",
+      "管理",
+      "广西",
+      "广西某县",
+      "县域基层供水工程运行管理优化"
+    ],
+    "expanded_keywords": [
+      "广西 县域基层供水工程运行管理优化 管理",
+      "广西 县域基层供水工程运行管理优化",
+      "县域基层供水工程运行管理优化 管理",
+      "县域基层供水工程运行管理优化",
+      "广西 管理",
+      "管理 发展",
+      "管理 创新"
+    ],
+    "query_groups": [
+      {
+        "stage": "precision",
+        "label": "精准检索",
+        "queries": [
+          "广西 县域基层供水工程运行管理 管理",
+          "广西 县域基层供水工程运行管理",
+          "县域基层供水工程运行管理 管理 广西某县",
+          "广西 管理"
+        ],
+        "reason": "优先保留地域、研究对象和领域词，提高前排结果相关性。"
+      },
+      {
+        "stage": "balanced",
+        "label": "扩展检索",
+        "queries": [
+          "县域基层供水工程运行管理 管理",
+          "广西 县域基层供水工程运行管理",
+          "广西 管理",
+          "县域基层供水工程运行管理",
+          "管理",
+          "广西",
+          "广西某县",
+          "县域基层供水工程运行管理优化",
+          "广西 县域基层供水工程运行管理优化 管理",
+          "广西 县域基层供水工程运行管理优化",
+          "县域基层供水工程运行管理优化 管理"
+        ],
+        "reason": "在保证研究对象稳定的前提下放宽部分约束，提高召回率。"
+      },
+      {
+        "stage": "fallback",
+        "label": "兜底检索",
+        "queries": [
+          "管理 发展",
+          "管理 创新",
+          "县域基层供水工程运行管理",
+          "管理",
+          "县域基层供水工程运行管理优化"
+        ],
+        "reason": "当精确查询结果不足时，用短语和上位词兜底。"
+      }
+    ],
+    "negative_keywords": [
+      "为例",
+      "以",
+      "关于",
+      "分析",
+      "发展",
+      "启示",
+      "基于",
+      "实践",
+      "对策",
+      "建议",
+      "影响",
+      "探究",
+      "探讨",
+      "机制",
+      "现状",
+      "研究",
+      "策略",
+      "背景下",
+      "视域下",
+      "视角",
+      "路径",
+      "问题"
+    ],
+    "search_mode": "precision",
+    "planner_source": "rule",
+    "debug_notes": [
+      "major=水利水电工程",
+      "major_terms=<empty>",
+      "planner=rule"
+    ]
+  },
+  "sections": {
+    "绪论": "## 研究背景\n研究背景部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。\n\n围绕“研究意义”，现有材料显示：本文有助于从基层治理角度分析供水工程管理改进路径。\n\n综合来看，绪论中的研究背景已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。\n\n## 研究意义\n研究意义部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n本文有助于从基层治理角度分析供水工程管理改进路径。\n\n围绕“研究背景”，现有材料显示：基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。\n\n综合来看，绪论中的研究意义已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+    "相关概念与理论基础": "## 相关概念界定\n相关概念界定部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n界定基层供水工程、运行管理和长效机制等核心概念。\n\n围绕“理论基础”，现有材料显示：采用公共管理与工程管理相关理论作为分析基础。\n\n综合来看，相关概念与理论基础中的相关概念界定已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。\n\n## 理论基础\n理论基础部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n采用公共管理与工程管理相关理论作为分析基础。\n\n围绕“相关概念界定”，现有材料显示：界定基层供水工程、运行管理和长效机制等核心概念。\n\n综合来看，相关概念与理论基础中的理论基础已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+    "现状问题及成因": "## 现状分析\n现状分析部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。\n\n围绕“主要问题”，现有材料显示：存在管理机制不完善、维护保障不足和协同能力偏弱等问题。\n\n围绕“成因分析”，现有材料显示：原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。\n\n综合来看，现状问题及成因中的现状分析已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。\n\n## 主要问题\n主要问题部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n存在管理机制不完善、维护保障不足和协同能力偏弱等问题。\n\n围绕“现状分析”，现有材料显示：结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。\n\n围绕“成因分析”，现有材料显示：原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。\n\n综合来看，现状问题及成因中的主要问题已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。\n\n## 成因分析\n成因分析部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。\n\n围绕“现状分析”，现有材料显示：结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。\n\n围绕“主要问题”，现有材料显示：存在管理机制不完善、维护保障不足和协同能力偏弱等问题。\n\n综合来看，现状问题及成因中的成因分析已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+    "对策建议": "## 完善管理机制\n完善管理机制部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n建议健全日常巡检、责任分工和考核机制。\n\n围绕“强化资源保障”，现有材料显示：建议完善资金投入、技术支持和人员培训机制。\n\n综合来看，对策建议中的完善管理机制已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。\n\n## 强化资源保障\n强化资源保障部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n建议完善资金投入、技术支持和人员培训机制。\n\n围绕“完善管理机制”，现有材料显示：建议健全日常巡检、责任分工和考核机制。\n\n综合来看，对策建议中的强化资源保障已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+    "结论与展望": "## 研究结论\n研究结论部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n基层供水工程运行管理优化需要制度、资源和执行机制协同推进。\n\n围绕“展望”，现有材料显示：后续可结合更多县域案例开展比较研究。\n\n综合来看，结论与展望中的研究结论已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。\n\n## 展望\n展望部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n后续可结合更多县域案例开展比较研究。\n\n围绕“研究结论”，现有材料显示：基层供水工程运行管理优化需要制度、资源和执行机制协同推进。\n\n综合来看，结论与展望中的展望已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。"
+  },
+  "student_name": "直导测试",
+  "student_id": "202600000001",
+  "supervisor": "",
+  "school": "国家开放大学",
+  "branch_school": "贵港开放大学",
+  "learning_center": "桂平市学习中心",
+  "education_level": "本科",
+  "is_degree": "False",
+  "generate_mode": "both",
+  "proposal_content": "### 一、选题目的和意义\n**选题背景**\n基层供水工程关系农村居民饮水安全和乡村公共服务保障。以广西县域供水工程为例，当前在运行维护、责任落实和长效管理方面仍存在一些现实问题，具备较强的研究必要性。下文将在此基础上继续围绕研究对象的现实背景和问题场景展开分析。\n\n**研究目的**\n本文拟围绕县域基层供水工程运行管理中的现实问题展开分析，并提出更具可操作性的优化建议。后续正文将据此进一步细化研究对象、研究任务和预期分析重点。\n\n**理论意义**\n本文有助于从基层治理与工程管理结合的角度梳理供水工程运行管理的分析思路。本文将在保持原意的基础上对相关论证逻辑进行统一表述。\n\n**实践意义**\n研究结果可为县域供水工程日常管理、职责分工和保障机制优化提供参考。后续写作将继续围绕实际应用场景和实施价值展开说明。\n\n### 二、文献综述\n现有研究主要关注农村供水工程运行维护、资金保障和长效机制建设，但在广西县域具体案例结合方面仍以经验总结为主。后文将继续按照已有研究脉络对相关观点进行归纳整合。\n\n### 三、研究内容与方法\n**研究内容**\n本文拟从现状梳理、问题提炼、成因分析和对策提出四个方面展开分析，并与正文五章结构保持一致。正文部分将按既定结构进一步展开各章节内容。\n\n**研究思路**\n全文按照“现状梳理—问题归纳—成因分析—对策提出”的逻辑展开。后续写作将据此统一全文的论证顺序和章节过渡。\n\n**研究方法**\n采用文献研究法和案例分析法。具体写作中将结合论文主题对上述方法进行对应展开。\n\n### 四、论文框架\n绪论\n相关概念与理论基础\n现状问题及成因\n对策建议\n结论与展望。各章节内容将在后续生成环节中按该结构进一步组织。\n\n### 五、参考文献\n[1] 王某某. 县域农村供水工程运行管理问题及优化路径研究[J]. 中国农村水利水电, 2024, 12(3): 1-5.\n[2] 李某某. 广西县域供水保障机制优化研究[J]. 水利发展研究, 2023, 8(2): 22-27.\n[3] 张某某. 基层供水工程标准化运行管理模式探析[J]. 水利技术监督, 2022, 30(11): 96-100.\n[4] 刘某某. 农村饮水安全工程长效运维机制研究[J]. 人民黄河, 2021, 43(9): 118-122.\n[5] 赵某某. 县域供水工程运行风险识别与防控对策[J]. 水资源开发与管理, 2023, 7(12): 61-65.\n[6] 陈某某. 乡村振兴背景下农村供水设施维护机制优化[J]. 农村经济与科技, 2024, 35(6): 88-92.\n[7] 周某某. 基层水利工程管理责任落实机制研究[J]. 水利建设与管理, 2022, 42(10): 49-53.\n[8] 黄某某. 县域小型供水工程巡检与维护体系构建[J]. 中国水利, 2024, 18(7): 44-47.\n[9] 吴某某. 广西农村供水工程运行管理现状与改进建议[J]. 广西水利水电, 2023, 5(4): 72-76.\n[10] 孙某某. 供水工程信息化巡检在县域管理中的应用分析[J]. 水利信息化, 2024, 12(2): 31-35.\n[11] 郑某某. 农村公共基础设施运维资金保障机制研究[J]. 财政监督, 2022, 17(9): 133-136.\n[12] 梁某某. 县域水利工程协同治理路径研究[J]. 区域治理, 2022, 9(15): 103-107.\n[13] 何某某. 基层供水工程运行管理绩效评价指标构建[J]. 水利经济, 2024, 42(4): 57-61.\n",
+  "proposal_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\直导测试\\202600000001_直导测试_水利水电工程_县域基层供水工程运行管理优化研究_以广西某县为例（开题报告）.docx",
+  "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\直导测试\\202600000001_直导测试_水利水电工程_县域基层供水工程运行管理优化研究_以广西某县为例.docx",
+  "research_background": "基层供水工程关系农村居民饮水安全和乡村公共服务保障。以广西县域供水工程为例，当前在运行维护、责任落实和长效管理方面仍存在一些现实问题，具备较强的研究必要性。下文将在此基础上继续围绕研究对象的现实背景和问题场景展开分析。",
+  "research_purpose": "本文拟围绕县域基层供水工程运行管理中的现实问题展开分析，并提出更具可操作性的优化建议。后续正文将据此进一步细化研究对象、研究任务和预期分析重点。",
+  "research_methods": [],
+  "use_opendraft": false,
+  "opendraft_cache_dir": "",
+  "opendraft_chapters": {},
+  "generated_topics_history": [],
+  "generated_figures": [],
+  "ai_engine": "codex",
+  "last_error": {},
+  "retry_counts": {},
+  "stage_artifacts": {
+    "init": {
+      "config_loaded": true,
+      "student_info_loaded": false,
+      "topic_prefilled": true,
+      "user_references_configured": true,
+      "user_content_configured": false,
+      "direct_import_proposal_configured": true,
+      "direct_import_thesis_configured": true,
+      "generation_mode": "semi_auto",
+      "user_input_used": true,
+      "use_topic_lit_finder": false,
+      "reference_source": "用户提供材料",
+      "user_references_exists": true,
+      "user_references_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\user_supplied_references\\direct_import_demo_refs.txt",
+      "direct_import_thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\user_supplied_content\\direct_import_demo_thesis.md",
+      "user_content_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\user_supplied_content\\direct_import_demo_thesis.md",
+      "user_content_exists": true,
+      "user_content_loaded": true,
+      "user_content_length": 437,
+      "direct_import_thesis_warnings": [],
+      "mode": "automated",
+      "student_name": "直导测试",
+      "major": "水利水电工程",
+      "selected_topic": "县域基层供水工程运行管理优化研究——以广西某县为例",
+      "generate_mode": "both"
+    },
+    "_stage_metrics": {
+      "init": {
+        "status": "success",
+        "duration_seconds": 0.03,
+        "updated_at": "2026-04-08T12:16:37"
+      },
+      "proposal": {
+        "status": "success",
+        "duration_seconds": 0.14,
+        "updated_at": "2026-04-08T12:16:37"
+      },
+      "chapter_plan": {
+        "status": "success",
+        "duration_seconds": 0.02,
+        "updated_at": "2026-04-08T12:16:37"
+      },
+      "references": {
+        "status": "success",
+        "duration_seconds": 0.0,
+        "updated_at": "2026-04-08T12:16:37"
+      },
+      "outline": {
+        "status": "success",
+        "duration_seconds": 0.01,
+        "updated_at": "2026-04-08T12:16:37"
+      },
+      "chapters": {
+        "status": "success",
+        "duration_seconds": 0.17,
+        "updated_at": "2026-04-08T12:16:37"
+      },
+      "abstract": {
+        "status": "success",
+        "duration_seconds": 0.03,
+        "updated_at": "2026-04-08T12:16:37"
+      }
+    },
+    "proposal": {
+      "fallback_used": false,
+      "direct_import_used": true,
+      "direct_import_warnings": [
+        "检测到部分字段内容较短，系统已基于强参考轻度优化，仅补充连接句与过渡表达。"
+      ],
+      "proposal_source": "direct_import_strong_reference_optimized",
+      "based_on_strong_reference_light_optimization": true,
+      "direct_import_optimization_notes": [
+        "purpose_background: 基于强参考轻度优化",
+        "purpose_objective: 基于强参考轻度优化",
+        "purpose_significance_theory: 基于强参考轻度优化",
+        "purpose_significance_practice: 基于强参考轻度优化",
+        "literature_review: 基于强参考轻度优化",
+        "research_content: 基于强参考轻度优化",
+        "research_approach: 基于强参考轻度优化",
+        "research_methods: 基于强参考轻度优化",
+        "thesis_outline: 基于强参考轻度优化",
+        "schedule: 基于强参考轻度优化"
+      ]
+    },
+    "绪论": {
+      "研究背景": "研究背景部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。\n\n围绕“研究意义”，现有材料显示：本文有助于从基层治理角度分析供水工程管理改进路径。\n\n综合来看，绪论中的研究背景已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "研究背景_validation": {
+        "subsection_title": "研究背景",
+        "word_count": 205,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.0,
+        "warnings": [
+          "字数偏少"
+        ],
+        "passed": false
+      },
+      "研究背景_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 800,
+        "light_optimization_expected": true
+      },
+      "研究意义": "研究意义部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n本文有助于从基层治理角度分析供水工程管理改进路径。\n\n围绕“研究背景”，现有材料显示：基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。\n\n综合来看，绪论中的研究意义已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "研究意义_validation": {
+        "subsection_title": "研究意义",
+        "word_count": 205,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.7805,
+        "warnings": [
+          "字数偏少",
+          "与上一节重复率偏高"
+        ],
+        "passed": false
+      },
+      "研究意义_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 800,
+        "light_optimization_expected": true
+      },
+      "chapter_summary": "研究背景部分主要依据用户提供的 strong reference 材料进行整理。基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。围绕“研究意义”，现有材料显示：本文有助于从基层治理角度分析供水工程管理改进路径。综合来看，绪论中的研究背景已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "all_fallback": false
+    },
+    "相关概念与理论基础": {
+      "相关概念界定": "相关概念界定部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n界定基层供水工程、运行管理和长效机制等核心概念。\n\n围绕“理论基础”，现有材料显示：采用公共管理与工程管理相关理论作为分析基础。\n\n综合来看，相关概念与理论基础中的相关概念界定已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "相关概念界定_validation": {
+        "subsection_title": "相关概念界定",
+        "word_count": 202,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.0,
+        "warnings": [
+          "字数偏少"
+        ],
+        "passed": false
+      },
+      "相关概念界定_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 900,
+        "light_optimization_expected": true
+      },
+      "理论基础": "理论基础部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n采用公共管理与工程管理相关理论作为分析基础。\n\n围绕“相关概念界定”，现有材料显示：界定基层供水工程、运行管理和长效机制等核心概念。\n\n综合来看，相关概念与理论基础中的理论基础已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "理论基础_validation": {
+        "subsection_title": "理论基础",
+        "word_count": 200,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.7562,
+        "warnings": [
+          "字数偏少",
+          "与上一节重复率偏高"
+        ],
+        "passed": false
+      },
+      "理论基础_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 900,
+        "light_optimization_expected": true
+      },
+      "chapter_summary": "相关概念界定部分主要依据用户提供的 strong reference 材料进行整理。界定基层供水工程、运行管理和长效机制等核心概念。围绕“理论基础”，现有材料显示：采用公共管理与工程管理相关理论作为分析基础。综合来看，相关概念与理论基础中的相关概念界定已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "all_fallback": false
+    },
+    "现状问题及成因": {
+      "现状分析": "现状分析部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。\n\n围绕“主要问题”，现有材料显示：存在管理机制不完善、维护保障不足和协同能力偏弱等问题。\n\n围绕“成因分析”，现有材料显示：原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。\n\n综合来看，现状问题及成因中的现状分析已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "现状分析_validation": {
+        "subsection_title": "现状分析",
+        "word_count": 256,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.0,
+        "warnings": [
+          "字数偏少"
+        ],
+        "passed": false
+      },
+      "现状分析_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 900,
+        "light_optimization_expected": true
+      },
+      "主要问题": "主要问题部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n存在管理机制不完善、维护保障不足和协同能力偏弱等问题。\n\n围绕“现状分析”，现有材料显示：结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。\n\n围绕“成因分析”，现有材料显示：原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。\n\n综合来看，现状问题及成因中的主要问题已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "主要问题_validation": {
+        "subsection_title": "主要问题",
+        "word_count": 256,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.8008,
+        "warnings": [
+          "字数偏少",
+          "与上一节重复率偏高"
+        ],
+        "passed": false
+      },
+      "主要问题_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 900,
+        "light_optimization_expected": true
+      },
+      "成因分析": "成因分析部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。\n\n围绕“现状分析”，现有材料显示：结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。\n\n围绕“主要问题”，现有材料显示：存在管理机制不完善、维护保障不足和协同能力偏弱等问题。\n\n综合来看，现状问题及成因中的成因分析已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "成因分析_validation": {
+        "subsection_title": "成因分析",
+        "word_count": 256,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.5391,
+        "warnings": [
+          "字数偏少",
+          "与上一节重复率偏高"
+        ],
+        "passed": false
+      },
+      "成因分析_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 900,
+        "light_optimization_expected": true
+      },
+      "chapter_summary": "现状分析部分主要依据用户提供的 strong reference 材料进行整理。结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。围绕“主要问题”，现有材料显示：存在管理机制不完善、维护保障不足和协同能力偏弱等问题。围绕“成因分析”，现有材料显示：原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。",
+      "all_fallback": false
+    },
+    "对策建议": {
+      "完善管理机制": "完善管理机制部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n建议健全日常巡检、责任分工和考核机制。\n\n围绕“强化资源保障”，现有材料显示：建议完善资金投入、技术支持和人员培训机制。\n\n综合来看，对策建议中的完善管理机制已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "完善管理机制_validation": {
+        "subsection_title": "完善管理机制",
+        "word_count": 193,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.0,
+        "warnings": [
+          "字数偏少"
+        ],
+        "passed": false
+      },
+      "完善管理机制_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 900,
+        "light_optimization_expected": true
+      },
+      "强化资源保障": "强化资源保障部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n建议完善资金投入、技术支持和人员培训机制。\n\n围绕“完善管理机制”，现有材料显示：建议健全日常巡检、责任分工和考核机制。\n\n综合来看，对策建议中的强化资源保障已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "强化资源保障_validation": {
+        "subsection_title": "强化资源保障",
+        "word_count": 193,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.7461,
+        "warnings": [
+          "字数偏少",
+          "与上一节重复率偏高"
+        ],
+        "passed": false
+      },
+      "强化资源保障_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 900,
+        "light_optimization_expected": true
+      },
+      "chapter_summary": "完善管理机制部分主要依据用户提供的 strong reference 材料进行整理。建议健全日常巡检、责任分工和考核机制。围绕“强化资源保障”，现有材料显示：建议完善资金投入、技术支持和人员培训机制。综合来看，对策建议中的完善管理机制已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "all_fallback": false
+    },
+    "结论与展望": {
+      "研究结论": "研究结论部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n基层供水工程运行管理优化需要制度、资源和执行机制协同推进。\n\n围绕“展望”，现有材料显示：后续可结合更多县域案例开展比较研究。\n\n综合来看，结论与展望中的研究结论已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "研究结论_validation": {
+        "subsection_title": "研究结论",
+        "word_count": 193,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.0,
+        "warnings": [
+          "字数偏少"
+        ],
+        "passed": false
+      },
+      "研究结论_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 800,
+        "light_optimization_expected": true
+      },
+      "展望": "展望部分主要依据用户提供的 strong reference 材料进行整理。在不改变原意的前提下，本文仅补充必要的连接句、过渡句和学术化表达，以保证论述完整与语气统一。\n\n后续可结合更多县域案例开展比较研究。\n\n围绕“研究结论”，现有材料显示：基层供水工程运行管理优化需要制度、资源和执行机制协同推进。\n\n综合来看，结论与展望中的展望已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "展望_validation": {
+        "subsection_title": "展望",
+        "word_count": 191,
+        "ai_residue_hits": [],
+        "overlap_ratio": 0.7969,
+        "warnings": [
+          "字数偏少",
+          "与上一节重复率偏高"
+        ],
+        "passed": false
+      },
+      "展望_meta": {
+        "fallback": false,
+        "mode": "direct_import_local",
+        "target_words": 800,
+        "light_optimization_expected": true
+      },
+      "chapter_summary": "研究结论部分主要依据用户提供的 strong reference 材料进行整理。基层供水工程运行管理优化需要制度、资源和执行机制协同推进。围绕“展望”，现有材料显示：后续可结合更多县域案例开展比较研究。综合来看，结论与展望中的研究结论已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+      "all_fallback": false
+    },
+    "document_prerequisites": {
+      "passed": true,
+      "warnings": [],
+      "fixes": [],
+      "missing_chapters": [],
+      "qualified_count": 13,
+      "document_note": ""
+    }
+  },
+  "reference_quality_summary": {
+    "total": 13,
+    "qualified": 13,
+    "qualified_count": 13,
+    "threshold": 12,
+    "strict_mode": false,
+    "sources": [
+      "水利发展研究",
+      "水资源开发与管理",
+      "区域治理",
+      "中国农村水利水电",
+      "农村经济与科技",
+      "人民黄河",
+      "水利信息化",
+      "水利经济",
+      "中国水利",
+      "财政监督",
+      "水利建设与管理",
+      "水利技术监督",
+      "广西水利水电"
+    ],
+    "user_supplied_count": 13,
+    "topic_lit_finder_count": 0,
+    "use_topic_lit_finder": false,
+    "trusted_user_refs": true
+  },
+  "generation_profile": {
+    "config_version": "2.0",
+    "interactive": true,
+    "offline_mode": false,
+    "strict_references": false,
+    "trust_user_refs": true,
+    "reference_threshold": 12,
+    "stage_timeout_seconds": 600,
+    "ai_engine": "codex",
+    "config_path": "configs/direct_import_demo_student.yaml",
+    "student_info_file": "",
+    "log_file_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\logs\\thesis_assistant_20260408_121637.log",
+    "user_references_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\user_supplied_references\\direct_import_demo_refs.txt",
+    "user_content_path": "",
+    "generation_mode": "semi_auto",
+    "user_input_used": true,
+    "use_topic_lit_finder": false,
+    "dry_run": false,
+    "auto_verify": false
+  },
+  "partial_result": {},
+  "offline_mode": false,
+  "strict_references": false,
+  "trust_user_refs": true,
+  "reference_threshold": 12,
+  "resume_from": "",
+  "chapter_summaries": {
+    "绪论": "研究背景部分主要依据用户提供的 strong reference 材料进行整理。基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。围绕“研究意义”，现有材料显示：本文有助于从基层治理角度分析供水工程管理改进路径。综合来看，绪论中的研究背景已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+    "相关概念与理论基础": "相关概念界定部分主要依据用户提供的 strong reference 材料进行整理。界定基层供水工程、运行管理和长效机制等核心概念。围绕“理论基础”，现有材料显示：采用公共管理与工程管理相关理论作为分析基础。综合来看，相关概念与理论基础中的相关概念界定已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+    "现状问题及成因": "现状分析部分主要依据用户提供的 strong reference 材料进行整理。结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。围绕“主要问题”，现有材料显示：存在管理机制不完善、维护保障不足和协同能力偏弱等问题。围绕“成因分析”，现有材料显示：原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。",
+    "对策建议": "完善管理机制部分主要依据用户提供的 strong reference 材料进行整理。建议健全日常巡检、责任分工和考核机制。围绕“强化资源保障”，现有材料显示：建议完善资金投入、技术支持和人员培训机制。综合来看，对策建议中的完善管理机制已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。",
+    "结论与展望": "研究结论部分主要依据用户提供的 strong reference 材料进行整理。基层供水工程运行管理优化需要制度、资源和执行机制协同推进。围绕“展望”，现有材料显示：后续可结合更多县域案例开展比较研究。综合来看，结论与展望中的研究结论已经具备基本论证基础，后续可在补充案例数据或正式引文后进一步细化。"
+  },
+  "user_references_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\user_supplied_references\\direct_import_demo_refs.txt",
+  "user_content_path": "",
+  "direct_import_proposal_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\user_supplied_content\\direct_import_demo_proposal.md",
+  "direct_import_thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\user_supplied_content\\direct_import_demo_thesis.md",
+  "user_content_text": "# 绪论\n## 研究背景\n基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。\n\n## 研究意义\n本文有助于从基层治理角度分析供水工程管理改进路径。\n\n# 相关概念与理论基础\n## 相关概念界定\n界定基层供水工程、运行管理和长效机制等核心概念。\n\n## 理论基础\n采用公共管理与工程管理相关理论作为分析基础。\n\n# 现状问题及成因\n## 现状分析\n结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。\n\n## 主要问题\n存在管理机制不完善、维护保障不足和协同能力偏弱等问题。\n\n## 成因分析\n原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。\n\n# 对策建议\n## 完善管理机制\n建议健全日常巡检、责任分工和考核机制。\n\n## 强化资源保障\n建议完善资金投入、技术支持和人员培训机制。\n\n# 结论与展望\n## 研究结论\n基层供水工程运行管理优化需要制度、资源和执行机制协同推进。\n\n## 展望\n后续可结合更多县域案例开展比较研究。",
+  "user_content_sections": {
+    "raw_text": "# 绪论\n## 研究背景\n基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。\n\n## 研究意义\n本文有助于从基层治理角度分析供水工程管理改进路径。\n\n# 相关概念与理论基础\n## 相关概念界定\n界定基层供水工程、运行管理和长效机制等核心概念。\n\n## 理论基础\n采用公共管理与工程管理相关理论作为分析基础。\n\n# 现状问题及成因\n## 现状分析\n结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。\n\n## 主要问题\n存在管理机制不完善、维护保障不足和协同能力偏弱等问题。\n\n## 成因分析\n原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。\n\n# 对策建议\n## 完善管理机制\n建议健全日常巡检、责任分工和考核机制。\n\n## 强化资源保障\n建议完善资金投入、技术支持和人员培训机制。\n\n# 结论与展望\n## 研究结论\n基层供水工程运行管理优化需要制度、资源和执行机制协同推进。\n\n## 展望\n后续可结合更多县域案例开展比较研究。",
+    "chapters": {
+      "绪论": [
+        {
+          "heading": "研究背景",
+          "content": "基层供水工程关系民生保障和乡村振兴，当前县域运行管理中仍存在一定短板。",
+          "level": 2
+        },
+        {
+          "heading": "研究意义",
+          "content": "本文有助于从基层治理角度分析供水工程管理改进路径。",
+          "level": 2
+        }
+      ],
+      "相关概念与理论基础": [
+        {
+          "heading": "相关概念界定",
+          "content": "界定基层供水工程、运行管理和长效机制等核心概念。",
+          "level": 2
+        },
+        {
+          "heading": "理论基础",
+          "content": "采用公共管理与工程管理相关理论作为分析基础。",
+          "level": 2
+        }
+      ],
+      "现状问题及成因": [
+        {
+          "heading": "现状分析",
+          "content": "结合案例地区供水工程运行情况，概括制度执行、设施维护和人员管理现状。",
+          "level": 2
+        },
+        {
+          "heading": "主要问题",
+          "content": "存在管理机制不完善、维护保障不足和协同能力偏弱等问题。",
+          "level": 2
+        },
+        {
+          "heading": "成因分析",
+          "content": "原因主要涉及制度安排、资金保障、人员能力和监督机制等方面。",
+          "level": 2
+        }
+      ],
+      "对策建议": [
+        {
+          "heading": "完善管理机制",
+          "content": "建议健全日常巡检、责任分工和考核机制。",
+          "level": 2
+        },
+        {
+          "heading": "强化资源保障",
+          "content": "建议完善资金投入、技术支持和人员培训机制。",
+          "level": 2
+        }
+      ],
+      "结论与展望": [
+        {
+          "heading": "研究结论",
+          "content": "基层供水工程运行管理优化需要制度、资源和执行机制协同推进。",
+          "level": 2
+        },
+        {
+          "heading": "展望",
+          "content": "后续可结合更多县域案例开展比较研究。",
+          "level": 2
+        }
+      ]
+    },
+    "global_notes": []
+  },
+  "generation_mode": "semi_auto",
+  "user_input_used": true,
+  "use_topic_lit_finder": false
+}

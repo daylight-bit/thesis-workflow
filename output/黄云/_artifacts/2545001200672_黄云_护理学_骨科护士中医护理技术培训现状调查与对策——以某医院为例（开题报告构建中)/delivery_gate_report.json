@@ -1,0 +1,575 @@
+{
+  "schema_version": 1,
+  "delivery_status": "formal_eligible",
+  "formal_requested": true,
+  "identity_complete": true,
+  "task_contract": {
+    "passed": true,
+    "failures": [],
+    "contract_hash": "5922c6df7b888f3d80be6ca908e30bb34268a08ca64a8bebb956b270c3c4e41c"
+  },
+  "task_package": {
+    "passed": true,
+    "failures": []
+  },
+  "structure_verification": {
+    "overall_result": "PASS",
+    "proposal_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\黄云\\2545001200672_黄云_护理学_骨科护士中医护理技术培训现状调查与对策——以某医院为例（开题报告构建中).docx",
+    "official_template_fingerprint": {
+      "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+      "table_shape": [
+        7,
+        4
+      ],
+      "grid_spans": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "row_heights": [
+        [
+          "435",
+          null
+        ],
+        [
+          "469",
+          null
+        ],
+        [
+          "438",
+          null
+        ],
+        [
+          "438",
+          null
+        ],
+        [
+          "482",
+          null
+        ],
+        [
+          "8270",
+          null
+        ],
+        [
+          "11869",
+          null
+        ]
+      ],
+      "labels": [
+        "学号",
+        "指导教师姓名",
+        "论文(设计)题目",
+        "题目来源",
+        "是否来自学生的岗位实践"
+      ],
+      "page": [
+        914400,
+        914400,
+        1143000,
+        1143000,
+        540385,
+        629920
+      ],
+      "note": true,
+      "title": true
+    },
+    "checks": [
+      {
+        "name": "proposal_document_exists",
+        "status": "PASS",
+        "message": "开题报告 Word 存在。"
+      },
+      {
+        "name": "official_template_integrity",
+        "status": "PASS",
+        "message": "官方基线模板指纹必须未发生变化；变更后须重新核对并更新回归样本。"
+      },
+      {
+        "name": "proposal_table_shape",
+        "status": "PASS",
+        "message": "主表必须保持官方 7×4 结构。"
+      },
+      {
+        "name": "proposal_table_merge_fingerprint",
+        "status": "PASS",
+        "message": "主表合并单元格必须与官方基线一致。"
+      },
+      {
+        "name": "proposal_info_row_height_fingerprint",
+        "status": "PASS",
+        "message": "顶部五行须保持官方高度并采用 WPS 兼容的最小高度规则。"
+      },
+      {
+        "name": "proposal_content_rows_auto_height",
+        "status": "PASS",
+        "message": "两块内容大行必须使用自动高度，避免内容截断。"
+      },
+      {
+        "name": "proposal_rows_allow_page_split",
+        "status": "PASS",
+        "message": "表格行必须允许跨页，避免 WPS 留出大块空白。"
+      },
+      {
+        "name": "proposal_content_cells_no_manual_page_break",
+        "status": "PASS",
+        "message": "两块内容区不得插入手工分页符，避免 WPS 将整行推到下一页。"
+      },
+      {
+        "name": "proposal_content_cells_no_page_break_before",
+        "status": "PASS",
+        "message": "两块内容区不得设置段前分页，避免 WPS 产生大面积空白。"
+      },
+      {
+        "name": "proposal_page_fingerprint",
+        "status": "PASS",
+        "message": "页边距、页眉和页脚距离必须与官方模板一致。"
+      },
+      {
+        "name": "proposal_no_top_spacer_paragraph",
+        "status": "PASS",
+        "message": "顶部机构栏与主表之间不得残留空白占位段落。"
+      },
+      {
+        "name": "proposal_approved_sample_top_layout",
+        "status": "PASS",
+        "message": "顶部标题、机构栏、主表和附页提示的衔接必须与两份手工修正版一致。"
+      },
+      {
+        "name": "proposal_required_labels",
+        "status": "PASS",
+        "message": "官方字段和勾选提示必须保留。"
+      },
+      {
+        "name": "proposal_note_retained",
+        "status": "PASS",
+        "message": "必须保留“注：不够可另加附页。”"
+      },
+      {
+        "name": "proposal_main_cell_one_complete",
+        "status": "PASS",
+        "message": "背景、目的、意义和研究内容必须完整写入主表第一内容区。"
+      },
+      {
+        "name": "proposal_main_cell_two_complete",
+        "status": "PASS",
+        "message": "基本思路、研究方法、进度和论文框架必须完整写入主表第二内容区。"
+      },
+      {
+        "name": "proposal_no_summary_only_delivery",
+        "status": "PASS",
+        "message": "主表不得只写摘要或“见续页”后留下大面积空白。"
+      },
+      {
+        "name": "proposal_title_matches_metadata",
+        "status": "PASS",
+        "message": "开题题目必须与元数据一致。"
+      },
+      {
+        "name": "proposal_student_id_matches_metadata",
+        "status": "PASS",
+        "message": "student_id 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_student_name_matches_metadata",
+        "status": "PASS",
+        "message": "student_name 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_major_matches_metadata",
+        "status": "PASS",
+        "message": "major 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_branch_school_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 branch_school，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_learning_center_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 learning_center，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_teacher_name_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 teacher_name，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_teacher_title_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 teacher_title，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_identity_header_exact",
+        "status": "PASS",
+        "message": "顶部机构、学习中心和专业栏必须与当前身份档案完全一致。"
+      },
+      {
+        "name": "proposal_identity_formal_eligible",
+        "status": "PASS",
+        "message": "正式版身份解析必须完整且无冲突。"
+      },
+      {
+        "name": "proposal_identity_values_left_aligned",
+        "status": "PASS",
+        "message": "学号、姓名、指导教师和职称值必须在各自单元格内无缩进左对齐。"
+      },
+      {
+        "name": "proposal_task_contract_valid",
+        "status": "PASS",
+        "message": "正式版必须存在未被篡改且与 Word 身份字段一致的任务合同。"
+      },
+      {
+        "name": "proposal_topic_source_checked",
+        "status": "PASS",
+        "message": "题目来源必须且只能勾选一项。"
+      },
+      {
+        "name": "proposal_practice_checked",
+        "status": "PASS",
+        "message": "岗位实践必须且只能勾选一项。"
+      },
+      {
+        "name": "proposal_required_content_sections",
+        "status": "PASS",
+        "message": "续页必须包含全部规定栏目。"
+      },
+      {
+        "name": "proposal_nursing_plan_language",
+        "status": "PASS",
+        "message": "护理学开题只能使用计划性、中性表述，不得预设调查结论："
+      },
+      {
+        "name": "proposal_nursing_no_intro_structure_heading",
+        "status": "PASS",
+        "message": "刘舒静老师要求护理学非学位开题报告不在绪论中单列“（四）论文结构安排”。"
+      },
+      {
+        "name": "proposal_background_three_paragraphs",
+        "status": "PASS",
+        "message": "选题背景至少应有三个实质段落。"
+      },
+      {
+        "name": "proposal_four_real_methods",
+        "status": "PASS",
+        "message": "必须列明四种实际采用的方法，不得虚写访谈或问卷。"
+      },
+      {
+        "name": "proposal_school_schedule_lock_required",
+        "status": "PASS",
+        "message": "已有学校/导师进度证据时必须绑定锁定进度表，禁止回退为项目默认日期或重新推算日期。"
+      },
+      {
+        "name": "proposal_locked_school_schedule",
+        "status": "PASS",
+        "message": "已获学校或导师认可的进度表必须逐字沿用；后续修订不得重新生成时间安排。"
+      },
+      {
+        "name": "proposal_outline_contains_headings_only",
+        "status": "PASS",
+        "message": "论文框架只能逐行列出与论文目录一致的一级、二级标题，不得加入章节说明或空泛套话。"
+      },
+      {
+        "name": "proposal_outline_matches_thesis",
+        "status": "PASS",
+        "message": "论文框架必须与对应论文目录逐章逐节一致。"
+      },
+      {
+        "name": "proposal_advisor_required_outline_headings",
+        "status": "PASS",
+        "message": "本次导师明确要求的章节必须完整进入论文框架。"
+      },
+      {
+        "name": "proposal_advisor_required_logic_chain",
+        "status": "PASS",
+        "message": "研究内容、基本思路和论文框架必须共同形成导师要求的完整逻辑链。"
+      },
+      {
+        "name": "proposal_no_example_location_leak",
+        "status": "PASS",
+        "message": "不得残留与当前学校档案不一致的历史机构值。"
+      },
+      {
+        "name": "proposal_no_placeholder",
+        "status": "PASS",
+        "message": "不得残留占位符。"
+      },
+      {
+        "name": "proposal_render_validation",
+        "status": "PASS",
+        "message": "必须完成实际 PDF 渲染且无空白页、溢出或遮挡。"
+      },
+      {
+        "name": "proposal_no_sparse_content_pages",
+        "status": "PASS",
+        "message": "实际渲染的每一页必须至少有三行可见内容，禁止只剩一两行文字和大面积空白。"
+      },
+      {
+        "name": "proposal_no_note_only_page",
+        "status": "PASS",
+        "message": "附页提示不得单独占用一整页。"
+      },
+      {
+        "name": "proposal_rendered_outline_complete",
+        "status": "PASS",
+        "message": "实际 PDF 必须完整显示论文框架的每一章、每一节。"
+      },
+      {
+        "name": "proposal_rendered_note_visible",
+        "status": "PASS",
+        "message": "实际 PDF 必须显示官方附页提示。"
+      }
+    ],
+    "warnings": [
+      "已确认题目超长，待老师确认"
+    ]
+  },
+  "dual_render": {
+    "schema_version": 1,
+    "passed": true,
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\黄云\\2545001200672_黄云_护理学_骨科护士中医护理技术培训现状调查与对策——以某医院为例（开题报告构建中).docx",
+    "wps": {
+      "available": true,
+      "success": true,
+      "backend": "wps_com",
+      "pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\黄云\\_artifacts\\2545001200672_黄云_护理学_骨科护士中医护理技术培训现状调查与对策——以某医院为例（开题报告构建中)\\wps_render.pdf",
+      "size_bytes": 122379,
+      "message": "WPS COM PDF export succeeded.",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 54,
+          "text_length": 1019,
+          "text": "广西开放大学\n本科毕业论文（设计）开题报告\n桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心专业：护理学\n学\n号\n2545001200672\n姓\n名\n黄云\n指导教师姓名\n刘舒静\n职称\n讲师\n论文(设计)题目\n骨科护士中医护理技术培训现状调查与对策——以某医院为例\n题目来源\nA．教师出题□\nB.学生自拟☑\n请在□处打“√”\n是否来自学生的\n岗位实践\nA．是☑\nB.否□\n1.论文选题目的和意义，论文研究的主要内容、基本思路和方法；\n论文选题的目的和意义\n选题背景：\n中医护理技术培训涉及理论知识、适用范围、操作步骤、安全核查和考核反馈\n等内容。若同时讨论多项技术、全部科室和患者效果，论文容易把培训组织、操\n作质量和临床评价混在一起，难以在有限篇幅内形成清楚结论，因此需要先限定\n培训对象和分析范围。\n本课题按导师意见聚焦某医院骨科护士，调查中医护理技术培训的组织与实施\n情况。研究内容只包括培训需求、课程安排、实操指导、安全要点、考核反馈和\n培训后支持，不评价具体技术对患者疼痛或康复效果的影响，从而使研究重点落\n在护理管理和岗位培训。\n调查依据中医护理相关规范、护理培训资料及能够合法取得的脱敏制度和课程\n材料。研究不预设参训人数、考核通过率或技术应用效果，所有现状判断均应有\n相应资料支撑，避免把培训活动报道直接等同于案例单位的实际培训成效。\n2.研究目的\n拟调查某医院骨科护士中医护理技术培训在需求识别、课程设置、实操指导、\n安全管理、考核反馈和培训后支持方面的现状，并从培训内容与骨科岗位衔接、\n实操指导和安全核查、考核反馈利用等方面分析可能存在的问题及原因，提出能\n够纳入护理培训计划和操作管理的改进对策。\n研究意义\n理论意义：从骨科护士这一具体对象出发，将中医护理技术培训分解为需求、\n课程、实操、安全和反馈环节，细化岗位培训质量管理的分析框架。\n实践意义：为医院护理管理部门制定分层培训内容、规范实操带教、设置安全\n核查项目和利用考核反馈改进课程提供参考。\n论文研究的主要内容、基本思路和方法\n研究内容\n（1）研究对象与范围：以某医院骨科护士中医护理技术培训为对象，调查培\n训组织与质量管理，不讨论多科室推广和患者治疗效果。\n（2）现状调查内容：从培训需求、课程结构、师资与实操带教、操作安全、\n考核方式、结果反馈和培训后支持等方面整理现有安排。\n（3）问题与原因分析：结合后续资料调查，拟从培训内容与骨科岗位任务衔",
+          "lines": [
+            "广西开放大学",
+            "本科毕业论文（设计）开题报告",
+            "桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心专业：护理学",
+            "学",
+            "号",
+            "2545001200672",
+            "姓",
+            "名",
+            "黄云",
+            "指导教师姓名",
+            "刘舒静",
+            "职称"
+          ],
+          "image_count": 0
+        },
+        {
+          "page_number": 2,
+          "line_count": 44,
+          "text_length": 1004,
+          "text": "接、实操练习和安全核查细化程度、考核反馈利用以及培训后支持等方面分析可\n能存在的问题及其原因。\n（4）对策设计：提出按岗位需求设置课程、建立操作要点和安全核查清单、\n强化分组实操带教、完善过程考核与反馈改进、提供培训后技术支持等措施。\n（5）研究重点：骨科护士培训需求与课程、实操和考核环节的对应关系。研\n究难点：在不使用未经证实的内部指标时，对培训现状作出有资料依据且不过度\n推断的分析。\n2.基本思路\n本文按照“限定骨科护士—确定培训调查维度—整理现状—分析问题与原因\n—提出对策”的路径展开。先依据中医护理规范和骨科护理岗位要求确定培训内\n容，再整理可合法取得的脱敏培训制度、课程材料、操作要点和考核项目；随后\n从需求、课程、实操、安全、考核和支持六个环节归纳现状与问题，分析计划制\n定、带教组织和反馈利用方面的原因，最后提出逐项对应的培训改进措施。\n3.研究方法\n（1）文献研究法：检索中医护理技术、骨科护理和护士岗位培训相关研究，归纳\n培训质量管理要点。\n（2）指南与规范文本分析法：整理中医护理技术操作与培训管理相关规范，明确\n安全和质量要求。\n（3）资料调查法：在获得允许后，对脱敏的培训计划、课程资料、操作清单和考\n核项目进行分类，了解培训设置情况。\n（4）流程分析法：按需求确认、课程实施、实操带教、考核反馈和培训后支持梳\n理培训流程，形成问题与对策对应关系。\n三、论文工作进度安排\n（1）8 月上旬—8 月21 日：确定选题，填写开题报告并上传综合实践平台，按照\n导师意见修改。\n（2）8 月下旬—9 月22 日：收集整理文献资料，设计调查提纲并开展资料收集，\n撰写论文初稿并上传平台。\n（3）9 月下旬—10 月24 日：按照导师意见修改，完成定稿；自行到知网或万方\n查重（重复率不超过30%），上传定稿和查重报告。\n（4）10 月下旬—12 月6 日：配合论文评审；初评80 分及以上者按要求参加答辩，\n答辩后上传答辩记录、修改稿和查重报告，等待终审。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n二、骨科护士中医护理技术培训现状调查设计\n（一）调查对象与范围\n（二）调查内容与评价维度\n（三）资料整理与质量控制\n三、某医院骨科护士中医护理技术培训现状及问题\n（一）培训需求与课程设置\n（二）实操带教与操作安全\n（三）考核反馈与培训后支持",
+          "lines": [
+            "接、实操练习和安全核查细化程度、考核反馈利用以及培训后支持等方面分析可",
+            "能存在的问题及其原因。",
+            "（4）对策设计：提出按岗位需求设置课程、建立操作要点和安全核查清单、",
+            "强化分组实操带教、完善过程考核与反馈改进、提供培训后技术支持等措施。",
+            "（5）研究重点：骨科护士培训需求与课程、实操和考核环节的对应关系。研",
+            "究难点：在不使用未经证实的内部指标时，对培训现状作出有资料依据且不过度",
+            "推断的分析。",
+            "2.基本思路",
+            "本文按照“限定骨科护士—确定培训调查维度—整理现状—分析问题与原因",
+            "—提出对策”的路径展开。先依据中医护理规范和骨科护理岗位要求确定培训内",
+            "容，再整理可合法取得的脱敏培训制度、课程材料、操作要点和考核项目；随后",
+            "从需求、课程、实操、安全、考核和支持六个环节归纳现状与问题，分析计划制"
+          ],
+          "image_count": 0
+        },
+        {
+          "page_number": 3,
+          "line_count": 12,
+          "text_length": 188,
+          "text": "（四）现有培训管理的主要问题\n四、骨科护士中医护理技术培训问题的原因分析\n（一）需求分析与课程更新机制不完善\n（二）实操带教和安全核查不够细化\n（三）考核结果与课程改进衔接不足\n五、改进骨科护士中医护理技术培训的对策\n（一）依据岗位需求设置分层课程\n（二）完善实操带教和安全核查清单\n（三）建立过程考核与反馈改进机制\n（四）加强培训后的技术支持\n六、结论\n注：不够可另加附页。",
+          "lines": [
+            "（四）现有培训管理的主要问题",
+            "四、骨科护士中医护理技术培训问题的原因分析",
+            "（一）需求分析与课程更新机制不完善",
+            "（二）实操带教和安全核查不够细化",
+            "（三）考核结果与课程改进衔接不足",
+            "五、改进骨科护士中医护理技术培训的对策",
+            "（一）依据岗位需求设置分层课程",
+            "（二）完善实操带教和安全核查清单",
+            "（三）建立过程考核与反馈改进机制",
+            "（四）加强培训后的技术支持",
+            "六、结论",
+            "注：不够可另加附页。"
+          ],
+          "image_count": 0
+        }
+      ]
+    },
+    "libreoffice": {
+      "available": true,
+      "passed": true,
+      "message": "未检测到空白编号页。",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 34,
+          "text_length": 572,
+          "lines": [
+            "广 西 开 放 大 学",
+            "本科毕业论文（设计）开题报告",
+            "桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心 专业：护理学",
+            "学　　号",
+            "2545001200672",
+            "姓   名",
+            "黄云",
+            "指导教师姓名",
+            "刘舒静",
+            "职称"
+          ],
+          "text": "广 西 开 放 大 学\n本科毕业论文（设计）开题报告\n桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心 专业：护理学\n学　　号\n2545001200672\n姓   名\n黄云\n指导教师姓名\n刘舒静\n职称\n讲师\n论文(设计)题目\n骨科护士中医护理技术培训现状调查与对策——以某医院为例\n题目来源\nA．教师出题 □     B.学生自拟 ☑\n请在□处打“√”\n是否来自学生的\n岗位实践\nA．是 \n           \n☑\nB.否 □\n1.论文选题目的和意义，论文研究的主要内容、基本思路和方法；\n论文选题的目的和意义\n选题背景：\n中医护理技术培训涉及理论知识、适用范围、操作步骤、安全核查和考核反\n馈等内容。若同时讨论多项技术、全部科室和患者效果，论文容易把培训组织、\n操作质量和临床评价混在一起，难以在有限篇幅内形成清楚结论，因此需要先限\n定培训对象和分析范围。\n本课题按导师意见聚焦某医院骨科护士，调查中医护理技术培训的组织与实\n施情况。研究内容只包括培训需求、课程安排、实操指导、安全要点、考核反馈\n和培训后支持，不评价具体技术对患者疼痛或康复效果的影响，从而使研究重点\n落在护理管理和岗位培训。\n调查依据中医护理相关规范、护理培训资料及能够合法取得的脱敏制度和课\n程材料。研究不预设参训人数、考核通过率或技术应用效果，所有现状判断均应",
+          "image_count": 0
+        },
+        {
+          "page_number": 2,
+          "line_count": 22,
+          "text_length": 594,
+          "lines": [
+            "有相应资料支撑，避免把培训活动报道直接等同于案例单位的实际培训成效。",
+            "2.研究目的",
+            "拟调查某医院骨科护士中医护理技术培训在需求识别、课程设置、实操指",
+            "导、安全管理、考核反馈和培训后支持方面的现状，并从培训内容与骨科岗位衔",
+            "接、实操指导和安全核查、考核反馈利用等方面分析可能存在的问题及原因，提",
+            "出能够纳入护理培训计划和操作管理的改进对策。",
+            "研究意义",
+            "理论意义：从骨科护士这一具体对象出发，将中医护理技术培训分解为需",
+            "求、课程、实操、安全和反馈环节，细化岗位培训质量管理的分析框架。",
+            "实践意义：为医院护理管理部门制定分层培训内容、规范实操带教、设置安"
+          ],
+          "text": "有相应资料支撑，避免把培训活动报道直接等同于案例单位的实际培训成效。\n2.研究目的\n拟调查某医院骨科护士中医护理技术培训在需求识别、课程设置、实操指\n导、安全管理、考核反馈和培训后支持方面的现状，并从培训内容与骨科岗位衔\n接、实操指导和安全核查、考核反馈利用等方面分析可能存在的问题及原因，提\n出能够纳入护理培训计划和操作管理的改进对策。\n研究意义\n理论意义：从骨科护士这一具体对象出发，将中医护理技术培训分解为需\n求、课程、实操、安全和反馈环节，细化岗位培训质量管理的分析框架。\n实践意义：为医院护理管理部门制定分层培训内容、规范实操带教、设置安\n全核查项目和利用考核反馈改进课程提供参考。\n论文研究的主要内容、基本思路和方法\n研究内容\n（1）研究对象与范围：以某医院骨科护士中医护理技术培训为对象，调查培\n训组织与质量管理，不讨论多科室推广和患者治疗效果。\n（2）现状调查内容：从培训需求、课程结构、师资与实操带教、操作安全、\n考核方式、结果反馈和培训后支持等方面整理现有安排。\n（3）问题与原因分析：结合后续资料调查，拟从培训内容与骨科岗位任务衔\n接、实操练习和安全核查细化程度、考核反馈利用以及培训后支持等方面分析可\n能存在的问题及其原因。\n（4）对策设计：提出按岗位需求设置课程、建立操作要点和安全核查清单、\n强化分组实操带教、完善过程考核与反馈改进、提供培训后技术支持等措施。",
+          "image_count": 0
+        },
+        {
+          "page_number": 3,
+          "line_count": 22,
+          "text_length": 572,
+          "lines": [
+            "（5）研究重点：骨科护士培训需求与课程、实操和考核环节的对应关系。研",
+            "究难点：在不使用未经证实的内部指标时，对培训现状作出有资料依据且不过度",
+            "推断的分析。",
+            "2.基本思路",
+            "本文按照“限定骨科护士—确定培训调查维度—整理现状—分析问题与原因",
+            "—提出对策”的路径展开。先依据中医护理规范和骨科护理岗位要求确定培训内",
+            "容，再整理可合法取得的脱敏培训制度、课程材料、操作要点和考核项目；随后",
+            "从需求、课程、实操、安全、考核和支持六个环节归纳现状与问题，分析计划制",
+            "定、带教组织和反馈利用方面的原因，最后提出逐项对应的培训改进措施。",
+            "3.研究方法"
+          ],
+          "text": "（5）研究重点：骨科护士培训需求与课程、实操和考核环节的对应关系。研\n究难点：在不使用未经证实的内部指标时，对培训现状作出有资料依据且不过度\n推断的分析。\n2.基本思路\n本文按照“限定骨科护士—确定培训调查维度—整理现状—分析问题与原因\n—提出对策”的路径展开。先依据中医护理规范和骨科护理岗位要求确定培训内\n容，再整理可合法取得的脱敏培训制度、课程材料、操作要点和考核项目；随后\n从需求、课程、实操、安全、考核和支持六个环节归纳现状与问题，分析计划制\n定、带教组织和反馈利用方面的原因，最后提出逐项对应的培训改进措施。\n3.研究方法\n（1）文献研究法：检索中医护理技术、骨科护理和护士岗位培训相关研究，归\n纳培训质量管理要点。\n（2）指南与规范文本分析法：整理中医护理技术操作与培训管理相关规范，明\n确安全和质量要求。\n（3）资料调查法：在获得允许后，对脱敏的培训计划、课程资料、操作清单和\n考核项目进行分类，了解培训设置情况。\n（4）流程分析法：按需求确认、课程实施、实操带教、考核反馈和培训后支持\n梳理培训流程，形成问题与对策对应关系。\n三、论文工作进度安排\n（1）8 月上旬—8 月21 日：确定选题，填写开题报告并上传综合实践平台，按照\n导师意见修改。\n（2）8 月下旬—9 月22 日：收集整理文献资料，设计调查提纲并开展资料收集，",
+          "image_count": 0
+        },
+        {
+          "page_number": 4,
+          "line_count": 22,
+          "text_length": 385,
+          "lines": [
+            "撰写论文初稿并上传平台。",
+            "（3）9 月下旬—10 月24 日：按照导师意见修改，完成定稿；自行到知网或万方",
+            "查重（重复率不超过30%），上传定稿和查重报告。",
+            "（4）10 月下旬—12 月6 日：配合论文评审；初评80 分及以上者按要求参加答",
+            "辩，答辩后上传答辩记录、修改稿和查重报告，等待终审。",
+            "四、论文框架",
+            "一、绪论",
+            "（一）研究背景与意义",
+            "（二）国内外研究现状",
+            "（三）研究内容与方法"
+          ],
+          "text": "撰写论文初稿并上传平台。\n（3）9 月下旬—10 月24 日：按照导师意见修改，完成定稿；自行到知网或万方\n查重（重复率不超过30%），上传定稿和查重报告。\n（4）10 月下旬—12 月6 日：配合论文评审；初评80 分及以上者按要求参加答\n辩，答辩后上传答辩记录、修改稿和查重报告，等待终审。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n二、骨科护士中医护理技术培训现状调查设计\n（一）调查对象与范围\n（二）调查内容与评价维度\n（三）资料整理与质量控制\n三、某医院骨科护士中医护理技术培训现状及问题\n（一）培训需求与课程设置\n（二）实操带教与操作安全\n（三）考核反馈与培训后支持\n（四）现有培训管理的主要问题\n四、骨科护士中医护理技术培训问题的原因分析\n（一）需求分析与课程更新机制不完善\n（二）实操带教和安全核查不够细化",
+          "image_count": 0
+        },
+        {
+          "page_number": 5,
+          "line_count": 8,
+          "text_length": 116,
+          "lines": [
+            "（三）考核结果与课程改进衔接不足",
+            "五、改进骨科护士中医护理技术培训的对策",
+            "（一）依据岗位需求设置分层课程",
+            "（二）完善实操带教和安全核查清单",
+            "（三）建立过程考核与反馈改进机制",
+            "（四）加强培训后的技术支持",
+            "六、结论",
+            "注：不够可另加附页。"
+          ],
+          "text": "（三）考核结果与课程改进衔接不足\n五、改进骨科护士中医护理技术培训的对策\n（一）依据岗位需求设置分层课程\n（二）完善实操带教和安全核查清单\n（三）建立过程考核与反馈改进机制\n（四）加强培训后的技术支持\n六、结论\n注：不够可另加附页。",
+          "image_count": 0
+        }
+      ],
+      "render_backend": "libreoffice",
+      "timed_out_stage": "",
+      "phase_timings": {
+        "soffice_convert_sec": 7.019,
+        "render_validation_sec": 7.766
+      },
+      "pdf_export_succeeded": true,
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\\\_artifacts\\2545001200672__ѧ_ǿƻʿҽѵ״ԲߡĳҽԺΪⱨ湹)\\libreoffice_source.docx as a Writer document -> E:\\Codex\\Generated\\Temp\\render_validate_mpuieohc\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+      "export_stderr": "Could not find platform independent libraries <prefix>\n",
+      "output_pdf_path": "E:\\Codex\\Generated\\Temp\\render_validate_mpuieohc\\libreoffice_source.pdf",
+      "full_render_regression_confirmed": false
+    },
+    "wps_page_count": 3,
+    "libreoffice_page_count": 5,
+    "pagination_difference_mode": {
+      "allow_known_table_pagination_difference": true,
+      "allow_compatible_pagination_difference": false
+    },
+    "failures": [],
+    "warnings": [
+      "wps_libreoffice_page_count_difference_over_one_known_table_pagination"
+    ]
+  }
+}

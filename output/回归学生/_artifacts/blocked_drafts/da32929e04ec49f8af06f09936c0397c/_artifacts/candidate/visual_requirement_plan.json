@@ -1,0 +1,26 @@
+{
+  "rendered_validation": {
+    "available": true,
+    "required": false,
+    "passed": true,
+    "expected_figure_count": 0,
+    "actual_figure_count": 0,
+    "expected_table_count": 0,
+    "actual_table_count": 0,
+    "missing_titles": [],
+    "placeholder_count": 0,
+    "media_report": {
+      "available": true,
+      "figure_count": 0,
+      "body_image_count": 0,
+      "table_caption_count": 0,
+      "footnote_count": 0,
+      "caption_cross_references_required": false,
+      "figure_passed": true,
+      "table_passed": true,
+      "footnote_passed": true,
+      "failures": []
+    },
+    "failures": []
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "task_id": "20260424_155523_revision_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究",
+  "memory_bucket": "国家开放大学__水利水电工程__thesis",
+  "promoted_rules": [
+    {
+      "rule_id": "rule_e3f8b3e66bbe",
+      "task_id": "20260424_155523_revision_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究",
+      "memory_bucket": "国家开放大学__水利水电工程__thesis",
+      "promoted_to": "verified",
+      "reason": "终稿通过结构化验收、渲染验收和 style lint，自动晋升为 verified 规则。",
+      "artifact_refs": {
+        "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\run_summary.json",
+        "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\reference_pool.json",
+        "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\style_lint_report.json",
+        "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\docx_verification.json",
+        "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\render_validation.json",
+        "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\semantic_model.json",
+        "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\revision_report.json",
+        "memory_ingest_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\memory_ingest_report.json",
+        "spec_promotion_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\spec_promotion_report.json",
+        "trellis_task_snapshot_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\trellis_task_snapshot.json"
+      },
+      "created_at": "2026-04-24T15:56:20"
+    },
+    {
+      "rule_id": "rule_0ba50366f28a",
+      "task_id": "20260424_155523_revision_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究",
+      "memory_bucket": "国家开放大学__水利水电工程__thesis",
+      "promoted_to": "verified",
+      "reason": "终稿通过结构化验收、渲染验收和 style lint，自动晋升为 verified 规则。",
+      "artifact_refs": {
+        "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\run_summary.json",
+        "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\reference_pool.json",
+        "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\style_lint_report.json",
+        "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\docx_verification.json",
+        "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\render_validation.json",
+        "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\semantic_model.json",
+        "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\revision_report.json",
+        "memory_ingest_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\memory_ingest_report.json",
+        "spec_promotion_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\spec_promotion_report.json",
+        "trellis_task_snapshot_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v13_artifacts\\trellis_task_snapshot.json"
+      },
+      "created_at": "2026-04-24T15:56:20"
+    }
+  ],
+  "regressed_rules": [],
+  "updated_at": "2026-04-24T15:56:20"
+}

@@ -1,0 +1,2008 @@
+[
+  {
+    "file": "F:\\Downloads\\（重要）潮州智联大厦空调工程设计说明书第一版.docx",
+    "paragraph_count": 856,
+    "targets": {
+      "图2-1": {
+        "hits": [
+          90,
+          93
+        ],
+        "blocks": [
+          {
+            "hit": 90,
+            "rows": [
+              {
+                "idx": 84,
+                "text": "本设计潮州智联大厦属于甲类公共建筑[4]，地处潮州市，属于夏热冬暖地区，根据文献[6]相关要求，选取各围护结构的热工参数[7]如下表2-1所示：",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "310",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 85,
+                "text": "表2-1围护结构热工参数[7]",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "18",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "228",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 86,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "134",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 87,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "275",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 88,
+                "text": "2.2冷、湿负荷的计算",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "221",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 89,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "277",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 90,
+                "text": "图2-1是2001电化教研室。此房间位于建筑（一期）左半部分的东南位置，主要功能室是给教师和工作人员提供教学支持和资源建设。假设教研室一天的工作时间为7：00-18：00，教研室的人数为17人，房间面积为67.49。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 91,
+                "text": "根据文献[8]，房间上层和下层均为空调房间，因此计算时不考虑楼板的传热负荷。根据文献[6]，房间工作时间为每日的7：00-18：00。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "308",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "jc": "both",
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 92,
+                "text": "",
+                "has_drawing": true,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "4733",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": [
+                  {
+                    "type": "inline",
+                    "cx": 2299970,
+                    "cy": 1899285,
+                    "cx_cm": 6.39,
+                    "cy_cm": 5.28,
+                    "effectExtent": {
+                      "l": "0",
+                      "t": "0",
+                      "r": "11430",
+                      "b": "5715"
+                    },
+                    "rid": "rId19",
+                    "name": "图片 1"
+                  }
+                ]
+              },
+              {
+                "idx": 93,
+                "text": "图2-1一期建筑2001电化教研室结构图",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "191",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "228",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 94,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "228",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 95,
+                "text": "2.2.1外墙瞬变传热形成的逐时冷负荷",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "295",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "225",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 96,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "266",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              }
+            ]
+          },
+          {
+            "hit": 93,
+            "rows": [
+              {
+                "idx": 87,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "275",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 88,
+                "text": "2.2冷、湿负荷的计算",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "221",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 89,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "277",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 90,
+                "text": "图2-1是2001电化教研室。此房间位于建筑（一期）左半部分的东南位置，主要功能室是给教师和工作人员提供教学支持和资源建设。假设教研室一天的工作时间为7：00-18：00，教研室的人数为17人，房间面积为67.49。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 91,
+                "text": "根据文献[8]，房间上层和下层均为空调房间，因此计算时不考虑楼板的传热负荷。根据文献[6]，房间工作时间为每日的7：00-18：00。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "308",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "jc": "both",
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 92,
+                "text": "",
+                "has_drawing": true,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "4733",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": [
+                  {
+                    "type": "inline",
+                    "cx": 2299970,
+                    "cy": 1899285,
+                    "cx_cm": 6.39,
+                    "cy_cm": 5.28,
+                    "effectExtent": {
+                      "l": "0",
+                      "t": "0",
+                      "r": "11430",
+                      "b": "5715"
+                    },
+                    "rid": "rId19",
+                    "name": "图片 1"
+                  }
+                ]
+              },
+              {
+                "idx": 93,
+                "text": "图2-1一期建筑2001电化教研室结构图",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "191",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "228",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 94,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "228",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 95,
+                "text": "2.2.1外墙瞬变传热形成的逐时冷负荷",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "295",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "225",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 96,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "266",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 97,
+                "text": "此房间有朝南和朝西的外墙，南墙面积为43.16，西墙面积为21.6。在此处采用冷负荷系数。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "308",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 98,
+                "text": "（2-1）",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "308",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 99,
+                "text": "式中,K——外墙传热系数，W/(m2.℃)，K=0.86W/(m2.℃)",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "107",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "212",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              }
+            ]
+          }
+        ]
+      },
+      "图4-1": {
+        "hits": [
+          280,
+          281
+        ],
+        "blocks": [
+          {
+            "hit": 280,
+            "rows": [
+              {
+                "idx": 274,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "179",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 275,
+                "text": "在本次设计中，其他空调区域所选用的风机盘管设备型号详细列于文章的附录5表格中。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "79",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "221",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 276,
+                "text": "4.2一次回风系统",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "79",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "221",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 277,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "274",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 278,
+                "text": "4.2.1夏季处理过程",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "225",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 279,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "267",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 280,
+                "text": "以一期建筑一层1001营业大厅为例，对其一次回风空调系统进行了计算分析。该房间在下午15:00时制冷需求达到最大值，同时人体及设备产生的湿负荷、满足室内人员活动需求的新风量等参数均已明确，空气处理过程的焓湿图详见图4-1。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "79",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "221",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 281,
+                "text": "             图4-1     一期建筑1001营业大厅一次回风夏季处理焓湿图",
+                "has_drawing": true,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "188",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "335",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "jc": "center",
+                  "style": "2"
+                },
+                "drawing": [
+                  {
+                    "type": "inline",
+                    "cx": 3616325,
+                    "cy": 1916430,
+                    "cx_cm": 10.05,
+                    "cy_cm": 5.32,
+                    "effectExtent": {
+                      "l": "0",
+                      "t": "0",
+                      "r": "3175",
+                      "b": "1270"
+                    },
+                    "rid": "rId38",
+                    "name": "图片 34"
+                  }
+                ]
+              },
+              {
+                "idx": 282,
+                "text": "将1001营业大厅空气状态的参数列于表4-1中：",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "188",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "335",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 283,
+                "text": "表4-1        1001营业大厅夏季空气状态点参数",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "228",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 284,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "140",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 285,
+                "text": "（1）房间热湿比计算",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "115",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "219",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 286,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "72",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "509",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": []
+              }
+            ]
+          },
+          {
+            "hit": 281,
+            "rows": [
+              {
+                "idx": 275,
+                "text": "在本次设计中，其他空调区域所选用的风机盘管设备型号详细列于文章的附录5表格中。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "79",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "221",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 276,
+                "text": "4.2一次回风系统",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "79",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "221",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 277,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "274",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 278,
+                "text": "4.2.1夏季处理过程",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "225",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 279,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "267",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 280,
+                "text": "以一期建筑一层1001营业大厅为例，对其一次回风空调系统进行了计算分析。该房间在下午15:00时制冷需求达到最大值，同时人体及设备产生的湿负荷、满足室内人员活动需求的新风量等参数均已明确，空气处理过程的焓湿图详见图4-1。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "79",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "221",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 281,
+                "text": "             图4-1     一期建筑1001营业大厅一次回风夏季处理焓湿图",
+                "has_drawing": true,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "188",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "335",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "jc": "center",
+                  "style": "2"
+                },
+                "drawing": [
+                  {
+                    "type": "inline",
+                    "cx": 3616325,
+                    "cy": 1916430,
+                    "cx_cm": 10.05,
+                    "cy_cm": 5.32,
+                    "effectExtent": {
+                      "l": "0",
+                      "t": "0",
+                      "r": "3175",
+                      "b": "1270"
+                    },
+                    "rid": "rId38",
+                    "name": "图片 34"
+                  }
+                ]
+              },
+              {
+                "idx": 282,
+                "text": "将1001营业大厅空气状态的参数列于表4-1中：",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "188",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "335",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 283,
+                "text": "表4-1        1001营业大厅夏季空气状态点参数",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "228",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 284,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "140",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 285,
+                "text": "（1）房间热湿比计算",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "115",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "219",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 286,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "72",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "509",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 287,
+                "text": "（2）室内送风状态点的绘制",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "72",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "509",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "file": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_终稿候选_引用残留修正版.docx",
+    "paragraph_count": 934,
+    "targets": {
+      "图2-1": {
+        "hits": [
+          161,
+          164
+        ],
+        "blocks": [
+          {
+            "hit": 161,
+            "rows": [
+              {
+                "idx": 155,
+                "text": "潮州智联大厦属于甲类公共建筑，位于夏热冬暖地区。围护结构热工参数按相关规范和设计手册选取，结果见表2-1[4,6-7]：",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 156,
+                "text": "表2-1 围护结构热工参数[7]",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": true,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "80",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "300",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "jc": "center"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 157,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "134",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 158,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "275",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 159,
+                "text": "2.2冷、湿负荷的计算",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "120",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "style": "Heading2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 160,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "277",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 161,
+                "text": "如图2-1所示，2001电化教研室位于一期建筑左半部分的东南侧，主要用于为教师和工作人员提供教学支持及资源建设。计算时假定该教研室工作时间为7:00-18:00，人数为17人，房间面积为67.49。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 162,
+                "text": "房间上层和下层均为空调房间，计算时不考虑楼板传热负荷；房间工作时间按每日7:00-18:00取值[6,8]。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 163,
+                "text": "",
+                "has_drawing": true,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "4733",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": [
+                  {
+                    "type": "inline",
+                    "cx": 2299970,
+                    "cy": 1899285,
+                    "cx_cm": 6.39,
+                    "cy_cm": 5.28,
+                    "effectExtent": {
+                      "l": "0",
+                      "t": "0",
+                      "r": "11430",
+                      "b": "5715"
+                    },
+                    "rid": "rId19",
+                    "name": "图片 1"
+                  }
+                ]
+              },
+              {
+                "idx": 164,
+                "text": "图2-1 一期建筑2001电化教研室结构图",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "80",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "300",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "jc": "center"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 165,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "228",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 166,
+                "text": "2.2.1外墙瞬变传热形成的逐时冷负荷",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "120",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "style": "Heading3"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 167,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "266",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              }
+            ]
+          },
+          {
+            "hit": 164,
+            "rows": [
+              {
+                "idx": 158,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "275",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 159,
+                "text": "2.2冷、湿负荷的计算",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "120",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "style": "Heading2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 160,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "277",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 161,
+                "text": "如图2-1所示，2001电化教研室位于一期建筑左半部分的东南侧，主要用于为教师和工作人员提供教学支持及资源建设。计算时假定该教研室工作时间为7:00-18:00，人数为17人，房间面积为67.49。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 162,
+                "text": "房间上层和下层均为空调房间，计算时不考虑楼板传热负荷；房间工作时间按每日7:00-18:00取值[6,8]。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 163,
+                "text": "",
+                "has_drawing": true,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "4733",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": [
+                  {
+                    "type": "inline",
+                    "cx": 2299970,
+                    "cy": 1899285,
+                    "cx_cm": 6.39,
+                    "cy_cm": 5.28,
+                    "effectExtent": {
+                      "l": "0",
+                      "t": "0",
+                      "r": "11430",
+                      "b": "5715"
+                    },
+                    "rid": "rId19",
+                    "name": "图片 1"
+                  }
+                ]
+              },
+              {
+                "idx": 164,
+                "text": "图2-1 一期建筑2001电化教研室结构图",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "80",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "300",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "jc": "center"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 165,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "228",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 166,
+                "text": "2.2.1外墙瞬变传热形成的逐时冷负荷",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "120",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "style": "Heading3"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 167,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "266",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 168,
+                "text": "此房间有朝南和朝西的外墙，南墙面积为43.16，西墙面积为21.6。在此处采用冷负荷系数。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "308",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 169,
+                "text": "（2-1）",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "78",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "308",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  },
+                  "style": "2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 170,
+                "text": "式中,K——外墙传热系数，W/(m2.℃)，K=0.86W/(m2.℃)",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "107",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              }
+            ]
+          }
+        ]
+      },
+      "图4-1": {
+        "hits": [
+          351,
+          352
+        ],
+        "blocks": [
+          {
+            "hit": 351,
+            "rows": [
+              {
+                "idx": 345,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "179",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 346,
+                "text": "在本次设计中，其他空调区域所选用的风机盘管设备型号详细列于文章的附录5表格中。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "79",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 347,
+                "text": "4.2一次回风系统",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "120",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "style": "Heading2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 348,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "274",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 349,
+                "text": "4.2.1夏季处理过程",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "120",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "style": "Heading3"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 350,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "267",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 351,
+                "text": "以一期建筑一层1001营业大厅为例，对其一次回风空调系统进行了计算分析。该房间在下午15:00时制冷需求达到最大值，同时人体及设备产生的湿负荷、满足室内人员活动需求的新风量等参数均已明确，空气处理过程的焓湿图详见图4-1。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "79",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 352,
+                "text": "图4-1 一期建筑1001营业大厅一次回风夏季处理焓湿图",
+                "has_drawing": true,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "80",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "300",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "jc": "center"
+                },
+                "drawing": [
+                  {
+                    "type": "inline",
+                    "cx": 3616325,
+                    "cy": 1916430,
+                    "cx_cm": 10.05,
+                    "cy_cm": 5.32,
+                    "effectExtent": {
+                      "l": "0",
+                      "t": "0",
+                      "r": "3175",
+                      "b": "1270"
+                    },
+                    "rid": "rId38",
+                    "name": "图片 34"
+                  }
+                ]
+              },
+              {
+                "idx": 353,
+                "text": "将1001营业大厅空气状态的参数列于表4-1中：",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "188",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 354,
+                "text": "表4-1 1001营业大厅夏季空气状态点参数",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": true,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "300",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "80",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "jc": "center"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 355,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "140",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 356,
+                "text": "（1）房间热湿比计算",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "115",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 357,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "72",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "509",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": []
+              }
+            ]
+          },
+          {
+            "hit": 352,
+            "rows": [
+              {
+                "idx": 346,
+                "text": "在本次设计中，其他空调区域所选用的风机盘管设备型号详细列于文章的附录5表格中。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "79",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 347,
+                "text": "4.2一次回风系统",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "120",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "style": "Heading2"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 348,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "274",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 349,
+                "text": "4.2.1夏季处理过程",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "120",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "style": "Heading3"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 350,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "267",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 351,
+                "text": "以一期建筑一层1001营业大厅为例，对其一次回风空调系统进行了计算分析。该房间在下午15:00时制冷需求达到最大值，同时人体及设备产生的湿负荷、满足室内人员活动需求的新风量等参数均已明确，空气处理过程的焓湿图详见图4-1。",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "79",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 352,
+                "text": "图4-1 一期建筑1001营业大厅一次回风夏季处理焓湿图",
+                "has_drawing": true,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "80",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "300",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "jc": "center"
+                },
+                "drawing": [
+                  {
+                    "type": "inline",
+                    "cx": 3616325,
+                    "cy": 1916430,
+                    "cx_cm": 10.05,
+                    "cy_cm": 5.32,
+                    "effectExtent": {
+                      "l": "0",
+                      "t": "0",
+                      "r": "3175",
+                      "b": "1270"
+                    },
+                    "rid": "rId38",
+                    "name": "图片 34"
+                  }
+                ]
+              },
+              {
+                "idx": 353,
+                "text": "将1001营业大厅空气状态的参数列于表4-1中：",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "188",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 354,
+                "text": "表4-1 1001营业大厅夏季空气状态点参数",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": true,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "300",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "80",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}after": "80"
+                  },
+                  "jc": "center"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 355,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "140",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "auto"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 356,
+                "text": "（1）房间热湿比计算",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "115",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              },
+              {
+                "idx": 357,
+                "text": "",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "72",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "509",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  }
+                },
+                "drawing": []
+              },
+              {
+                "idx": 358,
+                "text": "（2）室内送风状态点的绘制",
+                "has_drawing": false,
+                "props": {
+                  "keepNext": false,
+                  "keepLines": false,
+                  "pageBreakBefore": false,
+                  "widowControl": false,
+                  "spacing": {
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}before": "72",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}line": "400",
+                    "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}lineRule": "exact"
+                  },
+                  "jc": "both"
+                },
+                "drawing": []
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

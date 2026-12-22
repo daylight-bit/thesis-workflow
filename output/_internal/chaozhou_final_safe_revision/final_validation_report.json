@@ -1,0 +1,354 @@
+{
+  "file": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_安全终稿_目录题注引用页码分页完成版.docx",
+  "pdf": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_安全终稿_目录题注引用页码分页完成版.pdf",
+  "docx_open": {
+    "ok": true,
+    "paragraphs": 934,
+    "tables": 43,
+    "sections": 12
+  },
+  "package_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0,
+    "bad_22": 0,
+    "bad_30": 0
+  },
+  "indices": {
+    "toc": 46,
+    "intro": 124,
+    "conclusion": 912,
+    "references": 915
+  },
+  "toc_count_excluding_title": 76,
+  "toc_first": [
+    "目    录",
+    "引言1",
+    "1工程简介1",
+    "1.1建筑概况1",
+    "1.2室外的设计相关参数2",
+    "1.3室内的设计相关参数2",
+    "2负荷计算3",
+    "2.1建筑围护结构资料3",
+    "2.2冷、湿负荷的计算3",
+    "2.2.1外墙瞬变传热形成的逐时冷负荷5"
+  ],
+  "toc_last": [
+    "11  空调系统自动化设计49",
+    "12空调冷热源的经济性分析52",
+    "12.1系统方案对比选择52",
+    "12.2制冷机组COP分析53",
+    "12.3三种方案初投资分析53",
+    "12.4运行效益分析54",
+    "12.5 综合经济性对比54",
+    "12.6总结55",
+    "结论56",
+    "参考文献57"
+  ],
+  "toc_run_shapes": [
+    {
+      "idx": 47,
+      "text": "引言1",
+      "runs": [
+        {
+          "text": "引言",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "1",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 48,
+      "text": "1工程简介1",
+      "runs": [
+        {
+          "text": "1工程简介",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "1",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 49,
+      "text": "1.1建筑概况1",
+      "runs": [
+        {
+          "text": "1.1建筑概况",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "1",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 50,
+      "text": "1.2室外的设计相关参数2",
+      "runs": [
+        {
+          "text": "1.2室外的设计相关参数",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "2",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 51,
+      "text": "1.3室内的设计相关参数2",
+      "runs": [
+        {
+          "text": "1.3室内的设计相关参数",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "2",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 52,
+      "text": "2负荷计算3",
+      "runs": [
+        {
+          "text": "2负荷计算",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "3",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 53,
+      "text": "2.1建筑围护结构资料3",
+      "runs": [
+        {
+          "text": "2.1建筑围护结构资料",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "3",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 54,
+      "text": "2.2冷、湿负荷的计算3",
+      "runs": [
+        {
+          "text": "2.2冷、湿负荷的计算",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "3",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 118,
+      "text": "12.4运行效益分析54",
+      "runs": [
+        {
+          "text": "12.4运行效益分析",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "54",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 119,
+      "text": "12.5 综合经济性对比54",
+      "runs": [
+        {
+          "text": "12.5 综合经济性对比",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "54",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 120,
+      "text": "12.6总结55",
+      "runs": [
+        {
+          "text": "12.6总结",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "55",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 121,
+      "text": "结论56",
+      "runs": [
+        {
+          "text": "结论",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "56",
+          "tabs": 0
+        }
+      ]
+    },
+    {
+      "idx": 122,
+      "text": "参考文献57",
+      "runs": [
+        {
+          "text": "参考文献",
+          "tabs": 0
+        },
+        {
+          "text": "",
+          "tabs": 1
+        },
+        {
+          "text": "57",
+          "tabs": 0
+        }
+      ]
+    }
+  ],
+  "heading_count": 76,
+  "caption_count": 58,
+  "duplicate_captions": [],
+  "body_refs_missing_caption_count": 0,
+  "body_refs_missing_caption": [],
+  "caption_chapter_mismatches": [],
+  "citation_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "citation_occurrence_count": 123,
+  "bad_superscript_count": 0,
+  "reference_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "missing_refs_for_cites": [],
+  "uncited_refs": [],
+  "reference_count": 18,
+  "problem_texts": [],
+  "pdf_pages": 63,
+  "pdf_first_mark": {
+    "pdf_page": 4,
+    "page": "I",
+    "total": "3",
+    "raw": "第I页 共3页"
+  },
+  "pdf_last_mark": {
+    "pdf_page": 63,
+    "page": "57",
+    "total": "57",
+    "raw": "第57页 共57页"
+  },
+  "pdf_old_static": []
+}

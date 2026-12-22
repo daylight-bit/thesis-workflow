@@ -1,0 +1,26 @@
+student:
+  school: 广西开放大学
+  branch_school: 贵港开放大学
+  learning_center: 桂平市学习中心
+  name: 王书航
+  student_id: "2445001250550"
+  major: 小学教育
+  education_level: 本科
+  is_degree: 非学位
+  supervisor: 王伟
+
+task:
+  topic: 家校社协同视角下小学生心理危机干预的实践逻辑研究——基于桂林市七星区的个案考察
+  mode: thesis_only
+  strict_references: false
+  offline_mode: false
+
+generation:
+  ai_engine: codex
+  subsection_word_count:
+    - 800
+    - 1200
+  abstract_word_count:
+    - 300
+    - 500
+  chapter_retry_limit: 3

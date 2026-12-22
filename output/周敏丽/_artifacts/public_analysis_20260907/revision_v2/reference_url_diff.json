@@ -1,0 +1,17 @@
+[
+  {
+    "number": 1,
+    "before": "[1] WORLD HEALTH ORGANIZATION. Guideline: protecting, promoting and supporting breastfeeding in facilities providing maternity and newborn services[EB/OL]. (2017)[2026-09-07].",
+    "after": "[1] WORLD HEALTH ORGANIZATION. Guideline: protecting, promoting and supporting breastfeeding in facilities providing maternity and newborn services[EB/OL]. (2017)[2026-09-07]. https://www.who.int/publications/i/item/9789241550086."
+  },
+  {
+    "number": 2,
+    "before": "[2] WORLD HEALTH ORGANIZATION. Guideline: counselling of women to improve breastfeeding practices[EB/OL]. (2018)[2026-09-07].",
+    "after": "[2] WORLD HEALTH ORGANIZATION. Guideline: counselling of women to improve breastfeeding practices[EB/OL]. (2018)[2026-09-07]. https://www.who.int/publications/i/item/9789241550468."
+  },
+  {
+    "number": 3,
+    "before": "[3] WORLD HEALTH ORGANIZATION. Implementation guidance: protecting, promoting and supporting breastfeeding in facilities providing maternity and newborn services - the revised Baby-friendly Hospital Initiative[EB/OL]. (2018)[2026-09-07].",
+    "after": "[3] WORLD HEALTH ORGANIZATION. Implementation guidance: protecting, promoting and supporting breastfeeding in facilities providing maternity and newborn services - the revised Baby-friendly Hospital Initiative[EB/OL]. (2018)[2026-09-07]. https://www.who.int/publications/i/item/9789241513807."
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "available": true,
+  "passed": true,
+  "item_count": 1,
+  "resolved_count": 1,
+  "unresolved_count": 0,
+  "items": [
+    {
+      "id": "schedule_2545001200672_20260821",
+      "instruction": "进度安排与学校安排不符，按导师给出的四阶段时间节点修改。题目、框架、研究方法和内容质量均合格，本轮不作其他改动。",
+      "category": "format",
+      "target": "论文工作进度安排",
+      "expected_evidence": [
+        "8月上旬—8月21日",
+        "8月下旬—9月22日",
+        "9月下旬—10月24日",
+        "10月下旬—12月6日"
+      ],
+      "required_document_checks": [
+        "proposal_locked_school_schedule"
+      ],
+      "source_feedback_ids": [
+        "platform_2545001200672_20260821_20260821_204413"
+      ],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [],
+      "status": "resolved",
+      "prevention": {
+        "type": "required_schedule_terms",
+        "values": [
+          "8月上旬—8月21日",
+          "8月下旬—9月22日",
+          "9月下旬—10月24日",
+          "10月下旬—12月6日"
+        ]
+      },
+      "forbidden_evidence_present": []
+    }
+  ]
+}

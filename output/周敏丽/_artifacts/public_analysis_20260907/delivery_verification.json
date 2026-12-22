@@ -1,0 +1,23 @@
+{
+  "student_name": "周敏丽",
+  "word_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\周敏丽\\周敏丽_护理学论文正文（公开资料分析待修订稿）.docx",
+  "word_sha256": "2451f1c4d96c5f7585db893fab8fdf23039fe8be90c8901de2ab5837acf42905",
+  "body_hanzi": 8130,
+  "reference_count": 12,
+  "source_checks_passed": true,
+  "citation_alignment_passed": true,
+  "fragmented_paragraph_check_passed": true,
+  "wps_toc_page_check_passed": true,
+  "wps_pages": 17,
+  "libreoffice_pages": 18,
+  "all_page_images_inspected": true,
+  "visible_clipping_or_overlap": false,
+  "cross_renderer_pagination_identical": false,
+  "formal_eligible": false,
+  "status": "公开资料分析正文待修订稿",
+  "remaining_items": [
+    "原开题为匿名机构现状调查，当前按用户授权调整为公开资料分析，尚需导师认可研究方法及相关章节调整。",
+    "目录页码以 WPS 排版核对；LibreOffice 可完整渲染，但分页及页眉横线存在兼容差异。"
+  ],
+  "uploaded": false
+}

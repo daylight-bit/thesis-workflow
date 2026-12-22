@@ -1,0 +1,39 @@
+[
+  {
+    "rule_id": "rule_6ebb035a7be3",
+    "task_id": "20260906_181750_thesis_校园综合楼暖通空调系统设计与节能优化研究",
+    "school_scope_key": "guet",
+    "major_scope_key": "building_environment",
+    "document_type": "thesis",
+    "error_type": "style_probe_draft_content",
+    "mentor_instruction": "",
+    "detection_signal": "preloaded_verified_rule_failed",
+    "fix_strategy": "将该风格问题转换为下次生成前置约束，并在 style lint 中继续阻断。",
+    "artifact_refs": {
+      "run_summary_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\run_summary.json",
+      "reference_pool_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\reference_pool.json",
+      "style_lint_report_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\style_lint_report.json",
+      "docx_verification_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\docx_verification.json",
+      "render_validation_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\render_validation.json",
+      "citation_alignment_report_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\citation_alignment_report.json",
+      "semantic_model_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\semantic_model.json",
+      "revision_report_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\revision_report.json",
+      "memory_ingest_report_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\memory_ingest_report.json",
+      "spec_promotion_report_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\spec_promotion_report.json",
+      "trellis_task_snapshot_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\trellis_task_snapshot.json",
+      "task_package_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\task_package.json",
+      "material_manifest_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\material_manifest.json",
+      "document_spec_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\document_spec.json",
+      "visual_requirement_plan_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\visual_requirement_plan.json",
+      "guet_format_baseline_report_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\guet_format_baseline_report.json",
+      "guet_cover_visual_report_path": "E:\\Codex\\Generated\\Temp\\guet_probe_block_3rqn3snc\\_artifacts\\guet_final\\guet_cover_visual_report.json"
+    },
+    "status": "regressed",
+    "success_count": 1,
+    "failure_count": 1,
+    "constraint_summary": "必须规避正文风格问题：probe_draft_content。",
+    "source": "trellis_runtime",
+    "first_seen_at": "2026-09-06T18:05:24",
+    "last_seen_at": "2026-09-06T18:17:50"
+  }
+]

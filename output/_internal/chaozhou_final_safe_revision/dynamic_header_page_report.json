@@ -1,0 +1,100 @@
+{
+  "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_安全终稿_目录题注引用完成版.docx",
+  "output": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_安全终稿_目录题注引用页码完成版.docx",
+  "headers_rebuilt": [
+    "word/header1.xml",
+    "word/header10.xml",
+    "word/header11.xml",
+    "word/header2.xml",
+    "word/header3.xml",
+    "word/header4.xml",
+    "word/header5.xml",
+    "word/header6.xml",
+    "word/header7.xml",
+    "word/header8.xml",
+    "word/header9.xml"
+  ],
+  "package_before": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0,
+    "bad_30": 0,
+    "bad_22": 0
+  },
+  "package_after": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0,
+    "bad_30": 0,
+    "bad_22": 0
+  },
+  "package_counts_preserved": true,
+  "header_inspection": {
+    "header_count": 11,
+    "headers": [
+      {
+        "file": "word/header1.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      },
+      {
+        "file": "word/header10.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      },
+      {
+        "file": "word/header11.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      },
+      {
+        "file": "word/header2.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      },
+      {
+        "file": "word/header3.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      },
+      {
+        "file": "word/header4.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      },
+      {
+        "file": "word/header5.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      },
+      {
+        "file": "word/header6.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      },
+      {
+        "file": "word/header7.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      },
+      {
+        "file": "word/header8.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      },
+      {
+        "file": "word/header9.xml",
+        "text": "桂林电子科技大学毕业设计（论文）报告用纸第 1 页 共 1 页",
+        "fields": " PAGE  |  NUMPAGES "
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "sections": 15,
+  "changes": [
+    {
+      "section": 0,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 1,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 2,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 3,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 4,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 5,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 6,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 7,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 8,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 9,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 10,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 11,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 12,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 13,
+      "old": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal",
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}start": "1"
+      },
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    },
+    {
+      "section": 14,
+      "old": {},
+      "new": {
+        "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}fmt": "decimal"
+      }
+    }
+  ]
+}

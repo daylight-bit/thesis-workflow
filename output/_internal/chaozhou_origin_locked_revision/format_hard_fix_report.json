@@ -1,0 +1,33 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\潮州智联大厦空调工程设计_原稿冻结式修订_格式硬修版.docx",
+  "before": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "error_refs": 0,
+    "Arial": 0,
+    "等线": 0
+  },
+  "after": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "error_refs": 0,
+    "Arial": 0,
+    "等线": 0
+  },
+  "counts_preserved": {
+    "media": true,
+    "embeddings": true,
+    "drawings": true,
+    "objects": true,
+    "omml": true,
+    "error_refs": true
+  },
+  "margin_sections_fixed_excluding_cover": 9,
+  "paragraphs_spacing_fixed_excluding_cover": 526
+}

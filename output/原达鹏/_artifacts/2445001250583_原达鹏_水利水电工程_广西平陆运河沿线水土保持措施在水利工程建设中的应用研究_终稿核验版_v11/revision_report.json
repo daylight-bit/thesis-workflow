@@ -1,0 +1,70 @@
+{
+  "available": true,
+  "request": {
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v10.docx",
+    "school_profile": "guokai_default",
+    "instruction_text": "",
+    "revision_type": "advisor_feedback",
+    "metadata": {
+      "school_name": "国家开放大学",
+      "branch_school": "贵港开放大学",
+      "college": "广西开放大学",
+      "learning_center": "桂平市学习中心",
+      "student_name": "原达鹏",
+      "student_id": "2445001250583",
+      "major": "水利水电工程",
+      "thesis_title": "广西平陆运河沿线水土保持措施在水利工程建设中的应用研究",
+      "advisor": "卢先程",
+      "education_level": "本科",
+      "degree_type": "非学位",
+      "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究（开题报告）.docx",
+      "output_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏",
+      "output_stem": "2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版"
+    },
+    "generated_replacements": {},
+    "revision_instructions": [
+      "按国家开放大学非学位论文格式统一封面、目录、页码、正文首行缩进、三级标题和四级标题格式。",
+      "研究方法下的各种方法保持为四级标题，四级标题不进入目录。"
+    ]
+  },
+  "applied_steps": [
+    {
+      "instruction": "按国家开放大学非学位论文格式统一封面、目录、页码、正文首行缩进、三级标题和四级标题格式。",
+      "target_section": "",
+      "replace_mode": false,
+      "generated_text_supplied": false,
+      "plan": {
+        "apply_content": false,
+        "replace_mode": false,
+        "normalize_body": true,
+        "normalize_references": false,
+        "ensure_reference_new_page": false,
+        "cleanup_blank_paragraphs": false,
+        "normalize_headings": true,
+        "update_fields": true,
+        "global_scope": true
+      }
+    },
+    {
+      "instruction": "研究方法下的各种方法保持为四级标题，四级标题不进入目录。",
+      "target_section": "目 录",
+      "replace_mode": false,
+      "generated_text_supplied": false,
+      "plan": {
+        "apply_content": false,
+        "replace_mode": false,
+        "normalize_body": false,
+        "normalize_references": false,
+        "ensure_reference_new_page": false,
+        "cleanup_blank_paragraphs": false,
+        "normalize_headings": false,
+        "update_fields": true,
+        "global_scope": false
+      }
+    }
+  ],
+  "instruction_count": 2,
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v11.docx",
+  "style_lint_passed": true,
+  "verification_overall_result": "FAIL"
+}

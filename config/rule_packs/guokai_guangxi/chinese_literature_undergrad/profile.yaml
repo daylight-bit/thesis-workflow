@@ -1,0 +1,38 @@
+name: guokai_guangxi_chinese_literature_undergrad
+display_name: 国家开放大学广西分部汉语言文学本科论文
+school_name: 国家开放大学
+school_scope_key: guokai_guangxi
+school_scope_name: 国家开放大学广西分部
+school_scope_aliases:
+  - 国家开放大学广西学院
+  - 国家开放大学（广西）
+major_scope_key: chinese_literature
+major_scope_name: 汉语言文学
+major_scope_aliases:
+  - 汉语言文学（师范方向）
+  - 汉语言文学(师范方向)
+  - 汉语言专业
+discipline_category: 文学类
+degree_level: 本科
+document_type: thesis
+strict_scope_match: true
+proposal_template_docx: ../administration_undergrad/assets/official/广西开放大学毕业论文开题报告.docx
+writing_spec_docx: ../administration_undergrad/assets/official/国家开放大学非学位毕业论文（设计）写作规范.docx
+official_baseline_docx: ../administration_undergrad/assets/official/（非学位）国家开放大学本科毕业论文排版装订样式.docx
+official_format_doc: ../administration_undergrad/assets/official/论文格式排版要求(样板).doc
+thesis_template_docx: guokaida_template.docx
+thesis_template_name: guokaida_template.docx
+thesis_render_mode: builder
+toc_delivery_mode: static_sync
+toc_depth_policy: 3
+toc_title: 目录
+toc_title_spaced: true
+toc_update_hint_enabled: false
+abstract_title: 摘要
+abstract_title_spaced: true
+keywords_label: 关键词：
+references_title: 参考文献
+references_new_page: true
+thesis_required_sections:
+  - 绪论
+  - 结论

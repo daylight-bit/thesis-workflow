@@ -1,0 +1,46 @@
+{
+  "task_id": "20260928_232525_thesis_农村老年助餐服务存在的问题及对策研究_以桂平市寻旺乡南津村为例",
+  "memory_bucket": "guokai_guangxi__administration__thesis",
+  "memory_hits": [
+    "rule_4fd31f1138a1",
+    "rule_67f0d5a8bd5b"
+  ],
+  "observed_count": 2,
+  "observed_rule_ids": [
+    "rule_4fd31f1138a1",
+    "rule_67f0d5a8bd5b"
+  ],
+  "verification_gate_summary": {
+    "passed": true,
+    "overall_result": "PASS",
+    "check_count": 49,
+    "failed_checks": [],
+    "render_validation_required": true,
+    "render_validation_passed": true,
+    "style_lint_passed": true,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "final_candidate_integrity": {
+      "passed": true,
+      "issues": [],
+      "artifact_complete": true,
+      "missing_artifacts": [],
+      "final_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\冯治滨\\_artifacts\\blocked_drafts\\63eb6d02f39547bebac745697ee913e7\\candidate.docx",
+      "final_docx_exists": true,
+      "final_docx_suffix_ok": true,
+      "final_docx_size_bytes": 32782,
+      "final_docx_size_ok": true,
+      "final_docx_parseable": true,
+      "parse_summary": {
+        "paragraph_count": 126,
+        "nonempty_paragraph_count": 122,
+        "heading_count": 30,
+        "table_count": 1,
+        "section_count": 4
+      },
+      "path_mismatches": []
+    },
+    "full_render_regression_confirmed": false
+  },
+  "updated_at": "2026-09-28T23:25:26"
+}

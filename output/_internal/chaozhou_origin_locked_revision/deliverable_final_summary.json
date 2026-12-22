@@ -1,0 +1,147 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\潮州智联大厦空调工程设计_导师审阅精修版.docx",
+  "pdf_for_check": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\mentor_render_check_final\\导师审阅精修版_final.pdf",
+  "original_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 393,
+    "等线": 5395,
+    "上海达顺": 3,
+    "达顺办公楼": 5,
+    "测送": 8,
+    "5。C": 1,
+    "fonts_top": [
+      [
+        "Times New Roman",
+        8216
+      ],
+      [
+        "Cambria Math",
+        5653
+      ],
+      [
+        "等线",
+        5395
+      ],
+      [
+        "宋体",
+        4570
+      ],
+      [
+        "黑体",
+        884
+      ],
+      [
+        "楷体",
+        565
+      ],
+      [
+        "Arial",
+        393
+      ]
+    ]
+  },
+  "final_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 0,
+    "等线": 0,
+    "上海达顺": 0,
+    "达顺办公楼": 0,
+    "测送": 0,
+    "5。C": 0,
+    "fonts_top": [
+      [
+        "Times New Roman",
+        13312
+      ],
+      [
+        "宋体",
+        11915
+      ],
+      [
+        "Cambria Math",
+        4613
+      ],
+      [
+        "黑体",
+        759
+      ],
+      [
+        "楷体",
+        516
+      ]
+    ]
+  },
+  "core_counts_preserved": {
+    "media": true,
+    "embeddings": true,
+    "drawings": true,
+    "objects": true,
+    "omml": true,
+    "tables_xml": true,
+    "error_refs": true
+  },
+  "fig_caption_count": 19,
+  "table_caption_count": 38,
+  "caption_not_center_count": 0,
+  "reference_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "cited_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "missing_reference_numbers": [],
+  "uncited_reference_numbers": [],
+  "bad_superscript_count": 0,
+  "check_reports": [
+    "mentor_polish_report.json",
+    "fix_headers_refs_numbering_report.json",
+    "fix_remaining_naked_refs_report.json",
+    "mentor_render_check_final/final_pdf_docx_check_report.json"
+  ]
+}

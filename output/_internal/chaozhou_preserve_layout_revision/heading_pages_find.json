@@ -1,0 +1,520 @@
+[
+  {
+    "Level": 1,
+    "Text": "引言",
+    "Page": 10,
+    "Start": 7017,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "1工程简介",
+    "Page": 10,
+    "Start": 7993,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "1.1建筑概况",
+    "Page": 10,
+    "Start": 8000,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "1.2室外的设计相关参数",
+    "Page": 11,
+    "Start": 8311,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "1.3室内的设计相关参数",
+    "Page": 11,
+    "Start": 8507,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "2负荷计算",
+    "Page": 12,
+    "Start": 8813,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "2.1建筑围护结构资料",
+    "Page": 12,
+    "Start": 8820,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "2.2冷、湿负荷的计算",
+    "Page": 12,
+    "Start": 9128,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "2.2.1外墙瞬变传热形成的逐时冷负荷",
+    "Page": 13,
+    "Start": 9413,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "2.2.5设备冷负荷",
+    "Page": 13,
+    "Start": 10208,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "2.2.2外窗温差传热形成的逐时冷负荷",
+    "Page": 14,
+    "Start": 10823,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "2.2.3人体负荷",
+    "Page": 15,
+    "Start": 12020,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "2.2.4照明冷负荷",
+    "Page": 16,
+    "Start": 13181,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "2.2.6新风冷负荷",
+    "Page": 17,
+    "Start": 13603,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "2.3一期2001电化教研室冷负荷汇总",
+    "Page": 17,
+    "Start": 14448,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "3空调系统方案",
+    "Page": 19,
+    "Start": 15413,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "4空气处理过程计算和设备选型",
+    "Page": 20,
+    "Start": 16092,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "4.1风机盘管加独立新风系统",
+    "Page": 20,
+    "Start": 16108,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "4.1.1夏季处理过程",
+    "Page": 20,
+    "Start": 16124,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "4.1.2风机盘管供冷量校核",
+    "Page": 22,
+    "Start": 17592,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "4.2一次回风系统",
+    "Page": 23,
+    "Start": 18288,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "4.2.1夏季处理过程",
+    "Page": 23,
+    "Start": 18299,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "4.2.2 1001营业大厅空气处理机组选择",
+    "Page": 24,
+    "Start": 18974,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "4.3选取新风机",
+    "Page": 24,
+    "Start": 19259,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "5气流组织设计计算及校核",
+    "Page": 25,
+    "Start": 20027,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "5.1房间送、回风方式的确定",
+    "Page": 25,
+    "Start": 20414,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "5.2气流组织设计与校核",
+    "Page": 26,
+    "Start": 20779,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "5.2.1风机盘管加新风系统的双层百叶侧送风气流组织校核计算",
+    "Page": 26,
+    "Start": 20793,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "5.2.2一次回风系统使用的散流器气流组织的校核计算",
+    "Page": 29,
+    "Start": 22674,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "5.3Fluent气流组织模拟计算分析",
+    "Page": 30,
+    "Start": 24089,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "5.3.1模拟方案与边界条件设定",
+    "Page": 30,
+    "Start": 24110,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "5.3.2网格划分与计算方法",
+    "Page": 31,
+    "Start": 24606,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "5.3.3模拟结果分析与对比",
+    "Page": 32,
+    "Start": 25804,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "5.3.4结论",
+    "Page": 37,
+    "Start": 27750,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "6空调风系统设计及水力计算",
+    "Page": 37,
+    "Start": 27948,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "6.1风管和空气流速的确定",
+    "Page": 37,
+    "Start": 27963,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "6.2 送风管水力计算",
+    "Page": 38,
+    "Start": 28370,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "6.3 送风管道的校核计算",
+    "Page": 40,
+    "Start": 30807,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "6.4 新风系统的水力计算",
+    "Page": 41,
+    "Start": 32633,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "7空调水系统设计及水力计算",
+    "Page": 42,
+    "Start": 33483,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "7.1水系统方案",
+    "Page": 42,
+    "Start": 33498,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "7.2送水管管径计算",
+    "Page": 42,
+    "Start": 33955,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "7.3水系统水力计算",
+    "Page": 43,
+    "Start": 34348,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "7.4冷凝水管道设计计算",
+    "Page": 45,
+    "Start": 38589,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "7.4.1冷凝水管选择与布置方式",
+    "Page": 45,
+    "Start": 38603,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "7.4.2冷凝水管管径确定",
+    "Page": 46,
+    "Start": 39519,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "8.2厨房排风量计算",
+    "Page": 47,
+    "Start": 39967,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "9冷热源系统的设计",
+    "Page": 47,
+    "Start": 40243,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "9.1冷热源的选择",
+    "Page": 47,
+    "Start": 40254,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "9.1.1提出冷热源方案",
+    "Page": 48,
+    "Start": 40265,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "9.1.2选择冷热源设备",
+    "Page": 48,
+    "Start": 40984,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "9.2冷冻水泵选择设计",
+    "Page": 49,
+    "Start": 41651,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "9.2.1水泵流量计算",
+    "Page": 49,
+    "Start": 41982,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "9.2.2水泵扬程计算",
+    "Page": 50,
+    "Start": 42370,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "9.2.3管网特性曲线",
+    "Page": 50,
+    "Start": 43072,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "9.3膨胀水箱的设计",
+    "Page": 51,
+    "Start": 43269,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "10空调系统的消音、保温与减振",
+    "Page": 52,
+    "Start": 43782,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "10.1空调系统的消音设计",
+    "Page": 52,
+    "Start": 43799,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "10.2空调系统的保温设计",
+    "Page": 52,
+    "Start": 44406,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "10.2.1保温的目的",
+    "Page": 52,
+    "Start": 44421,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "10.2.2管道保温设计",
+    "Page": 53,
+    "Start": 44830,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "10.3空调设备防振设计",
+    "Page": 53,
+    "Start": 45400,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "10.3.1减振材料和减振器的选取",
+    "Page": 53,
+    "Start": 45414,
+    "Found": true
+  },
+  {
+    "Level": 3,
+    "Text": "10.3.2设备和管道减振的设计",
+    "Page": 54,
+    "Start": 45708,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "11  空调系统自动化设计",
+    "Page": 54,
+    "Start": 46007,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "12空调冷热源的经济性分析",
+    "Page": 57,
+    "Start": 48021,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "12.1系统方案对比选择",
+    "Page": 57,
+    "Start": 48212,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "12.2制冷机组COP分析",
+    "Page": 58,
+    "Start": 48552,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "12.3三种方案初投资分析",
+    "Page": 59,
+    "Start": 49068,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "12.4运行效益分析",
+    "Page": 59,
+    "Start": 49546,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "12.5 综合经济性对比",
+    "Page": 60,
+    "Start": 49987,
+    "Found": true
+  },
+  {
+    "Level": 2,
+    "Text": "12.6总结",
+    "Page": 60,
+    "Start": 50410,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "结论",
+    "Page": 61,
+    "Start": 50985,
+    "Found": true
+  },
+  {
+    "Level": 1,
+    "Text": "参考文献",
+    "Page": 62,
+    "Start": 51775,
+    "Found": true
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "available": true,
+  "required": true,
+  "passed": true,
+  "format_baseline_check": "PASS",
+  "official_format_doc": "F:\\Downloads\\Browser\\毕业设计（论文）撰写格式要求(建环2024年版）.doc",
+  "official_format_mirror_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad\\templates\\official_format_mirror.docx",
+  "official_format_sha256": "ec619503ecefee726750f1ea1e0527bd44317c924ee9ab57469e88c7ae65a12f",
+  "official_format_mirror_sha256": "a9b5a93366b6c22beda4b6c6083d98e0b17406b84780c36a8a048ecb2a2a7596",
+  "official_format_signature": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad\\templates\\official_format_mirror.docx",
+    "table_count": 2,
+    "section_count": 5,
+    "paragraph_count": 139,
+    "toc_field_count": 0,
+    "page_number_field_count": 2,
+    "first_table_shape": [
+      2
+    ],
+    "first_table_texts": [
+      "题目：",
+      "三号宋体居中"
+    ],
+    "section_page_number_formats": [
+      "decimal",
+      "decimal",
+      "upperRoman",
+      "decimal",
+      "decimal"
+    ],
+    "section_layouts": [
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.5,
+        "left_margin_cm": 2.5,
+        "right_margin_cm": 2.5,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 0.0
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.5,
+        "left_margin_cm": 2.5,
+        "right_margin_cm": 2.5,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 0.0
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.5,
+        "left_margin_cm": 2.5,
+        "right_margin_cm": 2.5,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 0.0
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.5,
+        "left_margin_cm": 2.5,
+        "right_margin_cm": 2.5,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 0.0
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.5,
+        "left_margin_cm": 2.5,
+        "right_margin_cm": 2.5,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 0.0
+      }
+    ],
+    "required_text_checks": {
+      "cover": true,
+      "abstract_cn": true,
+      "abstract_en": true,
+      "toc": true,
+      "body": true,
+      "header_image": true,
+      "tables_figures": true,
+      "acknowledgement": true,
+      "references": true,
+      "reference_count": true,
+      "appendix": true,
+      "binding_order": true
+    }
+  },
+  "mismatched_fields": [],
+  "conversion": {
+    "converted": false,
+    "reason": "mirror_up_to_date"
+  }
+}

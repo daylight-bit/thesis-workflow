@@ -1,0 +1,835 @@
+{
+  "available": true,
+  "toc_sync": {
+    "available": true,
+    "entries": [
+      {
+        "title": "一、绪论",
+        "normalized_title": "绪论",
+        "level": 1,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（一）研究背景与意义",
+        "normalized_title": "研究背景与意义",
+        "level": 2,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（二）国内外研究现状",
+        "normalized_title": "国内外研究现状",
+        "level": 2,
+        "page_number": 2,
+        "page_label": "2"
+      },
+      {
+        "title": "（三）研究内容与方法",
+        "normalized_title": "研究内容与方法",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（四）论文结构安排",
+        "normalized_title": "论文结构安排",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "二、高标准农田建后管护的制度基础与协同责任边界",
+        "normalized_title": "高标准农田建后管护的制度基础与协同责任边界",
+        "level": 1,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（一）高标准农田建后管护的对象与责任链条",
+        "normalized_title": "高标准农田建后管护的对象与责任链条",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（二）建设验收、资产移交与后续维护的衔接要求",
+        "normalized_title": "建设验收、资产移交与后续维护的衔接要求",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "（三）县、乡镇、村集体与经营主体的协同职责",
+        "normalized_title": "县、乡镇、村集体与经营主体的协同职责",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "三、隆安县高标准农田建后管护的运行现状",
+        "normalized_title": "隆安县高标准农田建后管护的运行现状",
+        "level": 1,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（一）项目建成后设施移交和台账管理的实际环节",
+        "normalized_title": "项目建成后设施移交和台账管理的实际环节",
+        "level": 2,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（二）灌排设施、田间道路等日常维护的责任落实",
+        "normalized_title": "灌排设施、田间道路等日常维护的责任落实",
+        "level": 2,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（三）管护资金、巡查报修和问题处置的运行情况",
+        "normalized_title": "管护资金、巡查报修和问题处置的运行情况",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "（四）部门协同与群众参与的现有方式",
+        "normalized_title": "部门协同与群众参与的现有方式",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "四、隆安县高标准农田建后管护中的主要协同堵点",
+        "normalized_title": "隆安县高标准农田建后管护中的主要协同堵点",
+        "level": 1,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（一）建设移交与管护责任衔接不够顺畅",
+        "normalized_title": "建设移交与管护责任衔接不够顺畅",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（二）设施台账与问题信息更新衔接不足",
+        "normalized_title": "设施台账与问题信息更新衔接不足",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（三）巡查、报修、维修和复核尚未形成完整闭环",
+        "normalized_title": "巡查、报修、维修和复核尚未形成完整闭环",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（四）管护资金与受益主体参与支撑不足",
+        "normalized_title": "管护资金与受益主体参与支撑不足",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "五、隆安县高标准管护协同堵点成因分析",
+        "normalized_title": "隆安县高标准管护协同堵点成因分析",
+        "level": 1,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（一）建设与管护阶段的责任确认机制不够清晰",
+        "normalized_title": "建设与管护阶段的责任确认机制不够清晰",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（二）县、乡镇、村之间的信息传递和台账共享规则不够健全",
+        "normalized_title": "县、乡镇、村之间的信息传递和台账共享规则不够健全",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（三）维修事项分类响应和闭环监督机制不够完善",
+        "normalized_title": "维修事项分类响应和闭环监督机制不够完善",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（四）资金绩效约束与受益主体参与机制不够稳定",
+        "normalized_title": "资金绩效约束与受益主体参与机制不够稳定",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "六、隆安县高标准农田建后管护协同机制的完善路径",
+        "normalized_title": "隆安县高标准农田建后管护协同机制的完善路径",
+        "level": 1,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（一）建立建设移交与管护责任同步确认机制",
+        "normalized_title": "建立建设移交与管护责任同步确认机制",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（二）完善县级统筹、乡镇协调、村级落实的联动流程",
+        "normalized_title": "完善县级统筹、乡镇协调、村级落实的联动流程",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（三）健全分类报修、资金绩效与公开监督机制",
+        "normalized_title": "健全分类报修、资金绩效与公开监督机制",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（四）引导受益农户和经营主体参与设施长效管护",
+        "normalized_title": "引导受益农户和经营主体参与设施长效管护",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "七、结论",
+        "normalized_title": "结论",
+        "level": 1,
+        "page_number": 10,
+        "page_label": "10"
+      },
+      {
+        "title": "参考文献",
+        "normalized_title": "参考文献",
+        "level": 1,
+        "page_number": 11,
+        "page_label": "11"
+      }
+    ],
+    "body_start_page_number": 1,
+    "pagination_backend": "wps_com",
+    "included_front_matter_titles_in_toc": []
+  },
+  "toc_rewrite": {
+    "available": true,
+    "entry_count": 31
+  },
+  "toc_visible_check": {
+    "available": true,
+    "passed": true,
+    "expected_entry_count": 31,
+    "visible_entry_count": 31,
+    "mismatches": [],
+    "expected_entries": [
+      {
+        "title": "一、绪论",
+        "normalized_title": "绪论",
+        "level": 1,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（一）研究背景与意义",
+        "normalized_title": "研究背景与意义",
+        "level": 2,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（二）国内外研究现状",
+        "normalized_title": "国内外研究现状",
+        "level": 2,
+        "page_number": 2,
+        "page_label": "2"
+      },
+      {
+        "title": "（三）研究内容与方法",
+        "normalized_title": "研究内容与方法",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（四）论文结构安排",
+        "normalized_title": "论文结构安排",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "二、高标准农田建后管护的制度基础与协同责任边界",
+        "normalized_title": "高标准农田建后管护的制度基础与协同责任边界",
+        "level": 1,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（一）高标准农田建后管护的对象与责任链条",
+        "normalized_title": "高标准农田建后管护的对象与责任链条",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（二）建设验收、资产移交与后续维护的衔接要求",
+        "normalized_title": "建设验收、资产移交与后续维护的衔接要求",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "（三）县、乡镇、村集体与经营主体的协同职责",
+        "normalized_title": "县、乡镇、村集体与经营主体的协同职责",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "三、隆安县高标准农田建后管护的运行现状",
+        "normalized_title": "隆安县高标准农田建后管护的运行现状",
+        "level": 1,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（一）项目建成后设施移交和台账管理的实际环节",
+        "normalized_title": "项目建成后设施移交和台账管理的实际环节",
+        "level": 2,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（二）灌排设施、田间道路等日常维护的责任落实",
+        "normalized_title": "灌排设施、田间道路等日常维护的责任落实",
+        "level": 2,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（三）管护资金、巡查报修和问题处置的运行情况",
+        "normalized_title": "管护资金、巡查报修和问题处置的运行情况",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "（四）部门协同与群众参与的现有方式",
+        "normalized_title": "部门协同与群众参与的现有方式",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "四、隆安县高标准农田建后管护中的主要协同堵点",
+        "normalized_title": "隆安县高标准农田建后管护中的主要协同堵点",
+        "level": 1,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（一）建设移交与管护责任衔接不够顺畅",
+        "normalized_title": "建设移交与管护责任衔接不够顺畅",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（二）设施台账与问题信息更新衔接不足",
+        "normalized_title": "设施台账与问题信息更新衔接不足",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（三）巡查、报修、维修和复核尚未形成完整闭环",
+        "normalized_title": "巡查、报修、维修和复核尚未形成完整闭环",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（四）管护资金与受益主体参与支撑不足",
+        "normalized_title": "管护资金与受益主体参与支撑不足",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "五、隆安县高标准管护协同堵点成因分析",
+        "normalized_title": "隆安县高标准管护协同堵点成因分析",
+        "level": 1,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（一）建设与管护阶段的责任确认机制不够清晰",
+        "normalized_title": "建设与管护阶段的责任确认机制不够清晰",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（二）县、乡镇、村之间的信息传递和台账共享规则不够健全",
+        "normalized_title": "县、乡镇、村之间的信息传递和台账共享规则不够健全",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（三）维修事项分类响应和闭环监督机制不够完善",
+        "normalized_title": "维修事项分类响应和闭环监督机制不够完善",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（四）资金绩效约束与受益主体参与机制不够稳定",
+        "normalized_title": "资金绩效约束与受益主体参与机制不够稳定",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "六、隆安县高标准农田建后管护协同机制的完善路径",
+        "normalized_title": "隆安县高标准农田建后管护协同机制的完善路径",
+        "level": 1,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（一）建立建设移交与管护责任同步确认机制",
+        "normalized_title": "建立建设移交与管护责任同步确认机制",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（二）完善县级统筹、乡镇协调、村级落实的联动流程",
+        "normalized_title": "完善县级统筹、乡镇协调、村级落实的联动流程",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（三）健全分类报修、资金绩效与公开监督机制",
+        "normalized_title": "健全分类报修、资金绩效与公开监督机制",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（四）引导受益农户和经营主体参与设施长效管护",
+        "normalized_title": "引导受益农户和经营主体参与设施长效管护",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "七、结论",
+        "normalized_title": "结论",
+        "level": 1,
+        "page_number": 10,
+        "page_label": "10"
+      },
+      {
+        "title": "参考文献",
+        "normalized_title": "参考文献",
+        "level": 1,
+        "page_number": 11,
+        "page_label": "11"
+      }
+    ],
+    "visible_entries": [
+      {
+        "title": "一、绪论",
+        "normalized_title": "绪论",
+        "level": 1,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（一）研究背景与意义",
+        "normalized_title": "研究背景与意义",
+        "level": 2,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（二）国内外研究现状",
+        "normalized_title": "国内外研究现状",
+        "level": 2,
+        "page_number": 2,
+        "page_label": "2"
+      },
+      {
+        "title": "（三）研究内容与方法",
+        "normalized_title": "研究内容与方法",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（四）论文结构安排",
+        "normalized_title": "论文结构安排",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "二、高标准农田建后管护的制度基础与协同责任边界",
+        "normalized_title": "高标准农田建后管护的制度基础与协同责任边界",
+        "level": 1,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（一）高标准农田建后管护的对象与责任链条",
+        "normalized_title": "高标准农田建后管护的对象与责任链条",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（二）建设验收、资产移交与后续维护的衔接要求",
+        "normalized_title": "建设验收、资产移交与后续维护的衔接要求",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "（三）县、乡镇、村集体与经营主体的协同职责",
+        "normalized_title": "县、乡镇、村集体与经营主体的协同职责",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "三、隆安县高标准农田建后管护的运行现状",
+        "normalized_title": "隆安县高标准农田建后管护的运行现状",
+        "level": 1,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（一）项目建成后设施移交和台账管理的实际环节",
+        "normalized_title": "项目建成后设施移交和台账管理的实际环节",
+        "level": 2,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（二）灌排设施、田间道路等日常维护的责任落实",
+        "normalized_title": "灌排设施、田间道路等日常维护的责任落实",
+        "level": 2,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（三）管护资金、巡查报修和问题处置的运行情况",
+        "normalized_title": "管护资金、巡查报修和问题处置的运行情况",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "（四）部门协同与群众参与的现有方式",
+        "normalized_title": "部门协同与群众参与的现有方式",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "四、隆安县高标准农田建后管护中的主要协同堵点",
+        "normalized_title": "隆安县高标准农田建后管护中的主要协同堵点",
+        "level": 1,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（一）建设移交与管护责任衔接不够顺畅",
+        "normalized_title": "建设移交与管护责任衔接不够顺畅",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（二）设施台账与问题信息更新衔接不足",
+        "normalized_title": "设施台账与问题信息更新衔接不足",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（三）巡查、报修、维修和复核尚未形成完整闭环",
+        "normalized_title": "巡查、报修、维修和复核尚未形成完整闭环",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（四）管护资金与受益主体参与支撑不足",
+        "normalized_title": "管护资金与受益主体参与支撑不足",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "五、隆安县高标准管护协同堵点成因分析",
+        "normalized_title": "隆安县高标准管护协同堵点成因分析",
+        "level": 1,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（一）建设与管护阶段的责任确认机制不够清晰",
+        "normalized_title": "建设与管护阶段的责任确认机制不够清晰",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（二）县、乡镇、村之间的信息传递和台账共享规则不够健全",
+        "normalized_title": "县、乡镇、村之间的信息传递和台账共享规则不够健全",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（三）维修事项分类响应和闭环监督机制不够完善",
+        "normalized_title": "维修事项分类响应和闭环监督机制不够完善",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（四）资金绩效约束与受益主体参与机制不够稳定",
+        "normalized_title": "资金绩效约束与受益主体参与机制不够稳定",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "六、隆安县高标准农田建后管护协同机制的完善路径",
+        "normalized_title": "隆安县高标准农田建后管护协同机制的完善路径",
+        "level": 1,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（一）建立建设移交与管护责任同步确认机制",
+        "normalized_title": "建立建设移交与管护责任同步确认机制",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "（二）完善县级统筹、乡镇协调、村级落实的联动流程",
+        "normalized_title": "完善县级统筹、乡镇协调、村级落实的联动流程",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（三）健全分类报修、资金绩效与公开监督机制",
+        "normalized_title": "健全分类报修、资金绩效与公开监督机制",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（四）引导受益农户和经营主体参与设施长效管护",
+        "normalized_title": "引导受益农户和经营主体参与设施长效管护",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "七、结论",
+        "normalized_title": "结论",
+        "level": 1,
+        "page_number": 10,
+        "page_label": "10"
+      },
+      {
+        "title": "参考文献",
+        "normalized_title": "参考文献",
+        "level": 1,
+        "page_number": 11,
+        "page_label": "11"
+      }
+    ]
+  },
+  "front_matter_cleanup": {
+    "available": true,
+    "removed_paragraph_count": 1,
+    "page_break_before_set": true
+  },
+  "citation_seed": {
+    "available": true,
+    "seeded": false,
+    "reason": "disabled_for_production"
+  },
+  "citation_density_rewrite": {
+    "available": true,
+    "changed_paragraph_count": 0,
+    "reason": "disabled_for_production"
+  },
+  "reference_order_normalization": {
+    "available": true,
+    "changed_body_paragraph_count": 0,
+    "changed_reference_count": 0,
+    "reason": "disabled_for_production"
+  },
+  "heading_bridge_rewrite": {
+    "available": true,
+    "inserted_paragraph_count": 0,
+    "replaced_paragraph_count": 0,
+    "override_count": 0
+  },
+  "page_number_normalization": {
+    "available": true,
+    "changed_section_count": 1,
+    "changed_section_indexes": [
+      2
+    ],
+    "toc_present": true,
+    "abstract_present": true,
+    "first_front_matter_index": 1,
+    "body_section_index": 2,
+    "section_page_number_types": [
+      {
+        "format": "",
+        "start": null
+      },
+      {
+        "format": "upperRoman",
+        "start": 1
+      },
+      {
+        "format": "decimal",
+        "start": 1
+      }
+    ]
+  },
+  "proposal_alignment": {
+    "available": true,
+    "passed": true,
+    "message": "开题报告题目与章节结构均与论文一致。",
+    "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\2545001202073_腾德飞_行政管理_乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例（开题报告).docx",
+    "proposal_title_key": "2545001202073腾德飞行政管理乡村振兴背景下高标准农田建后管护协同机制研究以南宁市隆安县为例",
+    "thesis_title_key": "乡村振兴背景下高标准农田建后管护协同机制研究以南宁市隆安县为例",
+    "proposal_outline_text": "2.基本思路\n论文按照“制度依据—运行现状—协同问题—堵点成因—完善对策”的顺序展开。首先说明高标准农田建后管护的公共性和持续性，明确研究对象、设施范围和责任主体；其次梳理建设验收、资料移交、资产台账和日常维护的制度要求，并对应分析隆安县建后管护的实际运行环节；再次，将运行现状中反映出的责任、信息、报修、资金和参与问题单列归纳，在此基础上分析问题形成的制度与运行成因；最后按照“一个问题对应一组原因、一组原因对应一项措施”的原则提出改进路径，形成“现状—问题—成因—对策”的完整逻辑链。\n3.研究方法\n（1）文献研究法。梳理高标准农田建后管护、协同治理、基层公共服务供给等相关国内研究，为论文的概念界定和分析框架提供依据。\n（2）政策文本分析法。分析国家、广西和南宁市关于高标准农田建设、工程设施管护、粮食安全和乡村振兴的公开制度资料，明确建后管护要求。\n（3）案例分析法。以南宁市隆安县为具体研究对象，从建设移交、台账管理、日常维护、巡查报修和资金保障等环节分析协同机制。\n（4）归纳分析法。对制度要求、运行现状、协同问题和形成原因进行归纳，形成与问题成因相对应的完善路径。\n三、论文工作进度安排\n第一阶段：2026年7月20日—7月29日：确定选题，查阅文献，收集资料，撰写开题报告。\n第二阶段：2026年7月30日—8月7日：精读文献，构建理论框架，初步归纳研究要点。\n第三阶段：2026年8月8日—8月17日：深入分析，完成论文初稿。\n第四阶段：2026年8月18日—8月27日：根据指导教师意见修改论文，完善论证逻辑和文字表达。\n第五阶段：2026年8月28日—9月5日：完成论文定稿。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n（四）论文结构安排\n二、高标准农田建后管护的制度基础与协同责任边界\n（一）高标准农田建后管护的对象与责任链条\n（二）建设验收、资产移交与后续维护的衔接要求\n（三）县、乡镇、村集体与经营主体的协同职责\n三、隆安县高标准农田建后管护的运行现状\n（一）项目建成后设施移交和台账管理的实际环节\n（二）灌排设施、田间道路等日常维护的责任落实\n（三）管护资金、巡查报修和问题处置的运行情况\n（四）部门协同与群众参与的现有方式\n四、隆安县高标准农田建后管护中的主要协同堵点\n（一）建设移交与管护责任衔接不够顺畅\n（二）设施台账与问题信息更新衔接不足\n（三）巡查、报修、维修和复核尚未形成完整闭环\n（四）管护资金与受益主体参与支撑不足\n五、隆安县高标准管护协同堵点成因分析\n（一）建设与管护阶段的责任确认机制不够清晰\n（二）县、乡镇、村之间的信息传递和台账共享规则不够健全\n（三）维修事项分类响应和闭环监督机制不够完善\n（四）资金绩效约束与受益主体参与机制不够稳定\n六、隆安县高标准农田建后管护协同机制的完善路径\n（一）建立建设移交与管护责任同步确认机制\n（二）完善县级统筹、乡镇协调、村级落实的联动流程\n（三）健全分类报修、资金绩效与公开监督机制\n（四）引导受益农户和经营主体参与设施长效管护\n七、结论\n2.基本思路\n论文按照“制度依据—运行现状—协同问题—堵点成因—完善对策”的顺序展开。首先说明高标准农田建后管护的公共性和持续性，明确研究对象、设施范围和责任主体；其次梳理建设验收、资料移交、资产台账和日常维护的制度要求，并对应分析隆安县建后管护的实际运行环节；再次，将运行现状中反映出的责任、信息、报修、资金和参与问题单列归纳，在此基础上分析问题形成的制度与运行成因；最后按照“一个问题对应一组原因、一组原因对应一项措施”的原则提出改进路径，形成“现状—问题—成因—对策”的完整逻辑链。\n3.研究方法\n（1）文献研究法。梳理高标准农田建后管护、协同治理、基层公共服务供给等相关国内研究，为论文的概念界定和分析框架提供依据。\n（2）政策文本分析法。分析国家、广西和南宁市关于高标准农田建设、工程设施管护、粮食安全和乡村振兴的公开制度资料，明确建后管护要求。\n（3）案例分析法。以南宁市隆安县为具体研究对象，从建设移交、台账管理、日常维护、巡查报修和资金保障等环节分析协同机制。\n（4）归纳分析法。对制度要求、运行现状、协同问题和形成原因进行归纳，形成与问题成因相对应的完善路径。\n三、论文工作进度安排\n第一阶段：2026年7月20日—7月29日：确定选题，查阅文献，收集资料，撰写开题报告。\n第二阶段：2026年7月30日—8月7日：精读文献，构建理论框架，初步归纳研究要点。\n第三阶段：2026年8月8日—8月17日：深入分析，完成论文初稿。\n第四阶段：2026年8月18日—8月27日：根据指导教师意见修改论文，完善论证逻辑和文字表达。\n第五阶段：2026年8月28日—9月5日：完成论文定稿。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n（四）论文结构安排\n二、高标准农田建后管护的制度基础与协同责任边界\n（一）高标准农田建后管护的对象与责任链条\n（二）建设验收、资产移交与后续维护的衔接要求\n（三）县、乡镇、村集体与经营主体的协同职责\n三、隆安县高标准农田建后管护的运行现状\n（一）项目建成后设施移交和台账管理的实际环节\n（二）灌排设施、田间道路等日常维护的责任落实\n（三）管护资金、巡查报修和问题处置的运行情况\n（四）部门协同与群众参与的现有方式\n四、隆安县高标准农田建后管护中的主要协同堵点\n（一）建设移交与管护责任衔接不够顺畅\n（二）设施台账与问题信息更新衔接不足\n（三）巡查、报修、维修和复核尚未形成完整闭环\n（四）管护资金与受益主体参与支撑不足\n五、隆安县高标准管护协同堵点成因分析\n（一）建设与管护阶段的责任确认机制不够清晰\n（二）县、乡镇、村之间的信息传递和台账共享规则不够健全\n（三）维修事项分类响应和闭环监督机制不够完善\n（四）资金绩效约束与受益主体参与机制不够稳定\n六、隆安县高标准农田建后管护协同机制的完善路径\n（一）建立建设移交与管护责任同步确认机制\n（二）完善县级统筹、乡镇协调、村级落实的联动流程\n（三）健全分类报修、资金绩效与公开监督机制\n（四）引导受益农户和经营主体参与设施长效管护\n七、结论\n2.基本思路\n论文按照“制度依据—运行现状—协同问题—堵点成因—完善对策”的顺序展开。首先说明高标准农田建后管护的公共性和持续性，明确研究对象、设施范围和责任主体；其次梳理建设验收、资料移交、资产台账和日常维护的制度要求，并对应分析隆安县建后管护的实际运行环节；再次，将运行现状中反映出的责任、信息、报修、资金和参与问题单列归纳，在此基础上分析问题形成的制度与运行成因；最后按照“一个问题对应一组原因、一组原因对应一项措施”的原则提出改进路径，形成“现状—问题—成因—对策”的完整逻辑链。\n3.研究方法\n（1）文献研究法。梳理高标准农田建后管护、协同治理、基层公共服务供给等相关国内研究，为论文的概念界定和分析框架提供依据。\n（2）政策文本分析法。分析国家、广西和南宁市关于高标准农田建设、工程设施管护、粮食安全和乡村振兴的公开制度资料，明确建后管护要求。\n（3）案例分析法。以南宁市隆安县为具体研究对象，从建设移交、台账管理、日常维护、巡查报修和资金保障等环节分析协同机制。\n（4）归纳分析法。对制度要求、运行现状、协同问题和形成原因进行归纳，形成与问题成因相对应的完善路径。\n三、论文工作进度安排\n第一阶段：2026年7月20日—7月29日：确定选题，查阅文献，收集资料，撰写开题报告。\n第二阶段：2026年7月30日—8月7日：精读文献，构建理论框架，初步归纳研究要点。\n第三阶段：2026年8月8日—8月17日：深入分析，完成论文初稿。\n第四阶段：2026年8月18日—8月27日：根据指导教师意见修改论文，完善论证逻辑和文字表达。\n第五阶段：2026年8月28日—9月5日：完成论文定稿。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n（四）论文结构安排\n二、高标准农田建后管护的制度基础与协同责任边界\n（一）高标准农田建后管护的对象与责任链条\n（二）建设验收、资产移交与后续维护的衔接要求\n（三）县、乡镇、村集体与经营主体的协同职责\n三、隆安县高标准农田建后管护的运行现状\n（一）项目建成后设施移交和台账管理的实际环节\n（二）灌排设施、田间道路等日常维护的责任落实\n（三）管护资金、巡查报修和问题处置的运行情况\n（四）部门协同与群众参与的现有方式\n四、隆安县高标准农田建后管护中的主要协同堵点\n（一）建设移交与管护责任衔接不够顺畅\n（二）设施台账与问题信息更新衔接不足\n（三）巡查、报修、维修和复核尚未形成完整闭环\n（四）管护资金与受益主体参与支撑不足\n五、隆安县高标准管护协同堵点成因分析\n（一）建设与管护阶段的责任确认机制不够清晰\n（二）县、乡镇、村之间的信息传递和台账共享规则不够健全\n（三）维修事项分类响应和闭环监督机制不够完善\n（四）资金绩效约束与受益主体参与机制不够稳定\n六、隆安县高标准农田建后管护协同机制的完善路径\n（一）建立建设移交与管护责任同步确认机制\n（二）完善县级统筹、乡镇协调、村级落实的联动流程\n（三）健全分类报修、资金绩效与公开监督机制\n（四）引导受益农户和经营主体参与设施长效管护\n七、结论",
+    "proposal_chapters": [
+      "绪论",
+      "高标准农田建后管护的制度基础与协同责任边界",
+      "隆安县高标准农田建后管护的运行现状",
+      "隆安县高标准农田建后管护中的主要协同堵点",
+      "隆安县高标准管护协同堵点成因分析",
+      "隆安县高标准农田建后管护协同机制的完善路径",
+      "结论"
+    ],
+    "thesis_chapters": [
+      "绪论",
+      "高标准农田建后管护的制度基础与协同责任边界",
+      "隆安县高标准农田建后管护的运行现状",
+      "隆安县高标准农田建后管护中的主要协同堵点",
+      "隆安县高标准管护协同堵点成因分析",
+      "隆安县高标准农田建后管护协同机制的完善路径",
+      "结论"
+    ],
+    "title_passed": true,
+    "structure_available": true,
+    "structure_passed": true
+  },
+  "static_toc_enabled": true,
+  "included_front_matter_titles_in_toc": [],
+  "phase_timings": {
+    "word_fields_pre_finalize_sec": 15.605,
+    "word_fields_post_citation_normalization_sec": 7.319,
+    "word_fields_post_toc_rewrite_sec": 6.405,
+    "finalize_deliverable_sec": 40.493
+  },
+  "word_field_updates": [
+    {
+      "available": true,
+      "success": true,
+      "backend": "word_com",
+      "message": "Word 字段更新完成。",
+      "elapsed_sec": 15.605,
+      "timed_out_stage": "",
+      "phase_timings": {
+        "word_fields_update_sec": 15.605
+      },
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "returncode": 0,
+      "stage": "word_fields_pre_finalize"
+    },
+    {
+      "available": true,
+      "success": true,
+      "backend": "word_com",
+      "message": "Word 字段更新完成。",
+      "elapsed_sec": 7.319,
+      "timed_out_stage": "",
+      "phase_timings": {
+        "word_fields_update_sec": 7.319
+      },
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "returncode": 0,
+      "stage": "word_fields_post_citation_normalization"
+    },
+    {
+      "available": true,
+      "success": true,
+      "backend": "word_com",
+      "message": "Word 字段更新完成。",
+      "elapsed_sec": 6.405,
+      "timed_out_stage": "",
+      "phase_timings": {
+        "word_fields_update_sec": 6.405
+      },
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "returncode": 0,
+      "stage": "word_fields_post_toc_rewrite"
+    }
+  ]
+}

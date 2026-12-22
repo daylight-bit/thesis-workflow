@@ -1,0 +1,20 @@
+{
+  "available": true,
+  "passed": true,
+  "docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_参考文献目录修订版_v2.docx",
+  "file_size_bytes": 41139,
+  "reference_count": 10,
+  "reference_count_ok": true,
+  "toc_level_one_simhei_ok": false,
+  "citation_alignment_passed": true,
+  "render_validation_available": true,
+  "render_validation_passed": true,
+  "cover_checks": {
+    "student_id": true,
+    "student_name": true,
+    "title_keyword": true,
+    "major_keyword": true,
+    "advisor": true
+  },
+  "cover_source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_终稿核验版_v7.docx"
+}

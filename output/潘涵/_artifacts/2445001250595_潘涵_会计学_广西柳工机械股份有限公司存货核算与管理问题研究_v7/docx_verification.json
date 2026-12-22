@@ -1,0 +1,3689 @@
+{
+  "overall_result": "PASS",
+  "check_count": 49,
+  "pass_count": 49,
+  "fail_count": 0,
+  "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_v7.docx",
+  "include_summary_consistency": false,
+  "school_profile": "guokai_default",
+  "layout_template": {
+    "layout_template_source": "guokaida_template.docx",
+    "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+    "layout_template_mode": "revision_existing_docx",
+    "runtime_template_name": "guokaida_template.docx",
+    "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "legacy_reference_sample_used": false,
+    "toc_delivery_mode": "static_sync",
+    "template_version": "official-v1",
+    "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+    "official_baseline_signature": {
+      "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "runtime_template_signature": {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "official_template_baseline_check": true,
+    "official_template_baseline_mismatches": []
+  },
+  "checks": [
+    {
+      "name": "document_exists",
+      "status": "PASS",
+      "details": "文档存在，大小 55375 字节。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_v7.docx",
+        "file_size_bytes": 55375,
+        "school_profile": "guokai_default"
+      }
+    },
+    {
+      "name": "cover_fields",
+      "status": "PASS",
+      "details": "封面核心字段存在。",
+      "payload": {
+        "student_name": "潘涵",
+        "thesis_title": "广西柳工机械股份有限公司存货核算与管理问题研究"
+      }
+    },
+    {
+      "name": "cover_metadata_complete",
+      "status": "PASS",
+      "details": "封面元数据完整，所有必填字段均已落盘。",
+      "payload": {
+        "required_fields": {
+          "school_name": "学校",
+          "branch_school": "分校",
+          "college": "分部/学院（分校）",
+          "learning_center": "学习中心",
+          "student_name": "姓名",
+          "student_id": "学号",
+          "major": "专业",
+          "thesis_title": "题目",
+          "advisor": "指导老师"
+        },
+        "provided_fields": {
+          "school_name": "国家开放大学",
+          "branch_school": "广西开放大学",
+          "college": "贵港开放大学",
+          "learning_center": "桂平市学习中心",
+          "student_name": "潘涵",
+          "student_id": "2445001250595",
+          "major": "会计学",
+          "thesis_title": "广西柳工机械股份有限公司存货核算与管理问题研究",
+          "advisor": "何茹怡",
+          "advisor_title": "",
+          "teacher_name": "何茹怡",
+          "education_level": "本科",
+          "output_dir": "F:/论文监控/thesis-workflow-new-2026-3-9/thesis-workflow-new-2026-1-29/output/潘涵",
+          "output_stem": "2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究",
+          "user_request": "按已批准开题修订现有论文，完成老师审阅稿；不得重复确认，不另写生成器。",
+          "include_front_matter_titles_in_toc": "['摘要']"
+        },
+        "missing_labels": [],
+        "absent_in_document": []
+      }
+    },
+    {
+      "name": "layout_template_source_locked",
+      "status": "PASS",
+      "details": "模板真值来源已锁定为国开官方同构模板。",
+      "payload": {
+        "layout_template_source": "guokaida_template.docx",
+        "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+        "layout_template_mode": "revision_existing_docx",
+        "runtime_template_name": "guokaida_template.docx",
+        "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "legacy_reference_sample_used": false,
+        "toc_delivery_mode": "static_sync",
+        "template_version": "official-v1",
+        "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "official_baseline_signature": {
+          "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "runtime_template_signature": {
+          "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "official_template_baseline_check": true,
+        "official_template_baseline_mismatches": []
+      }
+    },
+    {
+      "name": "official_template_baseline_locked",
+      "status": "PASS",
+      "details": "国开官方样式基线已锁定，仓库镜像模板与外部官方文档结构一致。",
+      "payload": {
+        "layout_template_source": "guokaida_template.docx",
+        "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+        "layout_template_mode": "revision_existing_docx",
+        "runtime_template_name": "guokaida_template.docx",
+        "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "legacy_reference_sample_used": false,
+        "toc_delivery_mode": "static_sync",
+        "template_version": "official-v1",
+        "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "official_baseline_signature": {
+          "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "runtime_template_signature": {
+          "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "official_template_baseline_check": true,
+        "official_template_baseline_mismatches": []
+      }
+    },
+    {
+      "name": "format_contract_compliant",
+      "status": "PASS",
+      "details": "未提供版式契约，跳过契约专项校验。",
+      "payload": {
+        "available": false,
+        "skipped": true
+      }
+    },
+    {
+      "name": "guet_format_baseline_locked",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电官方格式基线校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_cover_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电封面专项校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_cover_table_shape_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电封面表格结构校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_cover_skeleton_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电封面骨架校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_no_extra_cover_lines_before_abstract",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过摘要前冗余封面字段校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_front_matter_order_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电前置页顺序校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_abstract_pages_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电摘要页专项校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_toc_separate_from_body",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过目录正文分页专项校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_reference_font_size_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电参考文献字号专项校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "page_margins_compliant",
+      "status": "PASS",
+      "details": "页边距校验通过。",
+      "payload": {
+        "target_cm": [
+          {
+            "top": 2.5,
+            "bottom": 2.0,
+            "left": 2.8,
+            "right": 2.0
+          },
+          {
+            "top": 2.5,
+            "bottom": 2.0,
+            "left": 2.8,
+            "right": 2.0
+          },
+          {
+            "top": 2.5,
+            "bottom": 2.0,
+            "left": 2.8,
+            "right": 2.0
+          },
+          {
+            "top": 2.54,
+            "bottom": 2.54,
+            "left": 3.17,
+            "right": 3.17
+          }
+        ],
+        "sections": [
+          {
+            "section_index": 1,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "skipped": true,
+            "reason": "cover_section_uses_attachment4_visual_layout"
+          },
+          {
+            "section_index": 2,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            }
+          },
+          {
+            "section_index": 3,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            }
+          },
+          {
+            "section_index": 4,
+            "actual": {
+              "top": 2.54,
+              "bottom": 2.54,
+              "left": 3.17,
+              "right": 3.17
+            },
+            "target": {
+              "top": 2.54,
+              "bottom": 2.54,
+              "left": 3.17,
+              "right": 3.17
+            }
+          }
+        ],
+        "source": "guokai_official_template"
+      }
+    },
+    {
+      "name": "abstract_quality",
+      "status": "PASS",
+      "details": "摘要长度满足要求，当前 388 字。",
+      "payload": {
+        "abstract_length": 388,
+        "abstract_source": "unknown"
+      }
+    },
+    {
+      "name": "english_abstract_compliant",
+      "status": "PASS",
+      "details": "英文摘要校验通过。",
+      "payload": {
+        "word_count": 0,
+        "required": false,
+        "min_words": 0
+      }
+    },
+    {
+      "name": "acknowledgement_compliant",
+      "status": "PASS",
+      "details": "谢辞校验通过。",
+      "payload": {
+        "has_acknowledgement": false,
+        "advisor_name": ""
+      }
+    },
+    {
+      "name": "chapter_presence",
+      "status": "PASS",
+      "details": "一级章节命中 7 个。",
+      "payload": {
+        "chapter_count": 7,
+        "present_chapters": [
+          "绪论",
+          "存货核算与管理的相关概念及理论基础",
+          "广西柳工机械股份有限公司存货核算与管理现状",
+          "广西柳工机械股份有限公司存货核算与管理存在的问题",
+          "广西柳工机械股份有限公司存货核算与管理问题的成因",
+          "广西柳工机械股份有限公司存货核算与管理的优化对策",
+          "结论"
+        ]
+      }
+    },
+    {
+      "name": "reference_count",
+      "status": "PASS",
+      "details": "参考文献数量满足要求，当前 12 条。",
+      "payload": {
+        "reference_count": 12,
+        "qualified_reference_count": 0
+      }
+    },
+    {
+      "name": "english_reference_count",
+      "status": "PASS",
+      "details": "英文参考文献数量校验通过。",
+      "payload": {
+        "english_reference_count": 0,
+        "min_count": 0
+      }
+    },
+    {
+      "name": "guet_reference_count_compliant",
+      "status": "PASS",
+      "details": "桂电参考文献数量与英文文献数量达标。",
+      "payload": {
+        "reference_count": 12,
+        "min_reference_count": 5,
+        "english_reference_count": 0,
+        "min_english_reference_count": 0
+      }
+    },
+    {
+      "name": "reference_heading_unique",
+      "status": "PASS",
+      "details": "参考文献标题数量唯一。",
+      "payload": {
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "reference_page_no_source_note",
+      "status": "PASS",
+      "details": "参考文献标题后首条内容为正式编号文献条目。",
+      "payload": {
+        "first_reference_line": "[1] 广西壮族自治区人民政府办公厅. 广西工业和信息化发展“十四五”规划[R]. 2021."
+      }
+    },
+    {
+      "name": "body_paragraph_indent_compliant",
+      "status": "PASS",
+      "details": "正文首行缩进合规，目标 0.74 cm，当前合规率 100.0%。",
+      "payload": {
+        "body_paragraph_count": 59,
+        "compliant_paragraph_count": 59,
+        "compliant_ratio": 1.0,
+        "target_indent_cm": 0.74,
+        "tolerance_cm": 0.15,
+        "required_ratio": 0.85,
+        "missing_indent_count": 0,
+        "noncompliant_examples": []
+      }
+    },
+    {
+      "name": "body_line_spacing_compliant",
+      "status": "PASS",
+      "details": "正文行距校验通过。",
+      "payload": {
+        "target_mode": "multiple",
+        "target_exact_pt": 20.0,
+        "inspected": 0,
+        "matched": 0,
+        "samples": []
+      }
+    },
+    {
+      "name": "body_citation_superscript_compliant",
+      "status": "PASS",
+      "details": "正文引用序号均为右上角上标。",
+      "payload": {
+        "citation_run_count": 42,
+        "bad_examples": []
+      }
+    },
+    {
+      "name": "media_and_footnotes_compliant",
+      "status": "PASS",
+      "details": "图表与脚注条件性校验通过。",
+      "payload": {
+        "available": true,
+        "figure_count": 0,
+        "body_image_count": 0,
+        "table_caption_count": 3,
+        "footnote_count": 1,
+        "caption_cross_references_required": false,
+        "figure_passed": true,
+        "table_passed": true,
+        "footnote_passed": true,
+        "failures": []
+      }
+    },
+    {
+      "name": "reference_recency_compliant",
+      "status": "PASS",
+      "details": "近 5 年参考文献占比合规，当前 50.0%。",
+      "payload": {
+        "reference_count": 12,
+        "recent_reference_count": 6,
+        "recent_ratio": 0.5,
+        "recent_year_window": 5,
+        "recent_year_start": 2022,
+        "recent_year_end": 2026,
+        "required_recent_ratio": 0.0,
+        "unparsed_year_count": 0,
+        "stale_examples": [
+          {
+            "text": "[1] 广西壮族自治区人民政府办公厅. 广西工业和信息化发展“十四五”规划[R]. 2021.",
+            "year": 2021
+          },
+          {
+            "text": "[3] 财政部. 企业会计准则第1号——存货[S]. 2006.",
+            "year": 2006
+          },
+          {
+            "text": "[4] 财政部, 证监会, 审计署, 银监会, 保监会. 企业内部控制应用指引第8号——资产管理[S]. 2010.",
+            "year": 2010
+          },
+          {
+            "text": "[5] 财政部, 证监会, 审计署, 银监会, 保监会. 企业内部控制基本规范[S]. 2008.",
+            "year": 2008
+          },
+          {
+            "text": "[7] 财政部. 企业产品成本核算制度（试行）[S]. 2013.",
+            "year": 2013
+          }
+        ]
+      }
+    },
+    {
+      "name": "reference_no_duplicates",
+      "status": "PASS",
+      "details": "参考文献去重校验通过。",
+      "payload": {
+        "reference_count": 12,
+        "normalized_count": 12,
+        "duplicate_count": 0
+      }
+    },
+    {
+      "name": "reference_only_cited_items",
+      "status": "PASS",
+      "details": "正文引用与参考文献列表一一对应。",
+      "payload": {
+        "enforced": true,
+        "cited_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "expected_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "used_citation_id_count": 0
+      }
+    },
+    {
+      "name": "style_lint_passed",
+      "status": "PASS",
+      "details": "style lint 校验通过。",
+      "payload": {
+        "passed": true,
+        "issue_count": 0,
+        "issues": [],
+        "chapter_count": 7,
+        "chapters": {
+          "绪论": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 13,
+              "average_paragraph_length": 133,
+              "transition_counts": {
+                "首先": 1,
+                "其次": 0,
+                "再次": 0,
+                "最后": 1,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [
+                "与管理问题研",
+                "与管理问题研究",
+                "份有限公司存",
+                "份有限公司存货",
+                "份有限公司存货核",
+                "份有限公司存货核算",
+                "份有限公司存货核算与",
+                "份有限公司存货核算与管",
+                "份有限公司存货核算与管理",
+                "公司存货核算",
+                "公司存货核算与",
+                "公司存货核算与管",
+                "公司存货核算与管理",
+                "公司存货核算与管理问",
+                "公司存货核算与管理问题",
+                "公司存货核算与管理问题研",
+                "司存货核算与",
+                "司存货核算与管",
+                "司存货核算与管理",
+                "司存货核算与管理问",
+                "司存货核算与管理问题",
+                "司存货核算与管理问题研",
+                "司存货核算与管理问题研究",
+                "存货核算与管",
+                "存货核算与管理",
+                "存货核算与管理问",
+                "存货核算与管理问题",
+                "存货核算与管理问题研",
+                "存货核算与管理问题研究",
+                "工机械股份有",
+                "工机械股份有限",
+                "工机械股份有限公",
+                "工机械股份有限公司",
+                "工机械股份有限公司存",
+                "工机械股份有限公司存货",
+                "工机械股份有限公司存货核",
+                "广西柳工机械",
+                "广西柳工机械股",
+                "广西柳工机械股份",
+                "广西柳工机械股份有",
+                "广西柳工机械股份有限",
+                "广西柳工机械股份有限公",
+                "广西柳工机械股份有限公司",
+                "广西柳工机械股份有限公司存货核算与管理问题",
+                "广西柳工机械股份有限公司存货核算与管理问题研究",
+                "有限公司存货",
+                "有限公司存货核",
+                "有限公司存货核算",
+                "有限公司存货核算与",
+                "有限公司存货核算与管",
+                "有限公司存货核算与管理",
+                "有限公司存货核算与管理问",
+                "机械股份有限",
+                "机械股份有限公",
+                "机械股份有限公司",
+                "机械股份有限公司存",
+                "机械股份有限公司存货",
+                "机械股份有限公司存货核",
+                "机械股份有限公司存货核算",
+                "柳工机械股份",
+                "柳工机械股份有",
+                "柳工机械股份有限",
+                "柳工机械股份有限公",
+                "柳工机械股份有限公司",
+                "柳工机械股份有限公司存",
+                "柳工机械股份有限公司存货",
+                "核算与管理问",
+                "核算与管理问题",
+                "核算与管理问题研",
+                "核算与管理问题研究",
+                "械股份有限公",
+                "械股份有限公司",
+                "械股份有限公司存",
+                "械股份有限公司存货",
+                "械股份有限公司存货核",
+                "械股份有限公司存货核算",
+                "械股份有限公司存货核算与",
+                "算与管理问题",
+                "算与管理问题研",
+                "算与管理问题研究",
+                "管理问题研究",
+                "股份有限公司",
+                "股份有限公司存",
+                "股份有限公司存货",
+                "股份有限公司存货核",
+                "股份有限公司存货核算",
+                "股份有限公司存货核算与",
+                "股份有限公司存货核算与管",
+                "西柳工机械股",
+                "西柳工机械股份",
+                "西柳工机械股份有",
+                "西柳工机械股份有限",
+                "西柳工机械股份有限公",
+                "西柳工机械股份有限公司",
+                "西柳工机械股份有限公司存",
+                "货核算与管理",
+                "货核算与管理问",
+                "货核算与管理问题",
+                "货核算与管理问题研",
+                "货核算与管理问题研究",
+                "限公司存货核",
+                "限公司存货核算",
+                "限公司存货核算与",
+                "限公司存货核算与管",
+                "限公司存货核算与管理",
+                "限公司存货核算与管理问",
+                "限公司存货核算与管理问题"
+              ],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "、跌价准备和",
+                  "count": 3
+                },
+                {
+                  "phrase": "存货账面价值",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          },
+          "存货核算与管理的相关概念及理论基础": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 9,
+              "average_paragraph_length": 119.89,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [
+                "与管理问题研",
+                "与管理问题研究",
+                "份有限公司存",
+                "份有限公司存货",
+                "份有限公司存货核",
+                "份有限公司存货核算",
+                "份有限公司存货核算与",
+                "份有限公司存货核算与管",
+                "份有限公司存货核算与管理",
+                "公司存货核算",
+                "公司存货核算与",
+                "公司存货核算与管",
+                "公司存货核算与管理",
+                "公司存货核算与管理问",
+                "公司存货核算与管理问题",
+                "公司存货核算与管理问题研",
+                "司存货核算与",
+                "司存货核算与管",
+                "司存货核算与管理",
+                "司存货核算与管理问",
+                "司存货核算与管理问题",
+                "司存货核算与管理问题研",
+                "司存货核算与管理问题研究",
+                "存货核算与管",
+                "存货核算与管理",
+                "存货核算与管理问",
+                "存货核算与管理问题",
+                "存货核算与管理问题研",
+                "存货核算与管理问题研究",
+                "工机械股份有",
+                "工机械股份有限",
+                "工机械股份有限公",
+                "工机械股份有限公司",
+                "工机械股份有限公司存",
+                "工机械股份有限公司存货",
+                "工机械股份有限公司存货核",
+                "广西柳工机械",
+                "广西柳工机械股",
+                "广西柳工机械股份",
+                "广西柳工机械股份有",
+                "广西柳工机械股份有限",
+                "广西柳工机械股份有限公",
+                "广西柳工机械股份有限公司",
+                "广西柳工机械股份有限公司存货核算与管理问题",
+                "广西柳工机械股份有限公司存货核算与管理问题研究",
+                "有限公司存货",
+                "有限公司存货核",
+                "有限公司存货核算",
+                "有限公司存货核算与",
+                "有限公司存货核算与管",
+                "有限公司存货核算与管理",
+                "有限公司存货核算与管理问",
+                "机械股份有限",
+                "机械股份有限公",
+                "机械股份有限公司",
+                "机械股份有限公司存",
+                "机械股份有限公司存货",
+                "机械股份有限公司存货核",
+                "机械股份有限公司存货核算",
+                "柳工机械股份",
+                "柳工机械股份有",
+                "柳工机械股份有限",
+                "柳工机械股份有限公",
+                "柳工机械股份有限公司",
+                "柳工机械股份有限公司存",
+                "柳工机械股份有限公司存货",
+                "核算与管理问",
+                "核算与管理问题",
+                "核算与管理问题研",
+                "核算与管理问题研究",
+                "械股份有限公",
+                "械股份有限公司",
+                "械股份有限公司存",
+                "械股份有限公司存货",
+                "械股份有限公司存货核",
+                "械股份有限公司存货核算",
+                "械股份有限公司存货核算与",
+                "算与管理问题",
+                "算与管理问题研",
+                "算与管理问题研究",
+                "管理问题研究",
+                "股份有限公司",
+                "股份有限公司存",
+                "股份有限公司存货",
+                "股份有限公司存货核",
+                "股份有限公司存货核算",
+                "股份有限公司存货核算与",
+                "股份有限公司存货核算与管",
+                "西柳工机械股",
+                "西柳工机械股份",
+                "西柳工机械股份有",
+                "西柳工机械股份有限",
+                "西柳工机械股份有限公",
+                "西柳工机械股份有限公司",
+                "西柳工机械股份有限公司存",
+                "货核算与管理",
+                "货核算与管理问",
+                "货核算与管理问题",
+                "货核算与管理问题研",
+                "货核算与管理问题研究",
+                "限公司存货核",
+                "限公司存货核算",
+                "限公司存货核算与",
+                "限公司存货核算与管",
+                "限公司存货核算与管理",
+                "限公司存货核算与管理问",
+                "限公司存货核算与管理问题"
+              ],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          },
+          "广西柳工机械股份有限公司存货核算与管理现状": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 22,
+              "average_paragraph_length": 109.14,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 1,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [
+                "与管理问题研",
+                "与管理问题研究",
+                "份有限公司存",
+                "份有限公司存货",
+                "份有限公司存货核",
+                "份有限公司存货核算",
+                "份有限公司存货核算与",
+                "份有限公司存货核算与管",
+                "份有限公司存货核算与管理",
+                "公司存货核算",
+                "公司存货核算与",
+                "公司存货核算与管",
+                "公司存货核算与管理",
+                "公司存货核算与管理问",
+                "公司存货核算与管理问题",
+                "公司存货核算与管理问题研",
+                "司存货核算与",
+                "司存货核算与管",
+                "司存货核算与管理",
+                "司存货核算与管理问",
+                "司存货核算与管理问题",
+                "司存货核算与管理问题研",
+                "司存货核算与管理问题研究",
+                "存货核算与管",
+                "存货核算与管理",
+                "存货核算与管理问",
+                "存货核算与管理问题",
+                "存货核算与管理问题研",
+                "存货核算与管理问题研究",
+                "工机械股份有",
+                "工机械股份有限",
+                "工机械股份有限公",
+                "工机械股份有限公司",
+                "工机械股份有限公司存",
+                "工机械股份有限公司存货",
+                "工机械股份有限公司存货核",
+                "广西柳工机械",
+                "广西柳工机械股",
+                "广西柳工机械股份",
+                "广西柳工机械股份有",
+                "广西柳工机械股份有限",
+                "广西柳工机械股份有限公",
+                "广西柳工机械股份有限公司",
+                "广西柳工机械股份有限公司存货核算与管理问题",
+                "广西柳工机械股份有限公司存货核算与管理问题研究",
+                "有限公司存货",
+                "有限公司存货核",
+                "有限公司存货核算",
+                "有限公司存货核算与",
+                "有限公司存货核算与管",
+                "有限公司存货核算与管理",
+                "有限公司存货核算与管理问",
+                "机械股份有限",
+                "机械股份有限公",
+                "机械股份有限公司",
+                "机械股份有限公司存",
+                "机械股份有限公司存货",
+                "机械股份有限公司存货核",
+                "机械股份有限公司存货核算",
+                "柳工机械股份",
+                "柳工机械股份有",
+                "柳工机械股份有限",
+                "柳工机械股份有限公",
+                "柳工机械股份有限公司",
+                "柳工机械股份有限公司存",
+                "柳工机械股份有限公司存货",
+                "核算与管理问",
+                "核算与管理问题",
+                "核算与管理问题研",
+                "核算与管理问题研究",
+                "械股份有限公",
+                "械股份有限公司",
+                "械股份有限公司存",
+                "械股份有限公司存货",
+                "械股份有限公司存货核",
+                "械股份有限公司存货核算",
+                "械股份有限公司存货核算与",
+                "算与管理问题",
+                "算与管理问题研",
+                "算与管理问题研究",
+                "管理问题研究",
+                "股份有限公司",
+                "股份有限公司存",
+                "股份有限公司存货",
+                "股份有限公司存货核",
+                "股份有限公司存货核算",
+                "股份有限公司存货核算与",
+                "股份有限公司存货核算与管",
+                "西柳工机械股",
+                "西柳工机械股份",
+                "西柳工机械股份有",
+                "西柳工机械股份有限",
+                "西柳工机械股份有限公",
+                "西柳工机械股份有限公司",
+                "西柳工机械股份有限公司存",
+                "货核算与管理",
+                "货核算与管理问",
+                "货核算与管理问题",
+                "货核算与管理问题研",
+                "货核算与管理问题研究",
+                "限公司存货核",
+                "限公司存货核算",
+                "限公司存货核算与",
+                "限公司存货核算与管",
+                "限公司存货核算与管理",
+                "限公司存货核算与管理问",
+                "限公司存货核算与管理问题"
+              ],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "—2025年",
+                  "count": 8
+                },
+                {
+                  "phrase": "2021—2",
+                  "count": 7
+                },
+                {
+                  "phrase": "021—20",
+                  "count": 7
+                },
+                {
+                  "phrase": "21—202",
+                  "count": 7
+                },
+                {
+                  "phrase": "1—2025",
+                  "count": 7
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          },
+          "广西柳工机械股份有限公司存货核算与管理存在的问题": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 13,
+              "average_paragraph_length": 121.69,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 1,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [
+                "与管理问题研",
+                "与管理问题研究",
+                "份有限公司存",
+                "份有限公司存货",
+                "份有限公司存货核",
+                "份有限公司存货核算",
+                "份有限公司存货核算与",
+                "份有限公司存货核算与管",
+                "份有限公司存货核算与管理",
+                "公司存货核算",
+                "公司存货核算与",
+                "公司存货核算与管",
+                "公司存货核算与管理",
+                "公司存货核算与管理问",
+                "公司存货核算与管理问题",
+                "公司存货核算与管理问题研",
+                "司存货核算与",
+                "司存货核算与管",
+                "司存货核算与管理",
+                "司存货核算与管理问",
+                "司存货核算与管理问题",
+                "司存货核算与管理问题研",
+                "司存货核算与管理问题研究",
+                "存货核算与管",
+                "存货核算与管理",
+                "存货核算与管理问",
+                "存货核算与管理问题",
+                "存货核算与管理问题研",
+                "存货核算与管理问题研究",
+                "工机械股份有",
+                "工机械股份有限",
+                "工机械股份有限公",
+                "工机械股份有限公司",
+                "工机械股份有限公司存",
+                "工机械股份有限公司存货",
+                "工机械股份有限公司存货核",
+                "广西柳工机械",
+                "广西柳工机械股",
+                "广西柳工机械股份",
+                "广西柳工机械股份有",
+                "广西柳工机械股份有限",
+                "广西柳工机械股份有限公",
+                "广西柳工机械股份有限公司",
+                "广西柳工机械股份有限公司存货核算与管理问题",
+                "广西柳工机械股份有限公司存货核算与管理问题研究",
+                "有限公司存货",
+                "有限公司存货核",
+                "有限公司存货核算",
+                "有限公司存货核算与",
+                "有限公司存货核算与管",
+                "有限公司存货核算与管理",
+                "有限公司存货核算与管理问",
+                "机械股份有限",
+                "机械股份有限公",
+                "机械股份有限公司",
+                "机械股份有限公司存",
+                "机械股份有限公司存货",
+                "机械股份有限公司存货核",
+                "机械股份有限公司存货核算",
+                "柳工机械股份",
+                "柳工机械股份有",
+                "柳工机械股份有限",
+                "柳工机械股份有限公",
+                "柳工机械股份有限公司",
+                "柳工机械股份有限公司存",
+                "柳工机械股份有限公司存货",
+                "核算与管理问",
+                "核算与管理问题",
+                "核算与管理问题研",
+                "核算与管理问题研究",
+                "械股份有限公",
+                "械股份有限公司",
+                "械股份有限公司存",
+                "械股份有限公司存货",
+                "械股份有限公司存货核",
+                "械股份有限公司存货核算",
+                "械股份有限公司存货核算与",
+                "算与管理问题",
+                "算与管理问题研",
+                "算与管理问题研究",
+                "管理问题研究",
+                "股份有限公司",
+                "股份有限公司存",
+                "股份有限公司存货",
+                "股份有限公司存货核",
+                "股份有限公司存货核算",
+                "股份有限公司存货核算与",
+                "股份有限公司存货核算与管",
+                "西柳工机械股",
+                "西柳工机械股份",
+                "西柳工机械股份有",
+                "西柳工机械股份有限",
+                "西柳工机械股份有限公",
+                "西柳工机械股份有限公司",
+                "西柳工机械股份有限公司存",
+                "货核算与管理",
+                "货核算与管理问",
+                "货核算与管理问题",
+                "货核算与管理问题研",
+                "货核算与管理问题研究",
+                "限公司存货核",
+                "限公司存货核算",
+                "限公司存货核算与",
+                "限公司存货核算与管",
+                "限公司存货核算与管理",
+                "限公司存货核算与管理问",
+                "限公司存货核算与管理问题"
+              ],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          },
+          "广西柳工机械股份有限公司存货核算与管理问题的成因": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 13,
+              "average_paragraph_length": 95.77,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [
+                "与管理问题研",
+                "与管理问题研究",
+                "份有限公司存",
+                "份有限公司存货",
+                "份有限公司存货核",
+                "份有限公司存货核算",
+                "份有限公司存货核算与",
+                "份有限公司存货核算与管",
+                "份有限公司存货核算与管理",
+                "公司存货核算",
+                "公司存货核算与",
+                "公司存货核算与管",
+                "公司存货核算与管理",
+                "公司存货核算与管理问",
+                "公司存货核算与管理问题",
+                "公司存货核算与管理问题研",
+                "司存货核算与",
+                "司存货核算与管",
+                "司存货核算与管理",
+                "司存货核算与管理问",
+                "司存货核算与管理问题",
+                "司存货核算与管理问题研",
+                "司存货核算与管理问题研究",
+                "存货核算与管",
+                "存货核算与管理",
+                "存货核算与管理问",
+                "存货核算与管理问题",
+                "存货核算与管理问题研",
+                "存货核算与管理问题研究",
+                "工机械股份有",
+                "工机械股份有限",
+                "工机械股份有限公",
+                "工机械股份有限公司",
+                "工机械股份有限公司存",
+                "工机械股份有限公司存货",
+                "工机械股份有限公司存货核",
+                "广西柳工机械",
+                "广西柳工机械股",
+                "广西柳工机械股份",
+                "广西柳工机械股份有",
+                "广西柳工机械股份有限",
+                "广西柳工机械股份有限公",
+                "广西柳工机械股份有限公司",
+                "广西柳工机械股份有限公司存货核算与管理问题",
+                "广西柳工机械股份有限公司存货核算与管理问题研究",
+                "有限公司存货",
+                "有限公司存货核",
+                "有限公司存货核算",
+                "有限公司存货核算与",
+                "有限公司存货核算与管",
+                "有限公司存货核算与管理",
+                "有限公司存货核算与管理问",
+                "机械股份有限",
+                "机械股份有限公",
+                "机械股份有限公司",
+                "机械股份有限公司存",
+                "机械股份有限公司存货",
+                "机械股份有限公司存货核",
+                "机械股份有限公司存货核算",
+                "柳工机械股份",
+                "柳工机械股份有",
+                "柳工机械股份有限",
+                "柳工机械股份有限公",
+                "柳工机械股份有限公司",
+                "柳工机械股份有限公司存",
+                "柳工机械股份有限公司存货",
+                "核算与管理问",
+                "核算与管理问题",
+                "核算与管理问题研",
+                "核算与管理问题研究",
+                "械股份有限公",
+                "械股份有限公司",
+                "械股份有限公司存",
+                "械股份有限公司存货",
+                "械股份有限公司存货核",
+                "械股份有限公司存货核算",
+                "械股份有限公司存货核算与",
+                "算与管理问题",
+                "算与管理问题研",
+                "算与管理问题研究",
+                "管理问题研究",
+                "股份有限公司",
+                "股份有限公司存",
+                "股份有限公司存货",
+                "股份有限公司存货核",
+                "股份有限公司存货核算",
+                "股份有限公司存货核算与",
+                "股份有限公司存货核算与管",
+                "西柳工机械股",
+                "西柳工机械股份",
+                "西柳工机械股份有",
+                "西柳工机械股份有限",
+                "西柳工机械股份有限公",
+                "西柳工机械股份有限公司",
+                "西柳工机械股份有限公司存",
+                "货核算与管理",
+                "货核算与管理问",
+                "货核算与管理问题",
+                "货核算与管理问题研",
+                "货核算与管理问题研究",
+                "限公司存货核",
+                "限公司存货核算",
+                "限公司存货核算与",
+                "限公司存货核算与管",
+                "限公司存货核算与管理",
+                "限公司存货核算与管理问",
+                "限公司存货核算与管理问题"
+              ],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "部门若只考核",
+                  "count": 4
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          },
+          "广西柳工机械股份有限公司存货核算与管理的优化对策": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 14,
+              "average_paragraph_length": 117.93,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [
+                "与管理问题研",
+                "与管理问题研究",
+                "份有限公司存",
+                "份有限公司存货",
+                "份有限公司存货核",
+                "份有限公司存货核算",
+                "份有限公司存货核算与",
+                "份有限公司存货核算与管",
+                "份有限公司存货核算与管理",
+                "公司存货核算",
+                "公司存货核算与",
+                "公司存货核算与管",
+                "公司存货核算与管理",
+                "公司存货核算与管理问",
+                "公司存货核算与管理问题",
+                "公司存货核算与管理问题研",
+                "司存货核算与",
+                "司存货核算与管",
+                "司存货核算与管理",
+                "司存货核算与管理问",
+                "司存货核算与管理问题",
+                "司存货核算与管理问题研",
+                "司存货核算与管理问题研究",
+                "存货核算与管",
+                "存货核算与管理",
+                "存货核算与管理问",
+                "存货核算与管理问题",
+                "存货核算与管理问题研",
+                "存货核算与管理问题研究",
+                "工机械股份有",
+                "工机械股份有限",
+                "工机械股份有限公",
+                "工机械股份有限公司",
+                "工机械股份有限公司存",
+                "工机械股份有限公司存货",
+                "工机械股份有限公司存货核",
+                "广西柳工机械",
+                "广西柳工机械股",
+                "广西柳工机械股份",
+                "广西柳工机械股份有",
+                "广西柳工机械股份有限",
+                "广西柳工机械股份有限公",
+                "广西柳工机械股份有限公司",
+                "广西柳工机械股份有限公司存货核算与管理问题",
+                "广西柳工机械股份有限公司存货核算与管理问题研究",
+                "有限公司存货",
+                "有限公司存货核",
+                "有限公司存货核算",
+                "有限公司存货核算与",
+                "有限公司存货核算与管",
+                "有限公司存货核算与管理",
+                "有限公司存货核算与管理问",
+                "机械股份有限",
+                "机械股份有限公",
+                "机械股份有限公司",
+                "机械股份有限公司存",
+                "机械股份有限公司存货",
+                "机械股份有限公司存货核",
+                "机械股份有限公司存货核算",
+                "柳工机械股份",
+                "柳工机械股份有",
+                "柳工机械股份有限",
+                "柳工机械股份有限公",
+                "柳工机械股份有限公司",
+                "柳工机械股份有限公司存",
+                "柳工机械股份有限公司存货",
+                "核算与管理问",
+                "核算与管理问题",
+                "核算与管理问题研",
+                "核算与管理问题研究",
+                "械股份有限公",
+                "械股份有限公司",
+                "械股份有限公司存",
+                "械股份有限公司存货",
+                "械股份有限公司存货核",
+                "械股份有限公司存货核算",
+                "械股份有限公司存货核算与",
+                "算与管理问题",
+                "算与管理问题研",
+                "算与管理问题研究",
+                "管理问题研究",
+                "股份有限公司",
+                "股份有限公司存",
+                "股份有限公司存货",
+                "股份有限公司存货核",
+                "股份有限公司存货核算",
+                "股份有限公司存货核算与",
+                "股份有限公司存货核算与管",
+                "西柳工机械股",
+                "西柳工机械股份",
+                "西柳工机械股份有",
+                "西柳工机械股份有限",
+                "西柳工机械股份有限公",
+                "西柳工机械股份有限公司",
+                "西柳工机械股份有限公司存",
+                "货核算与管理",
+                "货核算与管理问",
+                "货核算与管理问题",
+                "货核算与管理问题研",
+                "货核算与管理问题研究",
+                "限公司存货核",
+                "限公司存货核算",
+                "限公司存货核算与",
+                "限公司存货核算与管",
+                "限公司存货核算与管理",
+                "限公司存货核算与管理问",
+                "限公司存货核算与管理问题"
+              ],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          },
+          "结论": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 2,
+              "average_paragraph_length": 63,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [
+                "与管理问题研",
+                "与管理问题研究",
+                "份有限公司存",
+                "份有限公司存货",
+                "份有限公司存货核",
+                "份有限公司存货核算",
+                "份有限公司存货核算与",
+                "份有限公司存货核算与管",
+                "份有限公司存货核算与管理",
+                "公司存货核算",
+                "公司存货核算与",
+                "公司存货核算与管",
+                "公司存货核算与管理",
+                "公司存货核算与管理问",
+                "公司存货核算与管理问题",
+                "公司存货核算与管理问题研",
+                "司存货核算与",
+                "司存货核算与管",
+                "司存货核算与管理",
+                "司存货核算与管理问",
+                "司存货核算与管理问题",
+                "司存货核算与管理问题研",
+                "司存货核算与管理问题研究",
+                "存货核算与管",
+                "存货核算与管理",
+                "存货核算与管理问",
+                "存货核算与管理问题",
+                "存货核算与管理问题研",
+                "存货核算与管理问题研究",
+                "工机械股份有",
+                "工机械股份有限",
+                "工机械股份有限公",
+                "工机械股份有限公司",
+                "工机械股份有限公司存",
+                "工机械股份有限公司存货",
+                "工机械股份有限公司存货核",
+                "广西柳工机械",
+                "广西柳工机械股",
+                "广西柳工机械股份",
+                "广西柳工机械股份有",
+                "广西柳工机械股份有限",
+                "广西柳工机械股份有限公",
+                "广西柳工机械股份有限公司",
+                "广西柳工机械股份有限公司存货核算与管理问题",
+                "广西柳工机械股份有限公司存货核算与管理问题研究",
+                "有限公司存货",
+                "有限公司存货核",
+                "有限公司存货核算",
+                "有限公司存货核算与",
+                "有限公司存货核算与管",
+                "有限公司存货核算与管理",
+                "有限公司存货核算与管理问",
+                "机械股份有限",
+                "机械股份有限公",
+                "机械股份有限公司",
+                "机械股份有限公司存",
+                "机械股份有限公司存货",
+                "机械股份有限公司存货核",
+                "机械股份有限公司存货核算",
+                "柳工机械股份",
+                "柳工机械股份有",
+                "柳工机械股份有限",
+                "柳工机械股份有限公",
+                "柳工机械股份有限公司",
+                "柳工机械股份有限公司存",
+                "柳工机械股份有限公司存货",
+                "核算与管理问",
+                "核算与管理问题",
+                "核算与管理问题研",
+                "核算与管理问题研究",
+                "械股份有限公",
+                "械股份有限公司",
+                "械股份有限公司存",
+                "械股份有限公司存货",
+                "械股份有限公司存货核",
+                "械股份有限公司存货核算",
+                "械股份有限公司存货核算与",
+                "算与管理问题",
+                "算与管理问题研",
+                "算与管理问题研究",
+                "管理问题研究",
+                "股份有限公司",
+                "股份有限公司存",
+                "股份有限公司存货",
+                "股份有限公司存货核",
+                "股份有限公司存货核算",
+                "股份有限公司存货核算与",
+                "股份有限公司存货核算与管",
+                "西柳工机械股",
+                "西柳工机械股份",
+                "西柳工机械股份有",
+                "西柳工机械股份有限",
+                "西柳工机械股份有限公",
+                "西柳工机械股份有限公司",
+                "西柳工机械股份有限公司存",
+                "货核算与管理",
+                "货核算与管理问",
+                "货核算与管理问题",
+                "货核算与管理问题研",
+                "货核算与管理问题研究",
+                "限公司存货核",
+                "限公司存货核算",
+                "限公司存货核算与",
+                "限公司存货核算与管",
+                "限公司存货核算与管理",
+                "限公司存货核算与管理问",
+                "限公司存货核算与管理问题"
+              ],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": false
+              }
+            }
+          }
+        },
+        "source": "word_modifier",
+        "gating_enabled": true
+      }
+    },
+    {
+      "name": "render_validation_required",
+      "status": "PASS",
+      "details": "render_validation 已生成且可用。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "message": "未检测到空白编号页。",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 17,
+            "text_length": 103,
+            "lines": [
+              "国家开放大学",
+              "本科毕业论文",
+              "题目",
+              "广西柳工机械股份有限公司存货核算与管理问题研究",
+              "姓名",
+              "潘涵",
+              "教育层次",
+              "本科",
+              "学号",
+              "2445001250595"
+            ],
+            "text": "国家开放大学\n本科毕业论文\n题目\n广西柳工机械股份有限公司存货核算与管理问题研究\n姓名\n潘涵\n教育层次\n本科\n学号\n2445001250595\n分部\n贵港开放大学\n专业\n会计学\n学院\n（分校）\n广西开放大学",
+            "image_count": 0
+          },
+          {
+            "page_number": 2,
+            "line_count": 4,
+            "text_length": 21,
+            "lines": [
+              "指导教师",
+              "何茹怡",
+              "学习中心",
+              "桂平市学习中心"
+            ],
+            "text": "指导教师\n何茹怡\n学习中心\n桂平市学习中心",
+            "image_count": 0
+          },
+          {
+            "page_number": 3,
+            "line_count": 25,
+            "text_length": 2648,
+            "lines": [
+              "目录",
+              "摘要.............................................................................................................................................III",
+              "绪论...............................................................................................................................................1",
+              "研究背景与意义....................................................................................................................1",
+              "国内外研究现状....................................................................................................................2",
+              "研究内容与方法....................................................................................................................2",
+              "论文结构安排........................................................................................................................3",
+              "存货核算与管理的相关概念及理论基础...................................................................................4",
+              "存货核算与管理的概念........................................................................................................4",
+              "存货管理相关理论................................................................................................................4"
+            ],
+            "text": "目录\n摘要.............................................................................................................................................III\n绪论...............................................................................................................................................1\n研究背景与意义....................................................................................................................1\n国内外研究现状....................................................................................................................2\n研究内容与方法....................................................................................................................2\n论文结构安排........................................................................................................................3\n存货核算与管理的相关概念及理论基础...................................................................................4\n存货核算与管理的概念........................................................................................................4\n存货管理相关理论................................................................................................................4\n存货核算与管理的分析维度................................................................................................5\n广西柳工机械股份有限公司存货核算与管理现状...................................................................6\n公司基本情况与存货构成....................................................................................................6\n存货核算流程与会计政策....................................................................................................6\n采购、生产与仓储环节的管理安排....................................................................................7\n存货信息披露与内部控制情况............................................................................................8\n广西柳工机械股份有限公司存货核算与管理存在的问题.....................................................10\n存货核算基础资料衔接仍有优化空间..............................................................................10\n存货计价与跌价准备管理需要进一步细化......................................................................10\n存货结构与周转效率存在波动..........................................................................................11\n存货信息分析与风险识别的难点......................................................................................11\n广西柳工机械股份有限公司存货核算与管理问题的成因.....................................................12\n核算岗位与业务部门的信息衔接......................................................................................12\n制度执行与复核责任的分工..............................................................................................12\n信息系统数据共享与分析口径..........................................................................................13",
+            "image_count": 0
+          },
+          {
+            "page_number": 4,
+            "line_count": 10,
+            "text_length": 1134,
+            "lines": [
+              "绩效考核与存货风险控制的协调......................................................................................13",
+              "广西柳工机械股份有限公司存货核算与管理的优化对策.....................................................14",
+              "完善存货核算资料传递和复核流程..................................................................................14",
+              "细化存货计价和跌价准备管理..........................................................................................14",
+              "加强采购、生产、仓储和销售协同控制..........................................................................15",
+              "建立存货信息分析与风险预警机制..................................................................................15",
+              "结论.............................................................................................................................................17",
+              "研究结论..............................................................................................................................17",
+              "研究展望..............................................................................................................................17",
+              "参考文献.....................................................................................................................................18"
+            ],
+            "text": "绩效考核与存货风险控制的协调......................................................................................13\n广西柳工机械股份有限公司存货核算与管理的优化对策.....................................................14\n完善存货核算资料传递和复核流程..................................................................................14\n细化存货计价和跌价准备管理..........................................................................................14\n加强采购、生产、仓储和销售协同控制..........................................................................15\n建立存货信息分析与风险预警机制..................................................................................15\n结论.............................................................................................................................................17\n研究结论..............................................................................................................................17\n研究展望..............................................................................................................................17\n参考文献.....................................................................................................................................18",
+            "image_count": 0
+          },
+          {
+            "page_number": 5,
+            "line_count": 15,
+            "text_length": 436,
+            "lines": [
+              "III",
+              "摘要",
+              "存货是工程机械制造企业组织采购、生产和销售的重要载体，也是资产",
+              "计量、成本结转与经营风险控制的关键项目。本文以广西柳工机械股份有",
+              "限公司为对象，依据企业会计准则、内部控制规范及公司2021—2025 年年",
+              "度报告，采用文献研究法、案例分析法、趋势分析法和比率分析法，梳理",
+              "存货构成、计价政策、跌价准备和周转情况。研究表明，柳工已经形成标",
+              "准成本计量、差异分摊、移动加权平均计价和永续盘存相结合的核算制度，",
+              "但公开数据同时反映出库存商品占比较高、周转效率存在年度波动、跌价",
+              "准备计提与转销金额较大以及存货信息对经营决策的支持仍可细化等管理"
+            ],
+            "text": "III\n摘要\n存货是工程机械制造企业组织采购、生产和销售的重要载体，也是资产\n计量、成本结转与经营风险控制的关键项目。本文以广西柳工机械股份有\n限公司为对象，依据企业会计准则、内部控制规范及公司2021—2025 年年\n度报告，采用文献研究法、案例分析法、趋势分析法和比率分析法，梳理\n存货构成、计价政策、跌价准备和周转情况。研究表明，柳工已经形成标\n准成本计量、差异分摊、移动加权平均计价和永续盘存相结合的核算制度，\n但公开数据同时反映出库存商品占比较高、周转效率存在年度波动、跌价\n准备计提与转销金额较大以及存货信息对经营决策的支持仍可细化等管理\n压力。针对上述问题，本文提出完善存货分类与责任台账、细化可变现净\n值复核、加强产销协同和库龄预警、推动财务与业务数据联动等措施。研\n究结论有助于从公开财务资料出发理解工程机械制造企业存货核算与管理\n之间的联系，并为广西制造企业改善资产质量和资金使用效率提供参考。\n关键词：广西柳工；存货核算；存货管理；跌价准备；存货周转",
+            "image_count": 0
+          },
+          {
+            "page_number": 6,
+            "line_count": 26,
+            "text_length": 779,
+            "lines": [
+              "1",
+              "一、绪论",
+              "（一）研究背景与意义",
+              "工程机械制造具有产品型号多、生产周期较长、零部件层级复杂和市场需",
+              "求波动明显等特点。存货既包括钢材、发动机、液压件等原材料，也包括处于",
+              "不同装配阶段的在产品、整机库存和售后备件。存货从采购入库到生产领用，",
+              "再到完工入库与销售出库，会连续影响采购付款、生产成本、销售收入和经营",
+              "现金流。若核算口径、业务单据和实物状态不能及时衔接，企业不仅可能面临",
+              "账实差异，还可能出现成本信息滞后、跌价识别不及时和库存资金占用增加等",
+              "问题。因此，研究存货核算与管理不能只看会计分录，还应考察业务流程、内"
+            ],
+            "text": "1\n一、绪论\n（一）研究背景与意义\n工程机械制造具有产品型号多、生产周期较长、零部件层级复杂和市场需\n求波动明显等特点。存货既包括钢材、发动机、液压件等原材料，也包括处于\n不同装配阶段的在产品、整机库存和售后备件。存货从采购入库到生产领用，\n再到完工入库与销售出库，会连续影响采购付款、生产成本、销售收入和经营\n现金流。若核算口径、业务单据和实物状态不能及时衔接，企业不仅可能面临\n账实差异，还可能出现成本信息滞后、跌价识别不及时和库存资金占用增加等\n问题。因此，研究存货核算与管理不能只看会计分录，还应考察业务流程、内\n部控制和经营信息之间的联系。\n广西柳工机械股份有限公司是广西装备制造业的代表性上市公司，主要产\n品涉及土石方机械、起重机械、工业车辆和相关零部件，存货规模和结构能够\n反映工程机械企业的生产经营特点。2021—2025 年，公司存货账面价值在\n79.88 亿元至96.86 亿元之间波动，存货占资产总额的比例长期接近两成。存货\n金额大、类别多，使其成为资产质量分析和经营管理的重要观察点。以柳工为\n案例，既可以检验企业会计准则在制造业场景中的具体应用，也有助于讨论广\n西制造企业如何在业务扩张与库存风险之间保持平衡。\n广西工业和信息化发展“十四五”规划将制造业发展作为区域产业建设的\n重要内容[1]。柳工的存货分析与这一背景的联系，在于装备制造的经营扩张需\n要采购、生产和销售同步配合，而不能仅凭营业收入增长判断资产使用效率。\n国务院《推动大规模设备更新和消费品以旧换新行动方案》提出推进设备更新\n[2]，为观察装备需求提供政策背景，但政策出台本身不能证明企业新增订单已\n经实现。本文把存货确认计量、跌价准备和周转情况放在一起研究，目的在于\n解释库存结构变化如何影响资金占用，并为广西装备制造企业协调交付保障与\n库存风险提供具体分析思路。",
+            "image_count": 0
+          },
+          {
+            "page_number": 7,
+            "line_count": 26,
+            "text_length": 794,
+            "lines": [
+              "2",
+              "（二）国内外研究现状",
+              "分析存货问题，需要区分会计计量、内部控制和资金使用三个层面。会计",
+              "计量关注成本构成、发出计价和可变现净值，内部控制关注验收、领用、盘点",
+              "和处置，资金使用分析则借助存货周转率和存货占比观察资金占用。《企业会",
+              "计准则第1 号——存货》明确了初始计量、发出计价和期末计量原则[3]。《企业",
+              "内部控制应用指引第8 号——资产管理》对存货验收、仓储、领用、盘点和处",
+              "置提出控制要求[4]。本文以这些中国会计规范作为分析依据，结合企业年报讨",
+              "论核算与业务环节的联系，不把规范条文当作企业实际执行效果的证明。",
+              "从研究方法看，存货分析需要把会计计量与业务流程结合起来。单纯讨论"
+            ],
+            "text": "2\n（二）国内外研究现状\n分析存货问题，需要区分会计计量、内部控制和资金使用三个层面。会计\n计量关注成本构成、发出计价和可变现净值，内部控制关注验收、领用、盘点\n和处置，资金使用分析则借助存货周转率和存货占比观察资金占用。《企业会\n计准则第1 号——存货》明确了初始计量、发出计价和期末计量原则[3]。《企业\n内部控制应用指引第8 号——资产管理》对存货验收、仓储、领用、盘点和处\n置提出控制要求[4]。本文以这些中国会计规范作为分析依据，结合企业年报讨\n论核算与业务环节的联系，不把规范条文当作企业实际执行效果的证明。\n从研究方法看，存货分析需要把会计计量与业务流程结合起来。单纯讨论\n计价分录，难以解释库存商品增加的经营原因；仅比较周转率，又可能忽视减\n值准备对存货账面价值的影响。本文使用的文献主要为中国会计规范、内部控\n制指引及企业公开报告，重点考察这些方法在柳工案例中的适用性。具体比较\n时，将期末库存结构与跨期周转指标分别呈现，并将可以由财务数据确认的变\n化与需要业务明细才能判断的原因区分开来，从而避免把制造企业的一般管理\n难点直接当作柳工已经发生的制度缺陷。\n（三）研究内容与方法\n本文首先界定存货核算、存货管理和存货内部控制的含义，并说明信息不\n对称理论、供应链管理思想和内部控制理论对本文的启示；随后依据柳工年度\n报告梳理存货类别、计价政策、盘存制度、跌价准备和周转状况；在此基础上，\n从核算资料衔接、减值管理、库存结构与周转、信息分析与预警四个方面识别\n问题，并分析业务财务协同、责任机制、系统数据和绩效评价方面的成因；最\n后提出逐项对应的优化措施。\n研究采用文献研究法、案例分析法、趋势分析法和比率分析法。文献研究\n法用于归纳会计准则、内部控制规范和存货管理理论；案例分析法用于解释柳\n工公开披露的存货政策与结构；趋势分析法比较2021—2025 年存货账面价值、",
+            "image_count": 0
+          },
+          {
+            "page_number": 8,
+            "line_count": 12,
+            "text_length": 309,
+            "lines": [
+              "3",
+              "跌价准备和库存构成的变化；比率分析法计算存货占资产总额比例、跌价准备",
+              "率和存货周转率。文中金额均以柳工各年度报告披露数据为基础，存货周转率",
+              "按营业成本除以平均存货账面价值计算，未使用未公开的盘点记录、访谈资料",
+              "或内部绩效数据。",
+              "（四）论文结构安排",
+              "全文共七章。第一章说明研究背景、研究现状、内容和方法；第二章构建",
+              "概念与理论基础；第三章分析柳工存货核算和管理现状；第四章归纳公开数据",
+              "反映的主要问题；第五章从组织、制度、信息和考核角度分析原因；第六章提",
+              "出优化对策；第七章总结主要结论。各章按照“规范要求—案例事实—问题判"
+            ],
+            "text": "3\n跌价准备和库存构成的变化；比率分析法计算存货占资产总额比例、跌价准备\n率和存货周转率。文中金额均以柳工各年度报告披露数据为基础，存货周转率\n按营业成本除以平均存货账面价值计算，未使用未公开的盘点记录、访谈资料\n或内部绩效数据。\n（四）论文结构安排\n全文共七章。第一章说明研究背景、研究现状、内容和方法；第二章构建\n概念与理论基础；第三章分析柳工存货核算和管理现状；第四章归纳公开数据\n反映的主要问题；第五章从组织、制度、信息和考核角度分析原因；第六章提\n出优化对策；第七章总结主要结论。各章按照“规范要求—案例事实—问题判\n断—原因解释—改进措施”的逻辑衔接，避免将一般性制造业问题直接认定为\n柳工已经发生的事实。",
+            "image_count": 0
+          },
+          {
+            "page_number": 9,
+            "line_count": 25,
+            "text_length": 726,
+            "lines": [
+              "4",
+              "二、存货核算与管理的相关概念及理论基础",
+              "（一）存货核算与管理的概念",
+              "存货核算是企业按照会计准则对存货取得、发出、结存和减值进行确认、",
+              "计量、记录与披露的过程。其核心任务包括确定采购成本和加工成本，选择一",
+              "致的发出计价方法，在资产负债表日比较成本与可变现净值，并对存货增减变",
+              "动形成可追溯的凭证和明细账。《企业会计准则第1 号——存货》要求存货按",
+              "成本进行初始计量，资产负债表日按照成本与可变现净值孰低计量[3]。这意味",
+              "着核算准确性不仅取决于财务人员，也取决于采购价格、生产工时、材料耗用、",
+              "完工程度和销售价格等业务信息。"
+            ],
+            "text": "4\n二、存货核算与管理的相关概念及理论基础\n（一）存货核算与管理的概念\n存货核算是企业按照会计准则对存货取得、发出、结存和减值进行确认、\n计量、记录与披露的过程。其核心任务包括确定采购成本和加工成本，选择一\n致的发出计价方法，在资产负债表日比较成本与可变现净值，并对存货增减变\n动形成可追溯的凭证和明细账。《企业会计准则第1 号——存货》要求存货按\n成本进行初始计量，资产负债表日按照成本与可变现净值孰低计量[3]。这意味\n着核算准确性不仅取决于财务人员，也取决于采购价格、生产工时、材料耗用、\n完工程度和销售价格等业务信息。\n存货管理则是围绕需求预测、采购计划、生产组织、仓储保管、销售发运\n和库存处置开展的综合管理活动。其目标不是简单减少库存，而是在保障生产\n连续性和客户交付的前提下，降低无效占用、损耗和贬值风险。对于工程机械\n企业，原材料、在产品、整机和备件的周转规律不同，应分别设置安全库存、\n库龄阈值和责任主体。存货核算提供管理所需的数据，存货管理又决定会计数\n据的真实性与及时性，两者共同构成存货价值管理。\n（二）存货管理相关理论\n信息不对称理论说明，采购、生产、仓储、销售和财务部门掌握的信息并\n不完全相同。仓储人员了解实物状态，销售人员掌握订单变化，生产人员掌握\n完工程度，财务人员负责价值计量。如果信息只在部门内部停留，财务账面就\n可能滞后于实物状态，可变现净值判断也可能缺少市场和技术依据。降低信息\n不对称的关键，是统一物料编码、业务时间点和责任口径，使每项异常库存都\n有来源、状态和处理记录。\n供应链管理强调采购、生产和销售计划协同。交付节奏、生产计划和销售\n预测的差异，可能影响原材料、在产品和库存商品的规模，因此分析应区分各",
+            "image_count": 0
+          },
+          {
+            "page_number": 10,
+            "line_count": 14,
+            "text_length": 417,
+            "lines": [
+              "5",
+              "类库存形成的环节。《企业内部控制基本规范》要求围绕风险识别和控制活动",
+              "建立管理机制[5]。资产管理指引进一步提出存货验收、保管、领用和盘点要求",
+              "[4]。将两类依据结合，可以从业务安排是否协调、控制记录是否完整两个层面",
+              "理解存货管理；其中前者关系资金占用和交付，后者关系数量与价值记录能否",
+              "核对。本文采用这一分析思路，提出适合进一步核查的业务节点。",
+              "（三）存货核算与管理的分析维度",
+              "本文设置四个分析维度。第一，核算基础，包括物料分类、成本归集、单",
+              "据传递和账实核对；第二，价值计量，包括计价方法、成本差异分摊、可变现",
+              "净值和跌价准备；第三，运营效率，包括库存结构、存货周转率、周转天数和"
+            ],
+            "text": "5\n类库存形成的环节。《企业内部控制基本规范》要求围绕风险识别和控制活动\n建立管理机制[5]。资产管理指引进一步提出存货验收、保管、领用和盘点要求\n[4]。将两类依据结合，可以从业务安排是否协调、控制记录是否完整两个层面\n理解存货管理；其中前者关系资金占用和交付，后者关系数量与价值记录能否\n核对。本文采用这一分析思路，提出适合进一步核查的业务节点。\n（三）存货核算与管理的分析维度\n本文设置四个分析维度。第一，核算基础，包括物料分类、成本归集、单\n据传递和账实核对；第二，价值计量，包括计价方法、成本差异分摊、可变现\n净值和跌价准备；第三，运营效率，包括库存结构、存货周转率、周转天数和\n产销衔接；第四，风险控制，包括库龄预警、盘点差异、呆滞处置和信息披露。\n四个维度相互关联：基础数据不准确会影响减值判断，生产销售不协调会降低\n周转效率，预警不及时又会增加减值压力。该框架既能对应会计准则，也能避\n免只凭单一比率评价企业存货管理。",
+            "image_count": 0
+          },
+          {
+            "page_number": 11,
+            "line_count": 25,
+            "text_length": 773,
+            "lines": [
+              "6",
+              "三、广西柳工机械股份有限公司存货核算与管理现状",
+              "（一）公司基本情况与存货构成",
+              "柳工是广西工程机械制造领域的重要上市公司，产品覆盖土石方机械、起",
+              "重机械、工业车辆及相关零部件，经营活动同时面向国内和海外市场。工程机",
+              "械整机由大量零部件构成，产品规格、动力配置和地区适应性存在差异，因此",
+              "企业需要在原材料供应、生产排程、整机库存和售后备件之间保持协调。2025",
+              "年公司实现营业收入331.44 亿元，营业成本257.16 亿元[6]。经营规模扩大使库",
+              "存保障能力更加重要，也提高了存货分类、成本核算和风险识别的复杂程度。",
+              "从存货构成看，柳工披露的项目包括原材料、在产品、库存商品、周转材"
+            ],
+            "text": "6\n三、广西柳工机械股份有限公司存货核算与管理现状\n（一）公司基本情况与存货构成\n柳工是广西工程机械制造领域的重要上市公司，产品覆盖土石方机械、起\n重机械、工业车辆及相关零部件，经营活动同时面向国内和海外市场。工程机\n械整机由大量零部件构成，产品规格、动力配置和地区适应性存在差异，因此\n企业需要在原材料供应、生产排程、整机库存和售后备件之间保持协调。2025\n年公司实现营业收入331.44 亿元，营业成本257.16 亿元[6]。经营规模扩大使库\n存保障能力更加重要，也提高了存货分类、成本核算和风险识别的复杂程度。\n从存货构成看，柳工披露的项目包括原材料、在产品、库存商品、周转材\n料、合同履约成本和委托加工物资。2025 年末存货账面余额101.40 亿元，其中\n库存商品71.72 亿元、在产品18.78 亿元、原材料10.14 亿元，库存商品占账面\n余额约70.73%[6]。这一结构符合整机制造企业的业务特点，但也意味着库存风\n险主要集中在完工产品能否及时销售，以及不同型号、区域和生命周期产品能\n否得到有效调配。\n（二）存货核算流程与会计政策\n柳工2025 年年度报告披露，集团存货日常流转采用标准成本计量，期末按\n消耗和结存比例分摊差异；原材料、库存商品等发出时采用移动加权平均法计\n价，低值易耗品和包装物采用一次转销法，盘存制度采用永续盘存制[6]。标准\n成本有利于提高日常核算效率并开展差异分析，移动加权平均法能够平滑采购\n价格波动，但制度有效运行依赖标准成本及时更新、成本差异合理分摊以及业\n务单据完整传递。\n在期末计量方面，公司按照成本与可变现净值孰低原则计提存货跌价准备，\n通常按单个存货项目计提，对数量繁多、单价较低的存货按类别计提[6]。可变\n现净值需要综合估计售价、完工成本、销售费用和相关税费，其判断涉及销售、",
+            "image_count": 0
+          },
+          {
+            "page_number": 12,
+            "line_count": 27,
+            "text_length": 928,
+            "lines": [
+              "7",
+              "技术、生产和财务多个部门。财政部发布的产品成本核算制度要求制造企业合",
+              "理归集材料、人工和制造费用[7]，因此柳工的存货核算应同时保证日常标准成",
+              "本效率与期末实际成本、减值信息的可靠衔接。",
+              "（三）采购、生产与仓储环节的管理安排",
+              "采购、生产与仓储是存货形成和流转的三个连续环节。采购验收形成原材",
+              "料记录，生产领用和加工形成在产品，完工入库后转为库存商品；在会计核算",
+              "上，各环节不仅需要记录数量变化，还要衔接材料成本、加工成本和期末成本",
+              "差异。柳工年报披露的原材料、在产品、库存商品等分类，为分析这条流转链",
+              "提供了依据[6]。库存商品占比较高时，资金占用的观察重点应由采购入库延伸"
+            ],
+            "text": "7\n技术、生产和财务多个部门。财政部发布的产品成本核算制度要求制造企业合\n理归集材料、人工和制造费用[7]，因此柳工的存货核算应同时保证日常标准成\n本效率与期末实际成本、减值信息的可靠衔接。\n（三）采购、生产与仓储环节的管理安排\n采购、生产与仓储是存货形成和流转的三个连续环节。采购验收形成原材\n料记录，生产领用和加工形成在产品，完工入库后转为库存商品；在会计核算\n上，各环节不仅需要记录数量变化，还要衔接材料成本、加工成本和期末成本\n差异。柳工年报披露的原材料、在产品、库存商品等分类，为分析这条流转链\n提供了依据[6]。库存商品占比较高时，资金占用的观察重点应由采购入库延伸\n到完工后的交付安排，仓储管理也需要关注产品状态及后续发运，而不只是保\n管数量。\n表1 显示，柳工存货账面价值由2021 年的90.43 亿元下降至2022 年的79.88\n亿元，之后连续上升，2025 年达到96.86 亿元。同期存货占资产总额比例由\n2021 年的22.36%下降至2023 年的18.21%，2024 年和2025 年分别为19.66%和\n19.59%。这些指标需要和采购、生产、交付环节一起理解：库存增加可能是备\n货，也可能是交付放缓，不能只根据期末余额决定原因。对仓储控制而言，更\n有用的后续分析是区分已有订单的待发产品与尚未落实订单的产品，并观察两\n者的库龄和调拨需求。\n表2 显示，存货跌价准备从2021 年的3.66 亿元增加至2025 年的4.54 亿元，\n跌价准备率保持在3.89%至4.79%之间。2025 年当年计提及其他增加合计约\n1.77 亿元，同时转回或转销及其他减少约1.54 亿元[6]。较大的计提与转销规模\n说明公司存货在销售、生产耗用和价值重估中持续变化，减值管理不是年末一\n次性工作，而应与库龄、订单、市场价格和产品更新信息同步。\n表3 根据营业成本和平均存货账面价值计算周转率。2021—2025 年存货周\n转率分别为2.79 次、2.58 次、2.65 次、2.60 次和2.69 次，对应周转天数约为\n130.9 天、141.3 天、137.9 天、140.2 天和135.6 天。2022 年周转放缓，2023 年",
+            "image_count": 0
+          },
+          {
+            "page_number": 13,
+            "line_count": 101,
+            "text_length": 738,
+            "lines": [
+              "8",
+              "有所改善，2024 年再次回落，2025 年随营业成本增长而恢复。五年数据没有呈",
+              "现单向恶化，但周转率长期在2.6 次左右波动，反映库存效率仍有进一步改善",
+              "空间。",
+              "表1  2021—2025 年柳工存货规模及资产占比",
+              "项目",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "text": "8\n有所改善，2024 年再次回落，2025 年随营业成本增长而恢复。五年数据没有呈\n现单向恶化，但周转率长期在2.6 次左右波动，反映库存效率仍有进一步改善\n空间。\n表1  2021—2025 年柳工存货规模及资产占比\n项目\n2021\n2022\n2023\n2024\n2025\n存货\n账面价值（亿\n元）\n90.43\n79.88\n84.82\n94.16\n96.86\n资产\n总额（亿元）\n404.33\n422.5\n8\n465.78\n479.07\n494.53\n存货\n占资产总额\n22.36%\n18.90\n%\n18.21%\n19.66%\n19.59%\n资料来源：根据柳工2021—2025 年年度报告整理[8][9][10][11][6]。\n表2  2021—2025 年柳工存货跌价准备情况\n项目\n2021\n2022\n2023\n2024\n2025\n存货\n账面余额（亿\n元）\n94.08\n83.54\n89.09\n98.47\n101.40\n跌价\n准备（亿元）\n3.66\n3.66\n4.26\n4.31\n4.54\n跌价\n准备率\n3.89%\n4.39%\n4.79%\n4.38%\n4.48%\n资料来源：根据柳工2021—2025 年年度报告整理[8][9][10][11][6]。\n表3  2021—2025 年柳工存货周转情况\n项目\n2021\n2022\n2023\n2024\n2025\n营业\n成本（亿元）\n236.86\n220.3\n1\n217.90\n232.99\n257.16\n平均\n存货（亿元）\n84.97\n85.26\n82.35\n89.49\n95.51\n存货\n周转率（次）\n2.79\n2.58\n2.65\n2.60\n2.69\n存货\n130.9\n141.3\n137.9\n140.2\n135.6",
+            "image_count": 0
+          },
+          {
+            "page_number": 14,
+            "line_count": 23,
+            "text_length": 707,
+            "lines": [
+              "9",
+              "周转天数",
+              "（天）",
+              "资料来源：根据柳工2021—2025 年年度报告计算整理[8][9][10][11][6]。",
+              "（四）存货信息披露与内部控制情况",
+              "柳工2021 年年度报告披露存货类别及账面价值，为跨年比较提供起点[8]。",
+              "2022 年年度报告提供当期存货明细，可用于核对年度余额变化[9]。2023 年年度",
+              "报告的分类数据支持观察库存商品在存货结构中的比重[10]。2024 年年度报告披",
+              "露跌价准备增减变动，为区分计提与减少事项提供资料[11]。2025 年年度报告进",
+              "一步说明存货会计政策及期末分类金额[6]。这些连续披露能够支持存货规模、"
+            ],
+            "text": "9\n周转天数\n（天）\n资料来源：根据柳工2021—2025 年年度报告计算整理[8][9][10][11][6]。\n（四）存货信息披露与内部控制情况\n柳工2021 年年度报告披露存货类别及账面价值，为跨年比较提供起点[8]。\n2022 年年度报告提供当期存货明细，可用于核对年度余额变化[9]。2023 年年度\n报告的分类数据支持观察库存商品在存货结构中的比重[10]。2024 年年度报告披\n露跌价准备增减变动，为区分计提与减少事项提供资料[11]。2025 年年度报告进\n一步说明存货会计政策及期末分类金额[6]。这些连续披露能够支持存货规模、\n结构和减值的比较，但汇总报表无法代替产品型号和具体仓库层面的业务记录。\n从管理会计视角看，财务报告主要提供年度汇总数据，难以直接呈现不同\n产品系列、地区仓库、库龄区间和订单状态。外部披露不需要替代内部管理报\n表，但企业内部应在同一物料编码和责任口径下，将库存数量、价值、库龄、\n订单覆盖和减值风险结合起来。只有将财务报表中的存货总额进一步分解为可\n执行的业务信息，年度数据才能更充分地服务采购、生产和销售决策。\n把五年数据放在一起观察还可以发现，存货规模、跌价准备和营业成本并\n不同步变化。2022 年营业成本和存货账面价值同时下降，周转率降至2.58 次；\n2023 年营业成本继续小幅下降，但存货周转率回升，说明平均库存规模变化对\n周转效率具有直接影响；2024—2025 年营业成本明显增长，存货账面价值也上\n升，周转率因此只呈温和改善。由此可见，单看期末库存增减不足以判断管理\n成效，需要同时核对平均库存、销售成本和库存结构，并结合企业扩张阶段解\n释指标。",
+            "image_count": 0
+          },
+          {
+            "page_number": 15,
+            "line_count": 25,
+            "text_length": 752,
+            "lines": [
+              "10",
+              "四、广西柳工机械股份有限公司存货核算与管理存在",
+              "的问题",
+              "（一）存货核算基础资料衔接仍有优化空间",
+              "柳工年报披露的标准成本及差异分摊安排，使原材料耗用、在产品完工程",
+              "度与库存商品结转之间形成连续的成本联系[6]。在这种核算方式下，分析重点",
+              "是成本差异如何随消耗和结存分配：材料价格变化、实际耗用变化和产量变化",
+              "可能同时影响差异金额，需要分别解释。若把全部差异简单理解为采购价格问",
+              "题，就难以判断生产效率与期末库存计量的影响。因此，本节把核算资料衔接",
+              "列为需要重点检查的环节，具体检查对象包括领退料、完工入库和成本分摊记"
+            ],
+            "text": "10\n四、广西柳工机械股份有限公司存货核算与管理存在\n的问题\n（一）存货核算基础资料衔接仍有优化空间\n柳工年报披露的标准成本及差异分摊安排，使原材料耗用、在产品完工程\n度与库存商品结转之间形成连续的成本联系[6]。在这种核算方式下，分析重点\n是成本差异如何随消耗和结存分配：材料价格变化、实际耗用变化和产量变化\n可能同时影响差异金额，需要分别解释。若把全部差异简单理解为采购价格问\n题，就难以判断生产效率与期末库存计量的影响。因此，本节把核算资料衔接\n列为需要重点检查的环节，具体检查对象包括领退料、完工入库和成本分摊记\n录；公开资料尚不足以据此认定柳工存在账实不符。\n另一个压力来自存货类别和状态转换。原材料转为在产品、在产品转为库\n存商品，售后备件、返修品和委托加工物资又具有不同管理属性。若业务状态\n与会计状态切换不同步，同一物料可能出现实物已经移动而单据尚未完成、产\n品已经停产而库龄标签仍未更新等情况。存货金额接近百亿元时，即使小比例\n差异也可能影响成本与资产质量判断，因此需要更细的责任台账和异常清单。\n（二）存货计价与跌价准备管理需要进一步细化\n2021—2025 年柳工存货跌价准备由3.66 亿元上升至4.54 亿元，2023 年跌价\n准备率达到4.79%，此后虽略有下降，但准备余额继续增加。工程机械产品受\n原材料价格、市场竞争、技术升级和区域需求影响，不同型号的预计售价和销\n售费用可能存在较大差异。若只在年末集中收集信息，可变现净值估计就容易\n滞后；若按类别计提的范围过宽，又可能掩盖同类产品中不同库龄和订单状态\n的差别。\n跌价准备的增减需要分别分析计提、转回和转销。2024 年年度报告列示了\n准备的增加及减少项目[11]。2025 年披露仍显示相关变动[6]。销售或耗用已计提",
+            "image_count": 0
+          },
+          {
+            "page_number": 16,
+            "line_count": 26,
+            "text_length": 791,
+            "lines": [
+              "11",
+              "减值的存货，会伴随准备转销；预计可变现净值变化，则可能影响新增计提或",
+              "转回。这几种情形对企业经营的含义不同，不能将准备余额下降直接写成管理",
+              "改善，也不能把余额上升直接等同于计提不当。柳工的后续管理分析宜将准备",
+              "变化与产品销售、耗用和剩余库存结构对应，识别价值变动主要来自哪一类存",
+              "货，再讨论复核频率和处置措施。",
+              "（三）存货结构与周转效率存在波动",
+              "2025 年末库存商品占存货账面余额约七成，是存货结构中的主要部分[6]。",
+              "整机备货能够支持交付，但也增加仓储、调拨、维护和价格变动成本。2023 年",
+              "库存商品账面余额为57.46 亿元[10]。至2025 年，该余额增至71.72 亿元[6]。这一"
+            ],
+            "text": "11\n减值的存货，会伴随准备转销；预计可变现净值变化，则可能影响新增计提或\n转回。这几种情形对企业经营的含义不同，不能将准备余额下降直接写成管理\n改善，也不能把余额上升直接等同于计提不当。柳工的后续管理分析宜将准备\n变化与产品销售、耗用和剩余库存结构对应，识别价值变动主要来自哪一类存\n货，再讨论复核频率和处置措施。\n（三）存货结构与周转效率存在波动\n2025 年末库存商品占存货账面余额约七成，是存货结构中的主要部分[6]。\n整机备货能够支持交付，但也增加仓储、调拨、维护和价格变动成本。2023 年\n库存商品账面余额为57.46 亿元[10]。至2025 年，该余额增至71.72 亿元[6]。这一\n变化提示分析不能只停留在存货总额，还要关注完工后等待销售的产品。余额\n增长既可能与经营规模和备货安排有关，也可能受到交付节奏影响；没有产品\n库龄和订单覆盖资料，不能直接将其认定为积压。\n五年存货周转率在2.58 次至2.79 次之间波动，2025 年尚未回到2021 年水\n平。表3 的周转天数按年度营业成本和平均存货计算，反映的是汇总层面的资\n金占用效率，并不等于每台设备从采购到销售的实际天数。库存商品比重较高\n时，还需要结合产品型号、订单状态和区域库存理解这一指标。畅销型号的交\n付保障与低需求型号的库存处置可以同时存在，集团平均周转率无法区分这两\n种情况。因此，周转波动提示的是需要进一步分解的运营压力，不能单独证明\n仓储人员管理不当或产品普遍积压。\n（四）存货信息分析与风险识别的难点\n年度报告能够展示总量变化，却不能替代内部动态预警。存货风险通常在\n订单取消、销量下降、库龄延长、技术升级或维修需求变化时逐步形成，等到\n年末减值测试再处理，管理上已经错过较早的调配和促销机会。企业需要把财\n务金额与数量、库龄、订单覆盖率和区域流向结合，而不是只在月末关注账面\n余额。",
+            "image_count": 0
+          },
+          {
+            "page_number": 17,
+            "line_count": 6,
+            "text_length": 170,
+            "lines": [
+              "12",
+              "此外，不同部门使用库存数据的目的不同。采购关注供应保障，生产关注",
+              "齐套率，销售关注可交付库存，财务关注成本和减值。如果系统只提供单一总",
+              "量，各部门可能从自身目标出发形成不同判断。柳工业务规模扩大、海外收入",
+              "增长后，跨区域库存调拨和汇率、运输周期等因素进一步增加分析难度。建立",
+              "统一指标口径和分层预警，是提升存货信息决策价值的必要条件。"
+            ],
+            "text": "12\n此外，不同部门使用库存数据的目的不同。采购关注供应保障，生产关注\n齐套率，销售关注可交付库存，财务关注成本和减值。如果系统只提供单一总\n量，各部门可能从自身目标出发形成不同判断。柳工业务规模扩大、海外收入\n增长后，跨区域库存调拨和汇率、运输周期等因素进一步增加分析难度。建立\n统一指标口径和分层预警，是提升存货信息决策价值的必要条件。",
+            "image_count": 0
+          },
+          {
+            "page_number": 18,
+            "line_count": 25,
+            "text_length": 705,
+            "lines": [
+              "13",
+              "五、广西柳工机械股份有限公司存货核算与管理问题",
+              "的成因",
+              "（一）核算岗位与业务部门的信息衔接",
+              "存货价值由业务活动形成，却最终由财务部门确认。采购部门决定到货节",
+              "奏，生产部门决定材料耗用和完工程度，销售部门掌握市场价格与订单变化，",
+              "仓储部门记录实物状态。任何一个环节的信息延迟都会传导到成本核算和减值",
+              "判断。部门职责虽然可以通过制度划分，但若缺少固定的数据交接时点和异常",
+              "反馈机制，协同仍可能停留在月末对账。",
+              "工程机械企业在生产、区域备货和售后保障之间安排库存时，会形成不同"
+            ],
+            "text": "13\n五、广西柳工机械股份有限公司存货核算与管理问题\n的成因\n（一）核算岗位与业务部门的信息衔接\n存货价值由业务活动形成，却最终由财务部门确认。采购部门决定到货节\n奏，生产部门决定材料耗用和完工程度，销售部门掌握市场价格与订单变化，\n仓储部门记录实物状态。任何一个环节的信息延迟都会传导到成本核算和减值\n判断。部门职责虽然可以通过制度划分，但若缺少固定的数据交接时点和异常\n反馈机制，协同仍可能停留在月末对账。\n工程机械企业在生产、区域备货和售后保障之间安排库存时，会形成不同\n的信息需求。生产基地关注零部件齐套和完工进度，销售环节关注订单与交付\n条件，财务环节关注成本归集和减值证据。对柳工而言，存货类别较多和库存\n商品占比较高，使这些信息能否相互对应成为值得检查的因素。这里的原因分\n析是解释核算衔接压力可能如何形成：若状态变化与价值记录不能同步，就会\n增加期末对账工作；是否已经发生、发生在哪一节点，则须由单据日期和业务\n记录验证，不能由合并报表余额直接推定。\n（二）制度执行与复核责任的分工\n企业可以建立存货管理制度，但制度是否有效取决于责任是否落实到具体\n节点。例如，标准成本由谁提出更新、谁审核差异，呆滞库存由谁发起认定、\n谁提供市场证据，盘点差异由谁调查并关闭，都需要明确。若制度只规定“定\n期盘点”“及时处理”，而没有时间阈值、审批层级和关闭证据，异常事项就\n容易在部门之间反复流转。\n跌价准备涉及会计估计，责任界面尤其重要。销售部门提供预计售价，生\n产部门估计完工成本，财务部门计算可变现净值，管理层审核重大判断。任何\n资料缺失都会降低估计可靠性。内部控制评价强调控制设计和执行证据[5]，因",
+            "image_count": 0
+          },
+          {
+            "page_number": 19,
+            "line_count": 20,
+            "text_length": 596,
+            "lines": [
+              "14",
+              "此存货管理需要从原则性制度进一步转化为清单、表单和可追溯的复核记录。",
+              "（三）信息系统数据共享与分析口径",
+              "制造企业通常同时使用采购、生产、仓储、销售和财务模块。各模块能够",
+              "提高单项业务效率，但物料编码、组织层级、时间戳和状态字段不统一时，跨",
+              "模块分析仍需人工整理。标准成本与实际差异、库存数量与订单需求、库龄与",
+              "减值准备分别存在不同表中，会增加管理人员识别异常的时间。",
+              "柳工存货规模大、库存商品占比高，简单的余额查询难以支撑精细管理。",
+              "系统应能够从集团总量下钻到产品系列、仓库、库龄和责任部门，并保留指标",
+              "计算口径。信息系统问题并不只是软件功能不足，更可能是数据标准、主数据"
+            ],
+            "text": "14\n此存货管理需要从原则性制度进一步转化为清单、表单和可追溯的复核记录。\n（三）信息系统数据共享与分析口径\n制造企业通常同时使用采购、生产、仓储、销售和财务模块。各模块能够\n提高单项业务效率，但物料编码、组织层级、时间戳和状态字段不统一时，跨\n模块分析仍需人工整理。标准成本与实际差异、库存数量与订单需求、库龄与\n减值准备分别存在不同表中，会增加管理人员识别异常的时间。\n柳工存货规模大、库存商品占比高，简单的余额查询难以支撑精细管理。\n系统应能够从集团总量下钻到产品系列、仓库、库龄和责任部门，并保留指标\n计算口径。信息系统问题并不只是软件功能不足，更可能是数据标准、主数据\n维护和业务权限没有围绕管理目标统一设计。\n（四）绩效考核与存货风险控制的协调\n采购部门若只考核采购价格，可能倾向于批量采购；生产部门若只考核产\n量，可能增加完工库存；销售部门若只考核销量，可能忽视退货和回款；仓储\n部门若只考核账实相符，也难以主动推动呆滞库存处置。单项指标都具有合理\n性，但缺少共同的库存质量目标时，局部最优会转化为整体资金占用。\n存货周转率是重要指标，但也不能作为唯一考核依据。压低库存可能影响\n生产连续性和售后保障，保持高库存又可能增加跌价风险。合理的考核应同时\n关注订单满足率、库龄结构、预测准确率、呆滞处置完成率和账实差异关闭时\n间，使周转效率与客户交付、生产稳定和会计信息质量保持平衡。",
+            "image_count": 0
+          },
+          {
+            "page_number": 20,
+            "line_count": 25,
+            "text_length": 728,
+            "lines": [
+              "15",
+              "六、广西柳工机械股份有限公司存货核算与管理的优",
+              "化对策",
+              "（一）完善存货核算资料传递和复核流程",
+              "完善核算资料传递可以先从物料编码和关键单据着手。将采购订单、到货",
+              "验收、生产领退料、完工入库与销售出库相互关联，同一物料在业务系统和财",
+              "务记录中使用一致标识，便于核对状态变化。月末对账重点检查已经发生实物",
+              "移动但尚未完成记账的事项，并分别记录业务原因、待补单据和预计处理时间。",
+              "对跨期单据、异常退料和长期在制项目，可以形成例外清单；普通事项按现有",
+              "流程处理，避免为了增加台账而重复录入全部业务。"
+            ],
+            "text": "15\n六、广西柳工机械股份有限公司存货核算与管理的优\n化对策\n（一）完善存货核算资料传递和复核流程\n完善核算资料传递可以先从物料编码和关键单据着手。将采购订单、到货\n验收、生产领退料、完工入库与销售出库相互关联，同一物料在业务系统和财\n务记录中使用一致标识，便于核对状态变化。月末对账重点检查已经发生实物\n移动但尚未完成记账的事项，并分别记录业务原因、待补单据和预计处理时间。\n对跨期单据、异常退料和长期在制项目，可以形成例外清单；普通事项按现有\n流程处理，避免为了增加台账而重复录入全部业务。\n标准成本复核应区分价格变化和用量变化，再根据企业实际结账周期安排\n检查。采购提供主要材料价格变化，生产提供工艺和耗用变化，财务复核差异\n分配对已耗用和结存存货的影响。盘点差异也应区分收发时间差、编码错误与\n实物损耗，避免把不同原因统一计入损耗。存货监盘相关审计准则关注实物状\n态和记录可靠性[12]，其启示在于盘点不能止于统计差额，还需要将调查、审批\n和账务调整连在一起，保证差异处理可以追溯。\n（二）细化存货计价和跌价准备管理\n对可变现净值实施分层复核。库存商品按产品系列、型号、库龄和订单状\n态划分，原材料按通用性、替代性和采购价格变化划分，在产品按完工程度和\n后续投入划分。对于无订单、长库龄、停产型号和预计售价下降的存货，提高\n复核频率；对于有明确订单且毛利稳定的存货，保留必要证据后采用常规复核。\n这样既能控制工作量，也能提高减值识别的针对性。\n建立跌价准备事项台账，将预计售价来源、完工成本估计、销售费用、审\n批记录和后续转回转销情况逐项关联。重大估计应由销售、技术、生产和财务\n共同确认，避免单一部门判断。对连续计提、反复转回或大额转销的项目开展",
+            "image_count": 0
+          },
+          {
+            "page_number": 21,
+            "line_count": 26,
+            "text_length": 805,
+            "lines": [
+              "16",
+              "原因分析，区分市场价格变化、产品升级、销售实现和生产耗用等情形。财务",
+              "报告汇总披露保持稳定口径，内部管理则下沉到物料和责任单位，提升会计估",
+              "计的可验证性。",
+              "（三）加强采购、生产、仓储和销售协同控制",
+              "按照需求特征实施分类库存策略。通用原材料可结合供应周期和价格波动",
+              "设置安全库存；专用件应更多依据订单采购；在产品以生产节拍和瓶颈工序控",
+              "制；库存商品则按国内外区域、产品生命周期和交付时效确定目标。对于2023",
+              "年以来增长较快的库存商品，应定期分析新增库存与新增订单、营业收入及区",
+              "域销量的匹配关系，避免只依据历史平均销量安排生产。"
+            ],
+            "text": "16\n原因分析，区分市场价格变化、产品升级、销售实现和生产耗用等情形。财务\n报告汇总披露保持稳定口径，内部管理则下沉到物料和责任单位，提升会计估\n计的可验证性。\n（三）加强采购、生产、仓储和销售协同控制\n按照需求特征实施分类库存策略。通用原材料可结合供应周期和价格波动\n设置安全库存；专用件应更多依据订单采购；在产品以生产节拍和瓶颈工序控\n制；库存商品则按国内外区域、产品生命周期和交付时效确定目标。对于2023\n年以来增长较快的库存商品，应定期分析新增库存与新增订单、营业收入及区\n域销量的匹配关系，避免只依据历史平均销量安排生产。\n建立滚动产销协同会议，以订单覆盖率、预测偏差、库存周转天数和长库\n龄金额为共同数据。销售部门更新需求与取消风险，生产部门说明产能和完工\n计划，采购部门反馈供应周期，财务部门测算资金占用和减值影响。对跨区域\n可调配产品，优先内部调拨；对进入生命周期后段的产品，提前制定促销、改\n装、备件转用或处置方案。该机制能够把年末减值处理前移为日常经营决策。\n（四）建立存货信息分析与风险预警机制\n构建分层存货看板。集团层关注存货总额、资产占比、周转率和跌价准备\n率；业务板块关注产品系列、区域和仓库；责任部门关注具体物料、库龄、订\n单和异常状态。指标应保留年度、单位和计算口径，避免不同系统出现多个版\n本。表3 所示周转率可作为集团趋势指标，但日常管理还应增加90 天、180 天\n和一年以上库龄分布，以及无订单库存金额等更直接的风险指标。\n设置“提示—关注—处置”三级预警。一般周转放缓进入提示层，由责任\n部门解释；库龄超过阈值或订单覆盖明显下降进入关注层，要求制定调拨或销\n售方案；停产、损坏、售价低于成本等事项进入处置层，及时开展减值测试和\n审批。预警结果与绩效考核相连，但同时保留生产保障和售后服务的合理库存\n豁免，避免为了指标机械压库。通过统一数据、分层责任和闭环处置，存货核",
+            "image_count": 0
+          },
+          {
+            "page_number": 22,
+            "line_count": 8,
+            "text_length": 217,
+            "lines": [
+              "17",
+              "算才能从期末记录转向全过程价值管理。",
+              "为保证措施能够执行，还应确定固定的运行周期。月度由仓储和财务共同",
+              "核对异常数量与价值，季度由采购、生产、销售和财务复核长库龄及无订单库",
+              "存，年度将盘点结果、减值测试和管理改进情况统一归档。每项预警必须记录",
+              "触发时间、责任人、拟采取措施、完成期限和复核结果；未按期关闭的事项自",
+              "动升级。管理层评价时既看金额是否下降，也看异常识别是否提前、处置证据",
+              "是否完整，从而避免只在报表日前集中调整库存。"
+            ],
+            "text": "17\n算才能从期末记录转向全过程价值管理。\n为保证措施能够执行，还应确定固定的运行周期。月度由仓储和财务共同\n核对异常数量与价值，季度由采购、生产、销售和财务复核长库龄及无订单库\n存，年度将盘点结果、减值测试和管理改进情况统一归档。每项预警必须记录\n触发时间、责任人、拟采取措施、完成期限和复核结果；未按期关闭的事项自\n动升级。管理层评价时既看金额是否下降，也看异常识别是否提前、处置证据\n是否完整，从而避免只在报表日前集中调整库存。",
+            "image_count": 0
+          },
+          {
+            "page_number": 23,
+            "line_count": 20,
+            "text_length": 561,
+            "lines": [
+              "18",
+              "七、结论",
+              "（一）研究结论",
+              "本文依据中国会计规范和柳工2021—2025 年年度报告分析存货核算与管理。",
+              "近五年存货账面价值保持较大规模，存货占资产总额约18%至22%，周转率在",
+              "2.58 次至2.79 次之间波动。研究重点在于库存商品占比较高与周转波动的共同",
+              "影响：企业既要满足交付需要，也要控制完工后尚未销售产品的资金占用。跌",
+              "价准备的增减则需结合计提、转回和转销分别解释，不能用余额变化代替经营",
+              "原因分析。上述观察构成采购生产衔接、分层库存管理与减值复核建议的依据。",
+              "针对上述问题，本文提出以物料责任台账夯实核算基础，以分层可变现净"
+            ],
+            "text": "18\n七、结论\n（一）研究结论\n本文依据中国会计规范和柳工2021—2025 年年度报告分析存货核算与管理。\n近五年存货账面价值保持较大规模，存货占资产总额约18%至22%，周转率在\n2.58 次至2.79 次之间波动。研究重点在于库存商品占比较高与周转波动的共同\n影响：企业既要满足交付需要，也要控制完工后尚未销售产品的资金占用。跌\n价准备的增减则需结合计提、转回和转销分别解释，不能用余额变化代替经营\n原因分析。上述观察构成采购生产衔接、分层库存管理与减值复核建议的依据。\n针对上述问题，本文提出以物料责任台账夯实核算基础，以分层可变现净\n值复核提高减值判断质量，以分类库存和滚动产销协同改善库存结构，以分层\n看板和三级预警提升信息利用效率。四类措施分别对应核算、计价、周转和预\n警问题，同时通过部门协同与绩效评价形成连接。对工程机械制造企业而言，\n存货管理的目标不是追求最低库存，而是在交付保障、生产连续、资产质量和\n资金效率之间建立可验证的平衡。\n（二）研究展望\n本文使用公开年度报告开展研究，能够验证存货总量、结构、减值和周转\n趋势，但无法观察企业内部的产品型号、区域仓库和库龄明细。后续研究可在\n取得脱敏内部资料后，进一步比较不同产品系列的订单覆盖率、预测偏差和库\n龄变化，并检验预警指标与跌价准备之间的关系。",
+            "image_count": 0
+          },
+          {
+            "page_number": 24,
+            "line_count": 17,
+            "text_length": 551,
+            "lines": [
+              "19",
+              "参考文献",
+              "[1] 广西壮族自治区人民政府办公厅. 广西工业和信息化发展“十四五”规划",
+              "[R]. 2021.",
+              "[2] 国务院. 推动大规模设备更新和消费品以旧换新行动方案[R]. 2024.",
+              "[3] 财政部. 企业会计准则第1 号——存货[S]. 2006.",
+              "[4] 财政部, 证监会, 审计署, 银监会, 保监会. 企业内部控制应用指引第8 号—",
+              "—资产管理[S]. 2010.",
+              "[5] 财政部, 证监会, 审计署, 银监会, 保监会. 企业内部控制基本规范[S]. 2008.",
+              "[6] 广西柳工机械股份有限公司. 2025 年年度报告[R]. 2026."
+            ],
+            "text": "19\n参考文献\n[1] 广西壮族自治区人民政府办公厅. 广西工业和信息化发展“十四五”规划\n[R]. 2021.\n[2] 国务院. 推动大规模设备更新和消费品以旧换新行动方案[R]. 2024.\n[3] 财政部. 企业会计准则第1 号——存货[S]. 2006.\n[4] 财政部, 证监会, 审计署, 银监会, 保监会. 企业内部控制应用指引第8 号—\n—资产管理[S]. 2010.\n[5] 财政部, 证监会, 审计署, 银监会, 保监会. 企业内部控制基本规范[S]. 2008.\n[6] 广西柳工机械股份有限公司. 2025 年年度报告[R]. 2026.\n[7] 财政部. 企业产品成本核算制度（试行）[S]. 2013.\n[8] 广西柳工机械股份有限公司. 2021 年年度报告[R]. 2022.\n[9] 广西柳工机械股份有限公司. 2022 年年度报告[R]. 2023.\n[10] 广西柳工机械股份有限公司. 2023 年年度报告[R]. 2024.\n[11] 广西柳工机械股份有限公司. 2024 年年度报告[R]. 2025.\n[12] 中国注册会计师协会. 中国注册会计师审计准则第1311 号——对存货、诉\n讼和索赔、分部信息等特定项目获取审计证据的具体考虑[S]. 2019.",
+            "image_count": 0
+          }
+        ],
+        "render_backend": "libreoffice",
+        "timed_out_stage": "",
+        "phase_timings": {
+          "soffice_convert_sec": 8.311,
+          "render_validation_sec": 9.006
+        },
+        "pdf_export_succeeded": true,
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\˺\\2445001250595_˺_ѧ_еɷ޹˾о_v7.docx as a Writer document -> E:\\Codex\\Generated\\Temp\\render_validate_er93324r\\2445001250595_˺_ѧ_еɷ޹˾о_v7.pdf using filter : writer_pdf_Export\n",
+        "export_stderr": "Could not find platform independent libraries <prefix>\n",
+        "output_pdf_path": "E:\\Codex\\Generated\\Temp\\render_validate_er93324r\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_v7.pdf",
+        "full_render_regression_confirmed": false
+      }
+    },
+    {
+      "name": "toc_visible_matches_body",
+      "status": "PASS",
+      "details": "目录可见内容与正文标题和页码一致。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "expected_entry_count": 34,
+        "visible_entry_count": 34,
+        "mismatches": [],
+        "expected_entries": [
+          {
+            "title": "摘要",
+            "normalized_title": "摘要",
+            "level": 1,
+            "page_number": 3,
+            "page_label": "III"
+          },
+          {
+            "title": "绪论",
+            "normalized_title": "绪论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "研究背景与意义",
+            "normalized_title": "研究背景与意义",
+            "level": 2,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "国内外研究现状",
+            "normalized_title": "国内外研究现状",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "研究内容与方法",
+            "normalized_title": "研究内容与方法",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "论文结构安排",
+            "normalized_title": "论文结构安排",
+            "level": 2,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "存货核算与管理的相关概念及理论基础",
+            "normalized_title": "存货核算与管理的相关概念及理论基础",
+            "level": 1,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "存货核算与管理的概念",
+            "normalized_title": "存货核算与管理的概念",
+            "level": 2,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "存货管理相关理论",
+            "normalized_title": "存货管理相关理论",
+            "level": 2,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "存货核算与管理的分析维度",
+            "normalized_title": "存货核算与管理的分析维度",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "广西柳工机械股份有限公司存货核算与管理现状",
+            "normalized_title": "广西柳工机械股份有限公司存货核算与管理现状",
+            "level": 1,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "公司基本情况与存货构成",
+            "normalized_title": "公司基本情况与存货构成",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "存货核算流程与会计政策",
+            "normalized_title": "存货核算流程与会计政策",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "采购、生产与仓储环节的管理安排",
+            "normalized_title": "采购、生产与仓储环节的管理安排",
+            "level": 2,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "存货信息披露与内部控制情况",
+            "normalized_title": "存货信息披露与内部控制情况",
+            "level": 2,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "广西柳工机械股份有限公司存货核算与管理存在的问题",
+            "normalized_title": "广西柳工机械股份有限公司存货核算与管理存在的问题",
+            "level": 1,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "存货核算基础资料衔接仍有优化空间",
+            "normalized_title": "存货核算基础资料衔接仍有优化空间",
+            "level": 2,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "存货计价与跌价准备管理需要进一步细化",
+            "normalized_title": "存货计价与跌价准备管理需要进一步细化",
+            "level": 2,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "存货结构与周转效率存在波动",
+            "normalized_title": "存货结构与周转效率存在波动",
+            "level": 2,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "存货信息分析与风险识别的难点",
+            "normalized_title": "存货信息分析与风险识别的难点",
+            "level": 2,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "广西柳工机械股份有限公司存货核算与管理问题的成因",
+            "normalized_title": "广西柳工机械股份有限公司存货核算与管理问题的成因",
+            "level": 1,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "核算岗位与业务部门的信息衔接",
+            "normalized_title": "核算岗位与业务部门的信息衔接",
+            "level": 2,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "制度执行与复核责任的分工",
+            "normalized_title": "制度执行与复核责任的分工",
+            "level": 2,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "信息系统数据共享与分析口径",
+            "normalized_title": "信息系统数据共享与分析口径",
+            "level": 2,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "绩效考核与存货风险控制的协调",
+            "normalized_title": "绩效考核与存货风险控制的协调",
+            "level": 2,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "广西柳工机械股份有限公司存货核算与管理的优化对策",
+            "normalized_title": "广西柳工机械股份有限公司存货核算与管理的优化对策",
+            "level": 1,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "完善存货核算资料传递和复核流程",
+            "normalized_title": "完善存货核算资料传递和复核流程",
+            "level": 2,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "细化存货计价和跌价准备管理",
+            "normalized_title": "细化存货计价和跌价准备管理",
+            "level": 2,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "加强采购、生产、仓储和销售协同控制",
+            "normalized_title": "加强采购、生产、仓储和销售协同控制",
+            "level": 2,
+            "page_number": 15,
+            "page_label": "15"
+          },
+          {
+            "title": "建立存货信息分析与风险预警机制",
+            "normalized_title": "建立存货信息分析与风险预警机制",
+            "level": 2,
+            "page_number": 15,
+            "page_label": "15"
+          },
+          {
+            "title": "结论",
+            "normalized_title": "结论",
+            "level": 1,
+            "page_number": 17,
+            "page_label": "17"
+          },
+          {
+            "title": "研究结论",
+            "normalized_title": "研究结论",
+            "level": 2,
+            "page_number": 17,
+            "page_label": "17"
+          },
+          {
+            "title": "研究展望",
+            "normalized_title": "研究展望",
+            "level": 2,
+            "page_number": 17,
+            "page_label": "17"
+          },
+          {
+            "title": "参考文献",
+            "normalized_title": "参考文献",
+            "level": 1,
+            "page_number": 18,
+            "page_label": "18"
+          }
+        ],
+        "visible_entries": [
+          {
+            "title": "摘要",
+            "normalized_title": "摘要",
+            "level": 1,
+            "page_number": 3,
+            "page_label": "III"
+          },
+          {
+            "title": "绪论",
+            "normalized_title": "绪论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "研究背景与意义",
+            "normalized_title": "研究背景与意义",
+            "level": 2,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "国内外研究现状",
+            "normalized_title": "国内外研究现状",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "研究内容与方法",
+            "normalized_title": "研究内容与方法",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "论文结构安排",
+            "normalized_title": "论文结构安排",
+            "level": 2,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "存货核算与管理的相关概念及理论基础",
+            "normalized_title": "存货核算与管理的相关概念及理论基础",
+            "level": 1,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "存货核算与管理的概念",
+            "normalized_title": "存货核算与管理的概念",
+            "level": 2,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "存货管理相关理论",
+            "normalized_title": "存货管理相关理论",
+            "level": 2,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "存货核算与管理的分析维度",
+            "normalized_title": "存货核算与管理的分析维度",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "广西柳工机械股份有限公司存货核算与管理现状",
+            "normalized_title": "广西柳工机械股份有限公司存货核算与管理现状",
+            "level": 1,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "公司基本情况与存货构成",
+            "normalized_title": "公司基本情况与存货构成",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "存货核算流程与会计政策",
+            "normalized_title": "存货核算流程与会计政策",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "采购、生产与仓储环节的管理安排",
+            "normalized_title": "采购、生产与仓储环节的管理安排",
+            "level": 2,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "存货信息披露与内部控制情况",
+            "normalized_title": "存货信息披露与内部控制情况",
+            "level": 2,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "广西柳工机械股份有限公司存货核算与管理存在的问题",
+            "normalized_title": "广西柳工机械股份有限公司存货核算与管理存在的问题",
+            "level": 1,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "存货核算基础资料衔接仍有优化空间",
+            "normalized_title": "存货核算基础资料衔接仍有优化空间",
+            "level": 2,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "存货计价与跌价准备管理需要进一步细化",
+            "normalized_title": "存货计价与跌价准备管理需要进一步细化",
+            "level": 2,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "存货结构与周转效率存在波动",
+            "normalized_title": "存货结构与周转效率存在波动",
+            "level": 2,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "存货信息分析与风险识别的难点",
+            "normalized_title": "存货信息分析与风险识别的难点",
+            "level": 2,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "广西柳工机械股份有限公司存货核算与管理问题的成因",
+            "normalized_title": "广西柳工机械股份有限公司存货核算与管理问题的成因",
+            "level": 1,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "核算岗位与业务部门的信息衔接",
+            "normalized_title": "核算岗位与业务部门的信息衔接",
+            "level": 2,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "制度执行与复核责任的分工",
+            "normalized_title": "制度执行与复核责任的分工",
+            "level": 2,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "信息系统数据共享与分析口径",
+            "normalized_title": "信息系统数据共享与分析口径",
+            "level": 2,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "绩效考核与存货风险控制的协调",
+            "normalized_title": "绩效考核与存货风险控制的协调",
+            "level": 2,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "广西柳工机械股份有限公司存货核算与管理的优化对策",
+            "normalized_title": "广西柳工机械股份有限公司存货核算与管理的优化对策",
+            "level": 1,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "完善存货核算资料传递和复核流程",
+            "normalized_title": "完善存货核算资料传递和复核流程",
+            "level": 2,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "细化存货计价和跌价准备管理",
+            "normalized_title": "细化存货计价和跌价准备管理",
+            "level": 2,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "加强采购、生产、仓储和销售协同控制",
+            "normalized_title": "加强采购、生产、仓储和销售协同控制",
+            "level": 2,
+            "page_number": 15,
+            "page_label": "15"
+          },
+          {
+            "title": "建立存货信息分析与风险预警机制",
+            "normalized_title": "建立存货信息分析与风险预警机制",
+            "level": 2,
+            "page_number": 15,
+            "page_label": "15"
+          },
+          {
+            "title": "结论",
+            "normalized_title": "结论",
+            "level": 1,
+            "page_number": 17,
+            "page_label": "17"
+          },
+          {
+            "title": "研究结论",
+            "normalized_title": "研究结论",
+            "level": 2,
+            "page_number": 17,
+            "page_label": "17"
+          },
+          {
+            "title": "研究展望",
+            "normalized_title": "研究展望",
+            "level": 2,
+            "page_number": 17,
+            "page_label": "17"
+          },
+          {
+            "title": "参考文献",
+            "normalized_title": "参考文献",
+            "level": 1,
+            "page_number": 18,
+            "page_label": "18"
+          }
+        ]
+      }
+    },
+    {
+      "name": "toc_field_present",
+      "status": "PASS",
+      "details": "未检测到 TOC 域，当前按静态同步目录验收。",
+      "payload": {
+        "toc_field_count": 0,
+        "static_toc_mode": true
+      }
+    },
+    {
+      "name": "toc_result_error_absent",
+      "status": "PASS",
+      "details": "目录结果未检测到书签错误文本。",
+      "payload": {
+        "matched_lines": []
+      }
+    },
+    {
+      "name": "no_visible_generation_note",
+      "status": "PASS",
+      "details": "文档可见内容未检测到系统说明文本。",
+      "payload": {
+        "matched_markers": []
+      }
+    },
+    {
+      "name": "page_number_field_present",
+      "status": "PASS",
+      "details": "检测到页码域，数量 2。",
+      "payload": {
+        "page_number_field_count": 2,
+        "page_number_start_values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "page_number_formats",
+      "status": "PASS",
+      "details": "页码格式校验通过。",
+      "payload": {
+        "section_page_number_formats": [
+          "lowerRoman",
+          "upperRoman",
+          "upperRoman",
+          "decimal"
+        ],
+        "toc_format": "upperRoman",
+        "body_format": "decimal"
+      }
+    },
+    {
+      "name": "heading_has_body_content",
+      "status": "PASS",
+      "details": "所有标题后均有正文承接。",
+      "payload": {
+        "failure_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "citation_density_compliant",
+      "status": "PASS",
+      "details": "正文引用密度合规，未检测到单句多重引用堆叠。",
+      "payload": {
+        "issue_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "proposal_alignment_compliant",
+      "status": "PASS",
+      "details": "论文与开题报告题目一致。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "message": "开题报告题目与章节结构均与论文一致。",
+        "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究（开题报告-草稿）.docx",
+        "proposal_title_key": "2445001250595潘涵会计学广西柳工机械股份有限公司存货核算与管理问题研究草稿",
+        "thesis_title_key": "广西柳工机械股份有限公司存货核算与管理问题研究",
+        "proposal_outline_text": "2.基本思路\n本文按照“提出问题—梳理制度与案例资料—分析存货核算和管理现状—识别可能存在的问题—讨论形成原因—提出优化对策”的逻辑推进。首先明确存货核算、存货管理和内部控制的概念及分析维度；其次依据柳工公开年报、财务报告和会计准则梳理存货相关政策与业务流程；再次将公开披露信息与规范要求进行对照，区分已披露事实、分析判断和待核实事项；最后按照问题、成因和措施相互对应的原则形成优化建议。\n3.研究方法\n（1）文献研究法：查阅存货核算、存货管理、资产减值和制造业内部控制等方面的国内研究，明确论文分析视角。\n（2）会计准则与政策文本分析法：梳理存货确认、计量、跌价准备、成本结转和信息披露的相关规定，形成案例分析依据。\n（3）案例分析法：以广西柳工机械股份有限公司为具体案例，结合其公开披露资料分析存货核算与管理流程。\n（4）财务指标与比较分析法：在公开数据具备年度、单位和口径说明的前提下，对存货周转、存货占比及相关指标进行趋势或结构比较，不补造缺失数据。\n三、论文工作进度安排\n（1）2026年7月20日—7月29日：收集并整理会计准则、存货管理文献、柳工年度报告及相关公开资料，明确研究范围。\n（2）2026年7月30日—8月7日：根据导师意见修改题目和开题报告，核对研究对象、分析指标与论文框架。\n（3）2026年8月8日—8月17日：整理财务数据和公开披露资料，形成案例分析提纲并完成论文初稿。\n（4）2026年8月18日—8月27日：围绕存货核算、管理问题及成因补充论证，逐项完善优化对策。\n（5）2026年8月28日—9月5日：完成内容修改、格式排版、目录核对和提交前验收。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n（四）论文结构安排\n二、存货核算与管理的相关概念及理论基础\n（一）存货核算与管理的概念\n（二）存货管理相关理论\n（三）存货核算与管理的分析维度\n三、广西柳工机械股份有限公司存货核算与管理现状\n（一）公司基本情况与存货构成\n（二）存货核算流程与会计政策\n（三）采购、生产与仓储环节的管理安排\n（四）存货信息披露与内部控制情况\n四、广西柳工机械股份有限公司存货核算与管理存在的问题\n（一）存货核算基础资料衔接不够顺畅\n（二）存货计价与跌价准备管理有待细化\n（三）存货周转与仓储控制协同不足\n（四）存货信息分析和风险预警不够及时\n五、广西柳工机械股份有限公司存货核算与管理问题的成因\n（一）核算岗位与业务部门协同机制不完善\n（二）存货管理制度执行和复核责任不够清晰\n（三）信息系统数据共享及分析能力不足\n（四）绩效考核与存货风险控制衔接不紧\n六、广西柳工机械股份有限公司存货核算与管理的优化对策\n（一）完善存货核算资料传递和复核流程\n（二）细化存货计价及跌价准备管理\n（三）加强采购、生产与仓储协同控制\n（四）建立存货信息分析与风险预警机制\n七、结论\n2.基本思路\n本文按照“提出问题—梳理制度与案例资料—分析存货核算和管理现状—识别可能存在的问题—讨论形成原因—提出优化对策”的逻辑推进。首先明确存货核算、存货管理和内部控制的概念及分析维度；其次依据柳工公开年报、财务报告和会计准则梳理存货相关政策与业务流程；再次将公开披露信息与规范要求进行对照，区分已披露事实、分析判断和待核实事项；最后按照问题、成因和措施相互对应的原则形成优化建议。\n3.研究方法\n（1）文献研究法：查阅存货核算、存货管理、资产减值和制造业内部控制等方面的国内研究，明确论文分析视角。\n（2）会计准则与政策文本分析法：梳理存货确认、计量、跌价准备、成本结转和信息披露的相关规定，形成案例分析依据。\n（3）案例分析法：以广西柳工机械股份有限公司为具体案例，结合其公开披露资料分析存货核算与管理流程。\n（4）财务指标与比较分析法：在公开数据具备年度、单位和口径说明的前提下，对存货周转、存货占比及相关指标进行趋势或结构比较，不补造缺失数据。\n三、论文工作进度安排\n（1）2026年7月20日—7月29日：收集并整理会计准则、存货管理文献、柳工年度报告及相关公开资料，明确研究范围。\n（2）2026年7月30日—8月7日：根据导师意见修改题目和开题报告，核对研究对象、分析指标与论文框架。\n（3）2026年8月8日—8月17日：整理财务数据和公开披露资料，形成案例分析提纲并完成论文初稿。\n（4）2026年8月18日—8月27日：围绕存货核算、管理问题及成因补充论证，逐项完善优化对策。\n（5）2026年8月28日—9月5日：完成内容修改、格式排版、目录核对和提交前验收。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n（四）论文结构安排\n二、存货核算与管理的相关概念及理论基础\n（一）存货核算与管理的概念\n（二）存货管理相关理论\n（三）存货核算与管理的分析维度\n三、广西柳工机械股份有限公司存货核算与管理现状\n（一）公司基本情况与存货构成\n（二）存货核算流程与会计政策\n（三）采购、生产与仓储环节的管理安排\n（四）存货信息披露与内部控制情况\n四、广西柳工机械股份有限公司存货核算与管理存在的问题\n（一）存货核算基础资料衔接不够顺畅\n（二）存货计价与跌价准备管理有待细化\n（三）存货周转与仓储控制协同不足\n（四）存货信息分析和风险预警不够及时\n五、广西柳工机械股份有限公司存货核算与管理问题的成因\n（一）核算岗位与业务部门协同机制不完善\n（二）存货管理制度执行和复核责任不够清晰\n（三）信息系统数据共享及分析能力不足\n（四）绩效考核与存货风险控制衔接不紧\n六、广西柳工机械股份有限公司存货核算与管理的优化对策\n（一）完善存货核算资料传递和复核流程\n（二）细化存货计价及跌价准备管理\n（三）加强采购、生产与仓储协同控制\n（四）建立存货信息分析与风险预警机制\n七、结论\n2.基本思路\n本文按照“提出问题—梳理制度与案例资料—分析存货核算和管理现状—识别可能存在的问题—讨论形成原因—提出优化对策”的逻辑推进。首先明确存货核算、存货管理和内部控制的概念及分析维度；其次依据柳工公开年报、财务报告和会计准则梳理存货相关政策与业务流程；再次将公开披露信息与规范要求进行对照，区分已披露事实、分析判断和待核实事项；最后按照问题、成因和措施相互对应的原则形成优化建议。\n3.研究方法\n（1）文献研究法：查阅存货核算、存货管理、资产减值和制造业内部控制等方面的国内研究，明确论文分析视角。\n（2）会计准则与政策文本分析法：梳理存货确认、计量、跌价准备、成本结转和信息披露的相关规定，形成案例分析依据。\n（3）案例分析法：以广西柳工机械股份有限公司为具体案例，结合其公开披露资料分析存货核算与管理流程。\n（4）财务指标与比较分析法：在公开数据具备年度、单位和口径说明的前提下，对存货周转、存货占比及相关指标进行趋势或结构比较，不补造缺失数据。\n三、论文工作进度安排\n（1）2026年7月20日—7月29日：收集并整理会计准则、存货管理文献、柳工年度报告及相关公开资料，明确研究范围。\n（2）2026年7月30日—8月7日：根据导师意见修改题目和开题报告，核对研究对象、分析指标与论文框架。\n（3）2026年8月8日—8月17日：整理财务数据和公开披露资料，形成案例分析提纲并完成论文初稿。\n（4）2026年8月18日—8月27日：围绕存货核算、管理问题及成因补充论证，逐项完善优化对策。\n（5）2026年8月28日—9月5日：完成内容修改、格式排版、目录核对和提交前验收。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n（四）论文结构安排\n二、存货核算与管理的相关概念及理论基础\n（一）存货核算与管理的概念\n（二）存货管理相关理论\n（三）存货核算与管理的分析维度\n三、广西柳工机械股份有限公司存货核算与管理现状\n（一）公司基本情况与存货构成\n（二）存货核算流程与会计政策\n（三）采购、生产与仓储环节的管理安排\n（四）存货信息披露与内部控制情况\n四、广西柳工机械股份有限公司存货核算与管理存在的问题\n（一）存货核算基础资料衔接不够顺畅\n（二）存货计价与跌价准备管理有待细化\n（三）存货周转与仓储控制协同不足\n（四）存货信息分析和风险预警不够及时\n五、广西柳工机械股份有限公司存货核算与管理问题的成因\n（一）核算岗位与业务部门协同机制不完善\n（二）存货管理制度执行和复核责任不够清晰\n（三）信息系统数据共享及分析能力不足\n（四）绩效考核与存货风险控制衔接不紧\n六、广西柳工机械股份有限公司存货核算与管理的优化对策\n（一）完善存货核算资料传递和复核流程\n（二）细化存货计价及跌价准备管理\n（三）加强采购、生产与仓储协同控制\n（四）建立存货信息分析与风险预警机制\n七、结论",
+        "proposal_chapters": [
+          "绪论",
+          "存货核算与管理的相关概念及理论基础",
+          "广西柳工机械股份有限公司存货核算与管理现状",
+          "广西柳工机械股份有限公司存货核算与管理存在的问题",
+          "广西柳工机械股份有限公司存货核算与管理问题的成因",
+          "广西柳工机械股份有限公司存货核算与管理的优化对策",
+          "结论"
+        ],
+        "thesis_chapters": [
+          "绪论",
+          "存货核算与管理的相关概念及理论基础",
+          "广西柳工机械股份有限公司存货核算与管理现状",
+          "广西柳工机械股份有限公司存货核算与管理存在的问题",
+          "广西柳工机械股份有限公司存货核算与管理问题的成因",
+          "广西柳工机械股份有限公司存货核算与管理的优化对策",
+          "结论"
+        ],
+        "title_passed": true,
+        "structure_available": true,
+        "structure_passed": true
+      }
+    },
+    {
+      "name": "section_structure_present",
+      "status": "PASS",
+      "details": "检测到分节结构，当前 4 个分节。",
+      "payload": {
+        "section_count": 4
+      }
+    },
+    {
+      "name": "reference_section_new_page",
+      "status": "PASS",
+      "details": "检测到参考文献标题前存在分页控制。",
+      "payload": {
+        "page_break_count": 3,
+        "has_reference_page_break_before_title": true,
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "blank_numbered_page_absent",
+      "status": "PASS",
+      "details": "未检测到空白编号页。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "message": "未检测到空白编号页。",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 17,
+            "text_length": 103,
+            "lines": [
+              "国家开放大学",
+              "本科毕业论文",
+              "题目",
+              "广西柳工机械股份有限公司存货核算与管理问题研究",
+              "姓名",
+              "潘涵",
+              "教育层次",
+              "本科",
+              "学号",
+              "2445001250595"
+            ],
+            "text": "国家开放大学\n本科毕业论文\n题目\n广西柳工机械股份有限公司存货核算与管理问题研究\n姓名\n潘涵\n教育层次\n本科\n学号\n2445001250595\n分部\n贵港开放大学\n专业\n会计学\n学院\n（分校）\n广西开放大学",
+            "image_count": 0
+          },
+          {
+            "page_number": 2,
+            "line_count": 4,
+            "text_length": 21,
+            "lines": [
+              "指导教师",
+              "何茹怡",
+              "学习中心",
+              "桂平市学习中心"
+            ],
+            "text": "指导教师\n何茹怡\n学习中心\n桂平市学习中心",
+            "image_count": 0
+          },
+          {
+            "page_number": 3,
+            "line_count": 25,
+            "text_length": 2648,
+            "lines": [
+              "目录",
+              "摘要.............................................................................................................................................III",
+              "绪论...............................................................................................................................................1",
+              "研究背景与意义....................................................................................................................1",
+              "国内外研究现状....................................................................................................................2",
+              "研究内容与方法....................................................................................................................2",
+              "论文结构安排........................................................................................................................3",
+              "存货核算与管理的相关概念及理论基础...................................................................................4",
+              "存货核算与管理的概念........................................................................................................4",
+              "存货管理相关理论................................................................................................................4"
+            ],
+            "text": "目录\n摘要.............................................................................................................................................III\n绪论...............................................................................................................................................1\n研究背景与意义....................................................................................................................1\n国内外研究现状....................................................................................................................2\n研究内容与方法....................................................................................................................2\n论文结构安排........................................................................................................................3\n存货核算与管理的相关概念及理论基础...................................................................................4\n存货核算与管理的概念........................................................................................................4\n存货管理相关理论................................................................................................................4\n存货核算与管理的分析维度................................................................................................5\n广西柳工机械股份有限公司存货核算与管理现状...................................................................6\n公司基本情况与存货构成....................................................................................................6\n存货核算流程与会计政策....................................................................................................6\n采购、生产与仓储环节的管理安排....................................................................................7\n存货信息披露与内部控制情况............................................................................................8\n广西柳工机械股份有限公司存货核算与管理存在的问题.....................................................10\n存货核算基础资料衔接仍有优化空间..............................................................................10\n存货计价与跌价准备管理需要进一步细化......................................................................10\n存货结构与周转效率存在波动..........................................................................................11\n存货信息分析与风险识别的难点......................................................................................11\n广西柳工机械股份有限公司存货核算与管理问题的成因.....................................................12\n核算岗位与业务部门的信息衔接......................................................................................12\n制度执行与复核责任的分工..............................................................................................12\n信息系统数据共享与分析口径..........................................................................................13",
+            "image_count": 0
+          },
+          {
+            "page_number": 4,
+            "line_count": 10,
+            "text_length": 1134,
+            "lines": [
+              "绩效考核与存货风险控制的协调......................................................................................13",
+              "广西柳工机械股份有限公司存货核算与管理的优化对策.....................................................14",
+              "完善存货核算资料传递和复核流程..................................................................................14",
+              "细化存货计价和跌价准备管理..........................................................................................14",
+              "加强采购、生产、仓储和销售协同控制..........................................................................15",
+              "建立存货信息分析与风险预警机制..................................................................................15",
+              "结论.............................................................................................................................................17",
+              "研究结论..............................................................................................................................17",
+              "研究展望..............................................................................................................................17",
+              "参考文献.....................................................................................................................................18"
+            ],
+            "text": "绩效考核与存货风险控制的协调......................................................................................13\n广西柳工机械股份有限公司存货核算与管理的优化对策.....................................................14\n完善存货核算资料传递和复核流程..................................................................................14\n细化存货计价和跌价准备管理..........................................................................................14\n加强采购、生产、仓储和销售协同控制..........................................................................15\n建立存货信息分析与风险预警机制..................................................................................15\n结论.............................................................................................................................................17\n研究结论..............................................................................................................................17\n研究展望..............................................................................................................................17\n参考文献.....................................................................................................................................18",
+            "image_count": 0
+          },
+          {
+            "page_number": 5,
+            "line_count": 15,
+            "text_length": 436,
+            "lines": [
+              "III",
+              "摘要",
+              "存货是工程机械制造企业组织采购、生产和销售的重要载体，也是资产",
+              "计量、成本结转与经营风险控制的关键项目。本文以广西柳工机械股份有",
+              "限公司为对象，依据企业会计准则、内部控制规范及公司2021—2025 年年",
+              "度报告，采用文献研究法、案例分析法、趋势分析法和比率分析法，梳理",
+              "存货构成、计价政策、跌价准备和周转情况。研究表明，柳工已经形成标",
+              "准成本计量、差异分摊、移动加权平均计价和永续盘存相结合的核算制度，",
+              "但公开数据同时反映出库存商品占比较高、周转效率存在年度波动、跌价",
+              "准备计提与转销金额较大以及存货信息对经营决策的支持仍可细化等管理"
+            ],
+            "text": "III\n摘要\n存货是工程机械制造企业组织采购、生产和销售的重要载体，也是资产\n计量、成本结转与经营风险控制的关键项目。本文以广西柳工机械股份有\n限公司为对象，依据企业会计准则、内部控制规范及公司2021—2025 年年\n度报告，采用文献研究法、案例分析法、趋势分析法和比率分析法，梳理\n存货构成、计价政策、跌价准备和周转情况。研究表明，柳工已经形成标\n准成本计量、差异分摊、移动加权平均计价和永续盘存相结合的核算制度，\n但公开数据同时反映出库存商品占比较高、周转效率存在年度波动、跌价\n准备计提与转销金额较大以及存货信息对经营决策的支持仍可细化等管理\n压力。针对上述问题，本文提出完善存货分类与责任台账、细化可变现净\n值复核、加强产销协同和库龄预警、推动财务与业务数据联动等措施。研\n究结论有助于从公开财务资料出发理解工程机械制造企业存货核算与管理\n之间的联系，并为广西制造企业改善资产质量和资金使用效率提供参考。\n关键词：广西柳工；存货核算；存货管理；跌价准备；存货周转",
+            "image_count": 0
+          },
+          {
+            "page_number": 6,
+            "line_count": 26,
+            "text_length": 779,
+            "lines": [
+              "1",
+              "一、绪论",
+              "（一）研究背景与意义",
+              "工程机械制造具有产品型号多、生产周期较长、零部件层级复杂和市场需",
+              "求波动明显等特点。存货既包括钢材、发动机、液压件等原材料，也包括处于",
+              "不同装配阶段的在产品、整机库存和售后备件。存货从采购入库到生产领用，",
+              "再到完工入库与销售出库，会连续影响采购付款、生产成本、销售收入和经营",
+              "现金流。若核算口径、业务单据和实物状态不能及时衔接，企业不仅可能面临",
+              "账实差异，还可能出现成本信息滞后、跌价识别不及时和库存资金占用增加等",
+              "问题。因此，研究存货核算与管理不能只看会计分录，还应考察业务流程、内"
+            ],
+            "text": "1\n一、绪论\n（一）研究背景与意义\n工程机械制造具有产品型号多、生产周期较长、零部件层级复杂和市场需\n求波动明显等特点。存货既包括钢材、发动机、液压件等原材料，也包括处于\n不同装配阶段的在产品、整机库存和售后备件。存货从采购入库到生产领用，\n再到完工入库与销售出库，会连续影响采购付款、生产成本、销售收入和经营\n现金流。若核算口径、业务单据和实物状态不能及时衔接，企业不仅可能面临\n账实差异，还可能出现成本信息滞后、跌价识别不及时和库存资金占用增加等\n问题。因此，研究存货核算与管理不能只看会计分录，还应考察业务流程、内\n部控制和经营信息之间的联系。\n广西柳工机械股份有限公司是广西装备制造业的代表性上市公司，主要产\n品涉及土石方机械、起重机械、工业车辆和相关零部件，存货规模和结构能够\n反映工程机械企业的生产经营特点。2021—2025 年，公司存货账面价值在\n79.88 亿元至96.86 亿元之间波动，存货占资产总额的比例长期接近两成。存货\n金额大、类别多，使其成为资产质量分析和经营管理的重要观察点。以柳工为\n案例，既可以检验企业会计准则在制造业场景中的具体应用，也有助于讨论广\n西制造企业如何在业务扩张与库存风险之间保持平衡。\n广西工业和信息化发展“十四五”规划将制造业发展作为区域产业建设的\n重要内容[1]。柳工的存货分析与这一背景的联系，在于装备制造的经营扩张需\n要采购、生产和销售同步配合，而不能仅凭营业收入增长判断资产使用效率。\n国务院《推动大规模设备更新和消费品以旧换新行动方案》提出推进设备更新\n[2]，为观察装备需求提供政策背景，但政策出台本身不能证明企业新增订单已\n经实现。本文把存货确认计量、跌价准备和周转情况放在一起研究，目的在于\n解释库存结构变化如何影响资金占用，并为广西装备制造企业协调交付保障与\n库存风险提供具体分析思路。",
+            "image_count": 0
+          },
+          {
+            "page_number": 7,
+            "line_count": 26,
+            "text_length": 794,
+            "lines": [
+              "2",
+              "（二）国内外研究现状",
+              "分析存货问题，需要区分会计计量、内部控制和资金使用三个层面。会计",
+              "计量关注成本构成、发出计价和可变现净值，内部控制关注验收、领用、盘点",
+              "和处置，资金使用分析则借助存货周转率和存货占比观察资金占用。《企业会",
+              "计准则第1 号——存货》明确了初始计量、发出计价和期末计量原则[3]。《企业",
+              "内部控制应用指引第8 号——资产管理》对存货验收、仓储、领用、盘点和处",
+              "置提出控制要求[4]。本文以这些中国会计规范作为分析依据，结合企业年报讨",
+              "论核算与业务环节的联系，不把规范条文当作企业实际执行效果的证明。",
+              "从研究方法看，存货分析需要把会计计量与业务流程结合起来。单纯讨论"
+            ],
+            "text": "2\n（二）国内外研究现状\n分析存货问题，需要区分会计计量、内部控制和资金使用三个层面。会计\n计量关注成本构成、发出计价和可变现净值，内部控制关注验收、领用、盘点\n和处置，资金使用分析则借助存货周转率和存货占比观察资金占用。《企业会\n计准则第1 号——存货》明确了初始计量、发出计价和期末计量原则[3]。《企业\n内部控制应用指引第8 号——资产管理》对存货验收、仓储、领用、盘点和处\n置提出控制要求[4]。本文以这些中国会计规范作为分析依据，结合企业年报讨\n论核算与业务环节的联系，不把规范条文当作企业实际执行效果的证明。\n从研究方法看，存货分析需要把会计计量与业务流程结合起来。单纯讨论\n计价分录，难以解释库存商品增加的经营原因；仅比较周转率，又可能忽视减\n值准备对存货账面价值的影响。本文使用的文献主要为中国会计规范、内部控\n制指引及企业公开报告，重点考察这些方法在柳工案例中的适用性。具体比较\n时，将期末库存结构与跨期周转指标分别呈现，并将可以由财务数据确认的变\n化与需要业务明细才能判断的原因区分开来，从而避免把制造企业的一般管理\n难点直接当作柳工已经发生的制度缺陷。\n（三）研究内容与方法\n本文首先界定存货核算、存货管理和存货内部控制的含义，并说明信息不\n对称理论、供应链管理思想和内部控制理论对本文的启示；随后依据柳工年度\n报告梳理存货类别、计价政策、盘存制度、跌价准备和周转状况；在此基础上，\n从核算资料衔接、减值管理、库存结构与周转、信息分析与预警四个方面识别\n问题，并分析业务财务协同、责任机制、系统数据和绩效评价方面的成因；最\n后提出逐项对应的优化措施。\n研究采用文献研究法、案例分析法、趋势分析法和比率分析法。文献研究\n法用于归纳会计准则、内部控制规范和存货管理理论；案例分析法用于解释柳\n工公开披露的存货政策与结构；趋势分析法比较2021—2025 年存货账面价值、",
+            "image_count": 0
+          },
+          {
+            "page_number": 8,
+            "line_count": 12,
+            "text_length": 309,
+            "lines": [
+              "3",
+              "跌价准备和库存构成的变化；比率分析法计算存货占资产总额比例、跌价准备",
+              "率和存货周转率。文中金额均以柳工各年度报告披露数据为基础，存货周转率",
+              "按营业成本除以平均存货账面价值计算，未使用未公开的盘点记录、访谈资料",
+              "或内部绩效数据。",
+              "（四）论文结构安排",
+              "全文共七章。第一章说明研究背景、研究现状、内容和方法；第二章构建",
+              "概念与理论基础；第三章分析柳工存货核算和管理现状；第四章归纳公开数据",
+              "反映的主要问题；第五章从组织、制度、信息和考核角度分析原因；第六章提",
+              "出优化对策；第七章总结主要结论。各章按照“规范要求—案例事实—问题判"
+            ],
+            "text": "3\n跌价准备和库存构成的变化；比率分析法计算存货占资产总额比例、跌价准备\n率和存货周转率。文中金额均以柳工各年度报告披露数据为基础，存货周转率\n按营业成本除以平均存货账面价值计算，未使用未公开的盘点记录、访谈资料\n或内部绩效数据。\n（四）论文结构安排\n全文共七章。第一章说明研究背景、研究现状、内容和方法；第二章构建\n概念与理论基础；第三章分析柳工存货核算和管理现状；第四章归纳公开数据\n反映的主要问题；第五章从组织、制度、信息和考核角度分析原因；第六章提\n出优化对策；第七章总结主要结论。各章按照“规范要求—案例事实—问题判\n断—原因解释—改进措施”的逻辑衔接，避免将一般性制造业问题直接认定为\n柳工已经发生的事实。",
+            "image_count": 0
+          },
+          {
+            "page_number": 9,
+            "line_count": 25,
+            "text_length": 726,
+            "lines": [
+              "4",
+              "二、存货核算与管理的相关概念及理论基础",
+              "（一）存货核算与管理的概念",
+              "存货核算是企业按照会计准则对存货取得、发出、结存和减值进行确认、",
+              "计量、记录与披露的过程。其核心任务包括确定采购成本和加工成本，选择一",
+              "致的发出计价方法，在资产负债表日比较成本与可变现净值，并对存货增减变",
+              "动形成可追溯的凭证和明细账。《企业会计准则第1 号——存货》要求存货按",
+              "成本进行初始计量，资产负债表日按照成本与可变现净值孰低计量[3]。这意味",
+              "着核算准确性不仅取决于财务人员，也取决于采购价格、生产工时、材料耗用、",
+              "完工程度和销售价格等业务信息。"
+            ],
+            "text": "4\n二、存货核算与管理的相关概念及理论基础\n（一）存货核算与管理的概念\n存货核算是企业按照会计准则对存货取得、发出、结存和减值进行确认、\n计量、记录与披露的过程。其核心任务包括确定采购成本和加工成本，选择一\n致的发出计价方法，在资产负债表日比较成本与可变现净值，并对存货增减变\n动形成可追溯的凭证和明细账。《企业会计准则第1 号——存货》要求存货按\n成本进行初始计量，资产负债表日按照成本与可变现净值孰低计量[3]。这意味\n着核算准确性不仅取决于财务人员，也取决于采购价格、生产工时、材料耗用、\n完工程度和销售价格等业务信息。\n存货管理则是围绕需求预测、采购计划、生产组织、仓储保管、销售发运\n和库存处置开展的综合管理活动。其目标不是简单减少库存，而是在保障生产\n连续性和客户交付的前提下，降低无效占用、损耗和贬值风险。对于工程机械\n企业，原材料、在产品、整机和备件的周转规律不同，应分别设置安全库存、\n库龄阈值和责任主体。存货核算提供管理所需的数据，存货管理又决定会计数\n据的真实性与及时性，两者共同构成存货价值管理。\n（二）存货管理相关理论\n信息不对称理论说明，采购、生产、仓储、销售和财务部门掌握的信息并\n不完全相同。仓储人员了解实物状态，销售人员掌握订单变化，生产人员掌握\n完工程度，财务人员负责价值计量。如果信息只在部门内部停留，财务账面就\n可能滞后于实物状态，可变现净值判断也可能缺少市场和技术依据。降低信息\n不对称的关键，是统一物料编码、业务时间点和责任口径，使每项异常库存都\n有来源、状态和处理记录。\n供应链管理强调采购、生产和销售计划协同。交付节奏、生产计划和销售\n预测的差异，可能影响原材料、在产品和库存商品的规模，因此分析应区分各",
+            "image_count": 0
+          },
+          {
+            "page_number": 10,
+            "line_count": 14,
+            "text_length": 417,
+            "lines": [
+              "5",
+              "类库存形成的环节。《企业内部控制基本规范》要求围绕风险识别和控制活动",
+              "建立管理机制[5]。资产管理指引进一步提出存货验收、保管、领用和盘点要求",
+              "[4]。将两类依据结合，可以从业务安排是否协调、控制记录是否完整两个层面",
+              "理解存货管理；其中前者关系资金占用和交付，后者关系数量与价值记录能否",
+              "核对。本文采用这一分析思路，提出适合进一步核查的业务节点。",
+              "（三）存货核算与管理的分析维度",
+              "本文设置四个分析维度。第一，核算基础，包括物料分类、成本归集、单",
+              "据传递和账实核对；第二，价值计量，包括计价方法、成本差异分摊、可变现",
+              "净值和跌价准备；第三，运营效率，包括库存结构、存货周转率、周转天数和"
+            ],
+            "text": "5\n类库存形成的环节。《企业内部控制基本规范》要求围绕风险识别和控制活动\n建立管理机制[5]。资产管理指引进一步提出存货验收、保管、领用和盘点要求\n[4]。将两类依据结合，可以从业务安排是否协调、控制记录是否完整两个层面\n理解存货管理；其中前者关系资金占用和交付，后者关系数量与价值记录能否\n核对。本文采用这一分析思路，提出适合进一步核查的业务节点。\n（三）存货核算与管理的分析维度\n本文设置四个分析维度。第一，核算基础，包括物料分类、成本归集、单\n据传递和账实核对；第二，价值计量，包括计价方法、成本差异分摊、可变现\n净值和跌价准备；第三，运营效率，包括库存结构、存货周转率、周转天数和\n产销衔接；第四，风险控制，包括库龄预警、盘点差异、呆滞处置和信息披露。\n四个维度相互关联：基础数据不准确会影响减值判断，生产销售不协调会降低\n周转效率，预警不及时又会增加减值压力。该框架既能对应会计准则，也能避\n免只凭单一比率评价企业存货管理。",
+            "image_count": 0
+          },
+          {
+            "page_number": 11,
+            "line_count": 25,
+            "text_length": 773,
+            "lines": [
+              "6",
+              "三、广西柳工机械股份有限公司存货核算与管理现状",
+              "（一）公司基本情况与存货构成",
+              "柳工是广西工程机械制造领域的重要上市公司，产品覆盖土石方机械、起",
+              "重机械、工业车辆及相关零部件，经营活动同时面向国内和海外市场。工程机",
+              "械整机由大量零部件构成，产品规格、动力配置和地区适应性存在差异，因此",
+              "企业需要在原材料供应、生产排程、整机库存和售后备件之间保持协调。2025",
+              "年公司实现营业收入331.44 亿元，营业成本257.16 亿元[6]。经营规模扩大使库",
+              "存保障能力更加重要，也提高了存货分类、成本核算和风险识别的复杂程度。",
+              "从存货构成看，柳工披露的项目包括原材料、在产品、库存商品、周转材"
+            ],
+            "text": "6\n三、广西柳工机械股份有限公司存货核算与管理现状\n（一）公司基本情况与存货构成\n柳工是广西工程机械制造领域的重要上市公司，产品覆盖土石方机械、起\n重机械、工业车辆及相关零部件，经营活动同时面向国内和海外市场。工程机\n械整机由大量零部件构成，产品规格、动力配置和地区适应性存在差异，因此\n企业需要在原材料供应、生产排程、整机库存和售后备件之间保持协调。2025\n年公司实现营业收入331.44 亿元，营业成本257.16 亿元[6]。经营规模扩大使库\n存保障能力更加重要，也提高了存货分类、成本核算和风险识别的复杂程度。\n从存货构成看，柳工披露的项目包括原材料、在产品、库存商品、周转材\n料、合同履约成本和委托加工物资。2025 年末存货账面余额101.40 亿元，其中\n库存商品71.72 亿元、在产品18.78 亿元、原材料10.14 亿元，库存商品占账面\n余额约70.73%[6]。这一结构符合整机制造企业的业务特点，但也意味着库存风\n险主要集中在完工产品能否及时销售，以及不同型号、区域和生命周期产品能\n否得到有效调配。\n（二）存货核算流程与会计政策\n柳工2025 年年度报告披露，集团存货日常流转采用标准成本计量，期末按\n消耗和结存比例分摊差异；原材料、库存商品等发出时采用移动加权平均法计\n价，低值易耗品和包装物采用一次转销法，盘存制度采用永续盘存制[6]。标准\n成本有利于提高日常核算效率并开展差异分析，移动加权平均法能够平滑采购\n价格波动，但制度有效运行依赖标准成本及时更新、成本差异合理分摊以及业\n务单据完整传递。\n在期末计量方面，公司按照成本与可变现净值孰低原则计提存货跌价准备，\n通常按单个存货项目计提，对数量繁多、单价较低的存货按类别计提[6]。可变\n现净值需要综合估计售价、完工成本、销售费用和相关税费，其判断涉及销售、",
+            "image_count": 0
+          },
+          {
+            "page_number": 12,
+            "line_count": 27,
+            "text_length": 928,
+            "lines": [
+              "7",
+              "技术、生产和财务多个部门。财政部发布的产品成本核算制度要求制造企业合",
+              "理归集材料、人工和制造费用[7]，因此柳工的存货核算应同时保证日常标准成",
+              "本效率与期末实际成本、减值信息的可靠衔接。",
+              "（三）采购、生产与仓储环节的管理安排",
+              "采购、生产与仓储是存货形成和流转的三个连续环节。采购验收形成原材",
+              "料记录，生产领用和加工形成在产品，完工入库后转为库存商品；在会计核算",
+              "上，各环节不仅需要记录数量变化，还要衔接材料成本、加工成本和期末成本",
+              "差异。柳工年报披露的原材料、在产品、库存商品等分类，为分析这条流转链",
+              "提供了依据[6]。库存商品占比较高时，资金占用的观察重点应由采购入库延伸"
+            ],
+            "text": "7\n技术、生产和财务多个部门。财政部发布的产品成本核算制度要求制造企业合\n理归集材料、人工和制造费用[7]，因此柳工的存货核算应同时保证日常标准成\n本效率与期末实际成本、减值信息的可靠衔接。\n（三）采购、生产与仓储环节的管理安排\n采购、生产与仓储是存货形成和流转的三个连续环节。采购验收形成原材\n料记录，生产领用和加工形成在产品，完工入库后转为库存商品；在会计核算\n上，各环节不仅需要记录数量变化，还要衔接材料成本、加工成本和期末成本\n差异。柳工年报披露的原材料、在产品、库存商品等分类，为分析这条流转链\n提供了依据[6]。库存商品占比较高时，资金占用的观察重点应由采购入库延伸\n到完工后的交付安排，仓储管理也需要关注产品状态及后续发运，而不只是保\n管数量。\n表1 显示，柳工存货账面价值由2021 年的90.43 亿元下降至2022 年的79.88\n亿元，之后连续上升，2025 年达到96.86 亿元。同期存货占资产总额比例由\n2021 年的22.36%下降至2023 年的18.21%，2024 年和2025 年分别为19.66%和\n19.59%。这些指标需要和采购、生产、交付环节一起理解：库存增加可能是备\n货，也可能是交付放缓，不能只根据期末余额决定原因。对仓储控制而言，更\n有用的后续分析是区分已有订单的待发产品与尚未落实订单的产品，并观察两\n者的库龄和调拨需求。\n表2 显示，存货跌价准备从2021 年的3.66 亿元增加至2025 年的4.54 亿元，\n跌价准备率保持在3.89%至4.79%之间。2025 年当年计提及其他增加合计约\n1.77 亿元，同时转回或转销及其他减少约1.54 亿元[6]。较大的计提与转销规模\n说明公司存货在销售、生产耗用和价值重估中持续变化，减值管理不是年末一\n次性工作，而应与库龄、订单、市场价格和产品更新信息同步。\n表3 根据营业成本和平均存货账面价值计算周转率。2021—2025 年存货周\n转率分别为2.79 次、2.58 次、2.65 次、2.60 次和2.69 次，对应周转天数约为\n130.9 天、141.3 天、137.9 天、140.2 天和135.6 天。2022 年周转放缓，2023 年",
+            "image_count": 0
+          },
+          {
+            "page_number": 13,
+            "line_count": 101,
+            "text_length": 738,
+            "lines": [
+              "8",
+              "有所改善，2024 年再次回落，2025 年随营业成本增长而恢复。五年数据没有呈",
+              "现单向恶化，但周转率长期在2.6 次左右波动，反映库存效率仍有进一步改善",
+              "空间。",
+              "表1  2021—2025 年柳工存货规模及资产占比",
+              "项目",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "text": "8\n有所改善，2024 年再次回落，2025 年随营业成本增长而恢复。五年数据没有呈\n现单向恶化，但周转率长期在2.6 次左右波动，反映库存效率仍有进一步改善\n空间。\n表1  2021—2025 年柳工存货规模及资产占比\n项目\n2021\n2022\n2023\n2024\n2025\n存货\n账面价值（亿\n元）\n90.43\n79.88\n84.82\n94.16\n96.86\n资产\n总额（亿元）\n404.33\n422.5\n8\n465.78\n479.07\n494.53\n存货\n占资产总额\n22.36%\n18.90\n%\n18.21%\n19.66%\n19.59%\n资料来源：根据柳工2021—2025 年年度报告整理[8][9][10][11][6]。\n表2  2021—2025 年柳工存货跌价准备情况\n项目\n2021\n2022\n2023\n2024\n2025\n存货\n账面余额（亿\n元）\n94.08\n83.54\n89.09\n98.47\n101.40\n跌价\n准备（亿元）\n3.66\n3.66\n4.26\n4.31\n4.54\n跌价\n准备率\n3.89%\n4.39%\n4.79%\n4.38%\n4.48%\n资料来源：根据柳工2021—2025 年年度报告整理[8][9][10][11][6]。\n表3  2021—2025 年柳工存货周转情况\n项目\n2021\n2022\n2023\n2024\n2025\n营业\n成本（亿元）\n236.86\n220.3\n1\n217.90\n232.99\n257.16\n平均\n存货（亿元）\n84.97\n85.26\n82.35\n89.49\n95.51\n存货\n周转率（次）\n2.79\n2.58\n2.65\n2.60\n2.69\n存货\n130.9\n141.3\n137.9\n140.2\n135.6",
+            "image_count": 0
+          },
+          {
+            "page_number": 14,
+            "line_count": 23,
+            "text_length": 707,
+            "lines": [
+              "9",
+              "周转天数",
+              "（天）",
+              "资料来源：根据柳工2021—2025 年年度报告计算整理[8][9][10][11][6]。",
+              "（四）存货信息披露与内部控制情况",
+              "柳工2021 年年度报告披露存货类别及账面价值，为跨年比较提供起点[8]。",
+              "2022 年年度报告提供当期存货明细，可用于核对年度余额变化[9]。2023 年年度",
+              "报告的分类数据支持观察库存商品在存货结构中的比重[10]。2024 年年度报告披",
+              "露跌价准备增减变动，为区分计提与减少事项提供资料[11]。2025 年年度报告进",
+              "一步说明存货会计政策及期末分类金额[6]。这些连续披露能够支持存货规模、"
+            ],
+            "text": "9\n周转天数\n（天）\n资料来源：根据柳工2021—2025 年年度报告计算整理[8][9][10][11][6]。\n（四）存货信息披露与内部控制情况\n柳工2021 年年度报告披露存货类别及账面价值，为跨年比较提供起点[8]。\n2022 年年度报告提供当期存货明细，可用于核对年度余额变化[9]。2023 年年度\n报告的分类数据支持观察库存商品在存货结构中的比重[10]。2024 年年度报告披\n露跌价准备增减变动，为区分计提与减少事项提供资料[11]。2025 年年度报告进\n一步说明存货会计政策及期末分类金额[6]。这些连续披露能够支持存货规模、\n结构和减值的比较，但汇总报表无法代替产品型号和具体仓库层面的业务记录。\n从管理会计视角看，财务报告主要提供年度汇总数据，难以直接呈现不同\n产品系列、地区仓库、库龄区间和订单状态。外部披露不需要替代内部管理报\n表，但企业内部应在同一物料编码和责任口径下，将库存数量、价值、库龄、\n订单覆盖和减值风险结合起来。只有将财务报表中的存货总额进一步分解为可\n执行的业务信息，年度数据才能更充分地服务采购、生产和销售决策。\n把五年数据放在一起观察还可以发现，存货规模、跌价准备和营业成本并\n不同步变化。2022 年营业成本和存货账面价值同时下降，周转率降至2.58 次；\n2023 年营业成本继续小幅下降，但存货周转率回升，说明平均库存规模变化对\n周转效率具有直接影响；2024—2025 年营业成本明显增长，存货账面价值也上\n升，周转率因此只呈温和改善。由此可见，单看期末库存增减不足以判断管理\n成效，需要同时核对平均库存、销售成本和库存结构，并结合企业扩张阶段解\n释指标。",
+            "image_count": 0
+          },
+          {
+            "page_number": 15,
+            "line_count": 25,
+            "text_length": 752,
+            "lines": [
+              "10",
+              "四、广西柳工机械股份有限公司存货核算与管理存在",
+              "的问题",
+              "（一）存货核算基础资料衔接仍有优化空间",
+              "柳工年报披露的标准成本及差异分摊安排，使原材料耗用、在产品完工程",
+              "度与库存商品结转之间形成连续的成本联系[6]。在这种核算方式下，分析重点",
+              "是成本差异如何随消耗和结存分配：材料价格变化、实际耗用变化和产量变化",
+              "可能同时影响差异金额，需要分别解释。若把全部差异简单理解为采购价格问",
+              "题，就难以判断生产效率与期末库存计量的影响。因此，本节把核算资料衔接",
+              "列为需要重点检查的环节，具体检查对象包括领退料、完工入库和成本分摊记"
+            ],
+            "text": "10\n四、广西柳工机械股份有限公司存货核算与管理存在\n的问题\n（一）存货核算基础资料衔接仍有优化空间\n柳工年报披露的标准成本及差异分摊安排，使原材料耗用、在产品完工程\n度与库存商品结转之间形成连续的成本联系[6]。在这种核算方式下，分析重点\n是成本差异如何随消耗和结存分配：材料价格变化、实际耗用变化和产量变化\n可能同时影响差异金额，需要分别解释。若把全部差异简单理解为采购价格问\n题，就难以判断生产效率与期末库存计量的影响。因此，本节把核算资料衔接\n列为需要重点检查的环节，具体检查对象包括领退料、完工入库和成本分摊记\n录；公开资料尚不足以据此认定柳工存在账实不符。\n另一个压力来自存货类别和状态转换。原材料转为在产品、在产品转为库\n存商品，售后备件、返修品和委托加工物资又具有不同管理属性。若业务状态\n与会计状态切换不同步，同一物料可能出现实物已经移动而单据尚未完成、产\n品已经停产而库龄标签仍未更新等情况。存货金额接近百亿元时，即使小比例\n差异也可能影响成本与资产质量判断，因此需要更细的责任台账和异常清单。\n（二）存货计价与跌价准备管理需要进一步细化\n2021—2025 年柳工存货跌价准备由3.66 亿元上升至4.54 亿元，2023 年跌价\n准备率达到4.79%，此后虽略有下降，但准备余额继续增加。工程机械产品受\n原材料价格、市场竞争、技术升级和区域需求影响，不同型号的预计售价和销\n售费用可能存在较大差异。若只在年末集中收集信息，可变现净值估计就容易\n滞后；若按类别计提的范围过宽，又可能掩盖同类产品中不同库龄和订单状态\n的差别。\n跌价准备的增减需要分别分析计提、转回和转销。2024 年年度报告列示了\n准备的增加及减少项目[11]。2025 年披露仍显示相关变动[6]。销售或耗用已计提",
+            "image_count": 0
+          },
+          {
+            "page_number": 16,
+            "line_count": 26,
+            "text_length": 791,
+            "lines": [
+              "11",
+              "减值的存货，会伴随准备转销；预计可变现净值变化，则可能影响新增计提或",
+              "转回。这几种情形对企业经营的含义不同，不能将准备余额下降直接写成管理",
+              "改善，也不能把余额上升直接等同于计提不当。柳工的后续管理分析宜将准备",
+              "变化与产品销售、耗用和剩余库存结构对应，识别价值变动主要来自哪一类存",
+              "货，再讨论复核频率和处置措施。",
+              "（三）存货结构与周转效率存在波动",
+              "2025 年末库存商品占存货账面余额约七成，是存货结构中的主要部分[6]。",
+              "整机备货能够支持交付，但也增加仓储、调拨、维护和价格变动成本。2023 年",
+              "库存商品账面余额为57.46 亿元[10]。至2025 年，该余额增至71.72 亿元[6]。这一"
+            ],
+            "text": "11\n减值的存货，会伴随准备转销；预计可变现净值变化，则可能影响新增计提或\n转回。这几种情形对企业经营的含义不同，不能将准备余额下降直接写成管理\n改善，也不能把余额上升直接等同于计提不当。柳工的后续管理分析宜将准备\n变化与产品销售、耗用和剩余库存结构对应，识别价值变动主要来自哪一类存\n货，再讨论复核频率和处置措施。\n（三）存货结构与周转效率存在波动\n2025 年末库存商品占存货账面余额约七成，是存货结构中的主要部分[6]。\n整机备货能够支持交付，但也增加仓储、调拨、维护和价格变动成本。2023 年\n库存商品账面余额为57.46 亿元[10]。至2025 年，该余额增至71.72 亿元[6]。这一\n变化提示分析不能只停留在存货总额，还要关注完工后等待销售的产品。余额\n增长既可能与经营规模和备货安排有关，也可能受到交付节奏影响；没有产品\n库龄和订单覆盖资料，不能直接将其认定为积压。\n五年存货周转率在2.58 次至2.79 次之间波动，2025 年尚未回到2021 年水\n平。表3 的周转天数按年度营业成本和平均存货计算，反映的是汇总层面的资\n金占用效率，并不等于每台设备从采购到销售的实际天数。库存商品比重较高\n时，还需要结合产品型号、订单状态和区域库存理解这一指标。畅销型号的交\n付保障与低需求型号的库存处置可以同时存在，集团平均周转率无法区分这两\n种情况。因此，周转波动提示的是需要进一步分解的运营压力，不能单独证明\n仓储人员管理不当或产品普遍积压。\n（四）存货信息分析与风险识别的难点\n年度报告能够展示总量变化，却不能替代内部动态预警。存货风险通常在\n订单取消、销量下降、库龄延长、技术升级或维修需求变化时逐步形成，等到\n年末减值测试再处理，管理上已经错过较早的调配和促销机会。企业需要把财\n务金额与数量、库龄、订单覆盖率和区域流向结合，而不是只在月末关注账面\n余额。",
+            "image_count": 0
+          },
+          {
+            "page_number": 17,
+            "line_count": 6,
+            "text_length": 170,
+            "lines": [
+              "12",
+              "此外，不同部门使用库存数据的目的不同。采购关注供应保障，生产关注",
+              "齐套率，销售关注可交付库存，财务关注成本和减值。如果系统只提供单一总",
+              "量，各部门可能从自身目标出发形成不同判断。柳工业务规模扩大、海外收入",
+              "增长后，跨区域库存调拨和汇率、运输周期等因素进一步增加分析难度。建立",
+              "统一指标口径和分层预警，是提升存货信息决策价值的必要条件。"
+            ],
+            "text": "12\n此外，不同部门使用库存数据的目的不同。采购关注供应保障，生产关注\n齐套率，销售关注可交付库存，财务关注成本和减值。如果系统只提供单一总\n量，各部门可能从自身目标出发形成不同判断。柳工业务规模扩大、海外收入\n增长后，跨区域库存调拨和汇率、运输周期等因素进一步增加分析难度。建立\n统一指标口径和分层预警，是提升存货信息决策价值的必要条件。",
+            "image_count": 0
+          },
+          {
+            "page_number": 18,
+            "line_count": 25,
+            "text_length": 705,
+            "lines": [
+              "13",
+              "五、广西柳工机械股份有限公司存货核算与管理问题",
+              "的成因",
+              "（一）核算岗位与业务部门的信息衔接",
+              "存货价值由业务活动形成，却最终由财务部门确认。采购部门决定到货节",
+              "奏，生产部门决定材料耗用和完工程度，销售部门掌握市场价格与订单变化，",
+              "仓储部门记录实物状态。任何一个环节的信息延迟都会传导到成本核算和减值",
+              "判断。部门职责虽然可以通过制度划分，但若缺少固定的数据交接时点和异常",
+              "反馈机制，协同仍可能停留在月末对账。",
+              "工程机械企业在生产、区域备货和售后保障之间安排库存时，会形成不同"
+            ],
+            "text": "13\n五、广西柳工机械股份有限公司存货核算与管理问题\n的成因\n（一）核算岗位与业务部门的信息衔接\n存货价值由业务活动形成，却最终由财务部门确认。采购部门决定到货节\n奏，生产部门决定材料耗用和完工程度，销售部门掌握市场价格与订单变化，\n仓储部门记录实物状态。任何一个环节的信息延迟都会传导到成本核算和减值\n判断。部门职责虽然可以通过制度划分，但若缺少固定的数据交接时点和异常\n反馈机制，协同仍可能停留在月末对账。\n工程机械企业在生产、区域备货和售后保障之间安排库存时，会形成不同\n的信息需求。生产基地关注零部件齐套和完工进度，销售环节关注订单与交付\n条件，财务环节关注成本归集和减值证据。对柳工而言，存货类别较多和库存\n商品占比较高，使这些信息能否相互对应成为值得检查的因素。这里的原因分\n析是解释核算衔接压力可能如何形成：若状态变化与价值记录不能同步，就会\n增加期末对账工作；是否已经发生、发生在哪一节点，则须由单据日期和业务\n记录验证，不能由合并报表余额直接推定。\n（二）制度执行与复核责任的分工\n企业可以建立存货管理制度，但制度是否有效取决于责任是否落实到具体\n节点。例如，标准成本由谁提出更新、谁审核差异，呆滞库存由谁发起认定、\n谁提供市场证据，盘点差异由谁调查并关闭，都需要明确。若制度只规定“定\n期盘点”“及时处理”，而没有时间阈值、审批层级和关闭证据，异常事项就\n容易在部门之间反复流转。\n跌价准备涉及会计估计，责任界面尤其重要。销售部门提供预计售价，生\n产部门估计完工成本，财务部门计算可变现净值，管理层审核重大判断。任何\n资料缺失都会降低估计可靠性。内部控制评价强调控制设计和执行证据[5]，因",
+            "image_count": 0
+          },
+          {
+            "page_number": 19,
+            "line_count": 20,
+            "text_length": 596,
+            "lines": [
+              "14",
+              "此存货管理需要从原则性制度进一步转化为清单、表单和可追溯的复核记录。",
+              "（三）信息系统数据共享与分析口径",
+              "制造企业通常同时使用采购、生产、仓储、销售和财务模块。各模块能够",
+              "提高单项业务效率，但物料编码、组织层级、时间戳和状态字段不统一时，跨",
+              "模块分析仍需人工整理。标准成本与实际差异、库存数量与订单需求、库龄与",
+              "减值准备分别存在不同表中，会增加管理人员识别异常的时间。",
+              "柳工存货规模大、库存商品占比高，简单的余额查询难以支撑精细管理。",
+              "系统应能够从集团总量下钻到产品系列、仓库、库龄和责任部门，并保留指标",
+              "计算口径。信息系统问题并不只是软件功能不足，更可能是数据标准、主数据"
+            ],
+            "text": "14\n此存货管理需要从原则性制度进一步转化为清单、表单和可追溯的复核记录。\n（三）信息系统数据共享与分析口径\n制造企业通常同时使用采购、生产、仓储、销售和财务模块。各模块能够\n提高单项业务效率，但物料编码、组织层级、时间戳和状态字段不统一时，跨\n模块分析仍需人工整理。标准成本与实际差异、库存数量与订单需求、库龄与\n减值准备分别存在不同表中，会增加管理人员识别异常的时间。\n柳工存货规模大、库存商品占比高，简单的余额查询难以支撑精细管理。\n系统应能够从集团总量下钻到产品系列、仓库、库龄和责任部门，并保留指标\n计算口径。信息系统问题并不只是软件功能不足，更可能是数据标准、主数据\n维护和业务权限没有围绕管理目标统一设计。\n（四）绩效考核与存货风险控制的协调\n采购部门若只考核采购价格，可能倾向于批量采购；生产部门若只考核产\n量，可能增加完工库存；销售部门若只考核销量，可能忽视退货和回款；仓储\n部门若只考核账实相符，也难以主动推动呆滞库存处置。单项指标都具有合理\n性，但缺少共同的库存质量目标时，局部最优会转化为整体资金占用。\n存货周转率是重要指标，但也不能作为唯一考核依据。压低库存可能影响\n生产连续性和售后保障，保持高库存又可能增加跌价风险。合理的考核应同时\n关注订单满足率、库龄结构、预测准确率、呆滞处置完成率和账实差异关闭时\n间，使周转效率与客户交付、生产稳定和会计信息质量保持平衡。",
+            "image_count": 0
+          },
+          {
+            "page_number": 20,
+            "line_count": 25,
+            "text_length": 728,
+            "lines": [
+              "15",
+              "六、广西柳工机械股份有限公司存货核算与管理的优",
+              "化对策",
+              "（一）完善存货核算资料传递和复核流程",
+              "完善核算资料传递可以先从物料编码和关键单据着手。将采购订单、到货",
+              "验收、生产领退料、完工入库与销售出库相互关联，同一物料在业务系统和财",
+              "务记录中使用一致标识，便于核对状态变化。月末对账重点检查已经发生实物",
+              "移动但尚未完成记账的事项，并分别记录业务原因、待补单据和预计处理时间。",
+              "对跨期单据、异常退料和长期在制项目，可以形成例外清单；普通事项按现有",
+              "流程处理，避免为了增加台账而重复录入全部业务。"
+            ],
+            "text": "15\n六、广西柳工机械股份有限公司存货核算与管理的优\n化对策\n（一）完善存货核算资料传递和复核流程\n完善核算资料传递可以先从物料编码和关键单据着手。将采购订单、到货\n验收、生产领退料、完工入库与销售出库相互关联，同一物料在业务系统和财\n务记录中使用一致标识，便于核对状态变化。月末对账重点检查已经发生实物\n移动但尚未完成记账的事项，并分别记录业务原因、待补单据和预计处理时间。\n对跨期单据、异常退料和长期在制项目，可以形成例外清单；普通事项按现有\n流程处理，避免为了增加台账而重复录入全部业务。\n标准成本复核应区分价格变化和用量变化，再根据企业实际结账周期安排\n检查。采购提供主要材料价格变化，生产提供工艺和耗用变化，财务复核差异\n分配对已耗用和结存存货的影响。盘点差异也应区分收发时间差、编码错误与\n实物损耗，避免把不同原因统一计入损耗。存货监盘相关审计准则关注实物状\n态和记录可靠性[12]，其启示在于盘点不能止于统计差额，还需要将调查、审批\n和账务调整连在一起，保证差异处理可以追溯。\n（二）细化存货计价和跌价准备管理\n对可变现净值实施分层复核。库存商品按产品系列、型号、库龄和订单状\n态划分，原材料按通用性、替代性和采购价格变化划分，在产品按完工程度和\n后续投入划分。对于无订单、长库龄、停产型号和预计售价下降的存货，提高\n复核频率；对于有明确订单且毛利稳定的存货，保留必要证据后采用常规复核。\n这样既能控制工作量，也能提高减值识别的针对性。\n建立跌价准备事项台账，将预计售价来源、完工成本估计、销售费用、审\n批记录和后续转回转销情况逐项关联。重大估计应由销售、技术、生产和财务\n共同确认，避免单一部门判断。对连续计提、反复转回或大额转销的项目开展",
+            "image_count": 0
+          },
+          {
+            "page_number": 21,
+            "line_count": 26,
+            "text_length": 805,
+            "lines": [
+              "16",
+              "原因分析，区分市场价格变化、产品升级、销售实现和生产耗用等情形。财务",
+              "报告汇总披露保持稳定口径，内部管理则下沉到物料和责任单位，提升会计估",
+              "计的可验证性。",
+              "（三）加强采购、生产、仓储和销售协同控制",
+              "按照需求特征实施分类库存策略。通用原材料可结合供应周期和价格波动",
+              "设置安全库存；专用件应更多依据订单采购；在产品以生产节拍和瓶颈工序控",
+              "制；库存商品则按国内外区域、产品生命周期和交付时效确定目标。对于2023",
+              "年以来增长较快的库存商品，应定期分析新增库存与新增订单、营业收入及区",
+              "域销量的匹配关系，避免只依据历史平均销量安排生产。"
+            ],
+            "text": "16\n原因分析，区分市场价格变化、产品升级、销售实现和生产耗用等情形。财务\n报告汇总披露保持稳定口径，内部管理则下沉到物料和责任单位，提升会计估\n计的可验证性。\n（三）加强采购、生产、仓储和销售协同控制\n按照需求特征实施分类库存策略。通用原材料可结合供应周期和价格波动\n设置安全库存；专用件应更多依据订单采购；在产品以生产节拍和瓶颈工序控\n制；库存商品则按国内外区域、产品生命周期和交付时效确定目标。对于2023\n年以来增长较快的库存商品，应定期分析新增库存与新增订单、营业收入及区\n域销量的匹配关系，避免只依据历史平均销量安排生产。\n建立滚动产销协同会议，以订单覆盖率、预测偏差、库存周转天数和长库\n龄金额为共同数据。销售部门更新需求与取消风险，生产部门说明产能和完工\n计划，采购部门反馈供应周期，财务部门测算资金占用和减值影响。对跨区域\n可调配产品，优先内部调拨；对进入生命周期后段的产品，提前制定促销、改\n装、备件转用或处置方案。该机制能够把年末减值处理前移为日常经营决策。\n（四）建立存货信息分析与风险预警机制\n构建分层存货看板。集团层关注存货总额、资产占比、周转率和跌价准备\n率；业务板块关注产品系列、区域和仓库；责任部门关注具体物料、库龄、订\n单和异常状态。指标应保留年度、单位和计算口径，避免不同系统出现多个版\n本。表3 所示周转率可作为集团趋势指标，但日常管理还应增加90 天、180 天\n和一年以上库龄分布，以及无订单库存金额等更直接的风险指标。\n设置“提示—关注—处置”三级预警。一般周转放缓进入提示层，由责任\n部门解释；库龄超过阈值或订单覆盖明显下降进入关注层，要求制定调拨或销\n售方案；停产、损坏、售价低于成本等事项进入处置层，及时开展减值测试和\n审批。预警结果与绩效考核相连，但同时保留生产保障和售后服务的合理库存\n豁免，避免为了指标机械压库。通过统一数据、分层责任和闭环处置，存货核",
+            "image_count": 0
+          },
+          {
+            "page_number": 22,
+            "line_count": 8,
+            "text_length": 217,
+            "lines": [
+              "17",
+              "算才能从期末记录转向全过程价值管理。",
+              "为保证措施能够执行，还应确定固定的运行周期。月度由仓储和财务共同",
+              "核对异常数量与价值，季度由采购、生产、销售和财务复核长库龄及无订单库",
+              "存，年度将盘点结果、减值测试和管理改进情况统一归档。每项预警必须记录",
+              "触发时间、责任人、拟采取措施、完成期限和复核结果；未按期关闭的事项自",
+              "动升级。管理层评价时既看金额是否下降，也看异常识别是否提前、处置证据",
+              "是否完整，从而避免只在报表日前集中调整库存。"
+            ],
+            "text": "17\n算才能从期末记录转向全过程价值管理。\n为保证措施能够执行，还应确定固定的运行周期。月度由仓储和财务共同\n核对异常数量与价值，季度由采购、生产、销售和财务复核长库龄及无订单库\n存，年度将盘点结果、减值测试和管理改进情况统一归档。每项预警必须记录\n触发时间、责任人、拟采取措施、完成期限和复核结果；未按期关闭的事项自\n动升级。管理层评价时既看金额是否下降，也看异常识别是否提前、处置证据\n是否完整，从而避免只在报表日前集中调整库存。",
+            "image_count": 0
+          },
+          {
+            "page_number": 23,
+            "line_count": 20,
+            "text_length": 561,
+            "lines": [
+              "18",
+              "七、结论",
+              "（一）研究结论",
+              "本文依据中国会计规范和柳工2021—2025 年年度报告分析存货核算与管理。",
+              "近五年存货账面价值保持较大规模，存货占资产总额约18%至22%，周转率在",
+              "2.58 次至2.79 次之间波动。研究重点在于库存商品占比较高与周转波动的共同",
+              "影响：企业既要满足交付需要，也要控制完工后尚未销售产品的资金占用。跌",
+              "价准备的增减则需结合计提、转回和转销分别解释，不能用余额变化代替经营",
+              "原因分析。上述观察构成采购生产衔接、分层库存管理与减值复核建议的依据。",
+              "针对上述问题，本文提出以物料责任台账夯实核算基础，以分层可变现净"
+            ],
+            "text": "18\n七、结论\n（一）研究结论\n本文依据中国会计规范和柳工2021—2025 年年度报告分析存货核算与管理。\n近五年存货账面价值保持较大规模，存货占资产总额约18%至22%，周转率在\n2.58 次至2.79 次之间波动。研究重点在于库存商品占比较高与周转波动的共同\n影响：企业既要满足交付需要，也要控制完工后尚未销售产品的资金占用。跌\n价准备的增减则需结合计提、转回和转销分别解释，不能用余额变化代替经营\n原因分析。上述观察构成采购生产衔接、分层库存管理与减值复核建议的依据。\n针对上述问题，本文提出以物料责任台账夯实核算基础，以分层可变现净\n值复核提高减值判断质量，以分类库存和滚动产销协同改善库存结构，以分层\n看板和三级预警提升信息利用效率。四类措施分别对应核算、计价、周转和预\n警问题，同时通过部门协同与绩效评价形成连接。对工程机械制造企业而言，\n存货管理的目标不是追求最低库存，而是在交付保障、生产连续、资产质量和\n资金效率之间建立可验证的平衡。\n（二）研究展望\n本文使用公开年度报告开展研究，能够验证存货总量、结构、减值和周转\n趋势，但无法观察企业内部的产品型号、区域仓库和库龄明细。后续研究可在\n取得脱敏内部资料后，进一步比较不同产品系列的订单覆盖率、预测偏差和库\n龄变化，并检验预警指标与跌价准备之间的关系。",
+            "image_count": 0
+          },
+          {
+            "page_number": 24,
+            "line_count": 17,
+            "text_length": 551,
+            "lines": [
+              "19",
+              "参考文献",
+              "[1] 广西壮族自治区人民政府办公厅. 广西工业和信息化发展“十四五”规划",
+              "[R]. 2021.",
+              "[2] 国务院. 推动大规模设备更新和消费品以旧换新行动方案[R]. 2024.",
+              "[3] 财政部. 企业会计准则第1 号——存货[S]. 2006.",
+              "[4] 财政部, 证监会, 审计署, 银监会, 保监会. 企业内部控制应用指引第8 号—",
+              "—资产管理[S]. 2010.",
+              "[5] 财政部, 证监会, 审计署, 银监会, 保监会. 企业内部控制基本规范[S]. 2008.",
+              "[6] 广西柳工机械股份有限公司. 2025 年年度报告[R]. 2026."
+            ],
+            "text": "19\n参考文献\n[1] 广西壮族自治区人民政府办公厅. 广西工业和信息化发展“十四五”规划\n[R]. 2021.\n[2] 国务院. 推动大规模设备更新和消费品以旧换新行动方案[R]. 2024.\n[3] 财政部. 企业会计准则第1 号——存货[S]. 2006.\n[4] 财政部, 证监会, 审计署, 银监会, 保监会. 企业内部控制应用指引第8 号—\n—资产管理[S]. 2010.\n[5] 财政部, 证监会, 审计署, 银监会, 保监会. 企业内部控制基本规范[S]. 2008.\n[6] 广西柳工机械股份有限公司. 2025 年年度报告[R]. 2026.\n[7] 财政部. 企业产品成本核算制度（试行）[S]. 2013.\n[8] 广西柳工机械股份有限公司. 2021 年年度报告[R]. 2022.\n[9] 广西柳工机械股份有限公司. 2022 年年度报告[R]. 2023.\n[10] 广西柳工机械股份有限公司. 2023 年年度报告[R]. 2024.\n[11] 广西柳工机械股份有限公司. 2024 年年度报告[R]. 2025.\n[12] 中国注册会计师协会. 中国注册会计师审计准则第1311 号——对存货、诉\n讼和索赔、分部信息等特定项目获取审计证据的具体考虑[S]. 2019.",
+            "image_count": 0
+          }
+        ],
+        "render_backend": "libreoffice",
+        "timed_out_stage": "",
+        "phase_timings": {
+          "soffice_convert_sec": 8.311,
+          "render_validation_sec": 9.006
+        },
+        "pdf_export_succeeded": true,
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\˺\\2445001250595_˺_ѧ_еɷ޹˾о_v7.docx as a Writer document -> E:\\Codex\\Generated\\Temp\\render_validate_er93324r\\2445001250595_˺_ѧ_еɷ޹˾о_v7.pdf using filter : writer_pdf_Export\n",
+        "export_stderr": "Could not find platform independent libraries <prefix>\n",
+        "output_pdf_path": "E:\\Codex\\Generated\\Temp\\render_validate_er93324r\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究_v7.pdf",
+        "full_render_regression_confirmed": false
+      }
+    },
+    {
+      "name": "header_image_present",
+      "status": "PASS",
+      "details": "页眉图片校验通过。",
+      "payload": {
+        "header_drawing_count": 0,
+        "required": false
+      }
+    },
+    {
+      "name": "appendix_new_page",
+      "status": "PASS",
+      "details": "未提供附录标题，跳过附录另起页校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "revision_verification_nonempty",
+      "status": "PASS",
+      "details": "验收检查项已实际执行。",
+      "payload": {
+        "check_count": 48
+      }
+    }
+  ],
+  "parsed_summary": {
+    "paragraph_count": 144,
+    "nonempty_paragraph_count": 141,
+    "heading_count": 34,
+    "table_count": 4,
+    "page_count": 22,
+    "page_break_count": 3,
+    "section_count": 4,
+    "toc_field_count": 0,
+    "static_toc_mode": true,
+    "static_toc_entry_count": 34,
+    "page_number_field_count": 2,
+    "page_number_start_values": [
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": true
+  }
+}

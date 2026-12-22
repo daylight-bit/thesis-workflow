@@ -1,0 +1,87 @@
+{
+  "schema_version": 2,
+  "student_name": "岳河川",
+  "student_id": "2545001202074",
+  "major": "行政管理",
+  "thesis_title": "乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例",
+  "local_stage": "导师意见修订",
+  "local_status": "导师意见待修改",
+  "last_local_update_at": "2026-08-17T14:48:01+08:00",
+  "submission_path": "",
+  "blocking_reasons": [
+    "导师提出的理论缺失、现状/问题混章、问题/成因混章尚未闭环",
+    "目录最高仅二级且双渲染页数差异过大"
+  ],
+  "platform_status": "抓取失败",
+  "last_platform_refresh_at": "2026-08-11T02:15:22.354Z",
+  "platform_feedback": [
+    {
+      "id": "teacher_20260817_01",
+      "instruction": "第二章标题标注理论基础，但正文没有独立理论专节；须增加具体理论及其对本文分析维度的适用说明。",
+      "target": "第二章相关概念与理论基础",
+      "expected_evidence": [
+        "出现独立理论二级标题",
+        "理论专节不少于250字",
+        "说明理论如何用于分析责任衔接、信息共享或风险处置"
+      ],
+      "required_document_checks": [
+        "标题内容一致性",
+        "章节架构门禁",
+        "目录同步"
+      ],
+      "source_feedback_ids": [
+        "teacher_20260817_01"
+      ],
+      "source": "chat_screenshot",
+      "status": "pending",
+      "captured_at": "2026-08-17T14:48:01+08:00"
+    },
+    {
+      "id": "teacher_20260817_02",
+      "instruction": "第三章只呈现监管运行情况，不能用“现状与问题分析”标题代替独立问题分析；须将现状与显性协同堵点分章。",
+      "target": "第三章及独立问题章",
+      "expected_evidence": [
+        "现状章只呈现公开可核验运行场景",
+        "独立问题章逐项列出协同机制现存问题"
+      ],
+      "required_document_checks": [
+        "章节角色不可重叠",
+        "现状与问题不得混章",
+        "目录同步"
+      ],
+      "source_feedback_ids": [
+        "teacher_20260817_02"
+      ],
+      "source": "chat_screenshot",
+      "status": "pending",
+      "captured_at": "2026-08-17T14:48:01+08:00"
+    },
+    {
+      "id": "teacher_20260817_03",
+      "instruction": "问题与成因必须分成两个一级章节，形成“现状—问题—成因—对策”完整逻辑链条。",
+      "target": "原第四章及后续章节",
+      "expected_evidence": [
+        "独立问题章",
+        "独立成因章",
+        "对策与问题、成因逐项对应"
+      ],
+      "required_document_checks": [
+        "问题与成因不得混章",
+        "章节顺序检查",
+        "目录页码同步"
+      ],
+      "source_feedback_ids": [
+        "teacher_20260817_03"
+      ],
+      "source": "chat_screenshot",
+      "status": "pending",
+      "captured_at": "2026-08-17T14:48:01+08:00"
+    }
+  ],
+  "platform_feedback_source": "chat_screenshot",
+  "rejection_count": 0,
+  "revision_round": 1,
+  "proposal_approval_status": "老师确认通过",
+  "thesis_release_status": "导师意见修订中",
+  "created_at": "2026-07-20T03:47:36+08:00"
+}

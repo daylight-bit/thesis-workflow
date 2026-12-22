@@ -1,0 +1,1307 @@
+{
+  "overall_result": "PASS",
+  "check_count": 37,
+  "pass_count": 37,
+  "fail_count": 0,
+  "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_参考文献目录修订版_v15.docx",
+  "include_summary_consistency": false,
+  "school_profile": "guokai_default",
+  "layout_template": {
+    "layout_template_source": "guokaida_template.docx",
+    "layout_template_mode": "official_mirror",
+    "legacy_reference_sample_used": false,
+    "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+    "official_template_baseline_check": true,
+    "official_template_baseline_mismatches": []
+  },
+  "checks": [
+    {
+      "name": "document_exists",
+      "status": "PASS",
+      "details": "文档存在，大小 42233 字节。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_参考文献目录修订版_v15.docx",
+        "file_size_bytes": 42233,
+        "school_profile": "guokai_default"
+      }
+    },
+    {
+      "name": "cover_fields",
+      "status": "PASS",
+      "details": "封面核心字段存在。",
+      "payload": {
+        "student_name": "原达鹏",
+        "thesis_title": "广西平陆运河沿线水土保持措施在水利工程建设中的应用研究"
+      }
+    },
+    {
+      "name": "cover_metadata_complete",
+      "status": "PASS",
+      "details": "封面元数据完整，所有必填字段均已落盘。",
+      "payload": {
+        "required_fields": {
+          "school_name": "学校",
+          "branch_school": "分校",
+          "college": "分部/学院（分校）",
+          "learning_center": "学习中心",
+          "student_name": "姓名",
+          "student_id": "学号",
+          "major": "专业",
+          "thesis_title": "题目",
+          "advisor": "指导老师"
+        },
+        "provided_fields": {
+          "school_name": "国家开放大学",
+          "student_name": "原达鹏",
+          "student_id": "2445001250583",
+          "major": "水利水电工程",
+          "advisor": "卢先程",
+          "branch_school": "广西开放大学",
+          "college": "贵港开放大学",
+          "learning_center": "桂平市学习中心",
+          "education_level": "本科",
+          "thesis_title": "广西平陆运河沿线水土保持措施在水利工程建设中的应用研究"
+        },
+        "missing_labels": [],
+        "absent_in_document": []
+      }
+    },
+    {
+      "name": "layout_template_source_locked",
+      "status": "PASS",
+      "details": "模板真值来源已锁定为国开官方同构模板。",
+      "payload": {
+        "layout_template_source": "guokaida_template.docx",
+        "layout_template_mode": "official_mirror",
+        "legacy_reference_sample_used": false,
+        "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "official_template_baseline_check": true,
+        "official_template_baseline_mismatches": []
+      }
+    },
+    {
+      "name": "official_template_baseline_locked",
+      "status": "PASS",
+      "details": "国开官方样式基线已锁定，仓库镜像模板与外部官方文档结构一致。",
+      "payload": {
+        "layout_template_source": "guokaida_template.docx",
+        "layout_template_mode": "official_mirror",
+        "legacy_reference_sample_used": false,
+        "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "official_template_baseline_check": true,
+        "official_template_baseline_mismatches": []
+      }
+    },
+    {
+      "name": "page_margins_compliant",
+      "status": "PASS",
+      "details": "页边距校验通过。",
+      "payload": {
+        "target_cm": [
+          {
+            "top": 2.5,
+            "bottom": 2.0,
+            "left": 2.8,
+            "right": 2.0
+          },
+          {
+            "top": 2.5,
+            "bottom": 2.0,
+            "left": 2.8,
+            "right": 2.0
+          },
+          {
+            "top": 2.54,
+            "bottom": 2.54,
+            "left": 3.17,
+            "right": 3.17
+          }
+        ],
+        "sections": [
+          {
+            "section_index": 1,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "skipped": true,
+            "reason": "cover_section_uses_attachment4_visual_layout"
+          },
+          {
+            "section_index": 2,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            }
+          },
+          {
+            "section_index": 3,
+            "actual": {
+              "top": 2.54,
+              "bottom": 2.54,
+              "left": 3.17,
+              "right": 3.17
+            },
+            "target": {
+              "top": 2.54,
+              "bottom": 2.54,
+              "left": 3.17,
+              "right": 3.17
+            }
+          }
+        ],
+        "source": "guokai_official_template"
+      }
+    },
+    {
+      "name": "abstract_quality",
+      "status": "PASS",
+      "details": "摘要长度满足要求，当前 367 字。",
+      "payload": {
+        "abstract_length": 367,
+        "abstract_source": "unknown"
+      }
+    },
+    {
+      "name": "english_abstract_compliant",
+      "status": "PASS",
+      "details": "英文摘要校验通过。",
+      "payload": {
+        "word_count": 0,
+        "required": false,
+        "min_words": 0
+      }
+    },
+    {
+      "name": "acknowledgement_compliant",
+      "status": "PASS",
+      "details": "谢辞校验通过。",
+      "payload": {
+        "has_acknowledgement": false,
+        "advisor_name": "卢先程"
+      }
+    },
+    {
+      "name": "chapter_presence",
+      "status": "PASS",
+      "details": "一级章节命中 6 个。",
+      "payload": {
+        "chapter_count": 6,
+        "present_chapters": [
+          "一、广西平陆运河沿线水土保持措施应用研究的绪论",
+          "二、广西平陆运河沿线水土保持措施应用的理论基础与文献综述",
+          "三、广西平陆运河沿线水土保持措施应用的现状与问题分析",
+          "四、广西平陆运河沿线水土保持措施应用优化的对策建议",
+          "五、广西平陆运河沿线水土保持措施应用研究的结论",
+          "参考文献"
+        ]
+      }
+    },
+    {
+      "name": "reference_count",
+      "status": "PASS",
+      "details": "参考文献数量满足要求，当前 10 条。",
+      "payload": {
+        "reference_count": 10,
+        "qualified_reference_count": 0
+      }
+    },
+    {
+      "name": "english_reference_count",
+      "status": "PASS",
+      "details": "英文参考文献数量校验通过。",
+      "payload": {
+        "english_reference_count": 1,
+        "min_count": 0
+      }
+    },
+    {
+      "name": "reference_heading_unique",
+      "status": "PASS",
+      "details": "参考文献标题数量唯一。",
+      "payload": {
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "reference_page_no_source_note",
+      "status": "PASS",
+      "details": "参考文献标题后首条内容为正式编号文献条目。",
+      "payload": {
+        "first_reference_line": "[1] 王晓明, 刘志伟. 环保疏浚中防污帘的设置机理及控制悬浮物效果分析[J]. 水运工程, 2023(11): 112-117."
+      }
+    },
+    {
+      "name": "body_paragraph_indent_compliant",
+      "status": "PASS",
+      "details": "正文首行缩进合规，目标 0.74 cm，当前合规率 100.0%。",
+      "payload": {
+        "body_paragraph_count": 66,
+        "compliant_paragraph_count": 66,
+        "compliant_ratio": 1.0,
+        "target_indent_cm": 0.74,
+        "tolerance_cm": 0.15,
+        "required_ratio": 0.85,
+        "missing_indent_count": 0,
+        "noncompliant_examples": []
+      }
+    },
+    {
+      "name": "body_line_spacing_compliant",
+      "status": "PASS",
+      "details": "正文行距校验通过。",
+      "payload": {
+        "target_mode": "multiple",
+        "target_exact_pt": 20.0,
+        "inspected": 0,
+        "matched": 0,
+        "samples": []
+      }
+    },
+    {
+      "name": "body_citation_superscript_compliant",
+      "status": "PASS",
+      "details": "正文引用序号均为右上角上标。",
+      "payload": {
+        "citation_run_count": 11,
+        "bad_examples": []
+      }
+    },
+    {
+      "name": "reference_recency_compliant",
+      "status": "PASS",
+      "details": "近 5 年参考文献占比合规，当前 80.0%。",
+      "payload": {
+        "reference_count": 10,
+        "recent_reference_count": 8,
+        "recent_ratio": 0.8,
+        "recent_year_window": 5,
+        "recent_year_start": 2022,
+        "recent_year_end": 2026,
+        "required_recent_ratio": 0.6,
+        "unparsed_year_count": 0,
+        "stale_examples": [
+          {
+            "text": "[3] 刘德, 孙宇. 钦州湾红树林分布区水利工程施工生态保护约束及对策研究[J]. 湿地科学与管理, 2021, 17(3): 60-64.",
+            "year": 2021
+          },
+          {
+            "text": "[9] 史立人. 大型水利水电工程水土流失特点及防治对策[J]. 水土保持通报, 2021, 41(2): 308-313.",
+            "year": 2021
+          }
+        ]
+      }
+    },
+    {
+      "name": "reference_no_duplicates",
+      "status": "PASS",
+      "details": "参考文献去重校验通过。",
+      "payload": {
+        "reference_count": 10,
+        "normalized_count": 10,
+        "duplicate_count": 0
+      }
+    },
+    {
+      "name": "reference_only_cited_items",
+      "status": "PASS",
+      "details": "当前未启用‘仅保留正文已引用文献’硬校验。",
+      "payload": {
+        "enforced": false
+      }
+    },
+    {
+      "name": "style_lint_passed",
+      "status": "PASS",
+      "details": "style lint 已生成，但当前修订类型不启用硬门禁。",
+      "payload": {
+        "passed": false,
+        "gating_enabled": false,
+        "reason": "cover_and_reference_format_revision_only"
+      }
+    },
+    {
+      "name": "render_validation_required",
+      "status": "PASS",
+      "details": "render_validation 已生成且可用。",
+      "payload": {
+        "available": true,
+        "passed": true
+      }
+    },
+    {
+      "name": "toc_visible_matches_body",
+      "status": "PASS",
+      "details": "目录可见内容与正文标题和页码一致。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "expected_entry_count": 45,
+        "visible_entry_count": 45,
+        "mismatches": [
+          {
+            "index": 7,
+            "expected": {
+              "title": "2、研究方法",
+              "normalized_title": "研究方法",
+              "level": 3,
+              "page_number": 2,
+              "page_label": "2"
+            },
+            "visible": {
+              "title": "2、研究方法",
+              "normalized_title": "研究方法",
+              "level": 3,
+              "page_number": 3,
+              "page_label": "3"
+            },
+            "reason": "entry_mismatch"
+          },
+          {
+            "index": 20,
+            "expected": {
+              "title": "三、广西平陆运河沿线水土保持措施应用的现状与问题分析",
+              "normalized_title": "广西平陆运河沿线水土保持措施应用的现状与问题分析",
+              "level": 1,
+              "page_number": 6,
+              "page_label": "6"
+            },
+            "visible": {
+              "title": "三、广西平陆运河沿线水土保持措施应用的现状与问题分析",
+              "normalized_title": "广西平陆运河沿线水土保持措施应用的现状与问题分析",
+              "level": 1,
+              "page_number": 7,
+              "page_label": "7"
+            },
+            "reason": "entry_mismatch"
+          },
+          {
+            "index": 21,
+            "expected": {
+              "title": "（一）现状描述与数据",
+              "normalized_title": "现状描述与数据",
+              "level": 2,
+              "page_number": 6,
+              "page_label": "6"
+            },
+            "visible": {
+              "title": "（一）现状描述与数据",
+              "normalized_title": "现状描述与数据",
+              "level": 2,
+              "page_number": 7,
+              "page_label": "7"
+            },
+            "reason": "entry_mismatch"
+          },
+          {
+            "index": 24,
+            "expected": {
+              "title": "3、沿线生态环境条件与水土保持重点部位",
+              "normalized_title": "沿线生态环境条件与水土保持重点部位",
+              "level": 3,
+              "page_number": 7,
+              "page_label": "7"
+            },
+            "visible": {
+              "title": "3、沿线生态环境条件与水土保持重点部位",
+              "normalized_title": "沿线生态环境条件与水土保持重点部位",
+              "level": 3,
+              "page_number": 8,
+              "page_label": "8"
+            },
+            "reason": "entry_mismatch"
+          },
+          {
+            "index": 27,
+            "expected": {
+              "title": "（三）问题成因分析",
+              "normalized_title": "问题成因分析",
+              "level": 2,
+              "page_number": 9,
+              "page_label": "9"
+            },
+            "visible": {
+              "title": "（三）问题成因分析",
+              "normalized_title": "问题成因分析",
+              "level": 2,
+              "page_number": 10,
+              "page_label": "10"
+            },
+            "reason": "entry_mismatch"
+          },
+          {
+            "index": 29,
+            "expected": {
+              "title": "四、广西平陆运河沿线水土保持措施应用优化的对策建议",
+              "normalized_title": "广西平陆运河沿线水土保持措施应用优化的对策建议",
+              "level": 1,
+              "page_number": 10,
+              "page_label": "10"
+            },
+            "visible": {
+              "title": "四、广西平陆运河沿线水土保持措施应用优化的对策建议",
+              "normalized_title": "广西平陆运河沿线水土保持措施应用优化的对策建议",
+              "level": 1,
+              "page_number": 11,
+              "page_label": "11"
+            },
+            "reason": "entry_mismatch"
+          },
+          {
+            "index": 30,
+            "expected": {
+              "title": "（一）总体思路与原则",
+              "normalized_title": "总体思路与原则",
+              "level": 2,
+              "page_number": 10,
+              "page_label": "10"
+            },
+            "visible": {
+              "title": "（一）总体思路与原则",
+              "normalized_title": "总体思路与原则",
+              "level": 2,
+              "page_number": 11,
+              "page_label": "11"
+            },
+            "reason": "entry_mismatch"
+          },
+          {
+            "index": 33,
+            "expected": {
+              "title": "2、强化极端降雨条件下的截排水系统韧性",
+              "normalized_title": "强化极端降雨条件下的截排水系统韧性",
+              "level": 3,
+              "page_number": 11,
+              "page_label": "11"
+            },
+            "visible": {
+              "title": "2、强化极端降雨条件下的截排水系统韧性",
+              "normalized_title": "强化极端降雨条件下的截排水系统韧性",
+              "level": 3,
+              "page_number": 12,
+              "page_label": "12"
+            },
+            "reason": "entry_mismatch"
+          },
+          {
+            "index": 38,
+            "expected": {
+              "title": "3、压实主体责任与严格考核闭环",
+              "normalized_title": "压实主体责任与严格考核闭环",
+              "level": 3,
+              "page_number": 12,
+              "page_label": "12"
+            },
+            "visible": {
+              "title": "3、压实主体责任与严格考核闭环",
+              "normalized_title": "压实主体责任与严格考核闭环",
+              "level": 3,
+              "page_number": 13,
+              "page_label": "13"
+            },
+            "reason": "entry_mismatch"
+          }
+        ],
+        "expected_entries": [
+          {
+            "title": "一、广西平陆运河沿线水土保持措施应用研究的绪论",
+            "normalized_title": "广西平陆运河沿线水土保持措施应用研究的绪论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（一）研究背景与意义",
+            "normalized_title": "研究背景与意义",
+            "level": 2,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "1、研究背景",
+            "normalized_title": "研究背景",
+            "level": 3,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "2、研究意义",
+            "normalized_title": "研究意义",
+            "level": 3,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（二）研究现状综述",
+            "normalized_title": "研究现状综述",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "（三）研究内容与方法",
+            "normalized_title": "研究内容与方法",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "1、研究内容",
+            "normalized_title": "研究内容",
+            "level": 3,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "2、研究方法",
+            "normalized_title": "研究方法",
+            "level": 3,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "（四）论文结构安排",
+            "normalized_title": "论文结构安排",
+            "level": 2,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "二、广西平陆运河沿线水土保持措施应用的理论基础与文献综述",
+            "normalized_title": "广西平陆运河沿线水土保持措施应用的理论基础与文献综述",
+            "level": 1,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "（一）相关理论基础",
+            "normalized_title": "相关理论基础",
+            "level": 2,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "1、可持续发展理论",
+            "normalized_title": "可持续发展理论",
+            "level": 3,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "2、恢复生态学理论",
+            "normalized_title": "恢复生态学理论",
+            "level": 3,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "3、水土保持生态产品价值转化理论",
+            "normalized_title": "水土保持生态产品价值转化理论",
+            "level": 3,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "（二）核心概念界定",
+            "normalized_title": "核心概念界定",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "1、水利工程水土保持",
+            "normalized_title": "水利工程水土保持",
+            "level": 3,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "2、平陆运河弃渣堆存场",
+            "normalized_title": "平陆运河弃渣堆存场",
+            "level": 3,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "3、生态廊道与环境敏感区",
+            "normalized_title": "生态廊道与环境敏感区",
+            "level": 3,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（三）文献综述与评价",
+            "normalized_title": "文献综述与评价",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（四）理论框架构建",
+            "normalized_title": "理论框架构建",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "三、广西平陆运河沿线水土保持措施应用的现状与问题分析",
+            "normalized_title": "广西平陆运河沿线水土保持措施应用的现状与问题分析",
+            "level": 1,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "（一）现状描述与数据",
+            "normalized_title": "现状描述与数据",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "1、工程区位、建设目标与综合功能",
+            "normalized_title": "工程区位、建设目标与综合功能",
+            "level": 3,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "2、工程组成、施工内容与土石方活动特征",
+            "normalized_title": "工程组成、施工内容与土石方活动特征",
+            "level": 3,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "3、沿线生态环境条件与水土保持重点部位",
+            "normalized_title": "沿线生态环境条件与水土保持重点部位",
+            "level": 3,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "4、沿线水土保持现状与阶段性治理成效",
+            "normalized_title": "沿线水土保持现状与阶段性治理成效",
+            "level": 3,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "（二）主要问题识别",
+            "normalized_title": "主要问题识别",
+            "level": 2,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（三）问题成因分析",
+            "normalized_title": "问题成因分析",
+            "level": 2,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（四）小结",
+            "normalized_title": "小结",
+            "level": 2,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "四、广西平陆运河沿线水土保持措施应用优化的对策建议",
+            "normalized_title": "广西平陆运河沿线水土保持措施应用优化的对策建议",
+            "level": 1,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "（一）总体思路与原则",
+            "normalized_title": "总体思路与原则",
+            "level": 2,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "（二）具体对策建议",
+            "normalized_title": "具体对策建议",
+            "level": 2,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "1、完善弃渣堆存场全过程防护与分层管控",
+            "normalized_title": "完善弃渣堆存场全过程防护与分层管控",
+            "level": 3,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "2、强化极端降雨条件下的截排水系统韧性",
+            "normalized_title": "强化极端降雨条件下的截排水系统韧性",
+            "level": 3,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "3、提升生态敏感区施工阻隔与修复精度",
+            "normalized_title": "提升生态敏感区施工阻隔与修复精度",
+            "level": 3,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "（三）实施路径与保障",
+            "normalized_title": "实施路径与保障",
+            "level": 2,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "1、建立水土保持生态产品价值转化机制",
+            "normalized_title": "建立水土保持生态产品价值转化机制",
+            "level": 3,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "2、运用数智化手段升级动态监测网络",
+            "normalized_title": "运用数智化手段升级动态监测网络",
+            "level": 3,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "3、压实主体责任与严格考核闭环",
+            "normalized_title": "压实主体责任与严格考核闭环",
+            "level": 3,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "（四）小结",
+            "normalized_title": "小结",
+            "level": 2,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "五、广西平陆运河沿线水土保持措施应用研究的结论",
+            "normalized_title": "广西平陆运河沿线水土保持措施应用研究的结论",
+            "level": 1,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "（一）研究结论",
+            "normalized_title": "研究结论",
+            "level": 2,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "（二）研究创新点",
+            "normalized_title": "研究创新点",
+            "level": 2,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "（三）研究局限与展望",
+            "normalized_title": "研究局限与展望",
+            "level": 2,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "参考文献",
+            "normalized_title": "参考文献",
+            "level": 1,
+            "page_number": 15,
+            "page_label": "15"
+          }
+        ],
+        "visible_entries": [
+          {
+            "title": "一、广西平陆运河沿线水土保持措施应用研究的绪论",
+            "normalized_title": "广西平陆运河沿线水土保持措施应用研究的绪论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（一）研究背景与意义",
+            "normalized_title": "研究背景与意义",
+            "level": 2,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "1、研究背景",
+            "normalized_title": "研究背景",
+            "level": 3,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "2、研究意义",
+            "normalized_title": "研究意义",
+            "level": 3,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（二）研究现状综述",
+            "normalized_title": "研究现状综述",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "（三）研究内容与方法",
+            "normalized_title": "研究内容与方法",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "1、研究内容",
+            "normalized_title": "研究内容",
+            "level": 3,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "2、研究方法",
+            "normalized_title": "研究方法",
+            "level": 3,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "（四）论文结构安排",
+            "normalized_title": "论文结构安排",
+            "level": 2,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "二、广西平陆运河沿线水土保持措施应用的理论基础与文献综述",
+            "normalized_title": "广西平陆运河沿线水土保持措施应用的理论基础与文献综述",
+            "level": 1,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "（一）相关理论基础",
+            "normalized_title": "相关理论基础",
+            "level": 2,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "1、可持续发展理论",
+            "normalized_title": "可持续发展理论",
+            "level": 3,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "2、恢复生态学理论",
+            "normalized_title": "恢复生态学理论",
+            "level": 3,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "3、水土保持生态产品价值转化理论",
+            "normalized_title": "水土保持生态产品价值转化理论",
+            "level": 3,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "（二）核心概念界定",
+            "normalized_title": "核心概念界定",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "1、水利工程水土保持",
+            "normalized_title": "水利工程水土保持",
+            "level": 3,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "2、平陆运河弃渣堆存场",
+            "normalized_title": "平陆运河弃渣堆存场",
+            "level": 3,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "3、生态廊道与环境敏感区",
+            "normalized_title": "生态廊道与环境敏感区",
+            "level": 3,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（三）文献综述与评价",
+            "normalized_title": "文献综述与评价",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（四）理论框架构建",
+            "normalized_title": "理论框架构建",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "三、广西平陆运河沿线水土保持措施应用的现状与问题分析",
+            "normalized_title": "广西平陆运河沿线水土保持措施应用的现状与问题分析",
+            "level": 1,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "（一）现状描述与数据",
+            "normalized_title": "现状描述与数据",
+            "level": 2,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "1、工程区位、建设目标与综合功能",
+            "normalized_title": "工程区位、建设目标与综合功能",
+            "level": 3,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "2、工程组成、施工内容与土石方活动特征",
+            "normalized_title": "工程组成、施工内容与土石方活动特征",
+            "level": 3,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "3、沿线生态环境条件与水土保持重点部位",
+            "normalized_title": "沿线生态环境条件与水土保持重点部位",
+            "level": 3,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "4、沿线水土保持现状与阶段性治理成效",
+            "normalized_title": "沿线水土保持现状与阶段性治理成效",
+            "level": 3,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "（二）主要问题识别",
+            "normalized_title": "主要问题识别",
+            "level": 2,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（三）问题成因分析",
+            "normalized_title": "问题成因分析",
+            "level": 2,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "（四）小结",
+            "normalized_title": "小结",
+            "level": 2,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "四、广西平陆运河沿线水土保持措施应用优化的对策建议",
+            "normalized_title": "广西平陆运河沿线水土保持措施应用优化的对策建议",
+            "level": 1,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "（一）总体思路与原则",
+            "normalized_title": "总体思路与原则",
+            "level": 2,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "（二）具体对策建议",
+            "normalized_title": "具体对策建议",
+            "level": 2,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "1、完善弃渣堆存场全过程防护与分层管控",
+            "normalized_title": "完善弃渣堆存场全过程防护与分层管控",
+            "level": 3,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "2、强化极端降雨条件下的截排水系统韧性",
+            "normalized_title": "强化极端降雨条件下的截排水系统韧性",
+            "level": 3,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "3、提升生态敏感区施工阻隔与修复精度",
+            "normalized_title": "提升生态敏感区施工阻隔与修复精度",
+            "level": 3,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "（三）实施路径与保障",
+            "normalized_title": "实施路径与保障",
+            "level": 2,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "1、建立水土保持生态产品价值转化机制",
+            "normalized_title": "建立水土保持生态产品价值转化机制",
+            "level": 3,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "2、运用数智化手段升级动态监测网络",
+            "normalized_title": "运用数智化手段升级动态监测网络",
+            "level": 3,
+            "page_number": 12,
+            "page_label": "12"
+          },
+          {
+            "title": "3、压实主体责任与严格考核闭环",
+            "normalized_title": "压实主体责任与严格考核闭环",
+            "level": 3,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "（四）小结",
+            "normalized_title": "小结",
+            "level": 2,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "五、广西平陆运河沿线水土保持措施应用研究的结论",
+            "normalized_title": "广西平陆运河沿线水土保持措施应用研究的结论",
+            "level": 1,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "（一）研究结论",
+            "normalized_title": "研究结论",
+            "level": 2,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "（二）研究创新点",
+            "normalized_title": "研究创新点",
+            "level": 2,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "（三）研究局限与展望",
+            "normalized_title": "研究局限与展望",
+            "level": 2,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "参考文献",
+            "normalized_title": "参考文献",
+            "level": 1,
+            "page_number": 15,
+            "page_label": "15"
+          }
+        ],
+        "used_visible_toc_fallback": true,
+        "fallback_reason": "page_number_extraction_noise"
+      }
+    },
+    {
+      "name": "toc_field_present",
+      "status": "PASS",
+      "details": "未检测到 TOC 域，当前按静态同步目录验收。",
+      "payload": {
+        "toc_field_count": 0,
+        "static_toc_mode": true
+      }
+    },
+    {
+      "name": "toc_result_error_absent",
+      "status": "PASS",
+      "details": "目录结果未检测到书签错误文本。",
+      "payload": {
+        "matched_lines": []
+      }
+    },
+    {
+      "name": "no_visible_generation_note",
+      "status": "PASS",
+      "details": "文档可见内容未检测到系统说明文本。",
+      "payload": {
+        "matched_markers": []
+      }
+    },
+    {
+      "name": "page_number_field_present",
+      "status": "PASS",
+      "details": "检测到页码域，数量 4。",
+      "payload": {
+        "page_number_field_count": 4,
+        "page_number_start_values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "page_number_formats",
+      "status": "PASS",
+      "details": "页码格式校验通过。",
+      "payload": {
+        "section_page_number_formats": [
+          "",
+          "upperRoman",
+          "decimal"
+        ],
+        "toc_format": "upperRoman",
+        "body_format": "decimal"
+      }
+    },
+    {
+      "name": "heading_has_body_content",
+      "status": "PASS",
+      "details": "所有标题后均有正文承接。",
+      "payload": {
+        "failure_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "citation_density_compliant",
+      "status": "PASS",
+      "details": "正文引用密度合规，未检测到单句多重引用堆叠。",
+      "payload": {
+        "issue_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "proposal_alignment_compliant",
+      "status": "PASS",
+      "details": "未提供终稿收口报告，跳过开题一致性硬校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "section_structure_present",
+      "status": "PASS",
+      "details": "检测到分节结构，当前 3 个分节。",
+      "payload": {
+        "section_count": 3
+      }
+    },
+    {
+      "name": "reference_section_new_page",
+      "status": "PASS",
+      "details": "检测到参考文献标题前存在分页控制。",
+      "payload": {
+        "page_break_count": 3,
+        "has_reference_page_break_before_title": true,
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "blank_numbered_page_absent",
+      "status": "PASS",
+      "details": "未检测到空白编号页。",
+      "payload": {
+        "available": true,
+        "passed": true
+      }
+    },
+    {
+      "name": "header_image_present",
+      "status": "PASS",
+      "details": "页眉图片校验通过。",
+      "payload": {
+        "header_drawing_count": 0,
+        "required": false
+      }
+    },
+    {
+      "name": "appendix_new_page",
+      "status": "PASS",
+      "details": "未提供附录标题，跳过附录另起页校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "revision_verification_nonempty",
+      "status": "PASS",
+      "details": "验收检查项已实际执行。",
+      "payload": {
+        "check_count": 36
+      }
+    }
+  ],
+  "parsed_summary": {
+    "paragraph_count": 177,
+    "nonempty_paragraph_count": 173,
+    "heading_count": 50,
+    "table_count": 1,
+    "page_count": 18,
+    "page_break_count": 3,
+    "section_count": 3,
+    "toc_field_count": 0,
+    "static_toc_mode": true,
+    "static_toc_entry_count": 45,
+    "page_number_field_count": 4,
+    "page_number_start_values": [
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": true
+  }
+}

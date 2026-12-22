@@ -1,0 +1,171 @@
+{
+  "source": "F:\\Downloads\\（重要）潮州智联大厦空调工程设计说明书第一版.docx",
+  "output": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\潮州智联大厦空调工程设计_导师审阅精修版.docx",
+  "before": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 393,
+    "Calibri": 0,
+    "等线": 5395,
+    "上海达顺": 3,
+    "测送": 8,
+    "5。C": 1
+  },
+  "after": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 374,
+    "Calibri": 0,
+    "等线": 5389,
+    "上海达顺": 0,
+    "测送": 0,
+    "5。C": 0
+  },
+  "counts_preserved": {
+    "media": true,
+    "embeddings": true,
+    "drawings": true,
+    "objects": true,
+    "omml": true,
+    "tables_xml": true,
+    "error_refs": true
+  },
+  "section_margin_fixed": 14,
+  "ref_result": {
+    "start": 841,
+    "written": 18,
+    "old_text_paras": 14
+  },
+  "caption_changes": [
+    {
+      "old": "图4-2一期2001电化教研室风机盘管+新风系统夏季空气过程将房间空气状态的参数列于表4-3中：",
+      "new": "图4-2 一期2001电化教研室风机盘管+新风系统夏季空气处理焓湿图"
+    },
+    {
+      "old": "图5-6散流器上送上回温度云图",
+      "new": "图5-6 散流器上送上回温度云图"
+    },
+    {
+      "old": "图13-1 风冷冷水机组控制原理图",
+      "new": "图11-1 风冷冷水机组控制原理图"
+    },
+    {
+      "old": "图13-2 冷冻水泵一用一备控制原理图",
+      "new": "图11-2 冷冻水泵一用一备控制原理图"
+    }
+  ],
+  "format_counts": {
+    "font_runs": 2949,
+    "captions_centered": 57,
+    "formula_centered": 94,
+    "texts_fixed": 30,
+    "citation_split": 35,
+    "pagebreak_removed": 190
+  },
+  "audit": {
+    "package_counts": {
+      "media": 77,
+      "embeddings": 55,
+      "drawings": 23,
+      "objects": 54,
+      "omml": 170,
+      "tables_xml": 1250,
+      "error_refs": 0,
+      "Arial": 374,
+      "Calibri": 0,
+      "等线": 5389,
+      "上海达顺": 0,
+      "测送": 0,
+      "5。C": 0
+    },
+    "weird_count": 0,
+    "weird_sample": [],
+    "captions_bad_count": 0,
+    "captions_bad_sample": [],
+    "bad_superscript_count": 0,
+    "bad_sup_sample": [],
+    "cited_numbers": [
+      6,
+      7,
+      9,
+      12,
+      16,
+      17
+    ],
+    "reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_reference_numbers": [],
+    "uncited_reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      18
+    ],
+    "fonts_top": [
+      [
+        "Times New Roman",
+        12971
+      ],
+      [
+        "宋体",
+        6541
+      ],
+      [
+        "等线",
+        5389
+      ],
+      [
+        "Cambria Math",
+        4603
+      ],
+      [
+        "黑体",
+        762
+      ],
+      [
+        "楷体",
+        517
+      ],
+      [
+        "Arial",
+        374
+      ]
+    ]
+  }
+}

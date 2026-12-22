@@ -1,0 +1,459 @@
+{
+  "case_name": "fenghao_rebuild",
+  "mode": "rebuild",
+  "baseline_path": "F:\\Data Set\\2445001250540_薛桂青_乡村振兴背景下地理标志产品的法律保护实证研究——以贺州市富川瑶族自治县脐橙产业为例_法学.docx",
+  "source_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.docx",
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild.docx",
+  "school_profile": "guokai_default",
+  "instruction_text": "",
+  "cover_metadata_file": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.cover.json",
+  "blocked_by_source_metadata": false,
+  "baseline_snapshot": {
+    "path": "F:\\Data Set\\2445001250540_薛桂青_乡村振兴背景下地理标志产品的法律保护实证研究——以贺州市富川瑶族自治县脐橙产业为例_法学.docx",
+    "section_count": 3,
+    "page_break_count": 2,
+    "toc_field_count": 57,
+    "has_toc_field": true,
+    "page_number_field_count": 32,
+    "page_number_start_values": [
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": true,
+    "table_shapes": [
+      [
+        2,
+        6
+      ]
+    ],
+    "front_matter_headings": [
+      "目 录",
+      "摘 要"
+    ],
+    "heading_level_counts": {
+      "1": 8,
+      "2": 17,
+      "3": 4
+    }
+  },
+  "source_snapshot": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.docx",
+    "section_count": 3,
+    "page_break_count": 1,
+    "toc_field_count": 58,
+    "has_toc_field": true,
+    "page_number_field_count": 32,
+    "page_number_start_values": [
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": false,
+    "table_shapes": [
+      [
+        2,
+        6
+      ]
+    ],
+    "front_matter_headings": [
+      "目 录",
+      "摘 要"
+    ],
+    "heading_level_counts": {
+      "1": 8,
+      "2": 16,
+      "3": 5
+    }
+  },
+  "output_snapshot": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild.docx",
+    "section_count": 3,
+    "page_break_count": 2,
+    "toc_field_count": 57,
+    "has_toc_field": true,
+    "page_number_field_count": 32,
+    "page_number_start_values": [
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": true,
+    "table_shapes": [
+      [
+        2,
+        6
+      ]
+    ],
+    "front_matter_headings": [
+      "目 录",
+      "摘 要"
+    ],
+    "heading_level_counts": {
+      "1": 8,
+      "2": 16,
+      "3": 5
+    }
+  },
+  "source_vs_baseline": {
+    "passed": false,
+    "baseline": {
+      "path": "F:\\Data Set\\2445001250540_薛桂青_乡村振兴背景下地理标志产品的法律保护实证研究——以贺州市富川瑶族自治县脐橙产业为例_法学.docx",
+      "section_count": 3,
+      "page_break_count": 2,
+      "toc_field_count": 57,
+      "has_toc_field": true,
+      "page_number_field_count": 32,
+      "page_number_start_values": [
+        1,
+        1
+      ],
+      "has_reference_page_break_before_title": true,
+      "table_shapes": [
+        [
+          2,
+          6
+        ]
+      ],
+      "front_matter_headings": [
+        "目 录",
+        "摘 要"
+      ],
+      "heading_level_counts": {
+        "1": 8,
+        "2": 17,
+        "3": 4
+      }
+    },
+    "candidate": {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.docx",
+      "section_count": 3,
+      "page_break_count": 1,
+      "toc_field_count": 58,
+      "has_toc_field": true,
+      "page_number_field_count": 32,
+      "page_number_start_values": [
+        1,
+        1
+      ],
+      "has_reference_page_break_before_title": false,
+      "table_shapes": [
+        [
+          2,
+          6
+        ]
+      ],
+      "front_matter_headings": [
+        "目 录",
+        "摘 要"
+      ],
+      "heading_level_counts": {
+        "1": 8,
+        "2": 16,
+        "3": 5
+      }
+    },
+    "checks": [
+      {
+        "name": "cover_table_shape",
+        "status": "PASS",
+        "expected": [
+          [
+            2,
+            6
+          ]
+        ],
+        "actual": [
+          [
+            2,
+            6
+          ]
+        ],
+        "message": "封面表格形状应与范文一致。"
+      },
+      {
+        "name": "front_matter_headings",
+        "status": "PASS",
+        "expected": [
+          "目 录",
+          "摘 要"
+        ],
+        "actual": [
+          "目 录",
+          "摘 要"
+        ],
+        "message": "前置页标题顺序应与范文保持一致。"
+      },
+      {
+        "name": "section_count",
+        "status": "PASS",
+        "expected": 3,
+        "actual": 3,
+        "message": "分节数量应与范文一致。"
+      },
+      {
+        "name": "page_break_count",
+        "status": "FAIL",
+        "expected": 2,
+        "actual": 1,
+        "message": "分页控制数量应与范文一致。"
+      },
+      {
+        "name": "page_number_start_values",
+        "status": "PASS",
+        "expected": [
+          1,
+          1
+        ],
+        "actual": [
+          1,
+          1
+        ],
+        "message": "页码起始值应与范文一致。"
+      },
+      {
+        "name": "toc_auto_field",
+        "status": "PASS",
+        "expected": true,
+        "actual": true,
+        "message": "必须保留自动目录域。"
+      },
+      {
+        "name": "toc_field_count_reasonable",
+        "status": "PASS",
+        "expected": 57,
+        "actual": 58,
+        "message": "目录域数量应保持在合理区间，避免因 Word/WPS 域拆分差异误判。"
+      },
+      {
+        "name": "page_number_field_count_reasonable",
+        "status": "PASS",
+        "expected": 32,
+        "actual": 32,
+        "message": "页码域数量应接近范文范围。"
+      },
+      {
+        "name": "reference_section_new_page",
+        "status": "FAIL",
+        "expected": true,
+        "actual": false,
+        "message": "参考文献必须和范文一样另起一页。"
+      }
+    ]
+  },
+  "output_vs_baseline": {
+    "passed": true,
+    "baseline": {
+      "path": "F:\\Data Set\\2445001250540_薛桂青_乡村振兴背景下地理标志产品的法律保护实证研究——以贺州市富川瑶族自治县脐橙产业为例_法学.docx",
+      "section_count": 3,
+      "page_break_count": 2,
+      "toc_field_count": 57,
+      "has_toc_field": true,
+      "page_number_field_count": 32,
+      "page_number_start_values": [
+        1,
+        1
+      ],
+      "has_reference_page_break_before_title": true,
+      "table_shapes": [
+        [
+          2,
+          6
+        ]
+      ],
+      "front_matter_headings": [
+        "目 录",
+        "摘 要"
+      ],
+      "heading_level_counts": {
+        "1": 8,
+        "2": 17,
+        "3": 4
+      }
+    },
+    "candidate": {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild.docx",
+      "section_count": 3,
+      "page_break_count": 2,
+      "toc_field_count": 57,
+      "has_toc_field": true,
+      "page_number_field_count": 32,
+      "page_number_start_values": [
+        1,
+        1
+      ],
+      "has_reference_page_break_before_title": true,
+      "table_shapes": [
+        [
+          2,
+          6
+        ]
+      ],
+      "front_matter_headings": [
+        "目 录",
+        "摘 要"
+      ],
+      "heading_level_counts": {
+        "1": 8,
+        "2": 16,
+        "3": 5
+      }
+    },
+    "checks": [
+      {
+        "name": "cover_table_shape",
+        "status": "PASS",
+        "expected": [
+          [
+            2,
+            6
+          ]
+        ],
+        "actual": [
+          [
+            2,
+            6
+          ]
+        ],
+        "message": "封面表格形状应与范文一致。"
+      },
+      {
+        "name": "front_matter_headings",
+        "status": "PASS",
+        "expected": [
+          "目 录",
+          "摘 要"
+        ],
+        "actual": [
+          "目 录",
+          "摘 要"
+        ],
+        "message": "前置页标题顺序应与范文保持一致。"
+      },
+      {
+        "name": "section_count",
+        "status": "PASS",
+        "expected": 3,
+        "actual": 3,
+        "message": "分节数量应与范文一致。"
+      },
+      {
+        "name": "page_break_count",
+        "status": "PASS",
+        "expected": 2,
+        "actual": 2,
+        "message": "分页控制数量应与范文一致。"
+      },
+      {
+        "name": "page_number_start_values",
+        "status": "PASS",
+        "expected": [
+          1,
+          1
+        ],
+        "actual": [
+          1,
+          1
+        ],
+        "message": "页码起始值应与范文一致。"
+      },
+      {
+        "name": "toc_auto_field",
+        "status": "PASS",
+        "expected": true,
+        "actual": true,
+        "message": "必须保留自动目录域。"
+      },
+      {
+        "name": "toc_field_count_reasonable",
+        "status": "PASS",
+        "expected": 57,
+        "actual": 57,
+        "message": "目录域数量应保持在合理区间，避免因 Word/WPS 域拆分差异误判。"
+      },
+      {
+        "name": "page_number_field_count_reasonable",
+        "status": "PASS",
+        "expected": 32,
+        "actual": 32,
+        "message": "页码域数量应接近范文范围。"
+      },
+      {
+        "name": "reference_section_new_page",
+        "status": "PASS",
+        "expected": true,
+        "actual": true,
+        "message": "参考文献必须和范文一样另起一页。"
+      }
+    ]
+  },
+  "artifact_summary": {
+    "passed": true,
+    "artifact_count": 7,
+    "existing": {
+      "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\run_summary.json",
+      "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\reference_pool.json",
+      "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\style_lint_report.json",
+      "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\docx_verification.json",
+      "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\render_validation.json",
+      "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\semantic_model.json",
+      "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\revision_report.json"
+    },
+    "missing": {}
+  },
+  "gate_summary": {
+    "layout_passed": true,
+    "artifact_passed": true,
+    "verification_passed": false,
+    "style_lint_passed": true,
+    "render_validation_passed": true,
+    "reference_recency_passed": false,
+    "verification_failed_checks": [
+      "reference_recency_compliant"
+    ]
+  },
+  "build_result": {
+    "mode": "rebuild-from-docx",
+    "school_profile": "guokai_default",
+    "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild.docx",
+    "verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild.verification.json",
+    "artifact_paths": {
+      "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\run_summary.json",
+      "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\reference_pool.json",
+      "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\style_lint_report.json",
+      "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\docx_verification.json",
+      "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\render_validation.json",
+      "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\semantic_model.json",
+      "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_acceptance_rebuild_artifacts\\revision_report.json"
+    },
+    "overall_result": "FAIL",
+    "warnings": [
+      "缺少学校档案要求的章节：结论、参考文献"
+    ],
+    "cover_metadata": {
+      "school_name": "国家开放大学",
+      "branch_school": "贵港开放大学",
+      "college": "贵港开放大学",
+      "learning_center": "桂平市学习中心",
+      "student_name": "封浩",
+      "student_id": "2445001250606",
+      "major": "行政管理",
+      "thesis_title": "新型城镇化推进中公共文化服务绩效考核改革研究——以宜州区铜鼓传承保护中心为例",
+      "advisor": "王浩"
+    },
+    "style_lint_passed": true,
+    "render_validation_passed": true,
+    "reference_recent_ratio": 0.1538,
+    "extra": {
+      "verification_titles": [
+        "一、绪论",
+        "二、相关概念与理论基础",
+        "三、宜州区铜鼓传承保护中心公共文化服务绩效考核现状、问题及成因",
+        "四、宜州区铜鼓传承保护中心公共文化服务绩效考核改革的对策建议",
+        "五、结论与展望"
+      ],
+      "reference_count": 13,
+      "references_path": "",
+      "reference_recent_ratio_passed": false,
+      "cover_metadata_override_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.cover.json",
+      "cover_metadata_override_used": true
+    }
+  }
+}

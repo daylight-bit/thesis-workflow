@@ -1,0 +1,132 @@
+{
+  "output": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_内容检查目录完成版.docx",
+  "content_fixes_applied": 0,
+  "short_residue_fixes": 0,
+  "toc_entries": 73,
+  "old_toc_page_mappings": 93,
+  "first_toc_entries": [
+    {
+      "text": "引言",
+      "level": 1,
+      "page": "1"
+    },
+    {
+      "text": "1工程简介",
+      "level": 1,
+      "page": "2"
+    },
+    {
+      "text": "1.1建筑概况",
+      "level": 2,
+      "page": "2"
+    },
+    {
+      "text": "1.2室外的设计相关参数",
+      "level": 2,
+      "page": "2"
+    },
+    {
+      "text": "1.3室内的设计相关参数",
+      "level": 2,
+      "page": "2"
+    },
+    {
+      "text": "2负荷计算",
+      "level": 1,
+      "page": "3"
+    },
+    {
+      "text": "2.1建筑围护结构资料",
+      "level": 2,
+      "page": "3"
+    },
+    {
+      "text": "2.2冷、湿负荷的计算",
+      "level": 2,
+      "page": "3"
+    },
+    {
+      "text": "2.2.1外墙瞬变传热形成的逐时冷负荷",
+      "level": 3,
+      "page": "4"
+    },
+    {
+      "text": "2.2.5设备冷负荷",
+      "level": 3,
+      "page": "7"
+    },
+    {
+      "text": "2.2.2外窗温差传热形成的逐时冷负荷",
+      "level": 3,
+      "page": "4"
+    },
+    {
+      "text": "2.2.3人体负荷",
+      "level": 3,
+      "page": "6"
+    }
+  ],
+  "last_toc_entries": [
+    {
+      "text": "12空调冷热源的经济性分析",
+      "level": 1,
+      "page": "43"
+    },
+    {
+      "text": "12.1系统方案对比选择",
+      "level": 2,
+      "page": "44"
+    },
+    {
+      "text": "12.2制冷机组COP分析",
+      "level": 2,
+      "page": "44"
+    },
+    {
+      "text": "12.3三种方案初投资分析",
+      "level": 2,
+      "page": "45"
+    },
+    {
+      "text": "12.4运行效益分析",
+      "level": 2,
+      "page": "45"
+    },
+    {
+      "text": "12.5 综合经济性对比",
+      "level": 2,
+      "page": "45"
+    },
+    {
+      "text": "12.6总结",
+      "level": 2,
+      "page": "46"
+    },
+    {
+      "text": "参考文献",
+      "level": 1,
+      "page": "49"
+    }
+  ],
+  "package_before": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables": 43,
+    "omml": 170,
+    "document_xml_entries": 1,
+    "error_refs": 0
+  },
+  "package_after": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables": 43,
+    "omml": 170,
+    "document_xml_entries": 1,
+    "error_refs": 0
+  },
+  "package_counts_preserved": true
+}

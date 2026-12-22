@@ -1,0 +1,393 @@
+{
+  "body_hanzi": 8308,
+  "missing_paragraphs": [],
+  "short_paragraphs": [],
+  "source_anchors_and_hashes_passed": true,
+  "source_checks": [
+    {
+      "reference_number": 1,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 2,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 3,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 4,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 5,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 6,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 7,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 8,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 9,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 10,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 11,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    },
+    {
+      "reference_number": 12,
+      "quote_exact_match": true,
+      "body_exact_match": true,
+      "cache_hash_match": true
+    }
+  ],
+  "reference_count": 12,
+  "web_reference_urls_present": true,
+  "citation_passed": true,
+  "renderers": {
+    "wps": {
+      "pages": 17,
+      "toc_passed": true,
+      "records": [
+        {
+          "title": "一、绪论",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（一）研究背景与意义",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（二）国内外研究现状",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（三）研究内容与方法",
+          "actual": 2,
+          "toc": 2,
+          "passed": true
+        },
+        {
+          "title": "二、门诊糖尿病患者健康教育公开资料分析设计",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（一）分析对象与范围",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（二）分析内容与评价维度",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（三）资料整理与质量控制",
+          "actual": 4,
+          "toc": 4,
+          "passed": true
+        },
+        {
+          "title": "三、公开资料反映的门诊糖尿病健康教育现状及问题",
+          "actual": 5,
+          "toc": 5,
+          "passed": true
+        },
+        {
+          "title": "（一）初诊评估与核心知识告知",
+          "actual": 5,
+          "toc": 5,
+          "passed": true
+        },
+        {
+          "title": "（二）血糖监测和居家自我管理指导",
+          "actual": 5,
+          "toc": 5,
+          "passed": true
+        },
+        {
+          "title": "（三）复诊提醒与教育记录",
+          "actual": 6,
+          "toc": 6,
+          "passed": true
+        },
+        {
+          "title": "（四）现有健康教育的主要问题",
+          "actual": 7,
+          "toc": 7,
+          "passed": true
+        },
+        {
+          "title": "四、门诊糖尿病健康教育问题的原因分析",
+          "actual": 7,
+          "toc": 7,
+          "passed": true
+        },
+        {
+          "title": "（一）门诊教育时间与内容安排不匹配",
+          "actual": 7,
+          "toc": 7,
+          "passed": true
+        },
+        {
+          "title": "（二）分层材料和操作指导不足",
+          "actual": 8,
+          "toc": 8,
+          "passed": true
+        },
+        {
+          "title": "（三）复诊衔接与记录反馈机制不完善",
+          "actual": 8,
+          "toc": 8,
+          "passed": true
+        },
+        {
+          "title": "五、改进门诊糖尿病患者健康教育的对策",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "（一）建立初诊与复诊分层教育清单",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "（二）强化血糖监测和风险识别指导",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "（三）完善复诊准备与居家管理提示",
+          "actual": 10,
+          "toc": 10,
+          "passed": true
+        },
+        {
+          "title": "（四）规范教育记录和反馈衔接",
+          "actual": 11,
+          "toc": 11,
+          "passed": true
+        },
+        {
+          "title": "六、结论",
+          "actual": 12,
+          "toc": 12,
+          "passed": true
+        },
+        {
+          "title": "参考文献",
+          "actual": 13,
+          "toc": 13,
+          "passed": true
+        }
+      ]
+    },
+    "lo": {
+      "pages": 18,
+      "toc_passed": true,
+      "records": [
+        {
+          "title": "一、绪论",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（一）研究背景与意义",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（二）国内外研究现状",
+          "actual": 1,
+          "toc": 1,
+          "passed": true
+        },
+        {
+          "title": "（三）研究内容与方法",
+          "actual": 2,
+          "toc": 2,
+          "passed": true
+        },
+        {
+          "title": "二、门诊糖尿病患者健康教育公开资料分析设计",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（一）分析对象与范围",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（二）分析内容与评价维度",
+          "actual": 3,
+          "toc": 3,
+          "passed": true
+        },
+        {
+          "title": "（三）资料整理与质量控制",
+          "actual": 4,
+          "toc": 4,
+          "passed": true
+        },
+        {
+          "title": "三、公开资料反映的门诊糖尿病健康教育现状及问题",
+          "actual": 5,
+          "toc": 5,
+          "passed": true
+        },
+        {
+          "title": "（一）初诊评估与核心知识告知",
+          "actual": 5,
+          "toc": 5,
+          "passed": true
+        },
+        {
+          "title": "（二）血糖监测和居家自我管理指导",
+          "actual": 6,
+          "toc": 6,
+          "passed": true
+        },
+        {
+          "title": "（三）复诊提醒与教育记录",
+          "actual": 6,
+          "toc": 6,
+          "passed": true
+        },
+        {
+          "title": "（四）现有健康教育的主要问题",
+          "actual": 7,
+          "toc": 7,
+          "passed": true
+        },
+        {
+          "title": "四、门诊糖尿病健康教育问题的原因分析",
+          "actual": 8,
+          "toc": 8,
+          "passed": true
+        },
+        {
+          "title": "（一）门诊教育时间与内容安排不匹配",
+          "actual": 8,
+          "toc": 8,
+          "passed": true
+        },
+        {
+          "title": "（二）分层材料和操作指导不足",
+          "actual": 8,
+          "toc": 8,
+          "passed": true
+        },
+        {
+          "title": "（三）复诊衔接与记录反馈机制不完善",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "五、改进门诊糖尿病患者健康教育的对策",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "（一）建立初诊与复诊分层教育清单",
+          "actual": 9,
+          "toc": 9,
+          "passed": true
+        },
+        {
+          "title": "（二）强化血糖监测和风险识别指导",
+          "actual": 10,
+          "toc": 10,
+          "passed": true
+        },
+        {
+          "title": "（三）完善复诊准备与居家管理提示",
+          "actual": 11,
+          "toc": 11,
+          "passed": true
+        },
+        {
+          "title": "（四）规范教育记录和反馈衔接",
+          "actual": 12,
+          "toc": 12,
+          "passed": true
+        },
+        {
+          "title": "六、结论",
+          "actual": 13,
+          "toc": 13,
+          "passed": true
+        },
+        {
+          "title": "参考文献",
+          "actual": 14,
+          "toc": 14,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "word_sha256": "857a523e28a05066a061f10ca29e96c6fdc0d2243feba5e82dbb6d699b7050e5",
+  "formal_eligible": false,
+  "delivered_word": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\樊桂华\\樊桂华_护理学论文正文（公开资料分析修订稿）.docx",
+  "verified_at": "2026-09-07T04:11:13",
+  "status": "公开资料分析修订稿",
+  "visual_review": "已检查两套渲染页面，未发现文字裁切、重叠、缺字；两端页数不同但各自目录对应。",
+  "remaining_issue": "原题为匿名机构现状调查，正文采用公开资料分析，研究方法调整尚无导师确认，不能标为可提交终稿。",
+  "platform_upload_performed": false
+}

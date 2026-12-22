@@ -1,0 +1,155 @@
+{
+  "schema_version": 2,
+  "document_type": "proposal",
+  "created_at": "2026-08-17T01:52:24+08:00",
+  "identity": {
+    "student_id": "2545001200671",
+    "student_name": "周敏丽",
+    "major": "护理学",
+    "branch_school": "贵港开放大学",
+    "learning_center": "桂平市学习中心",
+    "teacher_name": "刘舒静",
+    "teacher_title": "讲师",
+    "thesis_title": "母乳喂养宣教护理研究——以南宁市妇幼保健院为例"
+  },
+  "identity_sources": {
+    "student_id": "chat_or_task_input",
+    "student_name": "chat_or_task_input",
+    "major": "chat_or_task_input",
+    "thesis_title": "chat_or_task_input",
+    "branch_school": "chat_or_task_input",
+    "learning_center": "chat_or_task_input",
+    "teacher_name": "chat_or_task_input",
+    "teacher_title": "chat_or_task_input",
+    "proposal_header_prefix": "chat_or_task_input"
+  },
+  "approvals": {
+    "topic_confirmed": true,
+    "outline_confirmed": true,
+    "approval_note": "用户已明确要求论文框架仅保留与目录逐行对应的章、节标题。"
+  },
+  "official_baseline": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guangxi_open_university_proposal_official_baseline.docx",
+    "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08"
+  },
+  "school_profile": "guokai_default",
+  "rule_priority": [
+    "official_materials",
+    "school_major_document_rule_pack",
+    "current_user_requirements",
+    "approved_exemplar_hints",
+    "project_defaults"
+  ],
+  "approved_exemplars": [
+    {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\2545001202073_腾德飞_行政管理_乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例（开题报告).docx",
+      "sha256": "43409d5b84ccff92d584603f1ab0288e71aadd9fc76647da84ffc0f296c5e214",
+      "allowed_dimensions": [
+        "top_heading_positioning",
+        "identity_text_arrangement",
+        "identity_table_structure",
+        "table_widths",
+        "page_margins",
+        "fonts",
+        "font_sizes",
+        "alignment",
+        "content_table_transition"
+      ]
+    },
+    {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\2545001202074_岳河川_行政管理_乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例（开题报告).docx",
+      "sha256": "8fd870df3a768d882847d6ed7a5c68cfc1b1067c772a5b6e3e578885456675c2",
+      "allowed_dimensions": [
+        "top_heading_positioning",
+        "identity_text_arrangement",
+        "identity_table_structure",
+        "table_widths",
+        "page_margins",
+        "fonts",
+        "font_sizes",
+        "alignment",
+        "content_table_transition"
+      ]
+    }
+  ],
+  "teacher_requirements": [],
+  "portable_governance": {
+    "package_version": "2.0.0-runtime",
+    "manifest_sha256": "d0acdc6e982a34dcde47672293f7931a07db69c711e34b35362b44fbf87718ac",
+    "public_rule_summary": [
+      "国开广西行政管理、护理学正式论文与开题报告必须走任务合同、材料清单、官方模板和双渲染验收。",
+      "用户指出的项目性问题必须完成当前稿修复、根因修复、失败回归和正常样本回放后才能晋升。",
+      "教师要求只能按教师姓名隔离保存，不得跨教师或跨学生自动推广。",
+      "论文正文必须使用真实可核验来源；不得编造案例、数据、访谈、比例或项目成效。",
+      "候选题展示前必须落实到真实县区或具体案例对象；护理学可使用真实医院、妇幼保健院或护理服务单元，但至少一张公开资料必须直接点名该实体，并以至少两张公开来源卡通过题目展示门禁。",
+      "目录必须标至三级标题；正文、字体、行距、图表或分页变化后，目录必须重新按最终分页同步标题、层级和页码，未收敛不得交付。",
+      "内部相似度审计不等于知网、维普、万方或 AI 检测结果，禁止承诺固定检测比例。",
+      "正式 Word 必须取得真实 WPS/LibreOffice 分页结果；渲染器不可用时显示环境阻塞，不得伪造目录页码或空白页通过。"
+    ],
+    "required_template_hashes": {
+      "templates/guokaida_template.docx": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+      "templates/guangxi_open_university_proposal_official_baseline.docx": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+      "config/rule_packs/guokai_guangxi/administration_undergrad/official_template_manifest.json": "15878d24de385d15cf875f946fe9cc170b86b7b9173163cb64041f4fdb621bec",
+      "config/rule_packs/guokai_guangxi/nursing_undergrad/official_template_manifest.json": "2d845fde8f05336073a7f90738d43a79beeb6147ee35997c31db50dfe09ace4d"
+    },
+    "teacher_requirements_digest": "eef46741adfc3a9f76294d3b78f37a45f113092ac9d44ee77c7a038a88ff09a1",
+    "teacher_requirement_count": 0,
+    "unresolved_issue_ids": [],
+    "similarity_audit": {
+      "status": "not_run"
+    },
+    "snapshot_sha256": "7cd584747e7816c13d131004f081ba7597f9a0bb2a09f2d80437e4a3cd99bb93"
+  },
+  "unresolved_issue_ids": [],
+  "similarity_audit": {
+    "required": false,
+    "rewrite_confirmed": false,
+    "report": {
+      "status": "not_run"
+    }
+  },
+  "topic_quality_gate": {
+    "required": true,
+    "passed": true,
+    "report": {
+      "is_valid": true,
+      "reasons": [],
+      "topic": "母乳喂养宣教护理研究——以南宁市妇幼保健院为例",
+      "case_text": "南宁市妇幼保健院",
+      "case_city": "南宁市",
+      "case_district": "",
+      "case_entity": "南宁市妇幼保健院",
+      "nursing_named_entity": true
+    }
+  },
+  "registered_topic_assignment": {
+    "exists": true,
+    "student_id": "2545001200671",
+    "student_name": "周敏丽",
+    "major": "护理学",
+    "topic": "母乳喂养宣教护理研究——以南宁市妇幼保健院为例",
+    "topic_confirmed": true,
+    "conflict": false
+  },
+  "material_manifest_digest": "2de8179f6cfeee1975226302d9a9c1b4c382d9fe10eedd23757e7d9b89e1bca6",
+  "document_spec_digest": "e6e4df4c0ba4d30f7f019d16de06e3b523594105eed7744053e0d5e96ca3c116",
+  "task_package_digest": "5263e4169063111260916e8d2d74c7ab02e0e5f9b63cbf04f78a8181648c24a4",
+  "quality_gates": {
+    "identity_complete": true,
+    "task_contract_required": true,
+    "wps_render_required": true,
+    "libreoffice_cross_check_required": true,
+    "user_issues_must_be_closed": true,
+    "reference_facts_must_be_verifiable": true,
+    "portable_governance_required": true,
+    "internal_similarity_audit_required": false,
+    "specific_topic_case_required": true,
+    "registered_topic_consistency_required_when_present": true
+  },
+  "release_state": {
+    "proposal": "待提交",
+    "thesis": "未放行"
+  },
+  "ready_for_formal_build": true,
+  "contract_hash": "68258345207154cf17c3440a28c3a3821405a3e33aa3212d7fb73cba9cb60064"
+}

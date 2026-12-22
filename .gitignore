@@ -1,27 +1,44 @@
-# 环境和密钥
+
+# Local runtime, caches, credentials, and generated bundles
 .env
-config/config.yaml
-
-# Python
+.env.*
+!.env.example
+.cache/
+cache/
+reference_cache/
+.reference_cache/
+private_state/
+_runtime/
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-venv/
-.venv/
-ENV/
+.pytest_cache/
+pytest-of-*/
+.codex/
+.codex_home/
+.codex_home_probe/
+.claude/
+.serena/
+.trellis/
+.playwright-mcp/
+.agents/
+rtk/
+tmp/
 
-# 输出文件
-output/*.docx
-output/*.pdf
+# Installed dependencies and desktop build output
+desktop-monitor/node_modules/
+desktop-monitor/release/
+release/
+**/node_modules/
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# Archives and local logs
+*.zip
+*.7z
+*.rar
+*.log
+*.pyc
+*.pyo
 
-# 系统文件
-.DS_Store
-Thumbs.db
+config/config.yaml
+logs/
+
+src/tools/opendraft/
+

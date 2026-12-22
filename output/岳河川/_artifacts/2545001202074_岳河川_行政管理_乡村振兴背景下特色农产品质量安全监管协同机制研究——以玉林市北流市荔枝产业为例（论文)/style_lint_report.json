@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "issue_count": 0,
+  "issues": [],
+  "metrics": {
+    "paragraph_count": 48,
+    "average_paragraph_length": 195.81,
+    "transition_counts": {
+      "首先": 1,
+      "其次": 0,
+      "再次": 0,
+      "最后": 0,
+      "综上所述": 0,
+      "值得注意的是": 0,
+      "需要指出的是": 0,
+      "另外": 0,
+      "此外": 0,
+      "与此同时": 1,
+      "总体而言": 0,
+      "总体来看": 0
+    },
+    "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+    "anchor_average_paragraph_length": 149.33,
+    "protected_phrases": [
+      "乡村振兴",
+      "产品质量安全",
+      "农产品质量安",
+      "农产品质量安全",
+      "农质量安全",
+      "北流荔枝",
+      "协同监管",
+      "地理标志"
+    ],
+    "required_context_terms": [],
+    "redline_hits": [],
+    "ignored_term_like_repetitions": [
+      {
+        "phrase": "农产品质量安",
+        "count": 12
+      },
+      {
+        "phrase": "产品质量安全",
+        "count": 12
+      },
+      {
+        "phrase": "农业农村部门",
+        "count": 10
+      },
+      {
+        "phrase": "市场监管部门",
+        "count": 6
+      },
+      {
+        "phrase": "品质量安全法",
+        "count": 5
+      }
+    ],
+    "external_linters": {
+      "zhlint": false,
+      "language_tool_python": false
+    }
+  }
+}

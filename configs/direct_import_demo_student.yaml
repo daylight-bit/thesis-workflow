@@ -1,0 +1,22 @@
+student:
+  name: 直导测试
+  student_id: 202600000001
+  password: ""
+  major: 水利水电工程
+  level: 本科
+  is_degree: false
+  school: 国家开放大学
+  branch: 贵港开放大学
+  center: 桂平市学习中心
+  supervisor: ""
+
+thesis:
+  topic: 县域基层供水工程运行管理优化研究——以广西某县为例
+  keywords: 县域供水工程, 运行管理, 问题分析, 对策建议, 广西案例
+
+generation:
+  mode: semi_auto
+  use_topic_lit_finder: false
+  offline_proposal_fallback: true
+  allow_partial_thesis: true
+  reference_threshold: 12

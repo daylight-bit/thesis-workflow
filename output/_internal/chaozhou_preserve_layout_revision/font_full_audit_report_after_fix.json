@@ -1,0 +1,287 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成.docx",
+  "visible_text_run_count": 5472,
+  "bad_visible_font_run_count": 0,
+  "bad_visible_font_samples": [],
+  "font_by_region": {
+    "封面/前置页": [
+      {
+        "fonts": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "count": 3
+      },
+      {
+        "fonts": [
+          "宋体",
+          "宋体",
+          "宋体",
+          null
+        ],
+        "count": 3
+      },
+      {
+        "fonts": [
+          null,
+          "宋体",
+          "宋体",
+          null
+        ],
+        "count": 3
+      },
+      {
+        "fonts": [
+          "黑体",
+          "黑体",
+          "黑体",
+          "黑体"
+        ],
+        "count": 1
+      }
+    ],
+    "表格内部": [
+      {
+        "fonts": [
+          "宋体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 2590
+      }
+    ],
+    "摘要标题": [
+      {
+        "fonts": [
+          "黑体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 1
+      }
+    ],
+    "中文摘要正文": [
+      {
+        "fonts": [
+          "宋体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 86
+      }
+    ],
+    "中文关键词": [
+      {
+        "fonts": [
+          "宋体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 6
+      }
+    ],
+    "英文摘要标题": [
+      {
+        "fonts": [
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 1
+      }
+    ],
+    "英文摘要正文": [
+      {
+        "fonts": [
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 2
+      }
+    ],
+    "英文关键词": [
+      {
+        "fonts": [
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 1
+      }
+    ],
+    "目录标题": [
+      {
+        "fonts": [
+          "黑体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 1
+      }
+    ],
+    "目录条目": [
+      {
+        "fonts": [
+          "宋体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 277
+      }
+    ],
+    "标题1级": [
+      {
+        "fonts": [
+          "黑体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 42
+      }
+    ],
+    "正文": [
+      {
+        "fonts": [
+          "宋体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 2181
+      }
+    ],
+    "标题2级": [
+      {
+        "fonts": [
+          "黑体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 69
+      }
+    ],
+    "图表题注": [
+      {
+        "fonts": [
+          "宋体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 131
+      }
+    ],
+    "标题3级": [
+      {
+        "fonts": [
+          "楷体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 55
+      }
+    ],
+    "参考文献标题": [
+      {
+        "fonts": [
+          "黑体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 1
+      }
+    ],
+    "参考文献条目": [
+      {
+        "fonts": [
+          "宋体",
+          "Times New Roman",
+          "Times New Roman",
+          "Times New Roman"
+        ],
+        "count": 18
+      }
+    ]
+  },
+  "size_by_region": {
+    "封面/前置页": {
+      "32": 6,
+      "31": 3,
+      "52": 1
+    },
+    "表格内部": {
+      "22": 1140,
+      "null": 980,
+      "20": 285,
+      "21": 102,
+      "24": 31,
+      "14": 21,
+      "30": 18,
+      "13": 13
+    },
+    "摘要标题": {
+      "32": 1
+    },
+    "中文摘要正文": {
+      "24": 86
+    },
+    "中文关键词": {
+      "24": 6
+    },
+    "英文摘要标题": {
+      "32": 1
+    },
+    "英文摘要正文": {
+      "24": 2
+    },
+    "英文关键词": {
+      "24": 1
+    },
+    "目录标题": {
+      "32": 1
+    },
+    "目录条目": {
+      "24": 228,
+      "28": 49
+    },
+    "标题1级": {
+      "28": 42
+    },
+    "正文": {
+      "24": 2181
+    },
+    "标题2级": {
+      "24": 69
+    },
+    "图表题注": {
+      "21": 129,
+      "24": 2
+    },
+    "标题3级": {
+      "24": 55
+    },
+    "参考文献标题": {
+      "28": 1
+    },
+    "参考文献条目": {
+      "21": 18
+    }
+  },
+  "math_font_sets_top": []
+}

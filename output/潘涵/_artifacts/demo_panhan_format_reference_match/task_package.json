@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "task_id": "",
+  "mode": "thesis",
+  "user_request": "",
+  "scope": {
+    "school": "国家开放大学",
+    "major": "会计学",
+    "document_type": "thesis"
+  },
+  "student": {
+    "school_name": "国家开放大学",
+    "branch_school": "广西开放大学",
+    "college": "贵港开放大学",
+    "learning_center": "桂平市学习中心",
+    "student_name": "潘涵",
+    "student_id": "2445001250595",
+    "major": "会计学",
+    "advisor": "何茹怡",
+    "education_level": "本科",
+    "degree_type": "非学位",
+    "is_degree": null,
+    "thesis_title": "广西柳工机械股份有限公司存货核算与管理问题研究",
+    "keywords": [],
+    "keywords_en": [],
+    "abstract_cn": "",
+    "abstract_en": "",
+    "acknowledgement_text": "",
+    "advisor_title": "",
+    "require_proposal_teacher_approval": null,
+    "quality_profile": "demo",
+    "approval": {},
+    "research_scope": {},
+    "source_evidence": [],
+    "software_project_evidence": {},
+    "proposal_docx_path": "",
+    "similarity_audit": {
+      "schema_version": 1,
+      "scope": "internal_project_similarity_only",
+      "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+      "engine": "rapidfuzz",
+      "thresholds": {
+        "fuzzy_ratio": 92.0,
+        "shingle_overlap": 0.58
+      },
+      "audited_paragraph_count": 7,
+      "skipped_protected_or_short_count": 0,
+      "high_risk_count": 0,
+      "requires_rewrite_confirmation": false,
+      "passed": true,
+      "matches": []
+    },
+    "similarity_rewrite_confirmed": false
+  },
+  "material_manifest": {
+    "schema_version": 1,
+    "task_id": "",
+    "materials": [],
+    "conflicts": [],
+    "unclassified_paths": [],
+    "ready_for_final_build": false
+  },
+  "document_spec": {
+    "schema_version": 2,
+    "resolved": {
+      "page": {
+        "margins_cm": {
+          "top": 2.6,
+          "bottom": 2.6,
+          "left": 3.0,
+          "right": 3.0,
+          "header": 1.8,
+          "footer": 1.8
+        }
+      },
+      "body": {
+        "first_line_indent_cm": 0.74,
+        "line_spacing": 1.5,
+        "line_spacing_mode": "multiple"
+      },
+      "headings": {
+        "level_1": {
+          "font_size_pt": 18.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_2": {
+          "font_size_pt": 15.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_3": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": "黑体"
+        },
+        "level_4": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": "楷体"
+        }
+      },
+      "page_number": {
+        "front_matter_enabled": true,
+        "body_enabled": true,
+        "body_start": 1
+      },
+      "toc": {
+        "require_auto_field": true,
+        "page_break_after": true
+      },
+      "document_type": "thesis"
+    },
+    "provenance": {
+      "page.margins_cm.top": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.bottom": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.left": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.right": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.header": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.footer": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.first_line_indent_cm": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing_mode": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.front_matter_enabled": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_enabled": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_start": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.require_auto_field": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.page_break_after": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "document_type": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_accounting_undergrad",
+        "official": false,
+        "priority": 20
+      }
+    },
+    "reference_hints": {},
+    "conflicts": [],
+    "requires_confirmation": false,
+    "ready_for_final_build": true,
+    "profile_name": "guokai_guangxi_accounting_undergrad",
+    "document_type": "thesis",
+    "layer_count": 1
+  },
+  "approvals": {},
+  "delivery_requirements": {},
+  "confirmation_policy": {
+    "formal_requested": false
+  },
+  "unresolved": {
+    "material_paths": [],
+    "rule_conflicts": [],
+    "confirmations_required": []
+  },
+  "formal_ready": false,
+  "ready_for_execution": true,
+  "compatibility_draft": true,
+  "task_package_hash": "9603cbb5cf158c0a8a598305dc8f2b952cec828eb7b912dc8e7ef25435202b33"
+}

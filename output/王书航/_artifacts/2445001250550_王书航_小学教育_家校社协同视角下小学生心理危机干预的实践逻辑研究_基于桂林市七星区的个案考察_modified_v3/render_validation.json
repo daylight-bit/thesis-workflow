@@ -1,0 +1,5 @@
+{
+  "available": false,
+  "passed": true,
+  "message": "修改链未执行渲染级空白页检测。"
+}

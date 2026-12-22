@@ -1,0 +1,113 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_格式题注交叉引用修正版.docx",
+  "paragraphs_rebuilt_for_citations": 125,
+  "citation_report": {
+    "cited_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22
+    ],
+    "reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_references_for_cites": [
+      22
+    ],
+    "uncited_references": [],
+    "not_superscript_count": 10,
+    "not_superscript_samples": [
+      {
+        "paragraph_index": 264,
+        "text": "根据文献[7]，因为外墙的衰减系数β为0.68，所以可得，建筑外墙、架空楼板或屋面传热形成计算时刻冷负荷Qτ（W）按照公式（2-1）计算："
+      },
+      {
+        "paragraph_index": 406,
+        "text": "qf——电器设备功率密度，W/m2，根据文献[5]取；"
+      },
+      {
+        "paragraph_index": 455,
+        "text": "该房间在南端有4个相同外窗，面积均为2.25，总面积9，为根据文献[7],经过外窗温差传热所形成的冷负荷可按照公式（2-2）计算："
+      },
+      {
+        "paragraph_index": 642,
+        "text": "式中,φ——群集系数，根据文献[7]表20.7-2查得群集系数；"
+      },
+      {
+        "paragraph_index": 643,
+        "text": "——一名成年男子的显热散热量，根据文献[7]表20.7-3得。"
+      },
+      {
+        "paragraph_index": 644,
+        "text": "n——空调区域内总人数，根据文献[6]得，电化教研室人员密度为，故人；"
+      },
+      {
+        "paragraph_index": 780,
+        "text": "根据文献[6]，结合电化教研室的建筑类型，2001电化教研室取人均新风量为，该房间人数为17人，则。"
+      },
+      {
+        "paragraph_index": 783,
+        "text": "由于设计时一期建筑二层的2001电化教研室无局部排风系统，所以Lp1=0，根据文献[6]，由于，此时换气次数为0.7次/h，根据公式（2-10）计算："
+      },
+      {
+        "paragraph_index": 1789,
+        "text": "根据文献[16]查得，当，时；计算得到管段1得。"
+      },
+      {
+        "paragraph_index": 2945,
+        "text": "本次设计的机组供回水温度取7℃/12℃,根据文献[22]查得，此时水的密度，水的比热容,二期建筑总冷负荷504.82kW。将数据带入公式（9-1）计算得出："
+      }
+    ]
+  },
+  "package_before": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "package_after": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "package_counts_preserved": true
+}

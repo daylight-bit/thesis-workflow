@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "issue_id": "quality_34ee392b03e941",
+  "user_report": "替换参考文献后，正文引用编号、参考文献和内部来源卡必须同步，不能继续保留旧编号。",
+  "evidence_paths": [
+    "evidence_01:467fac39e5e5.md",
+    "evidence_02:2eed78066427.json"
+  ],
+  "evidence_paths_redacted": true,
+  "affected_file": "F:/CodexData/Workspaces/yue_hechuan_litchi_thesis/metadata.json",
+  "location": "source_evidence 与正文引用编号",
+  "root_cause": "参考文献列表被更新后，未重新编译来源卡和正文法律引用编号。",
+  "impact_scope": "school_major",
+  "task_id": "2545001202074",
+  "status": "已记录",
+  "status_history": [
+    {
+      "status": "已记录",
+      "at": "2026-08-06T00:16:31+08:00"
+    }
+  ],
+  "updated_at": "2026-08-06T00:16:31+08:00",
+  "document_fix": {},
+  "project_fix": {},
+  "regression": {}
+}

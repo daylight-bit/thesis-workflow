@@ -1,0 +1,54 @@
+metadata_paths:
+  school_name:
+    - student.school
+    - school
+  branch_school:
+    - student.branch
+    - student.branch_school
+    - branch_school
+  college:
+    - student.college
+    - college
+  learning_center:
+    - student.center
+    - student.learning_center
+    - learning_center
+  student_name:
+    - student.name
+    - student.student_name
+  student_id:
+    - student.student_id
+    - student.id
+  major:
+    - student.major
+    - major
+  advisor:
+    - student.supervisor
+    - student.advisor
+    - advisor
+  education_level:
+    - student.level
+    - education_level
+  thesis_title:
+    - thesis.title
+    - thesis.topic
+    - title
+    - topic
+  keywords:
+    - thesis.keywords
+    - keywords
+  abstract_cn:
+    - thesis.abstract
+    - thesis.abstract_cn
+    - abstract
+    - abstract_cn
+heading_aliases:
+  abstract:
+    - 摘要
+    - 中文摘要
+  keywords:
+    - 关键词
+    - 关键字
+  references:
+    - 参考文献
+    - 参考资料

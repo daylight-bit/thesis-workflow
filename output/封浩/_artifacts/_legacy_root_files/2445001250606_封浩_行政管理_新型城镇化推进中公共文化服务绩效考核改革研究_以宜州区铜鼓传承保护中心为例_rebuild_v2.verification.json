@@ -1,0 +1,123 @@
+{
+  "overall_result": "FAIL",
+  "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_rebuild_v2.docx",
+  "include_summary_consistency": false,
+  "school_profile": "guokai_default",
+  "checks": [
+    {
+      "name": "document_exists",
+      "status": "PASS",
+      "details": "文档存在，大小 27885 字节。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_rebuild_v2.docx",
+        "file_size_bytes": 27885,
+        "school_profile": "guokai_default"
+      }
+    },
+    {
+      "name": "cover_fields",
+      "status": "FAIL",
+      "details": "封面缺少学生姓名或论文题目"
+    },
+    {
+      "name": "abstract_quality",
+      "status": "FAIL",
+      "details": "摘要段落字数不足 100，当前为 0"
+    },
+    {
+      "name": "chapter_presence",
+      "status": "FAIL",
+      "details": "一级章节标题不足 4 个，当前为 0"
+    },
+    {
+      "name": "reference_count",
+      "status": "PASS",
+      "details": "参考文献数量满足要求，当前 16 条。",
+      "payload": {
+        "reference_count": 16,
+        "qualified_reference_count": 0
+      }
+    },
+    {
+      "name": "body_paragraph_indent_compliant",
+      "status": "FAIL",
+      "details": "未识别到可校验的正文段落，无法验证首行缩进"
+    },
+    {
+      "name": "reference_recency_compliant",
+      "status": "PASS",
+      "details": "近 5 年参考文献占比合规，当前 81.2%。",
+      "payload": {
+        "reference_count": 16,
+        "recent_reference_count": 13,
+        "recent_ratio": 0.8125,
+        "recent_year_window": 5,
+        "recent_year_start": 2022,
+        "recent_year_end": 2026,
+        "required_recent_ratio": 0.6,
+        "unparsed_year_count": 0,
+        "stale_examples": [
+          {
+            "text": "[1] 文化和旅游部，国家发展改革委，财政部. 关于推动公共文化服务高质量发展的意见[Z]. 2021-03-23.",
+            "year": 2021
+          },
+          {
+            "text": "[2] 文化和旅游部. “十四五”公共文化服务体系建设规划[Z]. 2021-06-24.",
+            "year": 2021
+          },
+          {
+            "text": "[3] 中共中央办公厅，国务院办公厅. 关于进一步加强非物质文化遗产保护工作的意见[Z]. 2021-08-12.",
+            "year": 2021
+          }
+        ]
+      }
+    },
+    {
+      "name": "toc_field_present",
+      "status": "PASS",
+      "details": "检测到目录域，数量 3。",
+      "payload": {
+        "toc_field_count": 3
+      }
+    },
+    {
+      "name": "page_number_field_present",
+      "status": "PASS",
+      "details": "检测到页码域，数量 3。",
+      "payload": {
+        "page_number_field_count": 3,
+        "page_number_start_values": [
+          1
+        ]
+      }
+    },
+    {
+      "name": "section_structure_present",
+      "status": "PASS",
+      "details": "检测到分节结构，当前 2 个分节。",
+      "payload": {
+        "section_count": 2
+      }
+    },
+    {
+      "name": "reference_section_new_page",
+      "status": "FAIL",
+      "details": "未检测到参考文献标题前的分页控制，参考文献可能没有另起一页"
+    }
+  ],
+  "parsed_summary": {
+    "paragraph_count": 28,
+    "nonempty_paragraph_count": 22,
+    "heading_count": 2,
+    "table_count": 1,
+    "page_count": 5,
+    "page_break_count": 3,
+    "section_count": 2,
+    "toc_field_count": 3,
+    "page_number_field_count": 3,
+    "page_number_start_values": [
+      1
+    ],
+    "has_reference_page_break_before_title": false
+  }
+}

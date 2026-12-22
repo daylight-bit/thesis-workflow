@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "profiles": {
+    "guokai_guangxi_administration": {
+      "school_profile": "guokai_default",
+      "major": "行政管理",
+      "header_prefix": "桂平开放大学、学习中心",
+      "branch_school": "贵港开放大学",
+      "learning_center": "桂平市学习中心"
+    }
+  },
+  "teachers": {},
+  "student_assignments": [],
+  "approved_format_baselines": []
+}

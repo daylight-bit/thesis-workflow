@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "issue_count": 2,
+  "issues": [
+    {
+      "issue_type": "transition_overuse",
+      "severity": "error",
+      "message": "连接词堆叠过多，当前 7 次，建议不超过 4 次。",
+      "evidence": "首先:3, 再次:1, 最后:2, 另外:1"
+    },
+    {
+      "issue_type": "repetition",
+      "severity": "error",
+      "message": "检测到重复短语，说明叙述存在模板化倾向。",
+      "evidence": "可能涉及设备:3"
+    }
+  ],
+  "metrics": {
+    "paragraph_count": 48,
+    "average_paragraph_length": 179.58,
+    "transition_counts": {
+      "首先": 3,
+      "其次": 0,
+      "再次": 1,
+      "最后": 2,
+      "综上所述": 0,
+      "值得注意的是": 0,
+      "需要指出的是": 0,
+      "另外": 1,
+      "此外": 0,
+      "与此同时": 0,
+      "总体而言": 0,
+      "总体来看": 0
+    },
+    "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+    "anchor_average_paragraph_length": 149.33,
+    "protected_phrases": [
+      "公共服务供给",
+      "农村老年助餐",
+      "协同治理",
+      "持续运营"
+    ],
+    "required_context_terms": [],
+    "redline_hits": [],
+    "ignored_term_like_repetitions": [
+      {
+        "phrase": "老年助餐服务",
+        "count": 4
+      },
+      {
+        "phrase": "前期餐食支持",
+        "count": 3
+      },
+      {
+        "phrase": "村委负责日常",
+        "count": 3
+      },
+      {
+        "phrase": "委负责日常管",
+        "count": 3
+      },
+      {
+        "phrase": "负责日常管理",
+        "count": 3
+      }
+    ],
+    "external_linters": {
+      "zhlint": false,
+      "language_tool_python": false
+    }
+  },
+  "warning": "连接词堆叠过多，当前 7 次，建议不超过 4 次。"
+}

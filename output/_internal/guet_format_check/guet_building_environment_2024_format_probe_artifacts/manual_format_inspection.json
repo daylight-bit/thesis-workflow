@@ -1,0 +1,504 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\guet_format_check\\guet_building_environment_2024_format_probe.docx",
+  "artifact_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\guet_format_check\\guet_building_environment_2024_format_probe_artifacts",
+  "checks": [
+    {
+      "name": "word_exists",
+      "status": "PASS",
+      "detail": {
+        "size": 58881
+      }
+    },
+    {
+      "name": "artifacts_exist",
+      "status": "PASS",
+      "detail": {
+        "artifact_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\guet_format_check\\guet_building_environment_2024_format_probe_artifacts"
+      }
+    },
+    {
+      "name": "cover_text",
+      "status": "PASS",
+      "detail": {
+        "first_texts": [
+          "本科毕业设计（论文）",
+          "2026 年 05 月 05 日",
+          "摘  要",
+          "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参数优化措施。",
+          "关键词：建筑环境；暖通空调；节能优化",
+          "Abstract",
+          "This thesis studies the design and operation of a campus building environment system for a teaching complex in Guilin. The topic is framed around practical undergraduate engineering work rather than a purely theoretical description.",
+          "The opening analysis clarifies local climate features, occupancy patterns, room functions, and the environmental targets that influence cooling, heating, ventilation, and indoor air quality in university buildings.",
+          "Several HVAC schemes are then compared from the angles of load response, equipment layout, control flexibility, maintenance effort, and yearly energy performance. The comparison keeps engineering feasibility in view at each step.",
+          "Particular attention is given to whether a chosen scheme can support later adjustment, staged renewal, and routine management on a real campus. This makes the discussion closer to practical thesis design conditions."
+        ],
+        "table_texts": [
+          "题目：",
+          "校园综合楼暖通空调系统设计与节能优化研究",
+          "学号",
+          "：",
+          "2024001001",
+          "姓名",
+          "：",
+          "李明轩",
+          "学院",
+          "：",
+          "建筑与交通工程学院",
+          "专业",
+          "：",
+          "建筑环境与能源应用工程",
+          "指导教师",
+          "：",
+          "张建华",
+          "指导教师职称"
+        ]
+      }
+    },
+    {
+      "name": "guet_cover_table_shape",
+      "status": "PASS",
+      "detail": {
+        "table_shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "name": "guet_cover_label_skeleton",
+      "status": "PASS",
+      "detail": {
+        "cover_labels": [
+          "学号",
+          "姓名",
+          "学院",
+          "专业",
+          "指导教师",
+          "指导教师职称"
+        ]
+      }
+    },
+    {
+      "name": "no_probe_draft_content",
+      "status": "PASS",
+      "detail": {
+        "forbidden_hits": []
+      }
+    },
+    {
+      "name": "no_guokai_cover_lines_before_abstract",
+      "status": "PASS",
+      "detail": {
+        "first_texts": [
+          "本科毕业设计（论文）",
+          "2026 年 05 月 05 日",
+          "摘  要",
+          "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参数优化措施。",
+          "关键词：建筑环境；暖通空调；节能优化",
+          "Abstract",
+          "This thesis studies the design and operation of a campus building environment system for a teaching complex in Guilin. The topic is framed around practical undergraduate engineering work rather than a purely theoretical description.",
+          "The opening analysis clarifies local climate features, occupancy patterns, room functions, and the environmental targets that influence cooling, heating, ventilation, and indoor air quality in university buildings.",
+          "Several HVAC schemes are then compared from the angles of load response, equipment layout, control flexibility, maintenance effort, and yearly energy performance. The comparison keeps engineering feasibility in view at each step.",
+          "Particular attention is given to whether a chosen scheme can support later adjustment, staged renewal, and routine management on a real campus. This makes the discussion closer to practical thesis design conditions.",
+          "After scheme selection, the study links envelope assumptions, fresh-air demand, terminal arrangement, water-side organization, air-side coordination, and supervisory control logic. Each design layer is connected to a clear operational consequence.",
+          "Rather than listing calculations in isolation, the thesis explains how separate decisions influence comfort, system stability, construction coordination, and the balance between initial investment and long-term operating efficiency."
+        ]
+      }
+    },
+    {
+      "name": "front_order",
+      "status": "PASS",
+      "detail": {
+        "abstract_cn": 2,
+        "abstract_en": 5,
+        "toc": 19
+      }
+    },
+    {
+      "name": "page_number_formats",
+      "status": "PASS",
+      "detail": {
+        "formats": [
+          "",
+          "upperRoman",
+          "decimal"
+        ],
+        "starts": [
+          null,
+          "1",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "margins_2_5cm",
+      "status": "PASS",
+      "detail": [
+        {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.5,
+          "header": 1.5,
+          "footer": 1.5
+        },
+        {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.5,
+          "header": 1.5,
+          "footer": 1.5
+        },
+        {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.5,
+          "header": 1.5,
+          "footer": 1.5
+        }
+      ]
+    },
+    {
+      "name": "header_image",
+      "status": "PASS",
+      "detail": {
+        "header_drawing_count": 3
+      }
+    },
+    {
+      "name": "cn_abstract_title_font",
+      "status": "PASS",
+      "detail": {
+        "index": 14,
+        "text": "摘  要",
+        "size": 16.0,
+        "bold": true,
+        "fonts": {
+          "ascii": "Times New Roman",
+          "eastAsia": "黑体",
+          "hAnsi": "Times New Roman"
+        }
+      }
+    },
+    {
+      "name": "keywords_top_grid_and_font",
+      "status": "PASS",
+      "detail": {
+        "index": 17,
+        "indent_cm": 0.0,
+        "runs": [
+          [
+            "关键词：",
+            12.0,
+            false,
+            {
+              "ascii": "Times New Roman",
+              "eastAsia": "黑体",
+              "hAnsi": "Times New Roman"
+            }
+          ],
+          [
+            "建筑环境；暖通空调；节能优化",
+            12.0,
+            false,
+            {
+              "ascii": "Times New Roman",
+              "eastAsia": "宋体",
+              "hAnsi": "Times New Roman"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "en_abstract_title_font",
+      "status": "PASS",
+      "detail": {
+        "index": 19,
+        "size": 16.0,
+        "bold": true,
+        "fonts": {
+          "ascii": "Times New Roman",
+          "eastAsia": "Times New Roman",
+          "hAnsi": "Times New Roman"
+        }
+      }
+    },
+    {
+      "name": "toc_title_font",
+      "status": "PASS",
+      "detail": {
+        "index": 36,
+        "text": "目    录",
+        "size": 16.0,
+        "fonts": {
+          "ascii": "Times New Roman",
+          "eastAsia": "黑体",
+          "hAnsi": "Times New Roman"
+        }
+      }
+    },
+    {
+      "name": "intro_heading_font",
+      "status": "PASS",
+      "detail": {
+        "index": 43,
+        "text": "引言",
+        "size": 14.0,
+        "fonts": {
+          "ascii": "Times New Roman",
+          "eastAsia": "黑体",
+          "hAnsi": "Times New Roman"
+        }
+      }
+    },
+    {
+      "name": "heading1_font",
+      "status": "PASS",
+      "detail": {
+        "index": 45,
+        "text": "1  建筑环境方案设计",
+        "size": 14.0,
+        "fonts": {
+          "ascii": "Times New Roman",
+          "eastAsia": "黑体",
+          "hAnsi": "Times New Roman"
+        }
+      }
+    },
+    {
+      "name": "body_indent_line_spacing_font_samples",
+      "status": "PASS",
+      "detail": [
+        {
+          "text": "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内外发展现状以及论文研究路线。研究以桂林地区高校综合楼为对象，结合亚热带湿热气候、教学空间",
+          "indent_cm": 0.74,
+          "line_spacing_pt": 20.0,
+          "run0_size": 12.0,
+          "fonts": {
+            "ascii": "Times New Roman",
+            "eastAsia": "宋体",
+            "hAnsi": "Times New Roman"
+          }
+        },
+        {
+          "text": "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论述，补充设计边界条件、负荷分析和系统协同原则[2]。",
+          "indent_cm": 0.74,
+          "line_spacing_pt": 20.0,
+          "run0_size": 12.0,
+          "fonts": {
+            "ascii": "Times New Roman",
+            "eastAsia": "宋体",
+            "hAnsi": "Times New Roman"
+          }
+        },
+        {
+          "text": "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，重点讨论教室、办公室和公共走廊在不同时段的负荷差异及控制响应[3]。",
+          "indent_cm": 0.74,
+          "line_spacing_pt": 20.0,
+          "run0_size": 12.0,
+          "fonts": {
+            "ascii": "Times New Roman",
+            "eastAsia": "宋体",
+            "hAnsi": "Times New Roman"
+          }
+        },
+        {
+          "text": "感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议[5]。",
+          "indent_cm": 0.74,
+          "line_spacing_pt": 20.0,
+          "run0_size": 12.0,
+          "fonts": {
+            "ascii": "Times New Roman",
+            "eastAsia": "宋体",
+            "hAnsi": "Times New Roman"
+          }
+        }
+      ]
+    },
+    {
+      "name": "toc_page_separate_from_body",
+      "status": "PASS",
+      "detail": {
+        "toc_index": 19,
+        "intro_index_after_toc": 25,
+        "toc_body_same_render_page": false
+      }
+    },
+    {
+      "name": "reference_count_15_english_2",
+      "status": "PASS",
+      "detail": {
+        "count": 15,
+        "english_count": 3,
+        "first_refs": [
+          "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+          "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+          "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37."
+        ]
+      }
+    },
+    {
+      "name": "reference_body_font_size_5hao",
+      "status": "PASS",
+      "detail": [
+        {
+          "text": "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+          "size": 10.5,
+          "fonts": {
+            "ascii": "Times New Roman",
+            "eastAsia": "宋体",
+            "hAnsi": "Times New Roman"
+          }
+        },
+        {
+          "text": "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+          "size": 10.5,
+          "fonts": {
+            "ascii": "Times New Roman",
+            "eastAsia": "宋体",
+            "hAnsi": "Times New Roman"
+          }
+        },
+        {
+          "text": "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+          "size": 10.5,
+          "fonts": {
+            "ascii": "Times New Roman",
+            "eastAsia": "宋体",
+            "hAnsi": "Times New Roman"
+          }
+        },
+        {
+          "text": "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+          "size": 10.5,
+          "fonts": {
+            "ascii": "Times New Roman",
+            "eastAsia": "宋体",
+            "hAnsi": "Times New Roman"
+          }
+        },
+        {
+          "text": "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+          "size": 10.5,
+          "fonts": {
+            "ascii": "Times New Roman",
+            "eastAsia": "宋体",
+            "hAnsi": "Times New Roman"
+          }
+        },
+        {
+          "text": "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+          "size": 10.5,
+          "fonts": {
+            "ascii": "Times New Roman",
+            "eastAsia": "宋体",
+            "hAnsi": "Times New Roman"
+          }
+        }
+      ]
+    },
+    {
+      "name": "reference_title_font",
+      "status": "PASS",
+      "detail": {
+        "index": 56,
+        "text": "参考文献",
+        "size": 14.0,
+        "fonts": {
+          "ascii": "Times New Roman",
+          "eastAsia": "黑体",
+          "hAnsi": "Times New Roman"
+        }
+      }
+    },
+    {
+      "name": "ack_title_font",
+      "status": "PASS",
+      "detail": {
+        "index": 52,
+        "text": "谢  辞",
+        "size": 14.0
+      }
+    },
+    {
+      "name": "appendix_title_font",
+      "status": "PASS",
+      "detail": {
+        "index": 73,
+        "text": "附录",
+        "size": 14.0
+      }
+    },
+    {
+      "name": "appendix_new_page_control",
+      "status": "PASS",
+      "detail": {
+        "found": true,
+        "index": 73,
+        "page_break_before": false,
+        "previous_has_page_break": true,
+        "previous_has_section_break": false,
+        "passed": true
+      }
+    },
+    {
+      "name": "artifact_docx_verification_pass",
+      "status": "PASS",
+      "detail": {
+        "overall": "PASS",
+        "fail_count": 0
+      }
+    },
+    {
+      "name": "artifact_render_pass",
+      "status": "PASS",
+      "detail": {
+        "available": true,
+        "passed": true,
+        "backend": "libreoffice",
+        "pdf": "E:\\Codex\\Generated\\Temp\\render_validate_z0j358cn\\guet_building_environment_2024_format_probe.pdf"
+      }
+    },
+    {
+      "name": "artifact_guet_baseline_pass",
+      "status": "PASS",
+      "detail": {
+        "format": "PASS",
+        "required_text_checks": {
+          "cover": true,
+          "abstract_cn": true,
+          "abstract_en": true,
+          "toc": true,
+          "body": true,
+          "header_image": true,
+          "tables_figures": true,
+          "acknowledgement": true,
+          "references": true,
+          "reference_count": true,
+          "appendix": true,
+          "binding_order": true
+        }
+      }
+    },
+    {
+      "name": "artifact_guet_cover_visual_pass",
+      "status": "PASS",
+      "detail": {
+        "available": true,
+        "passed": true,
+        "png": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\guet_format_check\\guet_building_environment_2024_format_probe_artifacts\\guet_cover_visual\\page_01.png",
+        "issues": []
+      }
+    }
+  ],
+  "failures": []
+}

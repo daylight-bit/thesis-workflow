@@ -1,0 +1,16 @@
+{
+  "cover_fields": [
+    "专业",
+    "分部",
+    "姓名",
+    "学习中心",
+    "学号",
+    "学院（分校）",
+    "指导教师",
+    "教育层次",
+    "题目"
+  ],
+  "reference_font": "宋体",
+  "reference_pt": 12,
+  "reference_spacing": 1.5
+}

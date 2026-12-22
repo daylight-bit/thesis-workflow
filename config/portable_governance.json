@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "package_version": "2.6.0-lightweight-nine-major",
+  "public_rule_summary": [
+    "国开广西九个专业（行政管理、护理学、计算机科学与技术、法学、汉语言文学、土木工程、工程管理、水利水电工程和会计学）统一走任务合同、材料清单、专业规则和双渲染验收；会计专用模板未核验前只开放内容分析与大纲。",
+    "用户指出的项目性问题必须完成当前稿修复、根因修复、失败回归和正常样本回放后才能晋升。",
+    "所有Python和pytest回归必须经过项目统一运行入口；pytest缺失时自动安装到private_state/runtime，禁止把依赖安装或命令执行推给用户，也禁止以桌面Python缺依赖为由跳过测试。",
+    "教师要求只能按教师姓名隔离保存，不得跨教师或跨学生自动推广。",
+    "论文正文必须使用真实可核验来源；不得编造案例、数据、访谈、比例或项目成效。",
+    "行政管理、护理学、土木工程、工程管理和水利水电工程候选题展示前必须落实到真实县区、机构或具体工程对象；法学和汉语言文学允许具体法律争点、作家或作品研究，但仍须有真实、可核验来源。护理学至少一张公开资料必须直接点名该实体，并以至少两张公开来源卡通过题目展示门禁。",
+    "工程类论文必须分析真实具体工程或标段；合同管理应覆盖合同条款、签订履行、变更结算或索赔场景，水利论文必须区分大型枢纽与小型农田水利的真实工程特征。",
+    "计算机系统论文必须使用当前项目真实源代码、系统功能图、数据库适用时的 E-R 图与数据库设计表、运行截图和测试记录；图表须连续编号、位置正确且正文先行引用，禁止自动生成通用假图；数据图只能依据已登记来源在本地确定性绘制，缺少来源或数值不完整时阻断。",
+    "每篇正式论文必须生成图表需求计划；计算机系统论文执行真实项目图件硬要求，其他专业以用户确认的同专业范文为基准，不能仅因流程、机制、管理、协同、护理或施工等关键词强制加图；只有明确要求或正文确有具体图表时才执行来源、题注、编号、正文先行引用和双渲染验收。",
+    "目录必须标至三级标题；正文、字体、行距、图表或分页变化后，目录必须重新按最终分页同步标题、层级和页码，未收敛不得交付。",
+    "内部相似度审计不等于知网、维普、万方或 AI 检测结果，禁止承诺固定检测比例。",
+    "项目正式服务国家开放大学广西分部本科的九个已登记专业；会计学内容支持已开启，但在专用官方模板登记完成前不得发布正式 Word；未登记专业只能做材料分析。",
+    "当前指导教师已核验要求优先于学校模板中的可变格式、章节和进度项；身份、真实性、引用、文件可打开性和安全底线不可覆盖。",
+    "用户问题先自动修复、生成脱敏回归并验证，只有用户确认后才能晋升公共规则；教师要求只按教师姓名和专业文档类型隔离。"
+    ,"正式 Word 必须取得真实 WPS/LibreOffice 分页结果；渲染器不可用时显示环境阻塞，不得伪造目录页码或空白页通过。",
+    "外发包必须通过九专业规则包、别名路由和模板状态验收；会计规则包必须随包提供，但模板未登记时明确标注为内容支持而非正式 Word 构建。",
+    "脱敏样稿经验登记册按专业隔离，仅继承结构、版式、内容密度、论证方法和修订规律；护理学没有本批样稿证据时不得从其他专业推导临床写法。"
+  ],
+  "required_template_paths": [
+    "config/supported_majors.json",
+    "config/sample_lesson_registry.json",
+    "templates/guokaida_template.docx",
+    "templates/guangxi_open_university_proposal_official_baseline.docx",
+    "config/rule_packs/guokai_guangxi/administration_undergrad/official_template_manifest.json",
+    "config/rule_packs/guokai_guangxi/nursing_undergrad/official_template_manifest.json",
+    "config/rule_packs/guokai_guangxi/computer_science_undergrad/official_template_manifest.json",
+    "config/rule_packs/guokai_guangxi/law_undergrad/official_template_manifest.json",
+    "config/rule_packs/guokai_guangxi/chinese_literature_undergrad/official_template_manifest.json",
+    "config/rule_packs/guokai_guangxi/civil_engineering_undergrad/official_template_manifest.json",
+    "config/rule_packs/guokai_guangxi/engineering_management_undergrad/official_template_manifest.json",
+    "config/rule_packs/guokai_guangxi/water_resources_engineering_undergrad/official_template_manifest.json"
+    ,"config/rule_packs/guokai_guangxi/accounting_undergrad/official_template_manifest.json"
+  ],
+  "private_state_policy": {
+    "default_directory": "private_state",
+    "excluded_from_portable_package": true,
+    "manual_patch_review_required": true
+  }
+}

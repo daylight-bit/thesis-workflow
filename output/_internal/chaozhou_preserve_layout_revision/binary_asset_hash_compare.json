@@ -1,0 +1,40 @@
+[
+  {
+    "compare_to": "current",
+    "media": {
+      "original_count": 77,
+      "target_count": 77,
+      "missing_in_target": [],
+      "extra_in_target": [],
+      "changed_same_name": [],
+      "same_hash_multiset": true
+    },
+    "embeddings": {
+      "original_count": 55,
+      "target_count": 55,
+      "missing_in_target": [],
+      "extra_in_target": [],
+      "changed_same_name": [],
+      "same_hash_multiset": true
+    }
+  },
+  {
+    "compare_to": "object_fix",
+    "media": {
+      "original_count": 77,
+      "target_count": 77,
+      "missing_in_target": [],
+      "extra_in_target": [],
+      "changed_same_name": [],
+      "same_hash_multiset": true
+    },
+    "embeddings": {
+      "original_count": 55,
+      "target_count": 55,
+      "missing_in_target": [],
+      "extra_in_target": [],
+      "changed_same_name": [],
+      "same_hash_multiset": true
+    }
+  }
+]

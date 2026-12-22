@@ -1,0 +1,612 @@
+{
+  "quality_profile": "production",
+  "body_character_count": 8159,
+  "production_gate_required": true,
+  "approval": {
+    "approved": true,
+    "approved_title": "乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例",
+    "confirmed_at": "2026-07-20T18:35:00+08:00",
+    "confirmation_note": "用户在当前 Codex 聊天中确认题目，并在要求立即完成时确认按本题标准大纲进入正文构建。",
+    "title_sha256": "4a9ed721b166358cff258662cc008b182607eed0cb833e6af8f6ab8067da714e",
+    "outline_sha256": "94d1dcc7f2120e7ca5f502e8e9e6f357499375764c6fe7ec08bcd063d1f77b49",
+    "outline_headings": [
+      "1:绪论",
+      "2:研究背景与意义",
+      "2:国内外研究现状",
+      "2:研究内容与方法",
+      "2:论文结构安排",
+      "1:高标准农田建后管护的制度基础与协同责任边界",
+      "2:高标准农田建后管护的对象与责任链条",
+      "2:建设验收资产移交与后续维护的衔接要求",
+      "2:县乡镇村集体与经营主体的协同职责",
+      "1:隆安县高标准农田建后管护的运行现状与协同堵点",
+      "2:项目建成后设施移交和台账管理的实际环节",
+      "2:灌排设施田间道路等日常维护的责任落实",
+      "2:管护资金巡查报修和问题处置的运行情况",
+      "2:部门协同与群众参与中的主要堵点",
+      "1:隆安县高标准农田建后管护协同机制的完善路径",
+      "2:建立建设移交与管护责任同步确认机制",
+      "2:完善县级统筹乡镇协调村级落实的联动流程",
+      "2:健全管护资金保障绩效评价与公开监督机制",
+      "2:引导受益农户和经营主体参与设施长效管护",
+      "1:结论"
+    ]
+  },
+  "outline_contract": {
+    "passed": true,
+    "chapter_count": 5,
+    "standard_intro": [
+      "研究背景与意义",
+      "国内外研究现状",
+      "研究内容与方法",
+      "论文结构安排"
+    ],
+    "topic_anchors": [
+      "高标准农田建后管",
+      "高标准农田建",
+      "高标准农",
+      "南宁市隆安县",
+      "南宁市隆",
+      "南宁市"
+    ],
+    "second_level_counts": [
+      4,
+      3,
+      4,
+      4,
+      0
+    ]
+  },
+  "batch_uniqueness": {
+    "passed": true,
+    "compared_record_count": 0,
+    "thresholds": {
+      "title_block": 0.78,
+      "outline_block": 0.72,
+      "evidence_overlap_block": 0.72,
+      "body_paragraph_overlap_block": 0.38
+    },
+    "top_comparisons": [],
+    "blockers": []
+  },
+  "advisor_feedback_prevention": {
+    "passed": true,
+    "applied_rule_ids": [],
+    "failures": []
+  },
+  "truth_scope": {
+    "passed": true,
+    "entity_name": "隆安县",
+    "entity_type": "高标准农田建后管护治理场景",
+    "location": "广西壮族自治区南宁市隆安县",
+    "timeframe": "2020-2026",
+    "scope_source_url_count": 2,
+    "matched_scope_source_url_count": 2
+  },
+  "source_evidence": {
+    "required": true,
+    "minimum_count": 12,
+    "valid_count": 13,
+    "covered_reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "uncovered_reference_numbers": [],
+    "reference_source_urls": {
+      "1": [
+        "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/bzgf/t6357536.html"
+      ],
+      "2": [
+        "http://nncz.nanning.gov.cn/czdt/bmdt/t4498926.html?x=1"
+      ],
+      "3": [
+        "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6676569.html"
+      ],
+      "4": [
+        "http://ojs.omniscient.sg/index.php/tawcep/article/view/35042"
+      ],
+      "5": [
+        "https://journals.viserdata.com/index.php/mem/article/view/16686"
+      ],
+      "6": [
+        "https://journals.viserdata.com/index.php/hst/article/view/3775"
+      ],
+      "7": [
+        "https://api.crossref.org/works/10.1093/acrefore/9780199389414.013.791"
+      ],
+      "8": [
+        "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2024nzfgb/d4q/bmwj/t5865065.html"
+      ],
+      "9": [
+        "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2026nzfgb/d2q/bmwj/t6550407.html"
+      ],
+      "10": [
+        "https://www.nanning.gov.cn/zwgk/fdzdgknr/zcwj/flfg/t5814367.html"
+      ],
+      "11": [
+        "https://www.nanning.gov.cn/ywzx/tpxw/t5187905.html"
+      ],
+      "12": [
+        "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6670188.html"
+      ],
+      "13": [
+        "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/zxcx_52584/t6672230.html"
+      ]
+    },
+    "records": [
+      {
+        "title": "中共中央、国务院印发《乡村全面振兴规划（2024—2027年）》",
+        "url": "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/bzgf/t6357536.html",
+        "issuer": "中共中央、国务院",
+        "source_kind": "规划",
+        "published_year": "2025",
+        "claim": "乡村全面振兴以确保国家粮食安全和防止规模性返贫致贫为底线。",
+        "body_anchor": "从政策背景看，乡村全面振兴强调以国家粮食安全和防止规模性返贫致贫为底线，并要求推动乡村建设和乡村治理协同提升。[1]",
+        "source_quote": "以确保国家粮食安全、确保农村人口不发生规模性返贫致贫为底线",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          1
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "确保农村人口不发生规模性返贫致贫",
+          "确保国家粮食安全"
+        ]
+      },
+      {
+        "title": "市财政筹措专项资金支持高标准农田建设",
+        "url": "http://nncz.nanning.gov.cn/czdt/bmdt/t4498926.html?x=1",
+        "issuer": "南宁市财政局",
+        "source_kind": "政府公开信息",
+        "published_year": "2020",
+        "claim": "隆安县被列入南宁市高标准农田和农田水利建设支持范围。",
+        "body_anchor": "南宁市财政局公开信息明确把隆安县列入高标准农田和农田水利建设支持范围。[2]",
+        "source_quote": "9月30日，市财政筹措落实专项资金3755万元，支持兴宁区、青秀区、西乡塘区、良庆区、武鸣区、经开区、横县、宾阳县、上林县、马山县、隆安县等11个县、区（开发区）实施高标准农田和农田水利等建设",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          2
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "实施高标准农田和农田水利等建设",
+          "隆安县"
+        ]
+      },
+      {
+        "title": "南宁市水利局关于市十五届人大七次会议第DH232号代表建议的答复",
+        "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6676569.html",
+        "issuer": "南宁市水利局",
+        "source_kind": "建议答复",
+        "published_year": "2026",
+        "claim": "邕北灌区工程范围涉及南宁市隆安县。",
+        "body_anchor": "同时，邕北灌区工程范围涉及隆安县，灌排条件改善与田间末端设施运行之间需要加强衔接。[3]",
+        "source_quote": "工程范围涉及南宁市武鸣区、西乡塘区、隆安县、马山县及河池市大化瑶族自治县等5县（区）",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          3
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "工程范围涉及",
+          "隆安县"
+        ]
+      },
+      {
+        "title": "高标准农田水利工程建设探讨",
+        "url": "http://ojs.omniscient.sg/index.php/tawcep/article/view/35042",
+        "issuer": "《水利电力技术与应用》编辑部",
+        "source_kind": "学术期刊",
+        "published_year": "2024",
+        "claim": "高标准农田水利工程建设涉及节水灌溉、土地整治、水资源管理和生态保护等多个环节。",
+        "body_anchor": "王建红从高效节水灌溉、土地整治、水资源综合利用和生态保护等方面讨论高标准农田水利工程建设，说明建设环节本身包含多类设施和持续利用要求。[4]",
+        "source_quote": "本文从基本原则与要求出发，介绍了国内外高标准农田水利工程建设的现状与经验，并重点探讨了高效节水灌溉技术、土地整治与农田建设、水资源综合利用与水管理、生态保护与绿色发展等方面的具体措施与实践。",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          4
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "土地整治与农田建设",
+          "水资源综合利用与水管理",
+          "生态保护与绿色发展",
+          "高效节水灌溉技术"
+        ]
+      },
+      {
+        "title": "审计视角下高标准农田建设中存在的问题与对策探析",
+        "url": "https://journals.viserdata.com/index.php/mem/article/view/16686",
+        "issuer": "《现代经济管理》编辑部",
+        "source_kind": "学术期刊",
+        "published_year": "2025",
+        "claim": "高标准农田治理存在制度滞后、数据壁垒和管理协同缺位等结构性矛盾，需要全周期监督。",
+        "body_anchor": "焦贺丽从审计监督角度指出，高标准农田建设存在制度性滞后、数据壁垒和管理协同缺位等结构性矛盾，并主张把规划、建设和管护纳入全周期监督。[5]",
+        "source_quote": "针对制度性滞后、数据壁垒与管理协同缺位等结构性矛盾，需构建规划-建设-管护全周期审计框架",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          5
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "制度性滞后",
+          "数据壁垒",
+          "管理协同缺位",
+          "规划-建设-管护全周期审计框架"
+        ]
+      },
+      {
+        "title": "浅析农田水利灌溉渠道工程运行维护及管理",
+        "url": "https://journals.viserdata.com/index.php/hst/article/view/3775",
+        "issuer": "《水电科技》编辑部",
+        "source_kind": "学术期刊",
+        "published_year": "2021",
+        "claim": "农田水利灌溉渠道运行维护需要考核奖惩、规范标准和专门管理制度共同支撑。",
+        "body_anchor": "王春海针对农田水利灌溉渠道提出，运行维护需要考核奖惩机制、规范标准和专门管理制度共同支撑。[6]",
+        "source_quote": "还应切实综合各方面实际情况和需要来设计考核和奖惩机制，结合实际规范标准以及专门的管理制度来为各项工作的有序开展给予辅助。",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          6
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "专门的管理制度",
+          "考核和奖惩机制",
+          "规范标准"
+        ]
+      },
+      {
+        "title": "Water User Associations and Collective Action in Irrigation and Drainage",
+        "url": "https://api.crossref.org/works/10.1093/acrefore/9780199389414.013.791",
+        "issuer": "Oxford University Press",
+        "source_kind": "学术专著条目",
+        "published_year": "2023",
+        "claim": "灌溉集体行动规则需要适应地方条件，并重视使用者参与、监测、纠纷解决和多层次组织。",
+        "body_anchor": "Bruns 对灌溉与排水领域用水户协会的研究指出，长期运行规则需要适应地方条件，并关注使用者参与、监测、低成本纠纷解决和多层次组织。[7]",
+        "source_quote": "Comparative research on long-lasting irrigation communities and local governance of natural resources has found immense diversity in management rules tailored to the variety of local conditions. Within this diversity, Elinor Ostrom identified shared principles of institutional design: clear social and physical boundaries; fit between rules and local conditions, including proportionality in sharing costs and benefits; user participation in modifying rules; monitoring by users or those accountable to them; graduated sanctions to enforce rules; low-cost conflict resolution; government tolerance or support for self-governance; and nested organizations.",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          7
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "low-costconflictresolution",
+          "monitoringbyusers",
+          "nestedorganizations",
+          "tailoredtothevarietyoflocalconditions",
+          "userparticipation"
+        ]
+      },
+      {
+        "title": "南宁市农业农村局关于印发《南宁市高标准农田工程设施管护办法（试行）》的通知",
+        "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2024nzfgb/d4q/bmwj/t5865065.html",
+        "issuer": "南宁市农业农村局",
+        "source_kind": "政策文件",
+        "published_year": "2024",
+        "claim": "南宁市建立县负总责、乡镇监管、村为主体的高标准农田建后管护机制。",
+        "body_anchor": "南宁市已提出“县负总责、乡镇监管、村为主体”的建后管护机制，并明确“谁受益、谁管护，谁使用、谁管护”的原则。[8]",
+        "source_quote": "建立健全“县负总责、乡镇监管、村为主体”的建后管护机制，按照“谁受益、谁管护，谁使用、谁管护”",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          8
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "乡镇监管",
+          "县负总责",
+          "村为主体",
+          "谁受益、谁管护"
+        ]
+      },
+      {
+        "title": "南宁市农业农村局关于印发《南宁市高标准农田建设质量管理实施办法》的通知",
+        "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2026nzfgb/d2q/bmwj/t6550407.html",
+        "issuer": "南宁市农业农村局",
+        "source_kind": "政策文件",
+        "published_year": "2026",
+        "claim": "南宁市高标准农田建设实行项目法人、招标投标、合同管理和工程监理制度。",
+        "body_anchor": "南宁市高标准农田建设质量管理实施办法规定，项目实行项目法人责任制、招标投标制、合同管理制和工程监理制。[9]",
+        "source_quote": "高标准农田建设项目实行项目法人责任制、招标投标制、合同管理制、工程监理制。",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          9
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "合同管理制",
+          "工程监理制",
+          "招标投标制",
+          "项目法人责任制"
+        ]
+      },
+      {
+        "title": "中华人民共和国粮食安全保障法",
+        "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zcwj/flfg/t5814367.html",
+        "issuer": "全国人民代表大会常务委员会",
+        "source_kind": "法律",
+        "published_year": "2023",
+        "claim": "县级以上地方政府承担粮食安全具体责任，相关主管部门应协同配合。",
+        "body_anchor": "国家粮食安全保障法规定，县级以上地方政府承担本行政区域粮食安全的具体责任，相关主管部门应当依职责协同配合。[10]",
+        "source_quote": "县级以上地方人民政府应当承担保障本行政区域粮食安全的具体责任。县级以上人民政府发展改革、自然资源、农业农村、粮食和储备等主管部门依照本法和规定的职责，协同配合",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          10
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "具体责任",
+          "协同配合"
+        ]
+      },
+      {
+        "title": "深耕脚下田 端牢手中碗：南宁市科学有序推进高标准农田建设",
+        "url": "https://www.nanning.gov.cn/ywzx/tpxw/t5187905.html",
+        "issuer": "南宁日报",
+        "source_kind": "新闻报道",
+        "published_year": "2022",
+        "claim": "南宁市通过灌溉排水、田间道路和土壤改良等工程提升农田防灾抗灾能力。",
+        "body_anchor": "南宁市公开报道指出，高标准农田建设通过灌溉和排水工程、田间道路工程、土壤改良与培肥工程等提升水土资源利用效率和防灾抗灾能力。[11]",
+        "source_quote": "通过实施灌溉和排水工程、田间道路工程、土壤改良与培肥工程等，提高水土资源利用效率，切实增强农田防灾抗灾能力。",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          11
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "土壤改良与培肥工程",
+          "灌溉和排水工程",
+          "田间道路工程"
+        ]
+      },
+      {
+        "title": "南宁市农业农村局关于市十五届人大七次会议第DH199号代表建议的答复",
+        "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6670188.html",
+        "issuer": "南宁市农业农村局",
+        "source_kind": "建议答复",
+        "published_year": "2026",
+        "claim": "南宁市筹措资金支持新建和提升改造高标准农田项目。",
+        "body_anchor": "南宁市农业农村部门公开答复显示，南宁市正在筹措资金支持新建、提升改造高标准农田项目并整治提升农田基础设施和生产条件。[12]",
+        "source_quote": "我市积极筹措资金支持高标准农田建设，2025年以来，我市积极争取中央、自治区高标准农田建设项目资金共1.9亿元，用于支持新建、提升改造高标准农田项目，整治提升农田基础设施及生产条件等。",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          12
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "新建、提升改造高标准农田项目",
+          "积极筹措资金支持高标准农田建设"
+        ]
+      },
+      {
+        "title": "广西壮族自治区农业农村厅公布高标准农田投诉举报电话",
+        "url": "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/zxcx_52584/t6672230.html",
+        "issuer": "广西壮族自治区农业农村厅",
+        "source_kind": "政府公开信息",
+        "published_year": "2026",
+        "claim": "广西公布高标准农田投诉举报渠道以强化质量监管和拓宽问题反映渠道。",
+        "body_anchor": "广西公布高标准农田投诉举报渠道，反映出质量监管需要保留群众反映问题的入口。[13]",
+        "source_quote": "为扎实推进高标准农田建设突出问题整治行动，强化建设质量监管，拓宽问题反映渠道，现将自治区农业农村厅及各设区市高标准农田投诉举报电话公布如下",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          13
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "强化建设质量监管",
+          "拓宽问题反映渠道"
+        ]
+      }
+    ]
+  },
+  "reference_diversity": {
+    "passed": true,
+    "policy": {
+      "min_distinct_issuers": 6,
+      "max_same_issuer_references": 3,
+      "max_representative_reply_references": 2,
+      "max_same_publication_year_references": 5,
+      "min_academic_reference_count": 3
+    },
+    "reference_count": 13,
+    "distinct_issuer_count": 11,
+    "issuer_counts": {
+      "OxfordUniversityPress": 1,
+      "《水利电力技术与应用》编辑部": 1,
+      "《水电科技》编辑部": 1,
+      "《现代经济管理》编辑部": 1,
+      "中共中央、国务院": 1,
+      "全国人民代表大会常务委员会": 1,
+      "南宁市农业农村局": 3,
+      "南宁市水利局": 1,
+      "南宁市财政局": 1,
+      "南宁日报": 1,
+      "广西壮族自治区农业农村厅": 1
+    },
+    "source_kind_counts": {
+      "学术专著条目": 1,
+      "学术期刊": 3,
+      "建议答复": 2,
+      "政府公开信息": 2,
+      "政策文件": 2,
+      "新闻报道": 1,
+      "法律": 1,
+      "规划": 1
+    },
+    "publication_year_counts": {
+      "2020": 1,
+      "2021": 1,
+      "2022": 1,
+      "2023": 2,
+      "2024": 2,
+      "2025": 2,
+      "2026": 4
+    },
+    "academic_reference_count": 3,
+    "failures": []
+  },
+  "numeric_fact_audit": {
+    "passed": true,
+    "numeric_fact_count": 0,
+    "matched_facts": [],
+    "unsupported_facts": []
+  },
+  "source_url_accessibility": {
+    "checked": true,
+    "checked_count": 13,
+    "results": [
+      {
+        "title": "中共中央、国务院印发《乡村全面振兴规划（2024—2027年）》",
+        "url": "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/bzgf/t6357536.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "0c6ef4d0400726b76bd1e756397df5f2ae9d17e6bbfe0e8b21dd2b8e5c4c8860",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "市财政筹措专项资金支持高标准农田建设",
+        "url": "http://nncz.nanning.gov.cn/czdt/bmdt/t4498926.html?x=1",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "6c3a1e2d8748b7e028a0bd78a5bd11035c5339259b482f61dc7a5d540d60bb79",
+        "attempts": 3,
+        "error": ""
+      },
+      {
+        "title": "南宁市水利局关于市十五届人大七次会议第DH232号代表建议的答复",
+        "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6676569.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "d92fa3c7b32b13b924e19c38f842f782cff334c97734c9a63f0d6ba149a3c978",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "高标准农田水利工程建设探讨",
+        "url": "http://ojs.omniscient.sg/index.php/tawcep/article/view/35042",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "e288828aa3ea1ed951e88058e2ee5138dca406f6cadd7e3cb125d83cc40de815",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "审计视角下高标准农田建设中存在的问题与对策探析",
+        "url": "https://journals.viserdata.com/index.php/mem/article/view/16686",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "b3ead8f026f86983a966bbec21b315e4079e572cb2890e209869681ceeabf65a",
+        "attempts": 2,
+        "error": ""
+      },
+      {
+        "title": "浅析农田水利灌溉渠道工程运行维护及管理",
+        "url": "https://journals.viserdata.com/index.php/hst/article/view/3775",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "f963e603335734e2286ef17d31fab3c0fabc60e0210e659bc307e0f25a83916e",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "Water User Associations and Collective Action in Irrigation and Drainage",
+        "url": "https://api.crossref.org/works/10.1093/acrefore/9780199389414.013.791",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "fffd80880ead953be367dd951982bf40f64c4f4cb7cd11d7f120df4b0f163d0e",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "南宁市农业农村局关于印发《南宁市高标准农田工程设施管护办法（试行）》的通知",
+        "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2024nzfgb/d4q/bmwj/t5865065.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "c71053b6221ba71f3c137767986e6dd112761824db342a74c74c898b6e027d08",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "南宁市农业农村局关于印发《南宁市高标准农田建设质量管理实施办法》的通知",
+        "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2026nzfgb/d2q/bmwj/t6550407.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "7d15ed83773ce55592623acfc45fdf55fb0e253b1e30513ec5bd150f0da92335",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "中华人民共和国粮食安全保障法",
+        "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zcwj/flfg/t5814367.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "e024a12605d881b4ed18f0e0a163ed149feadec02f0df7035d05db1616551f8d",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "深耕脚下田 端牢手中碗：南宁市科学有序推进高标准农田建设",
+        "url": "https://www.nanning.gov.cn/ywzx/tpxw/t5187905.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "631a7dd8a731ef4c788c2fb9ab4c502bef5f925680bedda98c2676e464777f58",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "南宁市农业农村局关于市十五届人大七次会议第DH199号代表建议的答复",
+        "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6670188.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "d72535067587aa70737370b13cf51d277a49f283769ead58f17e28ed3012c10a",
+        "attempts": 1,
+        "error": ""
+      },
+      {
+        "title": "广西壮族自治区农业农村厅公布高标准农田投诉举报电话",
+        "url": "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/zxcx_52584/t6672230.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "47c3d2ce216991765af07ba4cb7f005b1cdfb052b0afe2dcff86d74a1a845a72",
+        "attempts": 1,
+        "error": ""
+      }
+    ]
+  },
+  "delivery_status": "quality_gate_passed_pending_publication",
+  "rule_pack": {
+    "rule_pack_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad",
+    "profile_name": "guokai_guangxi_administration_undergrad",
+    "display_name": "国家开放大学广西分部行政管理本科论文",
+    "school_scope_name": "国家开放大学广西分部",
+    "major_scope_name": "行政管理",
+    "degree_level": "本科",
+    "document_type": "thesis",
+    "discipline_category": "管理类",
+    "strict_scope_match": true,
+    "style_anchor_count": 1
+  },
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\重建论文_已验收_v2.docx"
+}

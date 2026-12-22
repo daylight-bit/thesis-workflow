@@ -1,0 +1,2080 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    
+    <title>检索-中国知网</title>
+    
+    
+        <link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/kindex.min.css">
+        <link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/public.min.css">
+        <link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/layout.min.css">
+<!--        <link rel="stylesheet"-->
+<!--              th:href="${@pageHtmlOutUrlProperties.getPicCacheUrl()+'/'+@viewServices.cssPrefix()+'/css_min/layer.min.css'}">-->
+        <link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/templatecommon.min.css">
+        <link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css_min/imglist_top.min.css">
+    
+    <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/common/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript">
+        var APPPATH = "\/kns8s";
+        var PICCACHEURL = "https:\/\/piccache.cnki.net\/2022\/nxgp\/kns8\/20260316v2";
+        var UNIPLATFORM = "NZKPT";
+        var LANGUAGE = "CHS";
+    </script>
+    <meta charset="UTF-8">
+    
+<link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/head/20260121v1/loginhead/loginhead.css"><link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/head/20260121v1/loginhead/layer/layer.css?v=3.1.1" id="layuicss-layer"><link href="//tuijian.cnki.net/a/quote/ad.css" rel="stylesheet" type="text/css"><link rel="stylesheet" type="text/css" href="https://piccache.cnki.net/kdn/20251218/footer/footer.css"><link href="//login.cnki.net/tlogin/css/style.css?v=20260318001" rel="stylesheet"><script src="//login.cnki.net/tlogin/scripts/mergeScripts.js?v=20260318001"></script><script src="//login.cnki.net/tlogin/scripts/loginState.js?v=20260318001"></script><script src="//login.cnki.net/tlogin/scripts/etlogin.js?v=20260318001"></script><script src="https://login.cnki.net/toploginnew/scripts/ecpAgreementAlertLink.js?v=20260318001"></script><script src="https://login.cnki.net/toploginnew/scripts/ecpAgreementAlertHandle.js"></script><link href="https://login.cnki.net/toploginnew/content/ecp_agreement_base.css" rel="stylesheet"><link href="https://login.cnki.net/toploginnew/content/ecp_agreement_style.css" rel="stylesheet"><script type="text/javascript" src="https://ad.cnki.net/gadssource/js/ecpucard.js?adpot=0602003&amp;t=1774933010387&amp;w=384&amp;h=66&amp;pe=Ecp_members_operate&amp;s=1&amp;wcss=1"></script><script src="https://turing.captcha.qcloud.com/TJCaptcha.js"></script><link href="https://turing.captcha.gtimg.com/1/tgJCapCss.c3f8d61f.css" type="text/css" rel="stylesheet"><script src="//login.cnki.net/tlogin/scripts/tencentSlide.js?v=20260318001"></script><script type="text/javascript" async="" src="https://turing.captcha.gtimg.com/1/dy-jy3.js" id="tCaptchaJy"></script><style>#recommend177493294200011502 .carousel{position:relative;overflow:hidden;margin:0 auto;height:100%;font-family:Microsoft YaHei;}#recommend177493294200011502 .carousel-inner{display:flex;flex-wrap:nowrap;transition:transform .5s ease-in-out;min-width:0;height:100%;}#recommend177493294200011502 .carousel-item{flex:0 0 100%;overflow:hidden;position:relative;height:100%;max-height:100%;min-width:0;}#recommend177493294200011502 .carousel-item img,.carousel-item video{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;display:inline-block;vertical-align:middle;min-width:0;}#recommend177493294200011502 .adbutprev-btn,.adbutnext-btn{display:none;position:absolute;top:50%;transform:translateY(-50%);border:none;outline:none;width:14px;height:28px;overflow:hidden;cursor:pointer;background-repeat:no-repeat;}#recommend177493294200011502 .adbutprev-btn{left:0;background-position:left top;background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAcCAYAAABRVo5BAAAB4ElEQVQ4jZ2UwYsSURzHPzM7dXApkA6xBw+Lhw5BxaQQRdQllsVLXTzF4iXQf8BTQf0R6oDgIfKSp8DsZuuAHrzsXqTTDMqCMGvjFk6zaJkd3DEdnR13v6f33u99eN/3+733E4C3/NdfQAMOgG/ABA9tAE/n5gJwA7gN3AJ6wM91wHldA+4BItBxB0UvK3MOngAv3Hv9QEd3gN3LgABR4O5lQIAdYNMXTKVS28Vi8fHcUgB4dC4YiUSuZ7PZPcuyhq7QfeDKynIEg0FJ07S0oihfkslk0xWWgOMlUBRFbNt+UyqV9hOJRMPD0HDJ6mg0el2v1w/j8XjN6xrAzdmJgUBA1DTtlWEYpizLH8+BACTJGVWr1eehUGhLEIR3PhDA1ZnVdDr9dTAYWOVy+dka4J8ZqKrqSTQazcVisYf5fP6BD2gvZNU0zd+VSuUwl8u9nEwmvVqt1vMAj5bK0e12h41Go1UoFBL9fv+o2WyerAAPVj4AXddtwzA6mUxmbzweH6uq+t215bPkhhwpitIOh8OfZFneYtpGHLUBU2Cx56yj94B+0W/VAnS42H/8AZSdybrgL6AInDoLnslxnfQBWMisH9g6s3fqDniBbUDlLBGrJAFjwGLatTtMa+Yu+JL+AS6rnTnV6RaOAAAAAElFTkSuQmCC)}#recommend177493294200011502 .adbutnext-btn{right:0;background-position:right top;background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAcCAYAAABRVo5BAAAB5ElEQVQ4jZWVP2gTURzHP8lVbaNoTdTQISop6KsVRYxBBEUFU0qWLmYzOATCDRkckg6GQIZOLhIwS1wUsmbKFog4ZOllqIsmQhBclURJODCUwyGePF7vrul3Oe77e5/fn8d7dz685QPWgFvAKuCXA266CGwCK24ZnbyHwAOvxGrAD2wBNzw6+b9Q1uY8kAreBO7MA8ngSWBjXghA+/d8BERts16v3w+Hw1q32/3lVfEYcFs2J5PJn2q1mo7FYqfdwAXgKnBCNrPZ7K5lWRiG8SIYDO6MRqN9J3DVKaOu67uhUGhpOBy+1DStbFnWgVbDbu2kUqmPnU5nbzqdFtWYD9gGltxggF6vlw4EAotCiLemaVp2xeNeEIAQ4n0kEllpt9tbcqsHBlfVbDafjMfjSaFQ+GB7C4CJsquyarXa3WQyeU8I8arf75tyxR9uUKlUupbJZDbi8fhrGbLB705QLpeLlsvlp4lE4o1hGL/VuB/4oprFYnGtUqk803X9XavV+umU2L6Pz4HLttloNB4PBoNhPp/fcxvDBqNA2m2Rk+zbMQLOAxeOCgJ8A64Di0cF94EBsM4cp0lT3k3gK3DlsMoqaMOfgLN4zOwEwqztz8wOxxlgWV3g9SWXdY7Zr+ASs90/9RcDM3yO3/tNDgAAAABJRU5ErkJggg==)}#recommend177493294200011502 .carousel-dots{margin-top:-15px;text-align:center;position:absolute;width:100%;}#recommend177493294200011502 .carousel-dot{display:inline-block;width:7px;height:7px;background-color:#ccc;border-radius:50%;margin:0 5px;cursor:pointer;}#recommend177493294200011502 .carousel-dot.active{background-color:#fe6500;}#recommend177493294200011502 .carousel .adbutclose{position:absolute;right:0;z-index:50;}#recommend177493294200011502 .carousel .adbutclose a{padding:3px 7px;float:right;color:white;font-size:12px;text-decoration:none;background-color:rgba(0,0,0,.2);cursor:pointer;border-radius:3px;}</style><script type="text/javascript" async="" id="tCaptchaScriptFrame" src="https://turing.captcha.gtimg.com/1/tgJCap.627c7f42.js"></script></head>
+<body class="rootw">
+<div id="ModuleHeader">
+  <header>
+    <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/common/jquery-3.7.1.min.js"></script>
+    <input type="hidden" id="RecSysAPI" value="https://recsys.cnki.net/RCDService">
+    <input type="hidden" id="ScholarAPI" value="https://scholar.cnki.net/api/detail/url/">
+    <input id="versionid" type="hidden" value="">
+    <input type="hidden" value="/restapi/usercenter-api/v1/" id="userCenterUrl">
+    <input type="hidden" value="" id="wanProxyUrl">
+    <input type="hidden" value="https://kns.cnki.net/openapi/usercenter-api/v1/" id="userCenterUrlV2">
+    <input type="hidden" value="36c8848550a147f18be0746277febbbf" id="restApiToken">
+    <input type="hidden" value="36583a2e-653b-45d0-a66a-fb7762c5810e" id="restApiClientId">
+    <input id="applogid" type="hidden" value="https://support.cnki.net/applog/front">
+    <input type="hidden" id="persionsets">
+    
+    
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/message.chs.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/header.v3.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/crypto-js.min.js"></script>
+    
+    <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/head/20260121v1/loginhead/loginhead.js">
+    </script>
+    <script type="text/javascript">
+        FUNCTION_LOGINHEAD.load("header");
+    </script>
+<div class="nxgpheader">
+  <a class="cnkihome" id="cnki-logo" target="_blank" href="https://www.cnki.net/">  <i class="img-logo"></i></a>
+  <script type="text/javascript" id="toploginstruct" src="https://login.cnki.net/tlogin/scripts/top.js?v=20240719" data="style=3&amp;placeid=headerBox&amp;laylocate=right&amp;nojquery=1&amp;unclose=btnSubscribe&amp;reutrnurl="></script>
+
+  <div class="nxgphome-l">
+    <a href="https://kns.cnki.net/starter/index" target="_blank" rel="noopener noreferrer" class="nxgp-title">总库</a>
+    <ul id="headResourceHomePage">
+
+      <li id="CROSSDB">
+        <a href="https://kns.cnki.net/starter/index?rs=lang&amp;sv=ZH&amp;rc=SCDB" target="_blank" rel="noopener noreferrer">
+          <span title="总库">总库</span>
+        </a>
+      </li>
+
+      <li id="JOURNAL">
+        <a href="https://kns.cnki.net/res/category/journal" target="_blank" rel="noopener noreferrer">
+          <span title="学术期刊">学术期刊</span>
+        </a>
+      </li>
+
+      <li id="DISSERTATION">
+        <a href="https://kns.cnki.net/res/category/dissertation" target="_blank" rel="noopener noreferrer">
+          <span title="学位论文">学位论文</span>
+        </a>
+      </li>
+
+      <li id="CONFERENCE">
+        <a href="https://kns.cnki.net/res/category/conference" target="_blank" rel="noopener noreferrer">
+          <span title="会议">会议</span>
+        </a>
+      </li>
+
+      <li id="CCND">
+        <a href="https://kns.cnki.net/res/ccnd" target="_blank" rel="noopener noreferrer">
+          <span title="报纸">报纸</span>
+        </a>
+      </li>
+
+      <li id="CYFD">
+        <a href="https://kns.cnki.net/res/cyfd" target="_blank" rel="noopener noreferrer">
+          <span title="年鉴">年鉴</span>
+        </a>
+      </li>
+
+      <li id="BOOK">
+        <a href="https://kns.cnki.net/res/category/book" target="_blank" rel="noopener noreferrer">
+          <span title="图书">图书</span>
+        </a>
+      </li>
+
+      <li id="PATENT">
+        <a href="https://kns.cnki.net/res/category/patent" target="_blank" rel="noopener noreferrer">
+          <span title="专利">专利</span>
+        </a>
+      </li>
+
+      <li id="STANDARD">
+        <a href="https://kns.cnki.net/res/category/standard" target="_blank" rel="noopener noreferrer">
+          <span title="标准">标准</span>
+        </a>
+      </li>
+
+      <li id="ACHIEVEMENTS">
+        <a href="https://kns.cnki.net/res/category/achievements" target="_blank" rel="noopener noreferrer">
+          <span title="成果">成果</span>
+        </a>
+      </li>
+
+      <li id="CCJD">
+        <a href="https://kns.cnki.net/res/ccjd" target="_blank" rel="noopener noreferrer">
+          <span title="学术辑刊">学术辑刊</span>
+        </a>
+      </li>
+
+    </ul>
+  </div>
+  <div class="nxgphome">
+    <div class="nxgphome-r headsch active">
+      <a class="nxgp-title" href="https://kns.cnki.net/kns8s/search" target="_blank" rel="noopener noreferrer">检索<span class="icon-cate"></span></a>
+      <ul id="headSearchPage">
+        <li id="simple" class="active">
+          <a href="https://kns.cnki.net/kns8s/search" target="_blank" rel="noopener noreferrer">
+            <span>一框式检索</span>
+          </a>
+        </li>
+        <li id="adv" style="">
+          <a href="https://kns.cnki.net/kns8s/AdvSearch" target="_blank" rel="noopener noreferrer">
+            <span>高级检索</span>
+          </a>
+        </li>
+        <li id="expert" style="">
+          <a href="https://kns.cnki.net/kns8s/AdvSearch?type=expert" target="_blank" rel="noopener noreferrer">
+            <span>专业检索</span>
+          </a>
+        </li>
+        <li id="author" style="">
+          <a href="https://kns.cnki.net/kns8s/AdvSearch?type=author" target="_blank" rel="noopener noreferrer">
+            <span>作者发文检索</span>
+          </a>
+        </li>
+        <li id="sentence" style="">
+          <a href="https://kns.cnki.net/kns8s/AdvSearch?type=sentence" target="_blank" rel="noopener noreferrer">
+            <span>句子检索</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <!--AI按钮-->
+    <div class="nxgphome-r headsearch">
+      <a class="nxgp-title" href="https://ai.cnki.net" target="_blank" rel="noopener noreferrer">CNKI AI<span class="icon-cate"></span></a>
+      <ul>
+        <li>
+          <a id="aiChat" href="https://ai.cnki.net/chat" target="_blank" rel="noopener noreferrer">
+            <span>知识问答</span>
+          </a>
+        </li>
+        <li style="">
+          <a id="aiSearch" href="https://ai.cnki.net/aisearch" target="_blank" rel="noopener noreferrer">
+            <span>增强检索</span>
+          </a>
+        </li>
+        <li style="">
+          <a id="aiStudy" href="https://ai.cnki.net/study" target="_blank" rel="noopener noreferrer">
+            <span>智能研读</span>
+          </a>
+        </li>
+        <li style="">
+          <a id="aiCreation" href="https://ai.cnki.net/aicreation" target="_blank" rel="noopener noreferrer">
+            <span>辅助创作</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nxgphome-r check headnavisearch">
+      <a class="nxgp-title" href="https://navi.cnki.net/knavi/" target="_blank" rel="noopener noreferrer">出版来源<span class="icon-cate"></span></a>
+      <ul id="headNaviPage">
+        <li>
+          <a value="journals" href="https://navi.cnki.net/knavi/journals/index" target="_blank" rel="noopener noreferrer">
+            <span>期刊</span>
+          </a>
+        </li>
+        <li>
+          <a value="jjournals" href="https://navi.cnki.net/knavi/jjournals/index" target="_blank" rel="noopener noreferrer">
+            <span>学术辑刊</span>
+          </a>
+        </li>
+        <li>
+          <a value="degreeunits" href="https://navi.cnki.net/knavi/degreeunits/index" target="_blank" rel="noopener noreferrer">
+            <span>学位授予单位</span>
+          </a>
+        </li>
+        <li>
+          <a value="conferences" href="https://navi.cnki.net/knavi/conferences/index" target="_blank" rel="noopener noreferrer">
+            <span>会议</span>
+          </a>
+        </li>
+        <li>
+          <a value="newspapers" href="https://navi.cnki.net/knavi/newspapers/index" target="_blank" rel="noopener noreferrer">
+            <span>报纸</span>
+          </a>
+        </li>
+        <li>
+          <a value="yearbooks" href="https://navi.cnki.net/knavi/yearbooks/index" target="_blank" rel="noopener noreferrer">
+            <span>年鉴</span>
+          </a>
+        </li>
+        <li>
+          <a value="refbooks" href="https://navi.cnki.net/knavi/refbooks/index" target="_blank" rel="noopener noreferrer">
+            <span>工具书</span>
+          </a>
+        </li>
+        <li>
+          <a value="book" href="https://navi.cnki.net/knavi/book/index" target="_blank" rel="noopener noreferrer">
+            <span>图书</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <div class="nxgphome-r check headmycnkisearch" id="btnMyCnki">
+      <a class="nxgp-title" href="https://kns.cnki.net/myspace/collect" target="_blank" rel="noopener noreferrer">我的CNKI<span class="icon-cate"></span></a>
+      <ul id="headCNKIPage">
+        <li>
+          <a value="collect" href="https://kns.cnki.net/myspace/collect" target="_blank" rel="noopener noreferrer">
+            <span>收藏夹</span>
+          </a>
+        </li>
+        <li>
+          <a value="history" href="https://kns.cnki.net/myspace/history" target="_blank" rel="noopener noreferrer">
+            <span>历史记录</span>
+          </a>
+        </li>
+        <li>
+          <a value="subscribe" href="https://kns.cnki.net/myspace/subscribe" target="_blank" rel="noopener noreferrer">
+            <span>我的关注</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+  <div class="right">
+    <div class="personal-area">
+      <!-- 帮助 -->
+      <div class="item help">
+        <span class="icon-help"></span>
+        <div class="box">
+          <div class="help-wrap">
+            <div class="title">使用帮助</div>
+            <div class="content">
+              <a class="item-txt" href="https://piccache.cnki.net/kdn/index/newhelper/manual.html#framequick-1" target="_blank">快速上手</a>
+              <a class="item-txt" href="https://piccache.cnki.net/kdn/index/newhelper/manual.html#frame1-1" target="_blank">页头</a>
+              <a class="item-txt" href="https://piccache.cnki.net/kdn/index/newhelper/manual.html#frame2-1" target="_blank">检索</a>
+              <a class="item-txt" href="https://piccache.cnki.net/kdn/index/newhelper/manual.html#frame3-1" target="_blank">CNKI AI</a>
+              <a class="item-txt" href="https://piccache.cnki.net/kdn/index/newhelper/manual.html#frame4-1" target="_blank">知网节</a>
+              <a class="item-txt" href="https://piccache.cnki.net/kdn/index/newhelper/manual.html#frame5-1" target="_blank">个性化首页</a>
+              <a class="item-txt" href="https://piccache.cnki.net/kdn/index/newhelper/manual.html#frame6-1" target="_blank">出版来源导航</a>
+              <a class="item-txt" href="https://piccache.cnki.net/kdn/index/newhelper/manual.html#frame7-1" target="_blank">我的CNKI</a>
+              <a class="item-txt" href="https://kns.cnki.net/starter/searchbar" target="_blank">文献检索代码</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 如果有更新消息，需要添加类名active -->
+      <div class="item msg active">
+        <span class="icon-bell"></span>
+        <div class="box">
+          <div class="new-msg">
+            <p class="title">【更新通知】</p>
+            <div class="content"><div class="content-item"> <p class="subtitle">【优化】 CSSCI数据库刊源导航</p><div class="content-list"><p class="msg-list">优化CSSCI数据库刊源导航功能，提供CSSCI收录刊源的一站式查询，支持多年度目录版本并列显示、动态筛选。</p></div></div><div class="content-item"> <p class="subtitle">【优化】 文献知网节作者机构显示功能</p><div class="content-list"><p class="msg-list">新增显示作者责任方式。</p><p class="msg-list">新增显示同等贡献作者。</p></div></div><div class="content-item"> <p class="subtitle">【优化】 检索分组筛选功能</p><div class="content-list"><p class="msg-list">检索结果区左侧分组筛选功能新增支持同项复选。</p></div></div></div>
+            <p class="btn-wrap" id="allUpdata">查看更多</p>
+          </div>
+          <div class="more-msg"><a href="https://piccache.cnki.net/kdn/index/newhelper/manual.html#frameupdate-1" target="_blank"><p class="text">查看全部更新信息</p></a></div>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="text">充值</span>
+        <div class="list">
+          <span class="list-item"><a href="https://zhifu.cnki.net/#/" target="_blank">充值中心</a></span>
+          <span class="list-item"><a href="https://vipcard.cnki.net/ec/skwd/skwd.htm" target="_blank">购买知网卡</a></span>
+        </div>
+      </div>
+      <span class="item">
+                <a href="https://member.cnki.net/" target="_blank" rel="noopener noreferrer">
+                    <span>会员</span>
+                </a>
+            </span>
+    </div>
+    <div id="headerBox"><div class="ecp_header_container" id="ecpHeaderContainer">
+  <div id="captcha-element"></div>
+  <div id="button" style="display: none"></div>
+  <div class="ecp_header_right">
+    <div class="ecp_header_login_area">
+      <!-- <span>充值</span>
+        <span>会员</span> -->
+      <div class="ecp_header_login_status ecp_header_login_status1">
+        <div onclick="showUnitLogin(event)" class="ecp_header_unit_loginbg" onmouseover="showUnitTip()" onmouseout="removeUnitTip()">
+          机构登录
+          <!-- <div class="ecp_unit_loginIcon_tip">点击登录机构账号</div> -->
+        </div>
+        <div class="ecp_header_unit_loginIcon" onclick="showUnitLogin(event)" onmouseover="showUnitTip()" onmouseout="removeUnitTip()" style="display: none"></div>
+        <div class="ecp_header_unitName" onclick="showUnitLogin(event)"></div>
+        <div class="ecp_header_personal_loginbg" onmouseover="showPersonalTip()" onmouseout="removePersonalTip()" onclick="showPersonalLogin(event)">
+          个人登录
+        </div>
+        <div class="ecp_header_personalName_loginbg" onclick="showPersonalLogin(event)" style="display: none">
+          <div class="ecp_header_personalName_icon"></div>
+          <div class="ecp_header_personalName"></div>
+          <img class="profile_success" src="https://login.cnki.net/tlogin/images/success.png" alt="">
+        </div>
+      </div>
+      <!-- 退出 -->
+      <ul class="ecp_mycnki_LoginoutBox" style="display: none" onclick="Ecp_eventStop(event)">
+        <span></span>
+        <li class="ecp_mycnki_link" onclick="Ecp_Mycnki_Link()">我的账户</li>
+        <li class="ecp_mycnki_link ecp_equity_link" onclick="Ecp_Equity_Link()">
+          作者服务
+        </li>
+        <li class="ecp_mycnki_logout" onclick="Ecp_loginOut_showState(2);">
+          退出
+        </li>
+      </ul>
+      <ul class="ecp_unit_LoginoutBox" style="display: none" onclick="Ecp_eventStop(event)">
+        <span></span>
+        <li class="ecp_unitNameText">您的机构账户为：</li>
+        <li class="ecp_unitAccountName" onclick="Ecp_To_Mycnki()"></li>
+        <li class="ecp_unit_userlogout" onclick="Ecp_loginOut_showState(1);">
+          退出
+        </li>
+      </ul>
+      <!-- 个人登录 -->
+      <div class="ecp_personalLoginBox" onclick="Ecp_eventStop(event)" style="display: none;">
+        <p>个人登录</p>
+        <div class="ecp-login-register" onclick="Ecp_To_Register()">
+          <span>立即注册</span>
+          <img src="https://login.cnki.net/tlogin/images/link.png" alt="">
+        </div>
+        <div class="ecp_personal_bg ecp_sprite_img"></div>
+        <div class="ecp_personalLoginCenter">
+          <div class="ecp-menu">
+            <span id="ecpAccountLogin" class="ecp-menu-active" onclick="ecpAccountLogin()">账号登录</span>
+            <span id="ecpSmsLogin" onclick="ecpSmsLogin()">短信登录</span>
+            <img class="ecp_line1" src="https://login.cnki.net/tlogin/images/bottom_line.png" alt="">
+            <img class="ecp_line2" src="https://login.cnki.net/tlogin/images/bottom_line.png" alt="">
+            <!-- <h4 onclick="Ecp_To_Register()">立即注册 ></h4> -->
+          </div>
+          <div class="ecp-phone-tip">
+            验证即登录，未注册将自动创建知网账号。
+          </div>
+          <div class="ecp_loginErrMsg"></div>
+          <div class="ecp_loginAccountBox">
+            <!-- 用户名登录 -->
+            <div class="ecp-account-login">
+              <div class="ecp_userNameBox">
+                <div class="ecp_user_icon ecp_sprite_img"></div>
+                <span></span>
+                <input type="text" tabindex="1" placeholder="请输入用户名" class="ecp_userName">
+              </div>
+              <div class="ecp-error-text ecp-account-error">
+                <img src="https://login.cnki.net/tlogin/images/ecp-error-tip.png" alt="">
+                <p class="account-error-text"></p>
+              </div>
+              <div class="ecp_passwordBox">
+                <div class="ecp_pwd_icon ecp_sprite_img"></div>
+                <span></span>
+                <input type="password" placeholder="请输入密码" tabindex="2" class="ecp_passWord">
+                <img id="ecpHidePwd" onclick="ecpShowPwd(event,'.ecp_passWord')" src="https://login.cnki.net/tlogin/images/hide_pwd.png" alt="">
+                <img id="ecpShowPwd" onclick="ecpHidePwd(event,'.ecp_passWord')" src="https://login.cnki.net/tlogin/images/show_pwd.png" alt="">
+              </div>
+              <div class="ecp-error-text ecp-password-error">
+                <img src="https://login.cnki.net/tlogin/images/ecp-error-tip.png" alt="">
+                <p class="password-error-text"></p>
+              </div>
+            </div>
+            <!-- 短信验证码登录 -->
+            <div class="ecp-sms-login">
+              <div class="ecp_phoneBox">
+                <div class="ecp_phone_icon ecp_sprite_img"></div>
+                <span></span>
+                <input type="text" placeholder="请输入手机号码" tabindex="1" maxlength="11" class="ecp_phone">
+              </div>
+              <div class="ecp-error-text ecp-phone-error">
+                <img src="https://login.cnki.net/tlogin/images/ecp-error-tip.png" alt="">
+                <p class="phone-error-text"></p>
+              </div>
+              <div class="ecp_codeBox">
+                <div class="ecp_code_icon ecp_sprite_img"></div>
+                <span></span>
+                <input type="text" maxlength="6" placeholder="请输入验证码" oninput="this.value  = this.value.replace(/[^0-9]/g,  '')" tabindex="2" class="ecp_code">
+                <p class="ecp-text-btn" onclick="ecpBeforeSendCode()">
+                  发送验证码
+                </p>
+              </div>
+              <div class="ecp-error-text ecp-code-error">
+                <img src="https://login.cnki.net/tlogin/images/ecp-error-tip.png" alt="">
+                <p class="code-error-text"></p>
+              </div>
+            </div>
+            <!--验证码-->
+            <!-- <div
+              class="login-alert-input-line clearfix"
+              id="Ecp_CheckCodeLayer"
+              style="display: none; height: 43px"
+            >
+              <div id="slideVerify" class="nc-container"></div>
+            </div> -->
+            <div class="ecp_loginArea">
+              <input tabindex="3" type="checkbox" id="ecpAutoLogin" class="ecp_checkedutoLogin">
+              <h1><label for="ecpAutoLogin">自动登录</label></h1>
+              <h3 tabindex="4" onclick="Ecp_To_FindPassword()">找回密码</h3>
+            </div>
+            <div class="ecp_agreement">
+              <input type="checkbox" class="ecp-account-login" tabindex="5" id="agreement">
+              <input type="checkbox" class="ecp-sms-login" tabindex="5" id="agreementSms">
+              <span>
+                <label for="agreement" class="ecp-account-login" style="cursor: pointer">登录即同意</label><label for="agreementSms" class="ecp-sms-login" style="cursor: pointer">登录即同意</label><span class="color-blue" tabindex="6" onclick="linkToUseAgreement()">中国知网使用协议</span>、<span onclick="linkToPrivacyAgreement()" tabindex="7" class="color-blue">隐私政策</span>
+              </span>
+            </div>
+            <button class="ECP_UserLOgin ecp-account-login" tabindex="8" onclick="ECP_PersonalLogin()">
+              登录
+            </button>
+            <button class="ECP_UserLOgin ecp-sms-login" tabindex="8" onclick="ECP_PhoneLogin()">
+              登录
+            </button>
+
+            <div class="ecp_loginWayTitle">
+              <span></span>
+              <h3>使用合作网站账号快速登录</h3>
+              <span class="rightLine"></span>
+            </div>
+            <ul class="ecp_otherLoginWay">
+              <li onclick="Ecp_To_ThirdLogin('qq')">
+                <div class="ecp_qq_icon ecp_sprite_img"></div>
+                <h5>QQ登录</h5>
+              </li>
+              <li onclick="Ecp_To_ThirdLogin('weixin')">
+                <div class="ecp_wx_icon ecp_sprite_img"></div>
+                <h5>微信登录</h5>
+              </li>
+              <li onclick="Ecp_To_ThirdLogin('sina')">
+                <div class="ecp_wb_icon ecp_sprite_img"></div>
+                <h5>微博登录</h5>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- 机构登录 -->
+      <div class="ecp_unit_LoginBox" onclick="Ecp_eventStop(event)" style="display: none;">
+        <p>机构登录</p>
+        <div class="ecp_unit_bg ecp_sprite_img"></div>
+        <div class="ecp_loginErrMsg"></div>
+        <div class="ecp_unitLoginCenter">
+          <div class="ecp_unit_IP_loginCenter">
+            <div class="ecp_unit_userNameBox">
+              <div class="ecp_user_icon ecp_sprite_img"></div>
+              <span></span>
+              <input type="text" placeholder="请输入机构名" tabindex="1" class="ecp_unitName">
+            </div>
+            <div class="ecp-error-text ecp-unit-account-error">
+              <img src="https://login.cnki.net/tlogin/images/ecp-error-tip.png" alt="">
+              <p class="unit-account-error-text"></p>
+            </div>
+            <div class="ecp_unit_passwordBox">
+              <div class="ecp_pwd_icon ecp_sprite_img"></div>
+              <span></span>
+              <input type="password" placeholder="请输入密码" tabindex="2" class="ecp_unitPassWord">
+              <img id="ecpHideUnitPwd" onclick="ecpShowPwd(event,'.ecp_unitPassWord','unit')" src="https://login.cnki.net/tlogin/images/hide_pwd.png" alt="">
+              <img id="ecpShowUnitPwd" onclick="ecpHidePwd(event,'.ecp_unitPassWord','unit')" src="https://login.cnki.net/tlogin/images/show_pwd.png" alt="">
+            </div>
+            <div class="ecp-error-text ecp-unit-pwd-error">
+              <img src="https://login.cnki.net/tlogin/images/ecp-error-tip.png" alt="">
+              <p class="unit-pwd-error-text"></p>
+            </div>
+            <!--验证码-->
+            <!-- <div
+              class="login-alert-input-line clearfix"
+              id="Ecp_CheckCodeLayer1"
+              style="display: none; height: 43px"
+            >
+              <div id="slideVerify1" class="nc-container"></div>
+            </div> -->
+            <div class="ecp_unit_loginArea">
+              <input type="checkbox" tabindex="3" id="ecpUnitAutoLogin" class="ecp_unit_autoLogin ecp_checkedutoLogin1">
+              <h1><label for="ecpUnitAutoLogin">自动登录</label></h1>
+            </div>
+            <div class="ecp_agreement">
+              <input type="checkbox" tabindex="4" id="agreementUnit">
+              <span>
+                <label for="agreementUnit" style="cursor: pointer">登录即同意</label><span class="color-blue" tabindex="5" onclick="linkToUseAgreement()">中国知网使用协议</span>、<span onclick="linkToPrivacyAgreement()" tabindex="6" class="color-blue">隐私政策</span>
+              </span>
+            </div>
+            <button class="ECP_UnitLOgin" tabindex="7" onclick="ECP_UnitLOgin()">
+              登录
+            </button>
+            <div class="ecp_unit_otherLoginWay">
+              <button class="ecp_schoolVisit" tabindex="8" onclick="Ecp_To_Fsso()">
+                校外访问 &gt;
+              </button>
+              <button class="ecp_IPLogin" tabindex="9" onclick="Ecp_AutoIPLogin()">
+                IP登录 &gt;
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="Ecp_top_logout_layer" class="tn-topmenulist tn-topmenulist-a tn-topmenulist-a-user" style="background: none; display: none">
+        <div class="Ecp_members_wrap">
+          <!-- 用户信息 -->
+          <div class="Ecp_members_userinfo">
+            <div class="Ecp_info_left">
+              <div class="Ecp_members_avatar" onclick="linkToMycnkiEdit()"></div>
+            </div>
+            <div class="Ecp_info_right">
+              <p class="Ecp_members_username" onclick="linkToMycnkiEdit()"></p>
+              <img src="https://login.cnki.net/tlogin/images/linkMycnki.png" class="link_mycnki" onclick="linkToMycnkiEdit()" alt="">
+              <div class="ai_member member_icon"></div>
+              <div class="zhi2_member member_icon"></div>
+              <div class="zhi4_member member_icon"></div>
+              <div class="hui_member member_icon"></div>
+              <div class="Ecp_btn_link_wrap">
+                <span class="Ecp_btn_link" onclick="linkToGetResults()">作者服务 &gt;</span>
+                <span class="Ecp_btn_link" onclick="linkToCnkiNumber()">知网号 &gt;</span>
+              </div>
+            </div>
+          </div>
+          <!-- 未过期 -->
+        <div class="buy_member gradient ecp-member-valid">
+          <!-- <span
+            >您的<span class="ecp-member-name">"知+"会员</span>剩
+            <span class="red ecp-member-day">60天</span> 到期，续订立享
+            <span class="red ecp-member-discount">7折</span> 优惠，不可错过!</span
+          > -->
+          <span class="member-text-tip"></span>
+          <div class="btn-link" onclick="linkToBuy()">立即续订&gt;&gt;</div>
+        </div>
+        <!-- 新用户 -->
+        <div class="buy_member gradient ecp-member-newuser">
+          <span class="member-text-tip"></span>
+          <!-- <span>
+            新友专享
+            <span class="red">100元</span>
+            会员优惠券，24小时有效，请尽快使用！</span
+          > -->
+          <div class="btn-link yellow-bg ecp-member-text" onclick="linkToUse()">立即领取&gt;&gt;</div>
+        </div>
+        <!-- 已过期 -->
+        <div class="buy_member gray ecp-member-expired">
+          <span class="member-text-tip"></span>
+          <div class="btn-link white-bg" onclick="linkToBuy()">立即续订&gt;&gt;</div>
+        </div>
+          <!-- 运营服务 -->
+          <div class="Ecp_members_operate" id="Ecp_members_operate"><div id="recommend177493294200011502" style="width: 384px; height: 66px; margin: 2px 0px;"></div></div>
+          <!-- 会员服务 -->
+          <div class="Ecp_members_service">
+            <p class="Ecp_service_text">会员服务</p>
+            <div class="Ecp_service_item Ecp_service_item1">
+              <!-- <img
+                id="Ecp_ai_member"
+                onclick="linkToBuyAiMember()"
+                src="https://login.cnki.net/tlogin/images/ai_member.png"
+              /> -->
+              <div>
+                <div class="Ecp_members_info Ecp_members_info1" onclick="linkToAiHome(1)">
+                  <div class="Ecp_members_icon1"></div>
+                  <div class="Ecp_content_right">
+                    <p class="Ecp_members_name Ecp_members_name1">“智+”会员</p>
+                    <p class="Ecp_members_time Ecp_members_time1">
+                      2024年10月1日到期
+                    </p>
+                  </div>
+                </div>
+                <div class="Ecp_members_link">
+                  <a class="Ecp_members_link1" href="" target="_blank">查看详情&gt;</a>
+                </div>
+              </div>
+            </div>
+            <div class="Ecp_service_item Ecp_service_item2">
+              <!-- <img
+                id="Ecp_ai_member2"
+                onclick="linkToBuyAiMember()"
+                src="https://login.cnki.net/tlogin/images/ai_member.png"
+              /> -->
+              <div>
+                <div class="Ecp_members_info Ecp_members_info2" onclick="linkToAiHome(2)">
+                  <div class="Ecp_members_icon2"></div>
+                  <div class="Ecp_content_right">
+                    <p class="Ecp_members_name Ecp_members_name2">AI助手会员</p>
+                    <p class="Ecp_members_time Ecp_members_time2">
+                      迈入智慧科研新时代
+                    </p>
+                  </div>
+                </div>
+                <div class="Ecp_members_link">
+                  <a href="" class="Ecp_members_link2" target="_blank">立即开通&gt;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- 账户余额 -->
+          <div class="Ecp_account_balance">
+            <div class="Ecp_balance_left">
+              <span class="Ecp_left_text"><span>账户余额：</span><span onclick="findBalance()" style="color: #3662ec; cursor: pointer">查看</span>
+                <span onclick="findBalance()" class="Ecp_find_link"></span>
+              </span>
+              <span class="Ecp_balance_detail">
+                <span>账户余额：</span><span class="Ecp_money_balance"></span>
+                <span style="margin-left: 31px">赠券：</span><span class="Ecp_ticket_balance"></span>
+              </span>
+            </div>
+            <div class="Ecp_balance_right">
+              <span style="font-size: 0" onclick="toRecharge()">
+                <span style="color: #af692b">充值</span>
+                <span class="Ecp_recharge_link"></span>
+              </span>
+            </div>
+          </div>
+          <!-- 我的服务 -->
+          <div class="Ecp_my_service">
+            <p>我的服务</p>
+            <div class="Ecp_service_wrap">
+              <div class="Ecp_myservice_item" onclick="toServiceLink(1)">
+                <div class="Ecp_service_ai"></div>
+                <p>我的助手</p>
+              </div>
+              <div class="Ecp_myservice_item" onclick="toServiceLink(2)">
+                <div class="Ecp_service_home"></div>
+                <p>我的主页</p>
+              </div>
+
+              <div class="Ecp_myservice_item" onclick="toServiceLink(3)">
+                <div class="Ecp_service_footmark"></div>
+                <p>我的足迹</p>
+              </div>
+              <div class="Ecp_myservice_item" onclick="toServiceLink(4)">
+                <div class="Ecp_service_order"></div>
+                <p>我的订单</p>
+              </div>
+              <div class="Ecp_myservice_item" onclick="toServiceLink(5)">
+                <div class="Ecp_service_mycnki"></div>
+                <p>我的账户</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- 退出 -->
+        <div class="Ecp_members_logout" onclick="Ecp_loginOut_showState(2);">
+          <div></div>
+          <span>退出</span>
+        </div>
+      </div>
+    </div>
+    <!-- 实名制 -->
+    <div id="Ecp_top_login_realName" class="login-modal" style="display: none">
+      <div class="ecpover-mask2"></div>
+      <div style="
+          position: absolute;
+          top: 12%;
+          left: 50%;
+          margin-left: -300px;
+          z-index: 12000;
+        ">
+        <iframe id="Ecp_top_login_realNameFrame" style="width: 600px; height: 480px; border: none"></iframe>
+      </div>
+    </div>
+    <!-- 弱密码 -->
+    <div class="update-password-wrap" id="update-password-wrap" style="display: none">
+      <div class="update-password-shadow"></div>
+      <div class="update-password-continer">
+        <div class="update-password-header">
+          <span>提示</span>
+          <img onclick="linkToReturnUrl()" src="https://login.cnki.net/tlogin/images/close_ps2.png">
+        </div>
+        <div class="update-password-body">
+          <p>您的账号密码强度不足，存在安全隐患，请尽快修改密码。</p>
+          <div class="update-password-btnGroup">
+            <span class="update-password-btn update-password-cancel" onclick="linkToReturnUrl()">跳过</span>
+            <span class="update-password-btn update-password-confirm" onclick="linkToMycnki()">前往修改密码</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--海外-->
+    <div id="Ecp_top_login_oversea" class="login-modal" style="display: none">
+      <div class="login-l pull-left" style="width: 483px">
+        <div class="ecpover-mask"></div>
+        <div class="ecpover-modal">
+          <div class="ecpover-modal-hd">
+            提示<a onclick="Ecp_LoginResult();" class="close"></a>
+          </div>
+          <div id="ecpover_select" class="ecpover-modal-bd">
+            <p>
+              检测到您的IP已超出使用范围。为保障账号安全，您需要启用跨境访问服务（本年度剩余<i id="ecp_over_i"></i>次，每次<i>30</i>天）才能继续访问。
+              <br>
+              <i>是否立即启用？</i>
+            </p>
+            <div class="btns">
+              <a onclick="Ecp_LoginResult();" class="btn btn-cancel">取消</a><a id="ecpover_open" class="btn">启用</a>
+            </div>
+            <div class="ecpover-tip">
+              中国大陆地区以外的用户，请访问<a href="https://oversea.cnki.net" target="_blank"><i> oversea.cnki.net</i> &gt;</a>
+            </div>
+          </div>
+          <div id="ecpover_close" class="ecpover-modal-bd" style="display: none">
+            <p id="ecpover_p_close">
+              您的IP已超出中国大陆的许可使用范围！<br>您今年的应急服务次数已耗尽，<i>暂无法登录。</i>
+            </p>
+            <div class="btns">
+              <a onclick="Ecp_LoginResult();" class="btn">关闭</a>
+            </div>
+            <div class="ecpover-tip">
+              中国大陆地区以外的用户，请访问<a href="https://oversea.cnki.net" target="_blank"><i> oversea.cnki.net</i> &gt;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--海外-->
+  </div>
+</div>
+</div>
+  </div>
+
+  <div>
+    <input type="hidden" id="lubanHeaderUrl" value="https://kns.cnki.net/openapi/luban/v1/tags/data/jsonp?func=DEFAULT_INDEX&amp;tag=HEADERNOTIFICATION">
+  </div>
+  <script>
+
+  </script>
+
+</div></header>
+</div><script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/head/20260121v1/loginhead/layer/layer.js"></script>
+
+<div class="module-main">
+    <div id="ModuleSearch">
+        <div>
+
+<div class="search-box">
+    <div class="content">
+        <div class="search-left">
+
+            <!--data-classify-->
+        </div>
+        <!--search-left-->
+        <div class="search-main">
+            <div class="input-box">
+                <div class="sort reopt">
+                    <div class="sort-default">
+                        <span title="主题">主题</span>
+                        <i class="icon-sort"></i>
+                        <input type="hidden" id="postfield">
+                        <input type="hidden" id="selectfield" value="SU" korder="SU" data-opt="TOPRANK" title="主题">
+                        <input type="hidden" id="advSearchUrl" value="/AdvSearch">
+                        <input type="hidden" id="defaultSearchUrl" value="/search">
+                        <input type="hidden" id="aiUrl" value="https://ai.cnki.net/direct">
+                    </div>
+
+                    <!-- 检索项-->
+                    
+
+                
+    <div class="sort-list">
+        <ul>
+            
+            <li name="true" data-val="SU" class="cur">
+                <a value="TOPRANK" title="主题">主题</a>
+            </li>
+            <li name="false" data-val="TKA">
+                <a value="TOPRANK" title="篇关摘">篇关摘</a>
+            </li>
+            <li name="false" data-val="KY">
+                <a value="DEFAULT" title="关键词">关键词</a>
+            </li>
+            <li name="false" data-val="TI">
+                <a value="TOPRANK" title="篇名">篇名</a>
+            </li>
+            <li name="false" data-val="FT">
+                <a value="TOPRANK" title="全文">全文</a>
+            </li>
+            <li name="false" data-val="AU">
+                <a value="DEFAULT" title="作者">作者</a>
+            </li>
+            <li name="false" data-val="FI">
+                <a value="DEFAULT" title="第一作者">第一作者</a>
+            </li>
+            <li name="false" data-val="RP">
+                <a value="DEFAULT" title="通讯作者">通讯作者</a>
+            </li>
+            <li name="false" data-val="AF">
+                <a value="FUZZY" title="作者单位">作者单位</a>
+            </li>
+            <li name="false" data-val="FU">
+                <a value="FUZZY" title="基金">基金</a>
+            </li>
+            <li name="false" data-val="AB">
+                <a value="TOPRANK" title="摘要">摘要</a>
+            </li>
+            <li name="false" data-val="CO">
+                <a value="TOPRANK" title="小标题">小标题</a>
+            </li>
+            <li name="false" data-val="RF">
+                <a value="TOPRANK" title="参考文献">参考文献</a>
+            </li>
+            <li name="false" data-val="CLC">
+                <a value="SUFFIX" title="分类号">分类号</a>
+            </li>
+            <li name="false" data-val="LY">
+                <a value="TOPRANK" title="文献来源">文献来源</a>
+            </li>
+            <li name="false" data-val="DOI">
+                <a value="PREFIX" title="DOI">DOI</a>
+            </li>
+        </ul>
+        
+            <input type="hidden" id="showField" value="true">
+            <input type="hidden" id="showField1" value="">
+            <input type="hidden" id="displaySearchExtra" value="">
+            <input type="hidden" id="searchTip" value="中文文献、外文文献">
+        
+    </div>
+
+</div>
+                <!--sort-->
+                <span class="btn-clear" style="display: inline;">×</span>
+                <input id="txt_search" class="search-input" type="text" autocomplete="off" placeholder="中文文献、外文文献" maxlength="100" value="" aria-label="中文文献、外文文献">
+                <a class="btn-cleartext" href="javascript:void(0)" title="#"></a>
+
+                <input class="search-btn" type="button" value="">
+                <a href="#" target="_blank" onclick="window.open($('#aiUrl').val()+($('#txt_search').val()?('?question='+encodeURIComponent($('#txt_search').val())+'&amp;type=fulllib'):''));return false;"><span class="ai-btn"></span></a>
+                <div class="droplist recommend-info is-hide" style="display: none;">
+                    <ul></ul>
+                    <div class="search-page">
+                        <a class="but-l">&lt;</a>
+                        <b>1</b> / <em>10</em>
+                        <a class="but-r">&gt;</a>
+                    </div>
+                </div>
+            </div>
+            <a class="btn-result-search" href="javascript:void(0)">结果中检索</a>
+            <a id="searchset" class="btn-search-set" onclick="searchSet()">检索设置</a>
+        </div>
+        <!--search-main-->
+
+
+    </div>
+</div>
+<input type="hidden" id="hidRecommendApi" value="https://kns.cnki.net/sug">
+<input type="hidden" id="hidKnaviApi" value="https://t.cnki.net/publication-api/v1/navi">
+</div>
+        <div>
+
+<div class="top-doctype">
+    <div class="content">
+        <input type="hidden" id="isscdb" value="1">
+        <input type="hidden" id="classid" value="WD0FTY92">
+        <input type="hidden" id="resource" value="CROSSDB">
+        <input type="hidden" id="rlang" value="CHINESE">
+        <input type="hidden" id="ilr" value="0">
+        <input type="hidden" id="displayMode" value="listmode">
+        <div class="all-box cur zk-act">
+            <a data-id="all" class="all" name="classify" href="javascript:void(0)" classid="WD0FTY92" resource="CROSSDB" data-showbtn="true" data-lang="Both" isdefault="true" data-en="WWJD,IPFD,WWPD,WWBD,SOSD" data-chs="CJFQ,CAPJ,ZHYX,CJTL,CDFD,CMFD,CPFD,IPFD,CPVD,CCND,WBFD,SCSF,SCHF,SCSD,SNAD,CCJD,CJFN,CCVD" searchable="true" supportadv="true"><span>总库</span><em></em></a>
+            <div class="switch-ChEn">
+                <a class="ch" data-val="Chinese">中文</a>
+                <a class="en" data-val="Foreign">外文</a>
+            </div>
+            <input type="hidden" id="CheckedDB" value="YSTT4HG0,LSTPFY1C,JUP3MUPD,MPMFIG1A,EMRPGLPA,WQ0UVIAA,BLZOG7CK,PWFIRAGL,NN3FJMUV,NLBO1Z6R" data-htime="1774932939425">
+        </div>
+
+        <ul class="doctype-menus keji">
+            
+                <li>
+                    
+                    <a href="javascript:void(0)" name="classify" classid="YSTT4HG0" resource="JOURNAL" data-showbtn="true" data-lang="Both" isdefault="false" data-en="WWJD" data-chs="CJFQ,CAPJ,ZHYX,CJTL" searchable="true" supportadv="true">
+                        <span>学术期刊</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                
+
+                
+
+                <li class="haschild">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="LSTPFY1C" resource="DISSERTATION" data-showbtn="false" isdefault="false" data-lang="Chinese" data-chs="CDFD,CMFD" searchable="true" supportadv="true">
+                        <span>学位论文</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="LSTPFY1C" resource="DISSERTATION" data-showbtn="false" isdefault="false" data-lang="Chinese" data-chs="CDFD,CMFD" searchable="true" supportadv="true">
+                                <span>学位论文</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="RMJLXHZ3" resource="DISSERTATION" data-showbtn="false" prcode="LSTPFY1C" isdefault="false" data-lang="Chinese" data-chs="CDFD" searchable="true" supportadv="true">
+                                    <span>博士</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="JQIRZIYA" resource="DISSERTATION" data-showbtn="false" prcode="LSTPFY1C" isdefault="false" data-lang="Chinese" data-chs="CMFD" searchable="true" supportadv="true">
+                                    <span>硕士</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+
+                
+
+                <li class="haschild">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="JUP3MUPD" resource="CONFERENCE" data-showbtn="true" isdefault="false" data-lang="Both" data-en="IPFD,WWPD" data-chs="CPFD,IPFD,CPVD" searchable="true" supportadv="true">
+                        <span>会议</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="JUP3MUPD" resource="CONFERENCE" data-showbtn="true" isdefault="false" data-lang="Both" data-en="IPFD,WWPD" data-chs="CPFD,IPFD,CPVD" searchable="true" supportadv="true">
+                                <span>会议</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="1UR4K4HZ" resource="CONFERENCE" data-showbtn="false" prcode="JUP3MUPD" isdefault="false" data-lang="Chinese" data-chs="CPFD" searchable="true" supportadv="true">
+                                    <span>国内会议</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="BPBAFJ5S" resource="CONFERENCE" data-showbtn="false" prcode="JUP3MUPD" isdefault="false" data-lang="Both" data-en="IPFD" data-chs="IPFD" searchable="true" supportadv="true">
+                                    <span>国际会议</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="R79MZMCB" resource="VIDEO" data-showbtn="false" prcode="JUP3MUPD" isdefault="false" data-lang="Chinese" data-chs="CPVD" searchable="true" supportadv="true">
+                                    <span>会议视频</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                <li>
+                    
+                    <a href="javascript:void(0)" name="classify" classid="MPMFIG1A" resource="NEWSPAPER" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CCND" searchable="true" supportadv="true">
+                        <span>报纸</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li>
+                    
+                    <a href="javascript:void(0)" name="classify" classid="HHCPM1F8" resource="ALMANAC" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CYFD" searchable="true" supportadv="true">
+                        <span>年鉴</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                
+
+                
+
+                <li class="haschild">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="EMRPGLPA" resource="BOOK" data-showbtn="false" isdefault="false" data-lang="Both" data-en="WWBD" data-chs="WBFD" searchable="true" supportadv="true">
+                        <span>图书</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="EMRPGLPA" resource="BOOK" data-showbtn="false" isdefault="false" data-lang="Both" data-en="WWBD" data-chs="WBFD" searchable="true" supportadv="true">
+                                <span>图书</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="J708GVCE" resource="BOOK" data-showbtn="false" prcode="EMRPGLPA" isdefault="false" data-lang="Chinese" data-chs="WBFD" searchable="true" supportadv="true">
+                                    <span>中文图书</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="ML4DRIDX" resource="BOOK" data-showbtn="false" prcode="EMRPGLPA" isdefault="false" data-lang="Foreign" data-en="WWBD" searchable="true" supportadv="true">
+                                    <span>外文图书</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+
+                
+
+                <li class="haschild">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="VUDIXAIY" resource="PATENT" data-showbtn="false" isdefault="false" data-lang="Both" data-en="SOPD" data-chs="SCPD" searchable="true" supportadv="true">
+                        <span>专利</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="VUDIXAIY" resource="PATENT" data-showbtn="false" isdefault="false" data-lang="Both" data-en="SOPD" data-chs="SCPD" searchable="true" supportadv="true">
+                                <span>专利</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="OORPU5FE" resource="PATENT" data-showbtn="false" prcode="VUDIXAIY" isdefault="false" data-lang="Chinese" data-chs="SCPD" searchable="true" supportadv="true">
+                                    <span>中国专利</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="U8J8LYLV" resource="PATENT" data-showbtn="false" prcode="VUDIXAIY" isdefault="false" data-lang="Foreign" data-en="SOPD" searchable="true" supportadv="true">
+                                    <span>境外专利</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+
+                
+
+                <li class="haschild">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="WQ0UVIAA" resource="STANDARD" data-showbtn="false" isdefault="false" data-lang="Both" data-en="SOSD" data-chs="SCSF,SCHF,SCSD" searchable="true" supportadv="true">
+                        <span>标准</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="WQ0UVIAA" resource="STANDARD" data-showbtn="false" isdefault="false" data-lang="Both" data-en="SOSD" data-chs="SCSF,SCHF,SCSD" searchable="true" supportadv="true">
+                                <span>标准</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="NB3BWEHK" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isdefault="false" data-lang="Chinese" data-chs="SCSF" searchable="true" supportadv="true">
+                                    <span>国家标准</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="XVLO76FD" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isdefault="false" data-lang="Chinese" data-chs="SCHF" searchable="true" supportadv="true">
+                                    <span>行业标准</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="HR1YT1Z9" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isdefault="false" data-lang="Both" data-en="SOSD" data-chs="SCSD" searchable="true" supportadv="true">
+                                    <span>标准题录</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                <a href="https://r.cnki.net/inds/advsearch?sysid=102" target="_blank" classid="QZCO9HKB" data-showbtn="false" isdefault="false" searchable="false" supportadv="false">
+                                    <span>企业标准</span><em></em>
+                                </a>
+                                
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                <li class="is-last">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="8JBZLDJQ" resource="LAW_STATUTE" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CLKLP,CLKKP" searchable="true" supportadv="true">
+                        <span>法律法规</span><em></em></a>
+                </li>
+
+                <li class="is-bottom is-hide">
+                    <a href="javascript:void(0)" name="classify" classid="8JBZLDJQ" resource="LAW_STATUTE" data-showbtn="false" isdefault="false" data-lang="Chinese" data-chs="CLKLP,CLKKP" searchable="true">
+                        <span>法律法规</span><em></em></a>
+                    
+                </li>
+
+                
+            
+                <li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="BLZOG7CK" resource="ACHIEVEMENTS" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="SNAD" searchable="true" supportadv="true">
+                        <span>成果</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="PWFIRAGL" resource="JOURNAL" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CCJD" searchable="true" supportadv="true">
+                        <span>学术辑刊</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=101" target="_blank" classid="O2RXINIV" data-showbtn="false" isdefault="false" searchable="false" supportadv="false">
+                        <span>政府文件</span><em></em>
+                    </a>
+                    
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=103" target="_blank" classid="G9R1H3GF" data-showbtn="false" isdefault="false" searchable="false" supportadv="false">
+                        <span>科技报告</span><em></em>
+                    </a>
+                    
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=104" target="_blank" classid="N779QGNL" data-showbtn="false" isdefault="false" searchable="false" supportadv="false">
+                        <span>政府采购</span><em></em>
+                    </a>
+                    
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    <a href="http://gongjushu.cnki.net/rbook/" target="_blank" classid="ZZJR8PBZ" data-showbtn="false" isdefault="false" searchable="false" supportadv="false">
+                        <span>工具书</span><em></em>
+                    </a>
+                    
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="NN3FJMUV" resource="JOURNAL" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CJFN" searchable="true" supportadv="true">
+                        <span>特色期刊</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="NLBO1Z6R" resource="VIDEO" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CCVD" searchable="true" supportadv="true">
+                        <span>视频</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+                <li class="is-bottom">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="T2VC03OH" resource="DOCUMENT" data-showbtn="false" data-lang="Both" isdefault="false" data-en="WENKU" data-chs="WENKU" searchable="true" supportadv="true">
+                        <span>文库</span><em></em></a>
+                </li>
+
+                
+
+                
+            
+            
+                <li style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="YSTT4HG0" resource="JOURNAL" data-showbtn="true" data-lang="Both" isdefault="false" data-en="WWJD" data-chs="CJFQ,CAPJ,ZHYX,CJTL" searchable="true" supportadv="true">
+                        <span>学术期刊</span><em></em></a>
+                </li>
+                
+            
+                
+                <li class="haschild" style="display: none">
+                    <a href="javascript:void(0)" name="classify" classid="LSTPFY1C" resource="DISSERTATION" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CDFD,CMFD" searchable="true" supportadv="true">
+                        <span>学位论文</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="LSTPFY1C" resource="DISSERTATION" data-showbtn="false" isdefault="false" data-lang="Chinese" data-chs="CDFD,CMFD" searchable="true" supportadv="true">
+                                <span>学位论文</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="RMJLXHZ3" resource="DISSERTATION" data-showbtn="false" prcode="LSTPFY1C" isdefault="false" data-lang="Chinese" data-chs="CDFD" searchable="true" supportadv="true">
+                                    <span>博士</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="JQIRZIYA" resource="DISSERTATION" data-showbtn="false" prcode="LSTPFY1C" isdefault="false" data-lang="Chinese" data-chs="CMFD" searchable="true" supportadv="true">
+                                    <span>硕士</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+                <li class="haschild" style="display: none">
+                    <a href="javascript:void(0)" name="classify" classid="JUP3MUPD" resource="CONFERENCE" data-showbtn="true" data-lang="Both" isdefault="false" data-en="IPFD,WWPD" data-chs="CPFD,IPFD,CPVD" searchable="true" supportadv="true">
+                        <span>会议</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="JUP3MUPD" resource="CONFERENCE" data-showbtn="true" isdefault="false" data-lang="Both" data-en="IPFD,WWPD" data-chs="CPFD,IPFD,CPVD" searchable="true" supportadv="true">
+                                <span>会议</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="1UR4K4HZ" resource="CONFERENCE" data-showbtn="false" prcode="JUP3MUPD" isdefault="false" data-lang="Chinese" data-chs="CPFD" searchable="true" supportadv="true">
+                                    <span>国内会议</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="BPBAFJ5S" resource="CONFERENCE" data-showbtn="false" prcode="JUP3MUPD" isdefault="false" data-lang="Both" data-en="IPFD" data-chs="IPFD" searchable="true" supportadv="true">
+                                    <span>国际会议</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="R79MZMCB" resource="VIDEO" data-showbtn="false" prcode="JUP3MUPD" isdefault="false" data-lang="Chinese" data-chs="CPVD" searchable="true" supportadv="true">
+                                    <span>会议视频</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                <li style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="MPMFIG1A" resource="NEWSPAPER" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CCND" searchable="true" supportadv="true">
+                        <span>报纸</span><em></em></a>
+                </li>
+                
+            
+                <li style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="HHCPM1F8" resource="ALMANAC" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CYFD" searchable="true" supportadv="true">
+                        <span>年鉴</span><em></em></a>
+                </li>
+                
+            
+                
+                <li class="haschild" style="display: none">
+                    <a href="javascript:void(0)" name="classify" classid="EMRPGLPA" resource="BOOK" data-showbtn="false" data-lang="Both" isdefault="false" data-en="WWBD" data-chs="WBFD" searchable="true" supportadv="true">
+                        <span>图书</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="EMRPGLPA" resource="BOOK" data-showbtn="false" isdefault="false" data-lang="Both" data-en="WWBD" data-chs="WBFD" searchable="true" supportadv="true">
+                                <span>图书</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="J708GVCE" resource="BOOK" data-showbtn="false" prcode="EMRPGLPA" isdefault="false" data-lang="Chinese" data-chs="WBFD" searchable="true" supportadv="true">
+                                    <span>中文图书</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="ML4DRIDX" resource="BOOK" data-showbtn="false" prcode="EMRPGLPA" isdefault="false" data-lang="Foreign" data-en="WWBD" searchable="true" supportadv="true">
+                                    <span>外文图书</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+                <li class="haschild" style="display: none">
+                    <a href="javascript:void(0)" name="classify" classid="VUDIXAIY" resource="PATENT" data-showbtn="false" data-lang="Both" isdefault="false" data-en="SOPD" data-chs="SCPD" searchable="true" supportadv="true">
+                        <span>专利</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="VUDIXAIY" resource="PATENT" data-showbtn="false" isdefault="false" data-lang="Both" data-en="SOPD" data-chs="SCPD" searchable="true" supportadv="true">
+                                <span>专利</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="OORPU5FE" resource="PATENT" data-showbtn="false" prcode="VUDIXAIY" isdefault="false" data-lang="Chinese" data-chs="SCPD" searchable="true" supportadv="true">
+                                    <span>中国专利</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="U8J8LYLV" resource="PATENT" data-showbtn="false" prcode="VUDIXAIY" isdefault="false" data-lang="Foreign" data-en="SOPD" searchable="true" supportadv="true">
+                                    <span>境外专利</span><em></em></a>
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                
+                <li class="haschild" style="display: none">
+                    <a href="javascript:void(0)" name="classify" classid="WQ0UVIAA" resource="STANDARD" data-showbtn="false" data-lang="Both" isdefault="false" data-en="SOSD" data-chs="SCSF,SCHF,SCSD" searchable="true" supportadv="true">
+                        <span>标准</span><em></em></a>
+                    <ul>
+                        <li class="is-hide">
+                            <a href="javascript:void(0)" name="classify" classid="WQ0UVIAA" resource="STANDARD" data-showbtn="false" isdefault="false" data-lang="Both" data-en="SOSD" data-chs="SCSF,SCHF,SCSD" searchable="true" supportadv="true">
+                                <span>标准</span><em></em></a>
+                        </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="NB3BWEHK" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isdefault="false" data-lang="Chinese" data-chs="SCSF" searchable="true" supportadv="true">
+                                    <span>国家标准</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="XVLO76FD" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isdefault="false" data-lang="Chinese" data-chs="SCHF" searchable="true" supportadv="true">
+                                    <span>行业标准</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                
+                                <a href="javascript:void(0)" name="classify" classid="HR1YT1Z9" resource="STANDARD" data-showbtn="false" prcode="WQ0UVIAA" isdefault="false" data-lang="Both" data-en="SOSD" data-chs="SCSD" searchable="true" supportadv="true">
+                                    <span>标准题录</span><em></em></a>
+                            </li>
+                        
+                            <li>
+                                <a href="https://r.cnki.net/inds/advsearch?sysid=102" target="_blank" classid="QZCO9HKB" data-showbtn="false" isdefault="false" searchable="false" supportadv="false">
+                                    <span>企业标准</span><em></em>
+                                </a>
+                                
+                            </li>
+                        
+
+                    </ul>
+                </li>
+            
+                <li class="is-last" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="8JBZLDJQ" resource="LAW_STATUTE" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CLKLP,CLKKP" searchable="true" supportadv="true">
+                        <span>法律法规</span><em></em></a>
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="BLZOG7CK" resource="ACHIEVEMENTS" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="SNAD" searchable="true" supportadv="true">
+                        <span>成果</span><em></em></a>
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="PWFIRAGL" resource="JOURNAL" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CCJD" searchable="true" supportadv="true">
+                        <span>学术辑刊</span><em></em></a>
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=101" target="_blank" classid="O2RXINIV" data-showbtn="false" isdefault="false" searchable="false" supportadv="false">
+                        <span>政府文件</span><em></em>
+                    </a>
+                    
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=103" target="_blank" classid="G9R1H3GF" data-showbtn="false" isdefault="false" searchable="false" supportadv="false">
+                        <span>科技报告</span><em></em>
+                    </a>
+                    
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    <a href="https://r.cnki.net/inds/advsearch?sysid=104" target="_blank" classid="N779QGNL" data-showbtn="false" isdefault="false" searchable="false" supportadv="false">
+                        <span>政府采购</span><em></em>
+                    </a>
+                    
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    <a href="http://gongjushu.cnki.net/rbook/" target="_blank" classid="ZZJR8PBZ" data-showbtn="false" isdefault="false" searchable="false" supportadv="false">
+                        <span>工具书</span><em></em>
+                    </a>
+                    
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="NN3FJMUV" resource="JOURNAL" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CJFN" searchable="true" supportadv="true">
+                        <span>特色期刊</span><em></em></a>
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="NLBO1Z6R" resource="VIDEO" data-showbtn="false" data-lang="Chinese" isdefault="false" data-chs="CCVD" searchable="true" supportadv="true">
+                        <span>视频</span><em></em></a>
+                </li>
+                
+            
+                <li class="is-bottom" style="display: none">
+                    
+                    <a href="javascript:void(0)" name="classify" classid="T2VC03OH" resource="DOCUMENT" data-showbtn="false" data-lang="Both" isdefault="false" data-en="WENKU" data-chs="WENKU" searchable="true" supportadv="true">
+                        <span>文库</span><em></em></a>
+                </li>
+                
+            
+        </ul>
+
+        <a id="more" class="btn-crossDb-search" href="javascript:void(0);" title="更多资源">
+            <i></i>
+        </a>
+    </div>
+    <input type="hidden" id="hidRecommendApi" value="https://kns.cnki.net/sug">
+    
+    
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/common.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/cnkisug.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/kns.common.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/kns.brief.min.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/dblistnew.index.min.js"></script>
+    
+
+</div></div>
+        
+    </div>
+    <div class="module-wrap-content wrap-content is-filter-on">
+
+        <div class="module-wrap-aside w256">
+            <div id="gcts" style="display:none">
+                <div class="title"><b title="" class="noorders"></b><i class="icon icon-arrow"></i></div>
+                <div class="gcts-wrap">
+                    <ul class="gcts-content">
+                    </ul>
+                    <p class="gcts-more"><span>更多</span></p>
+                </div>
+                <input type="hidden" id="gctsIsbns" value="">
+                <input type="hidden" id="libsMore">
+                <input type="hidden" id="libsUrl" value="https://t.cnki.net/wanproxy/zdrh/v2/libs/discovery">
+                <input type="hidden" id="libsList" value="SYHTDX,DX0277,HITEDU_TEST,WH0065,BNUEDU_TEST,SH0312,XN0015,SH0354,XA0036,BNUEDU_TEST_HETAO,DB0085,BNU001,BNUEDU_TEST_BAK,DB0122,DB0065">
+            </div>
+            <div id="ModuleGroupFilter">
+                <!-- 分组结果的占位模板-->
+<div class="sidebar-filter js-relative">
+    <a class="icon-arrow-filter" style="display:none;"><i></i></a>
+<!--    <div class="kjsk">-->
+<!--        <dl>-->
+<!--            <dt id="btnKjSkTab" class="subtit sidedh-bar">-->
+<!--                <a class="" onclick="clickKjSkTab(this)"-->
+<!--                   style="height:35px;width: 48%;border:1px #eee solid;margin: 1px;"-->
+<!--                   value="kj">科技</a>-->
+<!--                <a class="" onclick="clickKjSkTab(this)"-->
+<!--                   style="height:35px;width: 48%;border:1px #eee solid;margin: 1px;"-->
+<!--                   value="sk">社科</a>-->
+<!--            </dt>-->
+<!--        </dl>-->
+<!--    </div>-->
+    <div id="divGroup" class="sidebar-filter-sort js-condition js-single"></div>
+    <!-- 广告加载阻塞页面，删除，需要改成js异步加载 -->
+     
+    <div id="recommendContent">
+    <div id="recommend2" class="js-condition"></div>
+    <div id="recommend" class="js-condition"></div>
+    </div>
+    <input id="verisonid" type="hidden" value="">
+    <input id="applogid" type="hidden" value="https://support.cnki.net/applog/front">
+    <script>
+        loadScript("https:\/\/a.cnki.net\/adssource\/js\/knsad.js");
+        loadScript("https://tuijian.cnki.net/a/quote/ad.js");
+        function adload() {
+            if($("#briefBox #gridTable").length==0){
+                return;
+            }
+            //广告-当前检索词
+            if ($(".search-input").val() != undefined || $("#txt_search").val() != undefined
+                || $("input[data-tipid='gradetxt-1']").val() != undefined || $("#txt_1_value1").val() != undefined
+                || $(".input1:eq(0)").val() != undefined) {
+                var searchvalue = $("#txt_search").val() || $(".search-input").val()
+                    || $("input[data-tipid='gradetxt-1']").val() || $("#txt_1_value1").val() || $(".input1:eq(0)").val();
+                if ($.trim(searchvalue) != "") {
+                    try {
+                        var version = GetQueryStringByName("version");
+                        if(!version){
+                            version= $("#verisonid").val();
+                        }
+                        if (version && version.toLowerCase() == "kns7") {
+                            $("#recommend,#recommend2").attr("style", "margin-top: 5px;width:214px;height:138px;");
+                        } else {
+                            $("#recommend").attr("style", "width:230px;height:150px;margin-top: 12px;");
+                            $("#recommend2").attr("style", "width:230px;height:150px;margin-top: 5px;");
+                        }
+                        //关闭广告时，按钮上移
+                        $("#recommend,#recommend2").on("mousedown", ".close a", function () {
+                            if(typeof filterFn=="function"){
+                                filterFn.prototype.filterBtnsMoveTop($("#divGroup"));
+                            }
+                        });
+                        if($("#recommend").parents("div.module-wrap-content").hasClass("is-filter-off")){
+                           return;
+                        }
+                        // window.adsContainer.loadAds(searchvalue);
+                        if (typeof adMainContainer == 'object' && typeof adMainContainer.config == 'function') {
+                            var timestamp = Date.parse(new Date());
+                            var t = timestamp + Math.round(Math.random() * 100000);
+                            adMainContainer.removeAd();
+                            var options = { adpot: '0602002', kw:searchvalue, zt: '', w: '230', h: '150', s: '10', pe: 'recommend', wcss: '1' ,t:t}
+                            adMainContainer.config(options);
+                        }
+                        window.adsContainer2.loadAds(searchvalue);
+                    }
+                    catch (e) {
+                        $("#recommend").empty().css("display", "none");
+                        $("#recommend2").empty().css("display", "none");
+                    }
+                }
+                else {
+                    $("#recommend").empty().css("display", "none");
+                    $("#recommend2").empty().css("display", "none");
+                }
+            } else {
+                $("#recommend").empty().css("display", "none");
+                $("#recommend2").empty().css("display", "none");
+            }
+        }
+    </script>
+
+
+    <input type="hidden" id="isGroup" value="true">
+<div class="divLoading" style="width:230px"></div></div>
+
+            </div>
+        </div>
+        <div class="module-wrap-aside main js-relative">
+            <!--检索条件-->
+            <div class="result-con-l" style="">
+                <div class="search-his-tip">
+                    <span class="tip-range">检索范围：</span>
+                    <b class="range">总库</b>
+                    <span class="conditions"><a><i>&gt;</i>主题：案例</a></span>
+                    <a class="tiphide" style="display: none">×</a>
+                    <input type="hidden" id="scdbfield" value="SU">
+                </div>
+                <a class="btn-subscribe js-haslogin" id="btnSubscribe" href="javascript:void(0)">主题定制</a>
+                <a class="btn-search-his" href="javascript:void(0)">检索历史</a>
+            </div>
+            <!--检索结果展示-->
+            <div id="ModuleSearchResult"></div>
+            <div id="ModuleRelatedWord">
+                <div class="relevant">
+                    
+
+<ul class="bottom-commend-list">
+    <li class="rlv-word">
+
+    </li>
+</ul>
+
+                </div>
+            </div>
+        <div class="divLoading" style="width: 944px; top: 50px;"></div></div>
+    </div>
+    <input type="hidden" id="moduleWrapType" value="3">
+
+    <div id="modalBox" style="display:none;">
+    <div class="mask"></div>
+    <div class="visPop">
+        <a href="javascript:void(0);" class="close">X</a>
+        <div class="vpSide">
+            <div class="vpsHd">
+                <label aria-label="#"></label>
+            </div>
+            <div class="vpsBd">
+                <div class="reco">
+                    <div class="item">
+                        <label>数据库：</label><span id="item_database">英文文献</span>
+                    </div>
+                    <div class="item">
+                        <label>检索条件：</label><span id="item_query">标题</span>
+                    </div>
+                    <div class="item">
+                        <label>分布项：</label><span id="item_group">标题</span>
+                    </div>
+                </div>
+                <div class="vpSideShow">
+                    <a href="javascript:void(0);" class="vpsHideBar">&lt;&lt;</a>
+                </div>
+                <div class="filt">
+                    <div class="dispNum">
+                        显示数量：
+                        <span class="sel_cnt"></span></div>
+                    <div class="choose"></div>
+                </div>
+                <div class="cont hidden">
+                    <ul>
+                        <li></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="vpSideHide">
+            <a href="javascript:void(0);" class="vpsHideBar"><label aria-label="#"></label><i>&gt;&gt;</i></a>
+        </div>
+        <div class="vpMain">
+            <div id="chartbox" class="vpChart"></div>
+            <p class="disc" style="display:none;"><label>说明：</label><span class="sp_desc"></span></p>
+            <div class="visual-row">
+                <input id="txtStartYear" type="text" value="" onkeyup="setDateKeyUp(event)"> <label>——</label> <input id="txtEndYear" type="text" value="" onkeyup="setDateKeyUp(event)"> <a id="btnFilterYear" href="javascript:void(0)" onclick="setDateItem(this,function () {$('#modalBox').find('.close').click();});">筛选</a>
+            </div>
+
+        </div>
+        <script>
+            var version = GetQueryStringByName("version")||$("#versionid").val();
+            if (version && version.toLowerCase() == "kns7") {
+                $("#modalBox .vpMain .visual-row").empty();
+            }
+        </script>
+    </div>
+</div>
+    
+    
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/defaultsearchindex.index.min.js"></script>
+
+</div><script type="text/javascript" src="https://a.cnki.net/adssource/js/knsad.js"></script><script type="text/javascript" src="https://tuijian.cnki.net/a/quote/ad.js"></script>
+
+<!--年鉴已对比放入公共模板，防止单个模板的样式影响已对比样式-->
+
+    <link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css/cyfd/normalize.css">
+    <link rel="stylesheet" href="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/chs/twocolumnsearch/css/cyfd/compare_template.css">
+    <div id="fixed_right" style="width: 20px;display: none">
+    <span class="open close">》</span>
+    <div id="compare_box" style="display: none">
+        <div class="compare_box_content">
+            <div class="number_illustrate flex">
+                <div>已选<span class="num">0</span>篇文献</div>
+                <span class="delete">清空</span>
+            </div>
+            <div id="compare_main">
+                <div class="tab">
+                    <span class="active">默认</span>
+                </div>
+                <div class="compare_content">
+                    <div class="tab_content">
+
+                    </div>
+
+                </div>
+                <div class="delete-ceng" style="display:none"></div>
+                <div class="is-delete-div" style="display:none">
+                    <div class="is-delete-tip">提示</div>
+                    <div class="is-delete-halder">
+                        <span class="is-delete-content">是否删除全部文献？</span>
+                        <div class="btn-delete-wrap">
+                            <span class="btn commit">确认</span>
+                            <span class="btn cancel">取消</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="button">
+            <button id="compare">开始对比</button>
+        </div>
+    </div>
+    <div>
+        <input type="hidden" id="userCenterUrl" value="/restapi/usercenter-api/v1/">
+        <input type="hidden" value="https://kns.cnki.net/openapi/usercenter-api/v1/" id="userCenterUrlV2">
+        <input type="hidden" id="comparePageUrl" value="https://kns.cnki.net/reader/compareListRead?f1={0}&amp;f2={1}">
+        <input type="hidden" id="checkedLi">
+    </div>
+</div>
+<script>
+    var checkCompareFn = [];
+</script>
+
+<div id="ModuleFooter" style=""><footer><div class="footer"><div class="foot-top"><ul class="content"><li><b>读者服务</b> <a target="_blank" href="http://vipcard.cnki.net/ec/skwd/skwd.htm">购买知网卡</a> <a target="_blank" href="http://zhifu.cnki.net/">充值中心</a> <a target="_blank" href="http://my.cnki.net/">我的CNKI</a> <a target="_blank" href="http://service.cnki.net/helpcenter/">帮助中心</a></li><li><b>CNKI常用软件下载</b> <a target="_blank" href="http://cajviewer.cnki.net">CAJViewer浏览器</a> <a target="_blank" href="https://estudy.cnki.net/">知网研学（原E-Study）</a> <a target="_blank" href="https://www.cnki.net/software/xzydq.htm">下载中心</a> <a target="_blank" href="https://piccache.cnki.net/2022/kdn/software/standardreader.exe">标准阅读器</a></li><li><b>特色服务</b> <a target="_blank" href="http://wap.cnki.net/">手机知网</a> <a target="_blank" href="http://wuxizazhi.cnki.net/">杂志订阅</a> <a target="_blank" href="http://mall.cnki.net/">数字出版物订阅</a> <a target="_blank" href="http://a.cnki.net">广告服务</a></li><li><b>客户服务</b> <span>订卡热线：400-819-9993</span> <span>服务热线：400-810-9888</span> <span>在线咨询：<a target="_blank" href="http://service.cnki.net">service.cnki.net</a></span> <span>邮件咨询：<a target="_blank" href="mailto:help@cnki.net">help@cnki.net</a></span></li><li class="weibo"><a target="_blank" href="http://e.weibo.com/u/3059308095"><span class="footer-icons icon-xl"></span><span>新浪微博客服</span></a> <a class="qrcode" href="javascript:void(0)"><span class="footer-icons icon-wechat"></span><span>官方微信</span> <span class="footer-icons wechat-qrcode"></span></a></li></ul></div><div class="foot-bot clearfix"><div class="t"><i class="foot-logo"></i><p class="mid"><span><a target="_blank" href="http://cnki.net/gycnki/gycnki.htm">关于我们</a> <a target="_blank" href="http://www.cnki.net/other/gonggao/gongsirongyu.html">CNKI 荣誉</a> <a target="_blank" href="http://www.cnki.net/other/gonggao/bqsm.htm">版权公告</a> <a target="_blank" href="https://service.cnki.net/">客服中心</a> <a target="_blank" href="https://service.cnki.net/home?flag=1">用户建议</a> <a target="_blank" href="https://piccache.cnki.net/index/CNKIRecruit/index.html">知网招聘</a> <a target="_blank" href="http://a.cnki.net/">知网推广</a></span> <span id="copyright">© 1998-2026中国知网（CNKI）</span></p><p class="right"><a id="___szfw_logo___" href="https://ss.knet.cn/verifyseal.dll?sn=e13111111010043364isll000000&amp;a=1&amp;pa=0.08881110103584755" target="_blank"><span class="footer-icons"></span></a> <a id="A1" href="https://credit.cecdc.com/CX20140929005220005306.html" target="_blank" style="display:none"><span class="footer-icons"></span></a><script type="text/javascript">!function(){document.getElementById("___szfw_logo___").oncontextmenu=function(){return!1}}();</script></p></div><div class="b"><span>京 ICP 证 040431 号<a target="_blank" href="https://piccache.cnki.net/index/images/gb/416.jpg">网络出版服务许可证网出证(京)字第416号</a> 京公网安备 11010802020460 号</span> <span>同方知网数字科技有限公司</span> <span>KDN 平台基础技术由 AIKBase 提供.</span></div></div></div><div class="module-fixed-right"><div id="ModuleToolbar"><div class="fixedbar"><div class="adviceside"> <a class="fixCAJ-test" href="javascript:void(0)" style="display: none" target="_blank">CAJ阅读</a> <a class="fixCon" href="https://service.cnki.net" target="_blank">在线咨询</a> <a class="fixFed" href="https://kefu.cnki.net/im/goLeavemsg.html?appid=01xds8&amp;isLogin=true&amp;skill=ff8080818906901e018909b8eda90057" target="_blank">用户反馈</a></div><div class="backtop" id="backtop"><a id="backTopSide" class="back-top" href="javascript:void(0);target=_self" style="display: none;"><i class="icon-backtop"></i></a></div></div></div></div><script type="text/javascript">function backTop(){backBtn=$(".back-top");var n=100;$(window).on("load scroll",function(){$(window).scrollTop()>n?backBtn.show():backBtn.hide()}),backBtn.click(function(){return $("body,html").animate({scrollTop:0},500),!1})}$(function(){backTop()});</script></footer></div>
+
+
+
+<div class="setmodule" id="searchsetdiv">
+    <!-- 检索设置 start -->
+    <dl class="setup">
+        <dt>检索范围</dt>
+        <dd class="setdoctype">
+            <input type="hidden" id="defaultProducts" value="[&quot;YSTT4HG0&quot;,&quot;LSTPFY1C&quot;,&quot;JUP3MUPD&quot;,&quot;MPMFIG1A&quot;,&quot;EMRPGLPA&quot;,&quot;WQ0UVIAA&quot;,&quot;BLZOG7CK&quot;,&quot;PWFIRAGL&quot;,&quot;NN3FJMUV&quot;,&quot;NLBO1Z6R&quot;]">
+            <ul class="haschecked-list" data-listidx="0">
+                
+                    <li data-id="YSTT4HG0">
+                        <div class="item" style="cursor: pointer;">学术期刊</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="LSTPFY1C">
+                        <div class="item" style="cursor: pointer;">学位论文</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="JUP3MUPD">
+                        <div class="item" style="cursor: pointer;">会议</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="MPMFIG1A">
+                        <div class="item" style="cursor: pointer;">报纸</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    <li data-id="EMRPGLPA">
+                        <div class="item" style="cursor: pointer;">图书</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    <li data-id="WQ0UVIAA">
+                        <div class="item" style="cursor: pointer;">标准</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    <li data-id="BLZOG7CK">
+                        <div class="item" style="cursor: pointer;">成果</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="PWFIRAGL">
+                        <div class="item" style="cursor: pointer;">学术辑刊</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    <li data-id="NN3FJMUV">
+                        <div class="item" style="cursor: pointer;">特色期刊</div>
+                        <i class="icon-del"></i></li>
+                
+                    <li data-id="NLBO1Z6R">
+                        <div class="item" style="cursor: pointer;">视频</div>
+                        <i class="icon-del"></i></li>
+                
+                    
+                
+            </ul>
+            <a class="add-doctype" href="javascript:void(0)"><i>+</i></a>
+            <ul class="doctype-list" style="display: none;">
+                
+                    <li id="YSTT4HG0" class="selected" classid="YSTT4HG0" resource="JOURNAL" searchable="true">
+                        <span>学术期刊</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="LSTPFY1C" class="selected" classid="LSTPFY1C" resource="DISSERTATION" searchable="true">
+                        <span>学位论文</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="JUP3MUPD" class="selected" classid="JUP3MUPD" resource="CONFERENCE" searchable="true">
+                        <span>会议</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="MPMFIG1A" class="selected" classid="MPMFIG1A" resource="NEWSPAPER" searchable="true">
+                        <span>报纸</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="HHCPM1F8" classid="HHCPM1F8" resource="ALMANAC" searchable="true">
+                        <span>年鉴</span>
+                        
+                        <a href="javascript:void(0)">添加</a>
+                    </li>
+                
+                    <li id="EMRPGLPA" class="selected" classid="EMRPGLPA" resource="BOOK" searchable="true">
+                        <span>图书</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="VUDIXAIY" classid="VUDIXAIY" resource="PATENT" searchable="true">
+                        <span>专利</span>
+                        
+                        <a href="javascript:void(0)">添加</a>
+                    </li>
+                
+                    <li id="WQ0UVIAA" class="selected" classid="WQ0UVIAA" resource="STANDARD" searchable="true">
+                        <span>标准</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="8JBZLDJQ" classid="8JBZLDJQ" resource="LAW_STATUTE" searchable="true">
+                        <span>法律法规</span>
+                        
+                        <a href="javascript:void(0)">添加</a>
+                    </li>
+                
+                    <li id="BLZOG7CK" class="selected" classid="BLZOG7CK" resource="ACHIEVEMENTS" searchable="true">
+                        <span>成果</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="PWFIRAGL" class="selected" classid="PWFIRAGL" resource="JOURNAL" searchable="true">
+                        <span>学术辑刊</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    <li id="NN3FJMUV" class="selected" classid="NN3FJMUV" resource="JOURNAL" searchable="true">
+                        <span>特色期刊</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="NLBO1Z6R" class="selected" classid="NLBO1Z6R" resource="VIDEO" searchable="true">
+                        <span>视频</span>
+                        <a href="javascript:void(0)">已选</a>
+                        
+                    </li>
+                
+                    <li id="T2VC03OH" classid="T2VC03OH" resource="DOCUMENT" searchable="true">
+                        <span>文库</span>
+                        
+                        <a href="javascript:void(0)">添加</a>
+                    </li>
+                
+            </ul>
+            <div class="clear"></div>
+        </dd>
+
+        <dt>检索结果</dt>
+        <dd class="dsorder">
+            <b class="tit">排序方式：</b>
+            <label isdefault="0">
+                
+                <input type="radio" name="order" value="FFD" id="FFD">相关度
+            </label><label class="on" isdefault="1">
+                <input checked="" type="radio" name="order" value="PT" id="PT">发表时间
+                
+            </label><label isdefault="0">
+                
+                <input type="radio" name="order" value="CF" id="CF">被引
+            </label><label isdefault="0">
+                
+                <input type="radio" name="order" value="DFR" id="DFR">下载
+            </label><label isdefault="0">
+                
+                <input type="radio" name="order" value="ZH" id="ZH">综合
+            </label>
+        </dd>
+        <dd class="dmaxgroup">
+            <b class="tit">分组最大显示条数：</b>
+            <label class="on"><input type="radio" checked="" name="group" value="20">20</label>
+            <label><input type="radio" name="group" value="50">50</label>
+            <label><input type="radio" name="group" value="100">100</label>
+        </dd>
+        <dd class="dSearchFold">
+            <b class="tit">检索区自动折叠：</b>
+            <label class="on">
+                <input type="radio" checked="" name="fold" value="true">
+                是
+            </label>
+            <label>
+                <input type="radio" name="fold" value="false">
+                否
+            </label>
+        </dd>
+        <dd class="drlang">
+            <b class="tit">默认检索资源语种：</b>
+            <label><input type="radio" name="lang" value="BOTH">全部</label>
+            <label class="on" isdefault="1"><input type="radio" checked="" name="lang" value="CHINESE">中文</label>
+            <label><input type="radio" name="lang" value="FOREIGN">外文</label>
+        </dd>
+    </dl>
+
+    <script type="text/javascript">
+
+    </script>
+
+    <div class="btn-box">
+        <a href="javascript:void(0);" id="ctrl-s">保存设置</a>
+        <a href="javascript:void(0);" id="ctrl-z">恢复设置</a>
+    </div>
+    <!-- 检索设置 end-->
+
+
+</div><!-- setmodule -->
+
+
+
+<input type="hidden" value="https://kns.cnki.net/dm8" id="hidDocumentManageUrl">
+<input type="hidden" value="https://kns.cnki.net/dm8/API/GetExport" id="hidQuoteUrl">
+<input type="hidden" value="/restapi/usercenter-api/v1/" id="krs">
+<input type="hidden" value="https://kns.cnki.net/openapi/usercenter-api/v1/" id="userCenterUrlV2">
+<input type="hidden" value="NZKPT" id="uniplatform">
+<input type="hidden" value="https://aipat.cnki.net/internet/intrpt/appraisal-intro" id="hidPatentAppraisalUrl">
+<input type="hidden" value="https://aipat.cnki.net/internet/intrpt/panorama-intro" id="hidPatentPanoramalUrl">
+<input type="hidden" value="https://aipat.cnki.net/internet/intrpt/competition-intro" id="hidPatentCompetitionUrl">
+<input type="hidden" value="https://aipat.cnki.net/internet/intrpt/region-intro" id="hidPatentRegionUrl">
+<input type="hidden" value="https://aipat.cnki.net/internet/intrpt/company-intro" id="hidPatentCompanyUrl">
+<input type="hidden" value="https://biaozhi.cnki.net/" id="hidStandardQualityUrl">
+<input id="userapiHead" type="hidden" value="http://sso.cnki.net/UserApi/">
+<input type="hidden" value="CHS" id="language">
+
+
+<input type="hidden" id="RecommAPI" name="RecommAPI" value="https://recom.cnki.net/api/">
+
+
+
+
+  <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/min/layout.index.min.js"></script>
+
+<script>
+  (function ($) {
+    $.clientIdInit = function () {
+      var LocalStorageKey = "fingerprintId";
+      var clientID = $.cookie("Ecp_ClientId");
+      if (clientID === undefined || clientID === "" || clientID == null || clientID === 'null') {
+        getFingerprint();
+      } else {
+        //如果当天已发送过浏览器指纹id，则退出
+        if (getLocalStorageWithExpire(LocalStorageKey)) {
+          return;
+        }
+        getFingerprint();
+      }
+
+      function getFingerprint() {
+        //等待 FingerprintJS 初始化  指纹1
+        var dynamicPath = "https:\/\/piccache.cnki.net\/2022\/nxgp\/kns8\/20260316v2\/scripts\/common\/pf.js";
+        var fpPromise = import(dynamicPath).then((FingerprintJS) =>
+            FingerprintJS.load()
+        );
+        // 获取指纹1
+        fpPromise
+            .then(fp => fp.get())
+            .then(result => {
+              // getClientId(result.visitorId);
+              saveFingerLog(result.visitorId)
+            });
+
+        function getClientId(fingerprintId) {
+          var getUrl = recSysAPI.getRecSysAPIURL() + "/api/UtilityOpenApi/GenerateClientID?fingerprint=" + fingerprintId + "&platform=" + $.getUniplatform();
+          $.ajax({
+            type: "GET",
+            url: getUrl,
+            success: function (result) {
+              if (result.Success) {
+                $.cookie('Ecp_ClientId', result.Data, {expires: 400, path: '/', domain: '.cnki.net'})
+              } else {
+                console.log(result.Message)
+              }
+            },
+            error: function (xmlHttpRequest, textStatus, errorThrown) {
+
+            }
+          });
+
+        }
+
+        //发送日志
+        function saveFingerLog(fingerprintId) {
+          if (getLocalStorageWithExpire(LocalStorageKey)) {
+            return;
+          }
+          var param = {
+            "broRes": window.screen.width + "*" + window.screen.height
+          }
+          var paramHead = {
+            "visitorId": fingerprintId
+          }
+          var url = $("#applogid").val() + "/browser";
+          if ($("#applogid").val()) {
+            $.ajax({
+              url: url,
+              type: "POST",
+              contentType: "application/json",
+              headers: paramHead,
+              data: JSON.stringify(param),
+              success: function (result) {
+                setLocalStorageCurrentDay(LocalStorageKey, fingerprintId);
+                console.log(result);
+              },
+              error: function (e) {
+                console.log(e);
+              }
+            });
+          }
+
+        }
+      }
+
+      //存储localstorage到当天24点
+      function setLocalStorageCurrentDay(key, value) {
+        // 获取当前日期
+        var now = new Date();
+        // 创建一个新的日期对象，设置为今天的日期，时间部分设置为23:59:59
+        var endOfDay = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 23, 59, 59);
+        // 计算今天结束与当前时间的毫秒差
+        var millisecondsUntilEndOfDay = endOfDay.getTime() - now.getTime();
+        setLocalStorageWithExpire(key, value, millisecondsUntilEndOfDay);
+      }
+
+      function setLocalStorageWithExpire(key, value, ttl) {
+        var now = new Date().getTime();
+
+        // 创建一个对象来保存值和过期时间
+        var item = {
+          value: value,
+          expiry: now + ttl,
+        };
+        localStorage.setItem(key, JSON.stringify(item));
+      }
+
+      function getLocalStorageWithExpire(key) {
+        var itemStr = localStorage.getItem(key);
+
+        // 如果没有该项或者已经过期，返回null
+        if (!itemStr) {
+          return null;
+        }
+        var item = JSON.parse(itemStr);
+        var now = new Date().getTime();
+
+        // 检查是否过期
+        if (now > item.expiry) {
+          localStorage.removeItem(key);
+          return null;
+        }
+        return item.value;
+      }
+
+      return clientID;
+    }
+  })(jQuery)
+
+
+  //初始化clientid及指纹
+  $.clientIdInit();
+</script>
+
+<div id="__droplist" class="dictdiv" style="display: none;"></div><script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/common/aes.js"></script><script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/kns8/20260316v2/scripts/common/crypto-js.js"></script><div id="ecp-agreement-wrap" style="display: none"> <div class="ecp-agreement-shadow"></div> <div class="ecp-agreement-continer"> <div class="ecp-agreement-top"> 提示 </div> <div class="ecp-agreement-text"> <p>请确认阅读并同意</p> <p><span>中国知网</span><a href="https://my.cnki.net/cnkiAgreement/cnkiUseAgreement.html" target="_blank">使用协议</a>、<a href="https://my.cnki.net/cnkiAgreement/cnkiPrivacyAgreement.html" target="_blank">隐私政策</a></p> </div> <div class="ecp-agreement-btn-group"> <span onclick="ecpAgreementCancel()">取消</span> <span onclick="ecpAgreementConfirm()">同意并登录</span> </div> </div> </div></body></html>

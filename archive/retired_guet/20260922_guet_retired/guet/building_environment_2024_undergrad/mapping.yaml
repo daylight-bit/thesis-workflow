@@ -1,0 +1,69 @@
+metadata_paths:
+  school_name:
+    - student.school_name
+    - student.school
+    - school_name
+    - school
+  college:
+    - student.college
+    - college
+  student_name:
+    - student.name
+    - student.student_name
+    - student_name
+    - author
+  student_id:
+    - student.student_id
+    - student.id
+    - student_id
+  major:
+    - student.major
+    - major
+  advisor:
+    - student.supervisor
+    - student.advisor
+    - advisor
+  advisor_title:
+    - student.advisor_title
+    - student.supervisor_title
+    - advisor_title
+  thesis_title:
+    - thesis.title
+    - thesis.topic
+    - title
+  keywords:
+    - thesis.keywords
+    - keywords
+  keywords_en:
+    - thesis.keywords_en
+    - keywords_en
+  abstract_cn:
+    - thesis.abstract
+    - thesis.abstract_cn
+    - abstract
+    - abstract_cn
+  abstract_en:
+    - thesis.abstract_en
+    - abstract_en
+  acknowledgement_text:
+    - thesis.acknowledgement
+    - thesis.acknowledgement_text
+    - acknowledgement
+heading_aliases:
+  abstract:
+    - 摘要
+    - 中文摘要
+  abstract_en:
+    - Abstract
+  keywords:
+    - 关键词
+    - 关键字
+  keywords_en:
+    - Keywords
+  acknowledgement:
+    - 谢辞
+    - 致谢
+  appendix:
+    - 附录
+  references:
+    - 参考文献

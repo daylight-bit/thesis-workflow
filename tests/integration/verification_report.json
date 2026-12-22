@@ -1,0 +1,87 @@
+{
+  "overall_result": "PASS",
+  "timestamp": "2026-04-06T18:20:15",
+  "tested_topic": "广西平陆运河沿线水土保持措施在水利工程建设中的应用研究",
+  "checks": [
+    {
+      "name": "startup_config_log",
+      "status": "PASS",
+      "details": "启动日志正确打印了 strict_references=True 与 reference_threshold=12。"
+    },
+    {
+      "name": "strict_references_gate",
+      "status": "PASS",
+      "details": "流程正确停在 references 阶段，qualified_count=8，last_error=真实参考文献不足: qualified=8, threshold=12, gap=4; 未匹配到题目专用上位词扩展计划，当前仍不足4篇",
+      "payload": {
+        "qualified_count": 8,
+        "last_error": "真实参考文献不足: qualified=8, threshold=12, gap=4; 未匹配到题目专用上位词扩展计划，当前仍不足4篇"
+      }
+    },
+    {
+      "name": "normal_full_pipeline",
+      "status": "PASS",
+      "details": "正常全流程完成，输出文件=2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究.docx，大小=51564 字节。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究.docx",
+        "thesis_size_bytes": 51564
+      }
+    },
+    {
+      "name": "local_abstract",
+      "status": "PASS",
+      "details": "摘要来源=local_rule，摘要长度=500，关键词数量=8。",
+      "payload": {
+        "abstract_source": "local_rule",
+        "abstract_length": 500,
+        "keyword_count": 8
+      }
+    },
+    {
+      "name": "word_structure",
+      "status": "PASS",
+      "details": "Word 自动结构验证通过：摘要长度=11591，一级标题=5，参考文献=13。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究.docx",
+        "abstract_length": 11591,
+        "chapter_count": 5,
+        "reference_count": 13,
+        "paragraph_count": 67,
+        "table_text_count": 8
+      }
+    },
+    {
+      "name": "summary_consistency",
+      "status": "PASS",
+      "details": "summary.json 一致性验证通过，qualified_count=13，文件大小=51564。",
+      "payload": {
+        "summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\logs\\广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_summary.json",
+        "qualified_count": 13,
+        "thesis_size_bytes": 51564
+      }
+    },
+    {
+      "name": "subsection_pipeline",
+      "status": "PASS",
+      "details": "章节产物中至少有 3 个章节，每章至少 2 个小节记录，且存在 local_fallback 标记。",
+      "payload": {
+        "绪论": 4,
+        "理论基础与文献综述": 4,
+        "现状与问题分析": 4
+      }
+    },
+    {
+      "name": "general_pipeline_trait",
+      "status": "PASS",
+      "details": "通用流水线验证通过，替换学生=自动验证学生、题目=西江流域中小河流治理工程运行机制优化研究 后仍能稳定完成。",
+      "payload": {
+        "student_name": "自动验证学生",
+        "topic": "西江流域中小河流治理工程运行机制优化研究",
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\自动验证学生\\AUTO2026001_自动验证学生_水利水电工程_西江流域中小河流治理工程运行机制优化研究.docx"
+      }
+    }
+  ],
+  "recommendations": [
+    "所有自动验证均已通过，可继续执行真实首跑。"
+  ],
+  "report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\tests\\integration\\verification_report.json"
+}

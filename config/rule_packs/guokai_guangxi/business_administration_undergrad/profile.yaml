@@ -1,0 +1,42 @@
+name: guokai_guangxi_business_administration_undergrad
+display_name: 国家开放大学广西分部工商管理本科论文
+school_name: 国家开放大学
+school_scope_key: guokai_guangxi
+school_scope_name: 国家开放大学广西分部
+school_scope_aliases:
+  - 国家开放大学广西学院
+  - 国家开放大学（广西）
+major_scope_key: business_administration
+major_scope_name: 工商管理
+major_scope_aliases:
+  - 工商管理专业
+discipline_category: 管理类
+degree_level: 本科
+document_type: thesis
+strict_scope_match: true
+thesis_render_mode: builder
+proposal_template_docx: proposal_template.docx
+thesis_template_docx: guokaida_template.docx
+thesis_template_name: guokaida_template.docx
+official_baseline_docx: assets/official/（非学位）国家开放大学本科毕业论文排版装订样式.docx
+body_reference_docx: guokai_reference_sample.docx
+toc_delivery_mode: static_sync
+thesis_college_default: 国家开放大学广西分部
+proposal_branch_default: ""
+proposal_learning_center_default: ""
+proposal_header_prefix: 市开放大学、学习中心
+proposal_header_template: "{prefix}: {branch}{center} 专业：{major}"
+toc_title: 目录
+toc_title_spaced: true
+toc_update_hint_enabled: false
+toc_entry_line_spacing_mode: exact
+toc_entry_line_spacing_exact_pt: 20.0
+abstract_title: 摘要
+abstract_title_spaced: true
+keywords_label: 关键词：
+references_title: 参考文献
+references_new_page: true
+thesis_required_sections:
+  - 绪论
+  - 结论
+

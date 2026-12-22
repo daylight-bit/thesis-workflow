@@ -1,0 +1,73 @@
+{
+  "passed": false,
+  "issue_count": 2,
+  "issues": [
+    {
+      "issue_type": "repetition",
+      "severity": "error",
+      "message": "检测到重复短语，说明叙述存在模板化倾向。",
+      "evidence": "改造工程的施:3; 造工程的施工:3"
+    },
+    {
+      "issue_type": "overlong_paragraph",
+      "severity": "error",
+      "message": "存在过长段落，超过锚点建议上限 260 字。",
+      "evidence": "农村公路连接乡镇、村庄、产业节点和公共服务设施，是县域交通体系的重要组成部分。与城市道路相比，农村公路提升改造项目通常具有点多线长、作业面分散、施工队伍配置不均衡和材料运输条件差异较大的特点。桂平市乡 | 国内关于公路工程质量管理的研究主要集中在施工过程控制、质量风险识别、信息化管理和监理机制等方面。已有研究普遍认为，质量问题往往不是单一技术错误造成，而是施工组织、人员责任、材料检验和信息反馈等因素共同 | 本文主要研究四个方面：一是梳理桂平市农村公路提升改造工程的施工质量管理场景；二是分析施工准备、材料设备、路基路面、排水设施和验收资料的控制要求；三是归纳责任衔接、过程检查、雨季施工和资料闭环等方面的管"
+    }
+  ],
+  "metrics": {
+    "paragraph_count": 24,
+    "average_paragraph_length": 388.71,
+    "transition_counts": {
+      "首先": 1,
+      "其次": 1,
+      "再次": 0,
+      "最后": 1,
+      "综上所述": 0,
+      "值得注意的是": 0,
+      "需要指出的是": 0,
+      "另外": 0,
+      "此外": 1,
+      "与此同时": 0,
+      "总体而言": 0,
+      "总体来看": 0
+    },
+    "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+    "anchor_average_paragraph_length": 149.33,
+    "protected_phrases": [
+      "农村公路",
+      "提升改造",
+      "施工质量",
+      "过程控制"
+    ],
+    "required_context_terms": [],
+    "redline_hits": [],
+    "ignored_term_like_repetitions": [
+      {
+        "phrase": "农村公路提升",
+        "count": 10
+      },
+      {
+        "phrase": "村公路提升改",
+        "count": 10
+      },
+      {
+        "phrase": "公路提升改造",
+        "count": 10
+      },
+      {
+        "phrase": "提升改造工程",
+        "count": 7
+      },
+      {
+        "phrase": "桂平市农村公",
+        "count": 6
+      }
+    ],
+    "external_linters": {
+      "zhlint": false,
+      "language_tool_python": false
+    }
+  },
+  "warning": "demo 模式保留样式问题，不影响演示稿生成"
+}

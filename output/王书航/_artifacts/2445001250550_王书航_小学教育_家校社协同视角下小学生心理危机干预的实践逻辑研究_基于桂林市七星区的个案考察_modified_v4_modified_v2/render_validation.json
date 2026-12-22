@@ -1,0 +1,6 @@
+{
+  "available": false,
+  "passed": true,
+  "message": "未检测到 Word/LibreOffice 渲染器，跳过空白页渲染校验。",
+  "page_metrics": []
+}

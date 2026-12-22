@@ -1,0 +1,68 @@
+enforce_required_sections: true
+required_sections:
+  - 绪论
+  - 结论
+build_status: material_baseline_pending_official_template
+formal_build_enabled: false
+
+min_reference_count: 12
+min_chapter_count: 5
+min_abstract_length: 300
+max_title_characters: 25
+min_keyword_count: 3
+max_keyword_count: 5
+min_body_characters: 8000
+max_body_characters: 9000
+min_source_evidence: 12
+forbid_reference_urls: true
+fallback_body_title: 正文
+
+accounting_content_policy:
+  require_named_entity: true
+  require_entity_in_body: true
+  require_financial_data_tables: true
+  require_table_units_and_years: true
+  require_table_source_lines: true
+  require_recent_five_year_data: true
+  preferred_year_span: 5
+  minimum_distinct_data_years: 4
+  minimum_latest_year_offset: -2
+  require_financial_analysis_method: true
+  allowed_financial_methods:
+    - 财务指标分析法
+    - 财务分析法
+    - 比率分析法
+    - 趋势分析法
+    - 比较分析法
+    - 案例分析法
+    - 文献研究法
+    - 营运资金分析法
+    - 杜邦分析法
+    - EVA分析法
+  original_data_methods:
+    - 问卷调查法
+    - 访谈法
+    - 调查分析法
+  prohibited_metric_terms:
+    资产负载率: 资产负债率
+    销售净利润: 销售净利率
+    应收账款（营业收入）: 应收账款/营业收入
+    研发投入（营业收入）: 研发投入/营业收入
+  require_reference_data_source: true
+  subject_alias_conflicts:
+    - aliases:
+        - 贝瑞和康
+        - 贝瑞基因
+        - 天兴仪表
+      relationship_terms:
+        - 借壳
+        - 更名
+        - 重组
+        - 前身
+        - 上市公司
+
+reference_diversity_policy:
+  min_distinct_issuers: 6
+  max_same_issuer_references: 3
+  max_same_publication_year_references: 5
+  min_academic_reference_count: 5

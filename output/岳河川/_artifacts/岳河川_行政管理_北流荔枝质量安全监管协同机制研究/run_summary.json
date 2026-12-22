@@ -1,0 +1,2607 @@
+{
+  "generation_mode": "auto",
+  "mode": "thesis",
+  "trellis_task_id": "20260720_045757_thesis_乡村振兴背景下特色农产品质量安全监管协同机制研究_以玉林市北流市荔枝产业为例",
+  "memory_hits": [],
+  "promoted_rule_ids": [],
+  "use_topic_lit_finder": false,
+  "school_profile": "guokai_guangxi_administration_undergrad",
+  "request_summary": {
+    "mode": "thesis",
+    "school_profile": "guokai_guangxi_administration_undergrad",
+    "task_id": "20260720_045757_thesis_乡村振兴背景下特色农产品质量安全监管协同机制研究_以玉林市北流市荔枝产业为例",
+    "memory_bucket": "guokai_guangxi__administration__thesis",
+    "source_docx": "",
+    "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\岳河川_行政管理_北流荔枝质量安全监管协同机制研究.docx",
+    "metadata": {
+      "school_name": "国家开放大学广西分部",
+      "branch_school": "国家开放大学广西分部",
+      "college": "国家开放大学广西分部",
+      "learning_center": "学习中心",
+      "student_name": "岳河川",
+      "student_id": "2545001202074",
+      "major": "行政管理",
+      "advisor": "",
+      "education_level": "本科",
+      "degree_type": "",
+      "is_degree": null,
+      "thesis_title": "乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例",
+      "keywords": [
+        "北流荔枝",
+        "农产品质量安全",
+        "协同监管",
+        "地理标志",
+        "乡村振兴"
+      ],
+      "keywords_en": [],
+      "abstract_cn": "",
+      "abstract_en": "",
+      "acknowledgement_text": "",
+      "advisor_title": "",
+      "quality_profile": "production",
+      "approval": {
+        "approved_title": "乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例",
+        "confirmed_at": "2026-07-20",
+        "confirmation_note": "用户已在本次 Codex 聊天明确确认正式题目与六章论文大纲。",
+        "approved_outline": [
+          "1:一绪论",
+          "2:一研究背景与问题提出",
+          "2:二研究目的与研究意义",
+          "2:三国内外研究现状",
+          "2:四研究内容与方法",
+          "1:二相关概念与理论基础北流荔枝质量安全协同监管的制度依据与分析框架",
+          "2:一荔枝产业链各环节的质量安全责任",
+          "2:二农业农村市场监管与属地政府的职责分工",
+          "2:三协同监管的分析维度",
+          "1:三现状与问题分析北流市荔枝产业质量安全监管的运行情况",
+          "2:一生产与采收环节的投入品标准化管理",
+          "2:二收购流通环节的检测准出与监管衔接",
+          "2:三部门联动风险排查与信息传递",
+          "1:四北流荔枝质量安全协同监管中的问题及成因",
+          "2:一生产端与流通端监管衔接不紧密",
+          "2:二跨部门信息共享和整改反馈不足",
+          "2:三小规模经营主体责任落实不均衡",
+          "2:四检测追溯与信用约束尚未形成闭环",
+          "1:五对策建议北流荔枝质量安全协同监管的优化路径",
+          "2:一建立覆盖产业链重点环节的协同监管清单",
+          "2:二完善风险分级联合抽检和结果共享流程",
+          "2:三强化收购主体责任追溯管理与技术服务",
+          "1:六结论",
+          "2:一研究结论",
+          "2:二研究不足与后续研究方向"
+        ]
+      },
+      "research_scope": {
+        "entity_name": "北流市",
+        "entity_type": "县级市特色农产品质量安全治理场景",
+        "location": "广西壮族自治区玉林市北流市",
+        "timeframe": "2018-2025",
+        "scope_source_urls": [
+          "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t1239343.shtml",
+          "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t4102137.shtml"
+        ]
+      },
+      "source_evidence": [
+        {
+          "title": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t1239343.shtml",
+          "claim": "北流荔枝农产品地理标志公共标识使用管理制度",
+          "claim_evidence_terms": [
+            "北流荔枝农产品地理标志公共标识使用管理制度"
+          ],
+          "body_anchor": "北流市已公开发布北流荔枝农产品地理标志公共标识使用管理制度，要求相关主体依规使用北流荔枝农产品地理标志公共标识[1]。",
+          "source_quote": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            1
+          ]
+        },
+        {
+          "title": "关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t4102137.shtml",
+          "claim": "成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室",
+          "claim_evidence_terms": [
+            "北流荔枝广西特色农产品优势区项目实施工作领导小组办公室"
+          ],
+          "body_anchor": "北流市农业农村局、财政局还曾就北流荔枝广西特色农产品优势区项目成立实施工作领导小组办公室[2]，表明产业项目推进需要部门协同和组织保障。",
+          "source_quote": "北流市农业农村局 北流市财政局关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            2
+          ]
+        },
+        {
+          "title": "关于同意成立北流市荔枝产业协会的批文",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/smzj/t11044804.shtml",
+          "claim": "同意成立北流市荔枝产业协会",
+          "claim_evidence_terms": [
+            "同意成立北流市荔枝产业协会"
+          ],
+          "body_anchor": "北流市民政局同意成立北流市荔枝产业协会，并明确其接受北流市农业农村局的业务指导和日常管理[3]，也为行业组织参与质量安全治理提供了公开可查的组织基础。",
+          "source_quote": "关于同意成立北流市荔枝产业协会的批文",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            3
+          ]
+        },
+        {
+          "title": "关于北流市大罗荔枝品改项目建议书的批复",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/xxgkml/zdjsxmpzhsslygk/xmpzjgxx/t13276474.shtml",
+          "claim": "北流市大罗荔枝品改项目建议书",
+          "claim_evidence_terms": [
+            "北流市大罗荔枝品改项目建议书"
+          ],
+          "body_anchor": "北流市发展改革部门对大罗荔枝品改项目建议书作出批复[4]，说明产业发展并非完全依赖分散主体自发行动。",
+          "source_quote": "关于北流市大罗荔枝品改项目建议书的批复",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            4
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "农民专业合作社和农产品行业协会应当及时为其成员提供生产技术服务",
+          "claim_evidence_terms": [
+            "农产品行业协会",
+            "生产技术服务"
+          ],
+          "body_anchor": "农产品质量安全法也要求农民专业合作社和行业协会及时为成员提供生产技术服务，建立质量安全管理制度并加强自律管理[5]。",
+          "source_quote": "农民专业合作社和农产品行业协会等应当及时为其成员提供生产技术服务，建立农产品质量安全管理制度，健全农产品质量安全控制体系，加强自律管理。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            5
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "加强对农产品生产经营者的培训和指导",
+          "claim_evidence_terms": [
+            "培训和指导"
+          ],
+          "body_anchor": "法律要求县级农业农村主管部门根据本地实际制定生产技术要求和操作规程，并加强培训和指导[6]。",
+          "source_quote": "县级以上地方人民政府农业农村主管部门应当根据本地区的实际情况，制定保障农产品质量安全的生产技术要求和操作规程，并加强对农产品生产经营者的培训和指导。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            6
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "农产品生产企业农民专业合作社农业社会化服务组织应当建立农产品生产记录",
+          "claim_evidence_terms": [
+            "建立农产品生产记录"
+          ],
+          "body_anchor": "农产品质量安全法要求生产企业、农民专业合作社和农业社会化服务组织建立生产记录，如实记载农业投入品、病虫害防治和收获日期等事项[7]。",
+          "source_quote": "农产品生产企业、农民专业合作社、农业社会化服务组织应当建立农产品生产记录，如实记载下列事项",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            7
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "销售的农产品应当符合农产品质量安全标准",
+          "claim_evidence_terms": [
+            "销售的农产品应当符合农产品质量安全标准"
+          ],
+          "body_anchor": "法律明确销售的农产品应当符合质量安全标准，生产企业和农民专业合作社应当依照质量安全控制要求自行或委托检测，不合格产品不得销售[8]。",
+          "source_quote": "销售的农产品应当符合农产品质量安全标准。农产品生产企业、农民专业合作社应当根据质量安全控制要求自行或者委托检测机构对农产品质量安全进行检测",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            8
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "从事农产品收购的单位或者个人应当按照规定收取保存承诺达标合格证",
+          "claim_evidence_terms": [
+            "收取、保存承诺达标合格证"
+          ],
+          "body_anchor": "法律规定从事农产品收购的单位或者个人应当按规定收取、保存承诺达标合格证或者其他质量安全合格证明；对混装或分装后销售的，还应按规定开具相应证明[9]。",
+          "source_quote": "从事农产品收购的单位或者个人应当按照规定收取、保存承诺达标合格证或者其他质量安全合格证明",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            9
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "建立农产品质量安全追溯协作机制",
+          "claim_evidence_terms": [
+            "追溯协作机制"
+          ],
+          "body_anchor": "法律规定国家对列入目录的农产品实施追溯管理，并要求农业农村主管部门会同市场监管等部门建立追溯协作机制[10]；同时要求加强农产品质量安全信用体系建设，建立生产经营者信用记录并推进信用信息应用[12]。",
+          "source_quote": "国务院农业农村主管部门应当会同国务院市场监督管理等部门建立农产品质量安全追溯协作机制。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            10
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "建立健全农产品质量安全全程监督管理协作机制",
+          "claim_evidence_terms": [
+            "全程监督管理协作机制"
+          ],
+          "body_anchor": "现行法律已经对这一分工提出了协作要求。法律规定县级以上人民政府农业农村主管部门和市场监督管理等部门应当建立健全农产品质量安全全程监督管理协作机制，并在收购、储存、运输环节加强协调配合和执法衔接，及时通报和共享监督管理信息[11]。",
+          "source_quote": "县级以上人民政府农业农村主管部门和市场监督管理等部门应当建立健全农产品质量安全全程监督管理协作机制，确保农产品从生产到消费各环节的质量安全。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            11
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "加强农产品质量安全信用体系建设",
+          "claim_evidence_terms": [
+            "质量安全信用体系建设"
+          ],
+          "body_anchor": "法律规定国家对列入目录的农产品实施追溯管理，并要求农业农村主管部门会同市场监管等部门建立追溯协作机制[10]；同时要求加强农产品质量安全信用体系建设，建立生产经营者信用记录并推进信用信息应用[12]。",
+          "source_quote": "县级以上人民政府农业农村等部门应当加强农产品质量安全信用体系建设，建立农产品生产经营者信用记录，记载行政处罚等信息，推进农产品质量安全信用信息的应用和管理。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            12
+          ]
+        }
+      ]
+    },
+    "content": {
+      "body_section_titles": [
+        "一、绪论",
+        "二、相关概念与理论基础：北流荔枝质量安全协同监管的制度依据与分析框架",
+        "三、现状与问题分析：北流市荔枝产业质量安全监管的运行情况",
+        "四、北流荔枝质量安全协同监管中的问题及成因",
+        "五、对策建议：北流荔枝质量安全协同监管的优化路径",
+        "六、结论"
+      ]
+    },
+    "references": [
+      "[1] 北流市农业农村局. 北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知[EB/OL]. 北流市人民政府门户网站.",
+      "[2] 北流市农业农村局, 北流市财政局. 关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知[EB/OL]. 北流市人民政府门户网站.",
+      "[3] 北流市民政局. 关于同意成立北流市荔枝产业协会的批文[EB/OL]. 北流市人民政府门户网站.",
+      "[4] 北流市发展和改革局. 关于大罗荔枝品改项目建议书的批复[EB/OL]. 北流市人民政府门户网站.",
+      "[5] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：行业协会与自律管理条款[EB/OL]. 中国人大网.",
+      "[6] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：生产技术要求与培训指导条款[EB/OL]. 中国人大网.",
+      "[7] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：生产记录条款[EB/OL]. 中国人大网.",
+      "[8] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：销售、储存与运输条款[EB/OL]. 中国人大网.",
+      "[9] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：承诺达标合格证与收购条款[EB/OL]. 中国人大网.",
+      "[10] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：风险分级与追溯协作条款[EB/OL]. 中国人大网.",
+      "[11] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：部门协作与执法衔接条款[EB/OL]. 中国人大网.",
+      "[12] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：质量安全信用体系条款[EB/OL]. 中国人大网."
+    ],
+    "revision_instructions": [],
+    "rule_pack_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad",
+    "content_source_path": "F:\\CodexData\\Workspaces\\yue_hechuan_litchi_thesis\\content.md",
+    "rewrite_policy": {
+      "mode": "off",
+      "style_anchor_count": 1
+    },
+    "import_options": {
+      "source_type": "md",
+      "strict_scope": true
+    },
+    "truth_sources": {
+      "school_profile": "guokai_guangxi_administration_undergrad",
+      "official_template_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "source_docx": "F:\\CodexData\\Workspaces\\yue_hechuan_litchi_thesis\\content.md",
+      "proposal_docx_path": "",
+      "mentor_instructions": [],
+      "expected_output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\岳河川_行政管理_北流荔枝质量安全监管协同机制研究.docx",
+      "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+      "official_baseline_signature": {
+        "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "table_count": 1,
+        "section_count": 4,
+        "toc_field_count": 14,
+        "page_number_field_count": 5,
+        "has_reference_page_break_before_title": true,
+        "first_table_shape": [
+          1,
+          6
+        ],
+        "first_table_texts": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "cover_table_key_labels": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "front_matter_titles": [
+          "目录",
+          "摘要",
+          "参考文献"
+        ],
+        "front_matter_positions": {
+          "目录": 0,
+          "摘要": 18,
+          "参考文献": 34
+        },
+        "section_page_number_formats": [
+          "",
+          "lowerRoman",
+          "",
+          ""
+        ],
+        "section_page_number_starts": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "section_layouts": [
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.54,
+            "bottom_margin_cm": 2.54,
+            "left_margin_cm": 3.17,
+            "right_margin_cm": 3.17,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 1.75
+          }
+        ],
+        "heading_titles": [
+          "目录",
+          "摘要",
+          "一、",
+          "（一）",
+          "二、",
+          "（一）",
+          "1.1 4级标题",
+          "参考文献"
+        ]
+      },
+      "runtime_template_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "runtime_template_signature": {
+        "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "table_count": 1,
+        "section_count": 4,
+        "toc_field_count": 14,
+        "page_number_field_count": 5,
+        "has_reference_page_break_before_title": true,
+        "first_table_shape": [
+          1,
+          6
+        ],
+        "first_table_texts": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "cover_table_key_labels": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "front_matter_titles": [
+          "目录",
+          "摘要",
+          "参考文献"
+        ],
+        "front_matter_positions": {
+          "目录": 0,
+          "摘要": 18,
+          "参考文献": 34
+        },
+        "section_page_number_formats": [
+          "",
+          "lowerRoman",
+          "",
+          ""
+        ],
+        "section_page_number_starts": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "section_layouts": [
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.54,
+            "bottom_margin_cm": 2.54,
+            "left_margin_cm": 3.17,
+            "right_margin_cm": 3.17,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 1.75
+          }
+        ],
+        "heading_titles": [
+          "目录",
+          "摘要",
+          "一、",
+          "（一）",
+          "二、",
+          "（一）",
+          "1.1 4级标题",
+          "参考文献"
+        ]
+      },
+      "official_template_baseline_check": true,
+      "official_template_baseline_mismatches": [],
+      "writing_spec_docx": "F:\\xwechat_files\\wxid_4l2l13085fgc22_96f6\\msg\\file\\2026-04\\附件4：国家开放大学非学位毕业论文（设计）写作规范.docx",
+      "writing_spec_available": true,
+      "writing_spec_sha256": "d14ed997a8a3ab0dd994d000f8dfb4e45c07ebc2aea1a3e96368075ea7d610a4",
+      "writing_spec_mode": "writing_citation_reference_rules",
+      "metadata_path": "F:\\CodexData\\Workspaces\\yue_hechuan_litchi_thesis\\metadata.json",
+      "rule_pack_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad"
+    },
+    "preloaded_rule_refs": []
+  },
+  "stage_summary": {
+    "build_final_document": {
+      "status": "success",
+      "elapsed_sec": 43.624
+    },
+    "rule_pack": {
+      "status": "success",
+      "profile_name": "guokai_guangxi_administration_undergrad"
+    },
+    "import": {
+      "status": "success",
+      "source_type": "md"
+    },
+    "rewrite": {
+      "status": "success",
+      "mode": "off"
+    },
+    "document": {
+      "status": "success",
+      "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\岳河川_行政管理_北流荔枝质量安全监管协同机制研究.docx"
+    },
+    "finalize_deliverable": {
+      "status": "success",
+      "report": {
+        "available": true,
+        "toc_sync": {
+          "available": true,
+          "entries": [
+            {
+              "title": "一、绪论",
+              "normalized_title": "绪论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "（一）研究背景与问题提出",
+              "normalized_title": "研究背景与问题提出",
+              "level": 2,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "（二）研究目的与研究意义",
+              "normalized_title": "研究目的与研究意义",
+              "level": 2,
+              "page_number": 2,
+              "page_label": "2"
+            },
+            {
+              "title": "（三）国内外研究现状",
+              "normalized_title": "国内外研究现状",
+              "level": 2,
+              "page_number": 3,
+              "page_label": "3"
+            },
+            {
+              "title": "（四）研究内容与方法",
+              "normalized_title": "研究内容与方法",
+              "level": 2,
+              "page_number": 4,
+              "page_label": "4"
+            },
+            {
+              "title": "二、相关概念与理论基础：北流荔枝质量安全协同监管的制度依据与分析框架",
+              "normalized_title": "相关概念与理论基础：北流荔枝质量安全协同监管的制度依据与分析框架",
+              "level": 1,
+              "page_number": 5,
+              "page_label": "5"
+            },
+            {
+              "title": "（一）荔枝产业链各环节的质量安全责任",
+              "normalized_title": "荔枝产业链各环节的质量安全责任",
+              "level": 2,
+              "page_number": 5,
+              "page_label": "5"
+            },
+            {
+              "title": "（二）农业农村、市场监管与属地政府的职责分工",
+              "normalized_title": "农业农村、市场监管与属地政府的职责分工",
+              "level": 2,
+              "page_number": 7,
+              "page_label": "7"
+            },
+            {
+              "title": "（三）协同监管的分析维度",
+              "normalized_title": "协同监管的分析维度",
+              "level": 2,
+              "page_number": 8,
+              "page_label": "8"
+            },
+            {
+              "title": "三、现状与问题分析：北流市荔枝产业质量安全监管的运行情况",
+              "normalized_title": "现状与问题分析：北流市荔枝产业质量安全监管的运行情况",
+              "level": 1,
+              "page_number": 9,
+              "page_label": "9"
+            },
+            {
+              "title": "（一）生产与采收环节的投入品、标准化管理",
+              "normalized_title": "生产与采收环节的投入品、标准化管理",
+              "level": 2,
+              "page_number": 9,
+              "page_label": "9"
+            },
+            {
+              "title": "（二）收购流通环节的检测、准出与监管衔接",
+              "normalized_title": "收购流通环节的检测、准出与监管衔接",
+              "level": 2,
+              "page_number": 11,
+              "page_label": "11"
+            },
+            {
+              "title": "（三）部门联动、风险排查与信息传递",
+              "normalized_title": "部门联动、风险排查与信息传递",
+              "level": 2,
+              "page_number": 12,
+              "page_label": "12"
+            },
+            {
+              "title": "四、北流荔枝质量安全协同监管中的问题及成因",
+              "normalized_title": "北流荔枝质量安全协同监管中的问题及成因",
+              "level": 1,
+              "page_number": 14,
+              "page_label": "14"
+            },
+            {
+              "title": "（一）生产端与流通端监管衔接不紧密",
+              "normalized_title": "生产端与流通端监管衔接不紧密",
+              "level": 2,
+              "page_number": 14,
+              "page_label": "14"
+            },
+            {
+              "title": "（二）跨部门信息共享和整改反馈不足",
+              "normalized_title": "跨部门信息共享和整改反馈不足",
+              "level": 2,
+              "page_number": 15,
+              "page_label": "15"
+            },
+            {
+              "title": "（三）小规模经营主体责任落实不均衡",
+              "normalized_title": "小规模经营主体责任落实不均衡",
+              "level": 2,
+              "page_number": 16,
+              "page_label": "16"
+            },
+            {
+              "title": "（四）检测、追溯与信用约束尚未形成闭环",
+              "normalized_title": "检测、追溯与信用约束尚未形成闭环",
+              "level": 2,
+              "page_number": 16,
+              "page_label": "16"
+            },
+            {
+              "title": "五、对策建议：北流荔枝质量安全协同监管的优化路径",
+              "normalized_title": "对策建议：北流荔枝质量安全协同监管的优化路径",
+              "level": 1,
+              "page_number": 18,
+              "page_label": "18"
+            },
+            {
+              "title": "（一）建立覆盖产业链重点环节的协同监管清单",
+              "normalized_title": "建立覆盖产业链重点环节的协同监管清单",
+              "level": 2,
+              "page_number": 18,
+              "page_label": "18"
+            },
+            {
+              "title": "（二）完善风险分级、联合抽检和结果共享流程",
+              "normalized_title": "完善风险分级、联合抽检和结果共享流程",
+              "level": 2,
+              "page_number": 19,
+              "page_label": "19"
+            },
+            {
+              "title": "（三）强化收购主体责任、追溯管理与技术服务",
+              "normalized_title": "强化收购主体责任、追溯管理与技术服务",
+              "level": 2,
+              "page_number": 20,
+              "page_label": "20"
+            },
+            {
+              "title": "六、结论",
+              "normalized_title": "结论",
+              "level": 1,
+              "page_number": 20,
+              "page_label": "20"
+            },
+            {
+              "title": "（一）研究结论",
+              "normalized_title": "研究结论",
+              "level": 2,
+              "page_number": 22,
+              "page_label": "22"
+            },
+            {
+              "title": "（二）研究不足与后续研究方向",
+              "normalized_title": "研究不足与后续研究方向",
+              "level": 2,
+              "page_number": 22,
+              "page_label": "22"
+            },
+            {
+              "title": "参考文献",
+              "normalized_title": "参考文献",
+              "level": 1,
+              "page_number": 24,
+              "page_label": "24"
+            }
+          ],
+          "body_start_page_number": 1,
+          "included_front_matter_titles_in_toc": []
+        },
+        "toc_rewrite": {
+          "available": true,
+          "entry_count": 26
+        },
+        "toc_visible_check": {
+          "available": true,
+          "passed": true,
+          "expected_entry_count": 26,
+          "visible_entry_count": 26,
+          "mismatches": [],
+          "expected_entries": [
+            {
+              "title": "一、绪论",
+              "normalized_title": "绪论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "（一）研究背景与问题提出",
+              "normalized_title": "研究背景与问题提出",
+              "level": 2,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "（二）研究目的与研究意义",
+              "normalized_title": "研究目的与研究意义",
+              "level": 2,
+              "page_number": 2,
+              "page_label": "2"
+            },
+            {
+              "title": "（三）国内外研究现状",
+              "normalized_title": "国内外研究现状",
+              "level": 2,
+              "page_number": 3,
+              "page_label": "3"
+            },
+            {
+              "title": "（四）研究内容与方法",
+              "normalized_title": "研究内容与方法",
+              "level": 2,
+              "page_number": 4,
+              "page_label": "4"
+            },
+            {
+              "title": "二、相关概念与理论基础：北流荔枝质量安全协同监管的制度依据与分析框架",
+              "normalized_title": "相关概念与理论基础：北流荔枝质量安全协同监管的制度依据与分析框架",
+              "level": 1,
+              "page_number": 5,
+              "page_label": "5"
+            },
+            {
+              "title": "（一）荔枝产业链各环节的质量安全责任",
+              "normalized_title": "荔枝产业链各环节的质量安全责任",
+              "level": 2,
+              "page_number": 5,
+              "page_label": "5"
+            },
+            {
+              "title": "（二）农业农村、市场监管与属地政府的职责分工",
+              "normalized_title": "农业农村、市场监管与属地政府的职责分工",
+              "level": 2,
+              "page_number": 7,
+              "page_label": "7"
+            },
+            {
+              "title": "（三）协同监管的分析维度",
+              "normalized_title": "协同监管的分析维度",
+              "level": 2,
+              "page_number": 8,
+              "page_label": "8"
+            },
+            {
+              "title": "三、现状与问题分析：北流市荔枝产业质量安全监管的运行情况",
+              "normalized_title": "现状与问题分析：北流市荔枝产业质量安全监管的运行情况",
+              "level": 1,
+              "page_number": 9,
+              "page_label": "9"
+            },
+            {
+              "title": "（一）生产与采收环节的投入品、标准化管理",
+              "normalized_title": "生产与采收环节的投入品、标准化管理",
+              "level": 2,
+              "page_number": 9,
+              "page_label": "9"
+            },
+            {
+              "title": "（二）收购流通环节的检测、准出与监管衔接",
+              "normalized_title": "收购流通环节的检测、准出与监管衔接",
+              "level": 2,
+              "page_number": 11,
+              "page_label": "11"
+            },
+            {
+              "title": "（三）部门联动、风险排查与信息传递",
+              "normalized_title": "部门联动、风险排查与信息传递",
+              "level": 2,
+              "page_number": 12,
+              "page_label": "12"
+            },
+            {
+              "title": "四、北流荔枝质量安全协同监管中的问题及成因",
+              "normalized_title": "北流荔枝质量安全协同监管中的问题及成因",
+              "level": 1,
+              "page_number": 14,
+              "page_label": "14"
+            },
+            {
+              "title": "（一）生产端与流通端监管衔接不紧密",
+              "normalized_title": "生产端与流通端监管衔接不紧密",
+              "level": 2,
+              "page_number": 14,
+              "page_label": "14"
+            },
+            {
+              "title": "（二）跨部门信息共享和整改反馈不足",
+              "normalized_title": "跨部门信息共享和整改反馈不足",
+              "level": 2,
+              "page_number": 15,
+              "page_label": "15"
+            },
+            {
+              "title": "（三）小规模经营主体责任落实不均衡",
+              "normalized_title": "小规模经营主体责任落实不均衡",
+              "level": 2,
+              "page_number": 16,
+              "page_label": "16"
+            },
+            {
+              "title": "（四）检测、追溯与信用约束尚未形成闭环",
+              "normalized_title": "检测、追溯与信用约束尚未形成闭环",
+              "level": 2,
+              "page_number": 16,
+              "page_label": "16"
+            },
+            {
+              "title": "五、对策建议：北流荔枝质量安全协同监管的优化路径",
+              "normalized_title": "对策建议：北流荔枝质量安全协同监管的优化路径",
+              "level": 1,
+              "page_number": 18,
+              "page_label": "18"
+            },
+            {
+              "title": "（一）建立覆盖产业链重点环节的协同监管清单",
+              "normalized_title": "建立覆盖产业链重点环节的协同监管清单",
+              "level": 2,
+              "page_number": 18,
+              "page_label": "18"
+            },
+            {
+              "title": "（二）完善风险分级、联合抽检和结果共享流程",
+              "normalized_title": "完善风险分级、联合抽检和结果共享流程",
+              "level": 2,
+              "page_number": 19,
+              "page_label": "19"
+            },
+            {
+              "title": "（三）强化收购主体责任、追溯管理与技术服务",
+              "normalized_title": "强化收购主体责任、追溯管理与技术服务",
+              "level": 2,
+              "page_number": 20,
+              "page_label": "20"
+            },
+            {
+              "title": "六、结论",
+              "normalized_title": "结论",
+              "level": 1,
+              "page_number": 20,
+              "page_label": "20"
+            },
+            {
+              "title": "（一）研究结论",
+              "normalized_title": "研究结论",
+              "level": 2,
+              "page_number": 22,
+              "page_label": "22"
+            },
+            {
+              "title": "（二）研究不足与后续研究方向",
+              "normalized_title": "研究不足与后续研究方向",
+              "level": 2,
+              "page_number": 22,
+              "page_label": "22"
+            },
+            {
+              "title": "参考文献",
+              "normalized_title": "参考文献",
+              "level": 1,
+              "page_number": 24,
+              "page_label": "24"
+            }
+          ],
+          "visible_entries": [
+            {
+              "title": "一、绪论",
+              "normalized_title": "绪论",
+              "level": 1,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "（一）研究背景与问题提出",
+              "normalized_title": "研究背景与问题提出",
+              "level": 2,
+              "page_number": 1,
+              "page_label": "1"
+            },
+            {
+              "title": "（二）研究目的与研究意义",
+              "normalized_title": "研究目的与研究意义",
+              "level": 2,
+              "page_number": 2,
+              "page_label": "2"
+            },
+            {
+              "title": "（三）国内外研究现状",
+              "normalized_title": "国内外研究现状",
+              "level": 2,
+              "page_number": 3,
+              "page_label": "3"
+            },
+            {
+              "title": "（四）研究内容与方法",
+              "normalized_title": "研究内容与方法",
+              "level": 2,
+              "page_number": 4,
+              "page_label": "4"
+            },
+            {
+              "title": "二、相关概念与理论基础：北流荔枝质量安全协同监管的制度依据与分析框架",
+              "normalized_title": "相关概念与理论基础：北流荔枝质量安全协同监管的制度依据与分析框架",
+              "level": 1,
+              "page_number": 5,
+              "page_label": "5"
+            },
+            {
+              "title": "（一）荔枝产业链各环节的质量安全责任",
+              "normalized_title": "荔枝产业链各环节的质量安全责任",
+              "level": 2,
+              "page_number": 5,
+              "page_label": "5"
+            },
+            {
+              "title": "（二）农业农村、市场监管与属地政府的职责分工",
+              "normalized_title": "农业农村、市场监管与属地政府的职责分工",
+              "level": 2,
+              "page_number": 7,
+              "page_label": "7"
+            },
+            {
+              "title": "（三）协同监管的分析维度",
+              "normalized_title": "协同监管的分析维度",
+              "level": 2,
+              "page_number": 8,
+              "page_label": "8"
+            },
+            {
+              "title": "三、现状与问题分析：北流市荔枝产业质量安全监管的运行情况",
+              "normalized_title": "现状与问题分析：北流市荔枝产业质量安全监管的运行情况",
+              "level": 1,
+              "page_number": 9,
+              "page_label": "9"
+            },
+            {
+              "title": "（一）生产与采收环节的投入品、标准化管理",
+              "normalized_title": "生产与采收环节的投入品、标准化管理",
+              "level": 2,
+              "page_number": 9,
+              "page_label": "9"
+            },
+            {
+              "title": "（二）收购流通环节的检测、准出与监管衔接",
+              "normalized_title": "收购流通环节的检测、准出与监管衔接",
+              "level": 2,
+              "page_number": 11,
+              "page_label": "11"
+            },
+            {
+              "title": "（三）部门联动、风险排查与信息传递",
+              "normalized_title": "部门联动、风险排查与信息传递",
+              "level": 2,
+              "page_number": 12,
+              "page_label": "12"
+            },
+            {
+              "title": "四、北流荔枝质量安全协同监管中的问题及成因",
+              "normalized_title": "北流荔枝质量安全协同监管中的问题及成因",
+              "level": 1,
+              "page_number": 14,
+              "page_label": "14"
+            },
+            {
+              "title": "（一）生产端与流通端监管衔接不紧密",
+              "normalized_title": "生产端与流通端监管衔接不紧密",
+              "level": 2,
+              "page_number": 14,
+              "page_label": "14"
+            },
+            {
+              "title": "（二）跨部门信息共享和整改反馈不足",
+              "normalized_title": "跨部门信息共享和整改反馈不足",
+              "level": 2,
+              "page_number": 15,
+              "page_label": "15"
+            },
+            {
+              "title": "（三）小规模经营主体责任落实不均衡",
+              "normalized_title": "小规模经营主体责任落实不均衡",
+              "level": 2,
+              "page_number": 16,
+              "page_label": "16"
+            },
+            {
+              "title": "（四）检测、追溯与信用约束尚未形成闭环",
+              "normalized_title": "检测、追溯与信用约束尚未形成闭环",
+              "level": 2,
+              "page_number": 16,
+              "page_label": "16"
+            },
+            {
+              "title": "五、对策建议：北流荔枝质量安全协同监管的优化路径",
+              "normalized_title": "对策建议：北流荔枝质量安全协同监管的优化路径",
+              "level": 1,
+              "page_number": 18,
+              "page_label": "18"
+            },
+            {
+              "title": "（一）建立覆盖产业链重点环节的协同监管清单",
+              "normalized_title": "建立覆盖产业链重点环节的协同监管清单",
+              "level": 2,
+              "page_number": 18,
+              "page_label": "18"
+            },
+            {
+              "title": "（二）完善风险分级、联合抽检和结果共享流程",
+              "normalized_title": "完善风险分级、联合抽检和结果共享流程",
+              "level": 2,
+              "page_number": 19,
+              "page_label": "19"
+            },
+            {
+              "title": "（三）强化收购主体责任、追溯管理与技术服务",
+              "normalized_title": "强化收购主体责任、追溯管理与技术服务",
+              "level": 2,
+              "page_number": 20,
+              "page_label": "20"
+            },
+            {
+              "title": "六、结论",
+              "normalized_title": "结论",
+              "level": 1,
+              "page_number": 20,
+              "page_label": "20"
+            },
+            {
+              "title": "（一）研究结论",
+              "normalized_title": "研究结论",
+              "level": 2,
+              "page_number": 22,
+              "page_label": "22"
+            },
+            {
+              "title": "（二）研究不足与后续研究方向",
+              "normalized_title": "研究不足与后续研究方向",
+              "level": 2,
+              "page_number": 22,
+              "page_label": "22"
+            },
+            {
+              "title": "参考文献",
+              "normalized_title": "参考文献",
+              "level": 1,
+              "page_number": 24,
+              "page_label": "24"
+            }
+          ]
+        },
+        "front_matter_cleanup": {
+          "available": true,
+          "removed_paragraph_count": 1,
+          "page_break_before_set": true
+        },
+        "citation_seed": {
+          "available": true,
+          "seeded": false,
+          "reason": "disabled_for_production"
+        },
+        "citation_density_rewrite": {
+          "available": true,
+          "changed_paragraph_count": 1
+        },
+        "reference_order_normalization": {
+          "available": true,
+          "changed_body_paragraph_count": 0,
+          "changed_reference_count": 0,
+          "reason": "disabled_for_production"
+        },
+        "heading_bridge_rewrite": {
+          "available": true,
+          "inserted_paragraph_count": 0,
+          "replaced_paragraph_count": 0,
+          "override_count": 0
+        },
+        "page_number_normalization": {
+          "available": true,
+          "changed_section_count": 1,
+          "changed_section_indexes": [
+            2
+          ],
+          "toc_present": true,
+          "abstract_present": true,
+          "first_front_matter_index": 1,
+          "body_section_index": 2,
+          "section_page_number_types": [
+            {
+              "format": "",
+              "start": null
+            },
+            {
+              "format": "upperRoman",
+              "start": 1
+            },
+            {
+              "format": "decimal",
+              "start": 1
+            }
+          ]
+        },
+        "proposal_alignment": {
+          "available": false,
+          "passed": true,
+          "message": "未检测到对应开题报告，跳过开题一致性校验。"
+        },
+        "static_toc_enabled": true,
+        "included_front_matter_titles_in_toc": [],
+        "phase_timings": {
+          "word_fields_pre_finalize_sec": 7.852,
+          "word_fields_post_citation_normalization_sec": 7.882,
+          "word_fields_post_toc_rewrite_sec": 6.984,
+          "finalize_deliverable_sec": 26.844
+        },
+        "word_field_updates": [
+          {
+            "available": true,
+            "success": true,
+            "backend": "word_com",
+            "message": "Word 字段更新完成。",
+            "elapsed_sec": 7.852,
+            "timed_out_stage": "",
+            "phase_timings": {
+              "word_fields_update_sec": 7.852
+            },
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "returncode": 0,
+            "stage": "word_fields_pre_finalize"
+          },
+          {
+            "available": true,
+            "success": true,
+            "backend": "word_com",
+            "message": "Word 字段更新完成。",
+            "elapsed_sec": 7.882,
+            "timed_out_stage": "",
+            "phase_timings": {
+              "word_fields_update_sec": 7.882
+            },
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "returncode": 0,
+            "stage": "word_fields_post_citation_normalization"
+          },
+          {
+            "available": true,
+            "success": true,
+            "backend": "word_com",
+            "message": "Word 字段更新完成。",
+            "elapsed_sec": 6.984,
+            "timed_out_stage": "",
+            "phase_timings": {
+              "word_fields_update_sec": 6.984
+            },
+            "cleanup": {
+              "before_count": 0,
+              "after_count": 0,
+              "new_process_count": 0,
+              "new_processes": [],
+              "terminated_pids": [],
+              "failed_pids": [],
+              "clean": true
+            },
+            "returncode": 0,
+            "stage": "word_fields_post_toc_rewrite"
+          }
+        ]
+      }
+    },
+    "verification": {
+      "status": "failed",
+      "overall_result": "FAIL"
+    }
+  },
+  "reference_summary": {
+    "total_count": 12,
+    "recent_ratio": 0.0
+  },
+  "style_lint": {
+    "passed": true,
+    "issues": [],
+    "override_reason": "核心术语重复不作为阻断条件"
+  },
+  "layout_template": {
+    "layout_template_source": "guokaida_template.docx",
+    "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+    "layout_template_mode": "official_builder",
+    "runtime_template_name": "guokaida_template.docx",
+    "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "legacy_reference_sample_used": false,
+    "toc_delivery_mode": "static_sync",
+    "template_version": "official-v1",
+    "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+    "official_baseline_signature": {
+      "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "runtime_template_signature": {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "official_template_baseline_check": true,
+    "official_template_baseline_mismatches": []
+  },
+  "layout_template_source": "guokaida_template.docx",
+  "layout_template_mode": "official_builder",
+  "legacy_reference_sample_used": false,
+  "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+  "official_baseline_signature": {
+    "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+    "table_count": 1,
+    "section_count": 4,
+    "toc_field_count": 14,
+    "page_number_field_count": 5,
+    "has_reference_page_break_before_title": true,
+    "first_table_shape": [
+      1,
+      6
+    ],
+    "first_table_texts": [
+      "国家开放大学 / 本科毕业论文",
+      "题目"
+    ],
+    "cover_table_key_labels": [
+      "国家开放大学 / 本科毕业论文",
+      "题目"
+    ],
+    "front_matter_titles": [
+      "目录",
+      "摘要",
+      "参考文献"
+    ],
+    "front_matter_positions": {
+      "目录": 0,
+      "摘要": 18,
+      "参考文献": 34
+    },
+    "section_page_number_formats": [
+      "",
+      "lowerRoman",
+      "",
+      ""
+    ],
+    "section_page_number_starts": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "section_layouts": [
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.54,
+        "bottom_margin_cm": 2.54,
+        "left_margin_cm": 3.17,
+        "right_margin_cm": 3.17,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 1.75
+      }
+    ],
+    "heading_titles": [
+      "目录",
+      "摘要",
+      "一、",
+      "（一）",
+      "二、",
+      "（一）",
+      "1.1 4级标题",
+      "参考文献"
+    ]
+  },
+  "runtime_template_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+  "runtime_template_signature": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "table_count": 1,
+    "section_count": 4,
+    "toc_field_count": 14,
+    "page_number_field_count": 5,
+    "has_reference_page_break_before_title": true,
+    "first_table_shape": [
+      1,
+      6
+    ],
+    "first_table_texts": [
+      "国家开放大学 / 本科毕业论文",
+      "题目"
+    ],
+    "cover_table_key_labels": [
+      "国家开放大学 / 本科毕业论文",
+      "题目"
+    ],
+    "front_matter_titles": [
+      "目录",
+      "摘要",
+      "参考文献"
+    ],
+    "front_matter_positions": {
+      "目录": 0,
+      "摘要": 18,
+      "参考文献": 34
+    },
+    "section_page_number_formats": [
+      "",
+      "lowerRoman",
+      "",
+      ""
+    ],
+    "section_page_number_starts": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "section_layouts": [
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.5,
+        "bottom_margin_cm": 2.0,
+        "left_margin_cm": 2.8,
+        "right_margin_cm": 2.0,
+        "header_distance_cm": 1.6,
+        "footer_distance_cm": 1.5
+      },
+      {
+        "top_margin_cm": 2.54,
+        "bottom_margin_cm": 2.54,
+        "left_margin_cm": 3.17,
+        "right_margin_cm": 3.17,
+        "header_distance_cm": 1.5,
+        "footer_distance_cm": 1.75
+      }
+    ],
+    "heading_titles": [
+      "目录",
+      "摘要",
+      "一、",
+      "（一）",
+      "二、",
+      "（一）",
+      "1.1 4级标题",
+      "参考文献"
+    ]
+  },
+  "official_template_baseline_check": true,
+  "official_template_baseline_mismatches": [],
+  "writing_spec_docx": "F:\\xwechat_files\\wxid_4l2l13085fgc22_96f6\\msg\\file\\2026-04\\附件4：国家开放大学非学位毕业论文（设计）写作规范.docx",
+  "writing_spec_sha256": "d14ed997a8a3ab0dd994d000f8dfb4e45c07ebc2aea1a3e96368075ea7d610a4",
+  "writing_spec_available": true,
+  "writing_spec_mode": "writing_citation_reference_rules",
+  "official_format_doc": "",
+  "official_format_mirror_docx": "",
+  "official_format_signature": {},
+  "format_baseline_check": "",
+  "optional_features": {
+    "docxtpl": true,
+    "docxcompose": true,
+    "docx2python": true,
+    "citeproc": true,
+    "language_tool_python": true,
+    "pandoc": true,
+    "zhlint": false,
+    "libreoffice": true,
+    "win32com": true
+  },
+  "phase_timings": {
+    "build_final_document_sec": 43.624,
+    "soffice_convert_sec": 2.107,
+    "render_validation_sec": 2.736
+  },
+  "full_render_regression_confirmed": false,
+  "render_validation": {
+    "available": true,
+    "passed": false,
+    "message": "检测到标题或图表题注孤立的页面版式风险：第2页:参考文献.....................................................................................................................................24",
+    "page_metrics": [
+      {
+        "page_number": 1,
+        "line_count": 21,
+        "text_length": 147,
+        "lines": [
+          "国家开放大学",
+          "本科毕业论文",
+          "题目",
+          "乡村振兴背景下特色农产品质量安全监管协同",
+          "机制研究——以玉林市北流市荔枝产业为例",
+          "姓名",
+          "岳河川",
+          "教育层次",
+          "本科",
+          "学号"
+        ]
+      },
+      {
+        "page_number": 2,
+        "line_count": 27,
+        "text_length": 2555,
+        "lines": [
+          "目 录",
+          "一、绪论.......................................................................................................................................1",
+          "（一）研究背景与问题提出................................................................................................1",
+          "（二）研究目的与研究意义................................................................................................2",
+          "（三）国内外研究现状........................................................................................................3",
+          "（四）研究内容与方法........................................................................................................4",
+          "二、相关概念与理论基础：北流荔枝质量安全协同监管的制度依据与分析框架...............5",
+          "（一）荔枝产业链各环节的质量安全责任........................................................................5",
+          "（二）农业农村、市场监管与属地政府的职责分工........................................................7",
+          "（三）协同监管的分析维度................................................................................................8"
+        ]
+      },
+      {
+        "page_number": 3,
+        "line_count": 13,
+        "text_length": 391,
+        "lines": [
+          "摘 要",
+          "农产品质量安全既关系消费者权益，也关系特色农业在市场中的持续发",
+          "展。北流市荔枝具有农产品地理标志和地方特色产业属性，围绕其生产、",
+          "采收、收购、流通和品牌使用形成的质量安全管理，涉及农业农村、市场",
+          "监管、财政及属地镇级政府等多个主体。本文以北流市荔枝产业为案例，",
+          "依据农产品质量安全制度、北流市公开的地理标志标识管理文件、特色农",
+          "产品优势区项目实施文件和产业主体登记资料，分析产业链各环节监管衔",
+          "接的现实基础。研究认为，北流荔枝已具备地理标志管理、项目协同和行",
+          "业组织参与等制度条件，仍需完善生产端与流通端的信息传递、整改反馈、",
+          "主体责任和追溯信用闭环。本文提出建立协同事项清单、完善风险分级和"
+        ]
+      },
+      {
+        "page_number": 4,
+        "line_count": 15,
+        "text_length": 418,
+        "lines": [
+          "1",
+          "一、绪论",
+          "（一）研究背景与问题提出",
+          "乡村振兴并不只是扩大特色农产品的种植面积和销售规模，更要求地方政",
+          "府把产业发展建立在稳定的质量安全基础上。对荔枝这一鲜食属性强、采收期",
+          "集中的水果而言，质量安全管理既发生在园地投入品使用和病虫害防治环节，",
+          "也延伸至采收、分级、收购、仓储、运输和市场销售环节。任何一个环节的责",
+          "任边界不清或信息传递中断，都可能使前端生产管理难以转化为市场端能够识",
+          "别、追溯和监督的质量承诺。",
+          "北流市已公开发布北流荔枝农产品地理标志公共标识使用管理制度，要求"
+        ]
+      },
+      {
+        "page_number": 5,
+        "line_count": 16,
+        "text_length": 453,
+        "lines": [
+          "2",
+          "北流市农业农村局的业务指导和日常管理[3]，也为行业组织参与质量安全治理",
+          "提供了公开可查的组织基础。",
+          "现有制度和项目安排并不自动等同于协同监管已经形成闭环。荔枝生产主",
+          "体数量多、经营规模差异大，种植端、收购端和流通端对质量安全信息的掌握",
+          "并不完全一致；农业农村部门关注生产投入、标准化种植和农产品质量安全，",
+          "市场监管部门关注市场流通秩序和食品安全风险，属地镇级政府承担日常组织、",
+          "宣传和协调任务。若各主体仍以本部门事项为界开展工作，便可能出现检查信",
+          "息不能及时互通、发现问题后整改责任不能持续跟踪、收购经营主体未能充分",
+          "承担追溯责任等情形。因此，本文不把“协同监管”理解为简单增加检查次数，"
+        ]
+      },
+      {
+        "page_number": 6,
+        "line_count": 16,
+        "text_length": 453,
+        "lines": [
+          "3",
+          "价北流荔枝产业“好”或“不好”为目标，而是聚焦质量安全治理中可被组织",
+          "和制度调整的具体环节。",
+          "在实践层面，北流荔枝的地理标志标识管理、优势区项目实施和行业协会",
+          "登记，均说明地方已形成一定的产业治理资源。把这些资源与农产品质量安全",
+          "法规定的生产经营者责任、政府监管责任结合起来，可以避免对策只停留在",
+          "“加强领导”“提高认识”等表述。对于地方政府而言，研究可为建立跨部门",
+          "事项清单、联合抽检结果共享、整改台账和收购主体责任提示提供思路；对于",
+          "经营主体而言，研究强调质量安全并非仅是接受检查，也关系到地理标志信誉、",
+          "产品流通和长期市场机会。"
+        ]
+      },
+      {
+        "page_number": 7,
+        "line_count": 12,
+        "text_length": 333,
+        "lines": [
+          "4",
+          "有更强的区域公共品特征。",
+          "现有研究也存在两个需要进一步落实的地方：其一，部分讨论停留在制度",
+          "原则层面，较少把投入品管理、采收收购、检测准出、流通追溯和整改反馈放",
+          "入同一产业链分析；其二，关于协同治理的建议往往强调建立机制，却未进一",
+          "步说明机制应当由哪些部门、围绕哪些事项、以何种台账和信息为载体运转。",
+          "本文以北流荔枝为例，尝试将协同监管拆解为具体的监管场景和责任衔接问题。",
+          "（四）研究内容与方法",
+          "研究主要采用文献分析法、政策文本分析法和案例分析法。资料以法律法",
+          "规、农业农村和市场监管部门公开制度、北流市政府公开文件及产业项目资料"
+        ]
+      },
+      {
+        "page_number": 8,
+        "line_count": 16,
+        "text_length": 471,
+        "lines": [
+          "5",
+          "二、相关概念与理论基础：北流荔枝质量安全协同监",
+          "管的制度依据与分析框架",
+          "（一）荔枝产业链各环节的质量安全责任",
+          "北流荔枝质量安全治理的对象，不应被窄化为果园内的农药使用问题。荔",
+          "枝从生产到消费者取得产品，至少经历种植管理、采收分级、收购集散、储存",
+          "运输和市场销售等连续环节。对鲜果而言，前端环节留下的生产信息能否随产",
+          "品进入后续环节，直接影响市场端发现问题后能否回溯来源；收购、混装和分",
+          "装后是否仍保持必要的来源信息，也影响责任能否准确落实。因此，本文把产",
+          "业链视为责任链和信息链的共同载体，而不把任何一段孤立出来评价。"
+        ]
+      },
+      {
+        "page_number": 9,
+        "line_count": 16,
+        "text_length": 493,
+        "lines": [
+          "6",
+          "可操作的简明记录方式，把投入品购进、使用和安全间隔提醒连接起来。",
+          "采收和收购环节承担着把田间信息转化为交易信息的作用。荔枝采收期相",
+          "对集中，收购主体往往要面对多个果园、多个批次的鲜果。若收购凭证只写数",
+          "量和价格，不保留产地、供货人和批次等可追溯要素，后续即使发现质量问题，",
+          "也很难将产品、经营者和整改措施准确对应。法律规定从事农产品收购的单位",
+          "或者个人应当按规定收取、保存承诺达标合格证或者其他质量安全合格证明；",
+          "对混装或分装后销售的，还应按规定开具相应证明[9]。这一责任并不意味着把",
+          "所有负担压给收购商，而是要求收购主体成为信息不在流通环节中断的关键节",
+          "点。"
+        ]
+      },
+      {
+        "page_number": 10,
+        "line_count": 16,
+        "text_length": 469,
+        "lines": [
+          "7",
+          "治理视野。",
+          "（二）农业农村、市场监管与属地政府的职责分工",
+          "协同监管并不等于每个部门都进入每一个果园或收购点，而是应当根据法",
+          "定职责明确谁牵头、谁配合、谁留痕、谁反馈。农业农村部门熟悉种植、投入",
+          "品、生产记录和农产品质量安全风险；市场监管部门在市场销售、经营秩序和",
+          "食品安全衔接方面具有职责；镇级政府和村级组织更接近日常生产经营活动，",
+          "适合承担政策宣传、主体摸排、问题转交和整改提醒。行业协会、合作社和技",
+          "术服务组织则能把行政要求转化为经营主体听得懂、做得到的生产和收购规范。",
+          "现行法律已经对这一分工提出了协作要求。法律规定县级以上人民政府农"
+        ]
+      },
+      {
+        "page_number": 11,
+        "line_count": 15,
+        "text_length": 435,
+        "lines": [
+          "8",
+          "地方产业文件也提供了可利用的组织基础。北流市农业农村局、财政局曾",
+          "就北流荔枝广西特色农产品优势区项目成立实施工作领导小组办公室[2]。该文",
+          "件所体现的是产业项目推进中的协同安排，而不是质量安全监管的完整制度；",
+          "但它表明北流在荔枝产业事项上并非缺少部门协作场景。后续可以在不改变部",
+          "门法定职责的前提下，将项目建设、品牌维护、技术服务与质量安全重点事项",
+          "纳入同一会商和台账框架，减少项目管理和日常监管各自留痕、彼此脱节的情",
+          "况。",
+          "（三）协同监管的分析维度",
+          "结合北流荔枝的产业特征，本文从责任衔接、信息传递、风险处置和主体"
+        ]
+      },
+      {
+        "page_number": 12,
+        "line_count": 16,
+        "text_length": 429,
+        "lines": [
+          "9",
+          "求变成日常习惯。",
+          "这一框架的目的，是避免以“协同不够”概括一切问题。比如，发现收购",
+          "端无法提供来源信息，可能是生产记录没有建立，也可能是收购时没有收取证",
+          "明，还可能是不同部门检查时没有使用相同的批次字段；三种情况对应的改进",
+          "工具并不相同。又如，联合检查发现问题后未见持续改进，并不能直接推断主",
+          "体缺乏意愿，也可能是整改要求没有明确期限、技术帮助不足或复查结果没有",
+          "反馈给相关部门。因此，论文后文将以可观察的流程节点为线索提出判断，而",
+          "不以没有公开依据的统计结论替代分析。",
+          "三、现状与问题分析：北流市荔枝产业质量安全监管"
+        ]
+      },
+      {
+        "page_number": 13,
+        "line_count": 16,
+        "text_length": 496,
+        "lines": [
+          "10",
+          "使用标识的主体需要了解相应规则，相关部门也可以结合标识使用、产地范围",
+          "和产品流向开展提示、服务和检查。",
+          "从公开材料可以看到，北流围绕荔枝产业存在品种改良等项目事项。北流",
+          "市发展改革部门对大罗荔枝品改项目建议书作出批复[4]，说明产业发展并非完",
+          "全依赖分散主体自发行动。需要注意的是，项目获批并不能当然证明所有果园",
+          "已经实现同一标准或同一管理水平。更稳妥的治理思路，是把项目建设形成的",
+          "示范、技术培训和组织网络，用于推广投入品规范使用、采收前自查和生产记",
+          "录，而非将项目文本直接等同为质量安全成效。",
+          "生产和采收管理的现实难点在于，荔枝种植主体既可能是具备一定组织能"
+        ]
+      },
+      {
+        "page_number": 14,
+        "line_count": 16,
+        "text_length": 484,
+        "lines": [
+          "11",
+          "补写的材料。",
+          "（二）收购流通环节的检测、准出与监管衔接",
+          "荔枝进入收购和流通环节后，生产者、收购者、运输者和销售者分别掌握",
+          "不同信息。生产者了解投入品使用和采收情况，收购者掌握来源、批次和流向，",
+          "市场端掌握交易和消费者反馈。如果这些信息各自留在不同主体手中，质量安",
+          "全风险发生时就会出现“知道有问题却找不到源头”或“找到源头却无法确认",
+          "流向”的困难。法律明确销售的农产品应当符合质量安全标准，生产企业和农",
+          "民专业合作社应当依照质量安全控制要求自行或委托检测，不合格产品不得销",
+          "售[8]。这一规定为收购前的质量把关和问题产品管控提供了明确依据。"
+        ]
+      },
+      {
+        "page_number": 15,
+        "line_count": 16,
+        "text_length": 448,
+        "lines": [
+          "12",
+          "消失。",
+          "检测和准出也应当与风险特点相适应。本文不依据公开资料推断北流荔枝",
+          "存在何种具体超标风险，而是认为监管资源应优先投向采收前、集中收购期、",
+          "跨区域发运前等信息最容易断裂、影响面较大的节点。对检查中发现的记录不",
+          "全、来源不明、证明缺失等问题，应先区分是技术能力不足、主体拒不配合还",
+          "是收购流程本身没有设置接收环节，再采取培训、限期整改、复查或依法处置。",
+          "这样可以避免把所有主体一概视为违法者，也能避免风险线索停留在一次性检",
+          "查记录中。",
+          "（三）部门联动、风险排查与信息传递"
+        ]
+      },
+      {
+        "page_number": 16,
+        "line_count": 14,
+        "text_length": 415,
+        "lines": [
+          "13",
+          "风险排查能否形成效果，关键在于线索的来源、移交和反馈是否清晰。农",
+          "业农村部门在生产端巡查中发现的投入品、记录或采收问题，应当能够通过统",
+          "一台账标明主体和批次；市场监管部门在流通端发现的来源、标识或经营问题，",
+          "也应当能够及时反馈给农业农村部门和属地组织。法律要求市场监督管理等部",
+          "门获知农产品质量安全风险信息后，立即核实并向同级农业农村主管部门通报",
+          "[10]。对北流荔枝而言，这一法定要求可被具体化为联络人、移交字段、办理期",
+          "限和反馈结果，而不是只在年度会议上作原则性交流。",
+          "从公开文件能够确认的是，北流围绕荔枝产业存在公共标识、优势区项目",
+          "和协会等制度资源；公开文件并不能直接证明每一次风险排查的频次、每一项"
+        ]
+      },
+      {
+        "page_number": 17,
+        "line_count": 14,
+        "text_length": 417,
+        "lines": [
+          "14",
+          "四、北流荔枝质量安全协同监管中的问题及成因",
+          "（一）生产端与流通端监管衔接不紧密",
+          "生产端重在投入品、病虫害防治和采收管理，流通端重在收购、储运、销",
+          "售和市场秩序，两端的工作语言和材料形式并不完全相同。种植户可能保存了",
+          "购买凭证或简略用药记录，但收购者更关注货源、等级和交付时间；监管部门",
+          "分别检查时，也可能使用不同的记录表。若没有一个能够由生产者填写、收购",
+          "者接续、部门核验的最小信息集合，前端管理就难以为后端交易提供可靠依据。",
+          "造成这一问题的原因，一是部分质量安全要求在主体看来仍然偏抽象。法",
+          "律中的生产记录、合格证明、进货查验等规定，需要通过简洁表单、示范样本"
+        ]
+      },
+      {
+        "page_number": 18,
+        "line_count": 15,
+        "text_length": 432,
+        "lines": [
+          "15",
+          "（二）跨部门信息共享和整改反馈不足",
+          "协同监管最容易停留在口号的位置，是“联合”只发生在检查当天。一次",
+          "联合检查可以发现问题，但若没有统一编号、问题描述、责任主体、整改期限、",
+          "复查人员和反馈部门，后续仍会回到各自管理。尤其在收购、储运和运输节点，",
+          "农业农村部门和市场监管部门掌握的事实可能互补：前者更容易判断生产技术",
+          "和来源线索，后者更容易掌握市场交易和经营行为。法律已要求及时通报和共",
+          "享监督管理信息[11]，但法律要求要变成地方治理能力，仍需要将共享内容、触",
+          "发条件和保密边界细化。",
+          "整改反馈不足还会削弱基层工作人员和经营主体对监管的信任。属地组织"
+        ]
+      },
+      {
+        "page_number": 19,
+        "line_count": 16,
+        "text_length": 453,
+        "lines": [
+          "16",
+          "（三）小规模经营主体责任落实不均衡",
+          "北流荔枝产业的经营主体在组织化程度、技术能力和市场渠道上可能存在",
+          "差异。企业、合作社和规模化服务组织相对容易承接标准、检测和记录要求；",
+          "分散农户则可能缺少稳定的技术人员、电子设备或统一的销售通道。如果监管",
+          "只按照高组织化主体的条件设计表格和流程，小农户很难持续执行；如果又因",
+          "主体分散而完全不作要求，则会形成质量安全责任的薄弱环节。",
+          "这一问题的成因不应被简单归结为主体“不重视”。法律同时强调培训指",
+          "导和技术服务，也鼓励行业组织提供服务并加强自律[5]。对北流而言，可行的",
+          "方向是在采收季前由镇、村、协会或合作社提供统一的简易记录工具和重点事"
+        ]
+      },
+      {
+        "page_number": 20,
+        "line_count": 13,
+        "text_length": 419,
+        "lines": [
+          "17",
+          "停留在泛泛提醒；生产记录存在但没有与销售批次关联，也难以在市场端发挥",
+          "作用；对重复出现问题的主体，若没有被纳入后续抽查和服务重点，信用约束",
+          "就无法形成实际效果。法律规定国家对列入目录的农产品实施追溯管理，并要",
+          "求农业农村主管部门会同市场监管等部门建立追溯协作机制[10]；同时要求加强",
+          "农产品质量安全信用体系建设，建立生产经营者信用记录并推进信用信息应用",
+          "[12]。这些规定说明追溯和信用并非孤立的技术功能，而是协同监管的组成部分。",
+          "北流荔枝不必一开始就建设复杂、成本很高的信息系统。更现实的做法是",
+          "先统一最小追溯字段和问题编号，将生产主体、收购主体、批次、发现时间、",
+          "处置结果和复查结论连接起来。对经核实的风险事项，应当依据职责形成处置"
+        ]
+      },
+      {
+        "page_number": 21,
+        "line_count": 16,
+        "text_length": 443,
+        "lines": [
+          "18",
+          "五、对策建议：北流荔枝质量安全协同监管的优化路",
+          "径",
+          "（一）建立覆盖产业链重点环节的协同监管清单",
+          "北流可围绕生产、采收、收购、储运和销售五类场景建立协同监管清单。",
+          "清单不应写成原则性口号，而要把每个场景中的责任主体、检查重点、留痕材",
+          "料、牵头部门、协同部门和处置去向列明。例如，在生产环节重点核对投入品",
+          "使用和生产记录，在收购环节重点核对来源信息和合格证明，在储运环节重点",
+          "核对批次区分和卫生安全，在销售环节重点核对进货查验和问题产品处置。清",
+          "单可根据采收季前、采收集中期和日常时期分别设置，不要求基层在非重点期"
+        ]
+      },
+      {
+        "page_number": 22,
+        "line_count": 16,
+        "text_length": 464,
+        "lines": [
+          "19",
+          "部门反复要求提供近似材料的负担。",
+          "在清单运行初期，应选择具有代表性的收购场景进行流程演练，而不是急",
+          "于追求所有主体同时使用复杂系统。演练的重点是验证表单字段是否够用、部",
+          "门交接是否顺畅、问题信息是否能够回到责任主体。对于发现的表单重复、字",
+          "段难懂或责任不清等问题，应及时调整。监管清单只有嵌入日常工作，才能成",
+          "为产业链协同的共同语言。",
+          "（二）完善风险分级、联合抽检和结果共享流程",
+          "风险分级不是给经营主体贴标签，而是根据产品特点、经营环节、历史线",
+          "索和季节节点合理配置监管资源。法律规定农业农村主管部门应当根据风险监"
+        ]
+      },
+      {
+        "page_number": 23,
+        "line_count": 16,
+        "text_length": 476,
+        "lines": [
+          "20",
+          "一编号，避免不同部门对同一问题形成互不对应的记录；第二，结果应区分事",
+          "实描述、风险判断、责任主体和处理建议，避免用模糊表述代替具体事项；第",
+          "三，移交时应明确接收人和办理期限，防止信息只停留在工作群或会议纪要中；",
+          "第四，整改完成后应有复查结论，并将可共享的结果回传给线索来源部门和属",
+          "地组织。这样既能够满足依法协作的要求，也能为下一轮风险分级提供可靠的",
+          "历史信息。",
+          "信息共享还应注意边界。涉及个人身份、商业合同或尚未核实的风险线索",
+          "时，应由有权限的部门在职责范围内使用，不能把未核实信息随意公开。对外",
+          "公开的监管信息应以事实清楚、程序完备为前提；对经营主体的指导提示则应"
+        ]
+      },
+      {
+        "page_number": 24,
+        "line_count": 16,
+        "text_length": 480,
+        "lines": [
+          "21",
+          "责任，纳入采收季的重点提示和检查项目。法律对收购主体保存质量安全证明",
+          "的要求已经明确[9]，地方工作需要解决的是如何让这一要求在收购现场便捷执",
+          "行。",
+          "在追溯管理上，可以先建立“纸质简表加电子留存”的过渡方式。纸质简",
+          "表服务于现场收购和小农户使用，电子留存服务于部门核查、问题查询和统计",
+          "分析；二者使用同一批次编号和基础字段。对于自愿参与并管理规范的合作社、",
+          "收购点和协会成员，可通过技术培训、样表提供和信息查询服务提高参与积极",
+          "性。追溯工具的价值不在于界面复杂，而在于发生问题时能够准确回答产品来",
+          "自哪里、经过谁手、流向何处、由谁处理。"
+        ]
+      },
+      {
+        "page_number": 25,
+        "line_count": 15,
+        "text_length": 404,
+        "lines": [
+          "22",
+          "六、结论",
+          "（一）研究结论",
+          "本文以北流市荔枝产业为对象，基于公开法律、政策和地方文件，对其质",
+          "量安全协同监管的制度基础、运行场景、问题成因和优化路径进行分析。研究",
+          "认为，北流荔枝具有地理标志公共标识管理、特色农产品优势区项目协同安排、",
+          "品改项目和行业协会参与等公开可查的产业治理基础。与此同时，农产品质量",
+          "安全法已经对全程控制、生产记录、合格证明、追溯协作、部门联动和信用体",
+          "系作出制度规定。北流后续工作的关键，不是另起炉灶增加口号式机制，而是",
+          "将这些已有资源转换为覆盖产业链重点节点的具体流程。"
+        ]
+      },
+      {
+        "page_number": 26,
+        "line_count": 9,
+        "text_length": 251,
+        "lines": [
+          "23",
+          "限制决定了论文的结论主要用于提出流程化、可检验的治理建议，而不是对地",
+          "方工作作出量化排名或因果评价。",
+          "后续研究可在取得合法、真实且可公开使用的材料后，围绕一个或多个具",
+          "体收购场景开展追踪：比较生产记录、合格证明和收购登记是否能够对应，观",
+          "察问题线索从发现到复查的办理时间和信息断点，并通过规范访谈了解小农户、",
+          "收购主体和基层工作人员对表单、培训和联动流程的实际感受。届时应对样本",
+          "来源、时间范围、访谈提纲和数据处理方式作出清楚说明，以进一步检验本文",
+          "提出的协同监管清单和闭环机制是否具有实际效果。"
+        ]
+      },
+      {
+        "page_number": 27,
+        "line_count": 16,
+        "text_length": 454,
+        "lines": [
+          "24",
+          "参考文献",
+          "[1] 北流市农业农村局. 北流市农业农村局关于印发《北流荔枝农产品地理标志",
+          "公共标识使用管理制度》的通知[EB/OL]. 北流市人民政府门户网站.",
+          "[2] 北流市农业农村局, 北流市财政局. 关于成立北流荔枝广西特色农产品优势",
+          "区项目实施工作领导小组办公室的通知[EB/OL]. 北流市人民政府门户网站.",
+          "[3] 北流市民政局. 关于同意成立北流市荔枝产业协会的批文[EB/OL]. 北流市",
+          "人民政府门户网站.",
+          "[4] 北流市发展和改革局. 关于大罗荔枝品改项目建议书的批复[EB/OL]. 北流",
+          "市人民政府门户网站."
+        ]
+      },
+      {
+        "page_number": 28,
+        "line_count": 11,
+        "text_length": 319,
+        "lines": [
+          "25",
+          "[8] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：销售、",
+          "储存与运输条款[EB/OL]. 中国人大网.",
+          "[9] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：承诺达",
+          "标合格证与收购条款[EB/OL]. 中国人大网.",
+          "[10] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：风险",
+          "分级与追溯协作条款[EB/OL]. 中国人大网.",
+          "[11] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：部门",
+          "协作与执法衔接条款[EB/OL]. 中国人大网.",
+          "[12] 全国人民代表大会常务委员会. 中华人民共和国农产品质量安全法：质量"
+        ]
+      }
+    ],
+    "render_backend": "libreoffice",
+    "timed_out_stage": "",
+    "phase_timings": {
+      "soffice_convert_sec": 2.107,
+      "render_validation_sec": 2.736
+    },
+    "pdf_export_succeeded": true,
+    "cleanup": {
+      "before_count": 0,
+      "after_count": 0,
+      "new_process_count": 0,
+      "new_processes": [],
+      "terminated_pids": [],
+      "failed_pids": [],
+      "clean": true
+    },
+    "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\Ӵ\\Ӵ__֦ȫЭͬо.docx as a Writer document -> E:\\Codex\\Generated\\Temp\\render_validate_nzofhzr8\\Ӵ__֦ȫЭͬо.pdf using filter : writer_pdf_Export\n",
+    "export_stderr": "Could not find platform independent libraries <prefix>\n",
+    "output_pdf_path": "E:\\Codex\\Generated\\Temp\\render_validate_nzofhzr8\\岳河川_行政管理_北流荔枝质量安全监管协同机制研究.pdf",
+    "full_render_regression_confirmed": false
+  },
+  "verification": {
+    "overall_result": "FAIL",
+    "check_count": 47
+  },
+  "semantic_model_overview": {
+    "body_section_count": 6,
+    "reference_count": 12,
+    "revision_mark_count": 0
+  },
+  "warnings": [],
+  "output": {
+    "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\岳河川_行政管理_北流荔枝质量安全监管协同机制研究.docx",
+    "thesis_size_bytes": 41208
+  },
+  "rule_pack": {
+    "rule_pack_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad",
+    "profile_name": "guokai_guangxi_administration_undergrad",
+    "display_name": "国家开放大学广西分部行政管理本科论文",
+    "school_scope_name": "国家开放大学广西分部",
+    "major_scope_name": "行政管理",
+    "degree_level": "本科",
+    "document_type": "thesis",
+    "discipline_category": "管理类",
+    "strict_scope_match": true,
+    "style_anchor_count": 1
+  },
+  "scope_match": {
+    "passed": true,
+    "strict": true,
+    "expected": {
+      "school_name": "国家开放大学广西分部",
+      "major_name": "行政管理",
+      "education_level": "本科"
+    },
+    "actual": {
+      "school_name": "国家开放大学广西分部",
+      "major_name": "行政管理",
+      "education_level": "本科"
+    },
+    "checks": {
+      "school_name": true,
+      "major_name": true,
+      "education_level": true
+    }
+  },
+  "required_section_status": {
+    "required_sections": [
+      "绪论",
+      "相关概念与理论基础",
+      "现状与问题分析",
+      "对策建议",
+      "结论"
+    ],
+    "present_sections": [
+      "一、绪论",
+      "二、相关概念与理论基础：北流荔枝质量安全协同监管的制度依据与分析框架",
+      "三、现状与问题分析：北流市荔枝产业质量安全监管的运行情况",
+      "四、北流荔枝质量安全协同监管中的问题及成因",
+      "五、对策建议：北流荔枝质量安全协同监管的优化路径",
+      "六、结论"
+    ],
+    "missing_sections": [],
+    "passed": true
+  },
+  "quality_gate": {
+    "quality_profile": "production",
+    "body_character_count": 8886,
+    "production_gate_required": true,
+    "approval": {
+      "approved": true,
+      "approved_title": "乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例",
+      "confirmed_at": "2026-07-20",
+      "confirmation_note": "用户已在本次 Codex 聊天明确确认正式题目与六章论文大纲。",
+      "title_sha256": "a51df7045508d3bb4a79a04c622162d54502130a9e8f578b2432dbc116df205d",
+      "outline_sha256": "edd1d865dd900fc9a15af7529c04094d935fb03f0545f88e270c2331ad88afad",
+      "outline_headings": [
+        "1:一绪论",
+        "2:一研究背景与问题提出",
+        "2:二研究目的与研究意义",
+        "2:三国内外研究现状",
+        "2:四研究内容与方法",
+        "1:二相关概念与理论基础北流荔枝质量安全协同监管的制度依据与分析框架",
+        "2:一荔枝产业链各环节的质量安全责任",
+        "2:二农业农村市场监管与属地政府的职责分工",
+        "2:三协同监管的分析维度",
+        "1:三现状与问题分析北流市荔枝产业质量安全监管的运行情况",
+        "2:一生产与采收环节的投入品标准化管理",
+        "2:二收购流通环节的检测准出与监管衔接",
+        "2:三部门联动风险排查与信息传递",
+        "1:四北流荔枝质量安全协同监管中的问题及成因",
+        "2:一生产端与流通端监管衔接不紧密",
+        "2:二跨部门信息共享和整改反馈不足",
+        "2:三小规模经营主体责任落实不均衡",
+        "2:四检测追溯与信用约束尚未形成闭环",
+        "1:五对策建议北流荔枝质量安全协同监管的优化路径",
+        "2:一建立覆盖产业链重点环节的协同监管清单",
+        "2:二完善风险分级联合抽检和结果共享流程",
+        "2:三强化收购主体责任追溯管理与技术服务",
+        "1:六结论",
+        "2:一研究结论",
+        "2:二研究不足与后续研究方向"
+      ]
+    },
+    "batch_uniqueness": {
+      "passed": true,
+      "compared_record_count": 0,
+      "thresholds": {
+        "title_block": 0.78,
+        "outline_block": 0.72,
+        "evidence_overlap_block": 0.72,
+        "body_paragraph_overlap_block": 0.38
+      },
+      "top_comparisons": [],
+      "blockers": []
+    },
+    "advisor_feedback_prevention": {
+      "passed": true,
+      "applied_rule_ids": [],
+      "failures": []
+    },
+    "truth_scope": {
+      "passed": true,
+      "entity_name": "北流市",
+      "entity_type": "县级市特色农产品质量安全治理场景",
+      "location": "广西壮族自治区玉林市北流市",
+      "timeframe": "2018-2025",
+      "scope_source_url_count": 2,
+      "matched_scope_source_url_count": 2
+    },
+    "source_evidence": {
+      "required": true,
+      "minimum_count": 12,
+      "valid_count": 12,
+      "covered_reference_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "uncovered_reference_numbers": [],
+      "records": [
+        {
+          "title": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t1239343.shtml",
+          "claim": "北流荔枝农产品地理标志公共标识使用管理制度",
+          "body_anchor": "北流市已公开发布北流荔枝农产品地理标志公共标识使用管理制度，要求相关主体依规使用北流荔枝农产品地理标志公共标识[1]。",
+          "source_quote": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            1
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "北流荔枝农产品地理标志公共标识使用管理制度"
+          ]
+        },
+        {
+          "title": "关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t4102137.shtml",
+          "claim": "成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室",
+          "body_anchor": "北流市农业农村局、财政局还曾就北流荔枝广西特色农产品优势区项目成立实施工作领导小组办公室[2]，表明产业项目推进需要部门协同和组织保障。",
+          "source_quote": "北流市农业农村局 北流市财政局关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            2
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "北流荔枝广西特色农产品优势区项目实施工作领导小组办公室"
+          ]
+        },
+        {
+          "title": "关于同意成立北流市荔枝产业协会的批文",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/smzj/t11044804.shtml",
+          "claim": "同意成立北流市荔枝产业协会",
+          "body_anchor": "北流市民政局同意成立北流市荔枝产业协会，并明确其接受北流市农业农村局的业务指导和日常管理[3]，也为行业组织参与质量安全治理提供了公开可查的组织基础。",
+          "source_quote": "关于同意成立北流市荔枝产业协会的批文",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            3
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "同意成立北流市荔枝产业协会"
+          ]
+        },
+        {
+          "title": "关于北流市大罗荔枝品改项目建议书的批复",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/xxgkml/zdjsxmpzhsslygk/xmpzjgxx/t13276474.shtml",
+          "claim": "北流市大罗荔枝品改项目建议书",
+          "body_anchor": "北流市发展改革部门对大罗荔枝品改项目建议书作出批复[4]，说明产业发展并非完全依赖分散主体自发行动。",
+          "source_quote": "关于北流市大罗荔枝品改项目建议书的批复",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            4
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "北流市大罗荔枝品改项目建议书"
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "农民专业合作社和农产品行业协会应当及时为其成员提供生产技术服务",
+          "body_anchor": "农产品质量安全法也要求农民专业合作社和行业协会及时为成员提供生产技术服务，建立质量安全管理制度并加强自律管理[5]。",
+          "source_quote": "农民专业合作社和农产品行业协会等应当及时为其成员提供生产技术服务，建立农产品质量安全管理制度，健全农产品质量安全控制体系，加强自律管理。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            5
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "农产品行业协会",
+            "生产技术服务"
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "加强对农产品生产经营者的培训和指导",
+          "body_anchor": "法律要求县级农业农村主管部门根据本地实际制定生产技术要求和操作规程，并加强培训和指导[6]。",
+          "source_quote": "县级以上地方人民政府农业农村主管部门应当根据本地区的实际情况，制定保障农产品质量安全的生产技术要求和操作规程，并加强对农产品生产经营者的培训和指导。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            6
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "培训和指导"
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "农产品生产企业农民专业合作社农业社会化服务组织应当建立农产品生产记录",
+          "body_anchor": "农产品质量安全法要求生产企业、农民专业合作社和农业社会化服务组织建立生产记录，如实记载农业投入品、病虫害防治和收获日期等事项[7]。",
+          "source_quote": "农产品生产企业、农民专业合作社、农业社会化服务组织应当建立农产品生产记录，如实记载下列事项",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            7
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "建立农产品生产记录"
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "销售的农产品应当符合农产品质量安全标准",
+          "body_anchor": "法律明确销售的农产品应当符合质量安全标准，生产企业和农民专业合作社应当依照质量安全控制要求自行或委托检测，不合格产品不得销售[8]。",
+          "source_quote": "销售的农产品应当符合农产品质量安全标准。农产品生产企业、农民专业合作社应当根据质量安全控制要求自行或者委托检测机构对农产品质量安全进行检测",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            8
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "销售的农产品应当符合农产品质量安全标准"
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "从事农产品收购的单位或者个人应当按照规定收取保存承诺达标合格证",
+          "body_anchor": "法律规定从事农产品收购的单位或者个人应当按规定收取、保存承诺达标合格证或者其他质量安全合格证明；对混装或分装后销售的，还应按规定开具相应证明[9]。",
+          "source_quote": "从事农产品收购的单位或者个人应当按照规定收取、保存承诺达标合格证或者其他质量安全合格证明",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            9
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "收取、保存承诺达标合格证"
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "建立农产品质量安全追溯协作机制",
+          "body_anchor": "法律规定国家对列入目录的农产品实施追溯管理，并要求农业农村主管部门会同市场监管等部门建立追溯协作机制[10]；同时要求加强农产品质量安全信用体系建设，建立生产经营者信用记录并推进信用信息应用[12]。",
+          "source_quote": "国务院农业农村主管部门应当会同国务院市场监督管理等部门建立农产品质量安全追溯协作机制。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            10
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "追溯协作机制"
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "建立健全农产品质量安全全程监督管理协作机制",
+          "body_anchor": "现行法律已经对这一分工提出了协作要求。法律规定县级以上人民政府农业农村主管部门和市场监督管理等部门应当建立健全农产品质量安全全程监督管理协作机制，并在收购、储存、运输环节加强协调配合和执法衔接，及时通报和共享监督管理信息[11]。",
+          "source_quote": "县级以上人民政府农业农村主管部门和市场监督管理等部门应当建立健全农产品质量安全全程监督管理协作机制，确保农产品从生产到消费各环节的质量安全。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            11
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "全程监督管理协作机制"
+          ]
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "claim": "加强农产品质量安全信用体系建设",
+          "body_anchor": "法律规定国家对列入目录的农产品实施追溯管理，并要求农业农村主管部门会同市场监管等部门建立追溯协作机制[10]；同时要求加强农产品质量安全信用体系建设，建立生产经营者信用记录并推进信用信息应用[12]。",
+          "source_quote": "县级以上人民政府农业农村等部门应当加强农产品质量安全信用体系建设，建立农产品生产经营者信用记录，记载行政处罚等信息，推进农产品质量安全信用信息的应用和管理。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            12
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "质量安全信用体系建设"
+          ]
+        }
+      ]
+    },
+    "numeric_fact_audit": {
+      "passed": true,
+      "numeric_fact_count": 0,
+      "matched_facts": [],
+      "unsupported_facts": []
+    },
+    "source_url_accessibility": {
+      "checked": true,
+      "checked_count": 12,
+      "results": [
+        {
+          "title": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t1239343.shtml",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "31a56315a51824191e1ab342296caa0aa07a091ca3b47a796ff8607b3c04826c",
+          "error": ""
+        },
+        {
+          "title": "关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t4102137.shtml",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "dfa2e6ee844ede3e1dd06048022585aada6bbe9b9df9884b4b46d4908e3398d7",
+          "error": ""
+        },
+        {
+          "title": "关于同意成立北流市荔枝产业协会的批文",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/smzj/t11044804.shtml",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "c8b5aba58e4d7b028a88a6b2558281b44c1bdc821d3ef411c254a170d7bda82b",
+          "error": ""
+        },
+        {
+          "title": "关于北流市大罗荔枝品改项目建议书的批复",
+          "url": "http://www.beiliu.gov.cn/zfxxgk_1/xxgkml/zdjsxmpzhsslygk/xmpzjgxx/t13276474.shtml",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "c28495002bf2bfc7efd89c517dd1d02e334caaf4da4d2beef886e5470824dc8d",
+          "error": ""
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+          "error": ""
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+          "error": ""
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+          "error": ""
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+          "error": ""
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+          "error": ""
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+          "error": ""
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+          "error": ""
+        },
+        {
+          "title": "中华人民共和国农产品质量安全法",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+          "error": ""
+        }
+      ]
+    }
+  },
+  "delivery_status": "final_eligible",
+  "verification_gate_summary": {
+    "passed": false,
+    "overall_result": "FAIL",
+    "check_count": 47,
+    "failed_checks": [
+      "cover_fields",
+      "cover_metadata_complete",
+      "reference_recency_compliant",
+      "blank_numbered_page_absent"
+    ],
+    "render_validation_required": true,
+    "render_validation_passed": false,
+    "style_lint_passed": true,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "final_candidate_integrity": {
+      "passed": true,
+      "issues": [],
+      "artifact_complete": true,
+      "missing_artifacts": [],
+      "final_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\岳河川_行政管理_北流荔枝质量安全监管协同机制研究.docx",
+      "final_docx_exists": true,
+      "final_docx_suffix_ok": true,
+      "final_docx_size_bytes": 41208,
+      "final_docx_size_ok": true,
+      "final_docx_parseable": true,
+      "parse_summary": {
+        "paragraph_count": 118,
+        "nonempty_paragraph_count": 114,
+        "heading_count": 27,
+        "table_count": 1,
+        "section_count": 3
+      },
+      "path_mismatches": []
+    },
+    "full_render_regression_confirmed": false
+  }
+}

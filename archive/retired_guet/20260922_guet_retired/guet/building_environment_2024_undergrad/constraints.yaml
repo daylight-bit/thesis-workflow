@@ -1,0 +1,13 @@
+enforce_required_sections: true
+required_sections:
+  - 引言
+  - 结论
+require_english_abstract: true
+require_acknowledgement: true
+acknowledgement_require_advisor_name: true
+min_reference_count: 15
+min_english_reference_count: 2
+min_abstract_length: 100
+min_english_abstract_words: 300
+min_chapter_count: 2
+fallback_body_title: 正文

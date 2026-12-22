@@ -1,0 +1,61 @@
+{
+  "name": "thesis-status-monitor-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "main": "electron/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:renderer\" \"npm:dev:electron\"",
+    "dev:renderer": "vite",
+    "dev:electron": "wait-on tcp:5173 && electron .",
+    "build": "npm run build:renderer && electron-builder",
+    "build:renderer": "vite build",
+    "test:email": "node --test tests/email_notifier.test.js",
+    "test:monitor": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@seald-io/nedb": "^4.1.2",
+    "nodemailer": "^7.0.13",
+    "playwright": "^1.54.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.2",
+    "concurrently": "^9.2.1",
+    "electron": "^37.4.0",
+    "electron-builder": "^26.0.12",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.3",
+    "wait-on": "^8.0.5"
+  },
+  "build": {
+    "appId": "com.local.thesis-status-monitor",
+    "productName": "论文状态监控助手",
+    "directories": {
+      "buildResources": "build",
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "examples/**/*",
+      "src/services/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "论文状态监控助手-${version}.exe"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\_runtime\\rebuild_xuehai_clean.py",
+    "target": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\archive\\legacy_scripts\\20260922_223043\\_runtime\\rebuild_xuehai_clean.py",
+    "sha256": "1db506ffe77e1a5f35f6a134ecbe810f11e9eac895d39f8751e6513ded6ea33b",
+    "reason": "临时生成旁路不进入默认流程"
+  },
+  {
+    "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\_runtime\\rebuild_xuehai_from_template.py",
+    "target": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\archive\\legacy_scripts\\20260922_223043\\_runtime\\rebuild_xuehai_from_template.py",
+    "sha256": "7a54dcb0b875b8f7b59d9ef2646edcafbaefd594cabb6800ab9c2337230c9ded",
+    "reason": "临时生成旁路不进入默认流程"
+  },
+  {
+    "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\_runtime\\build_xuehai_draft.py",
+    "target": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\archive\\legacy_scripts\\20260922_223043\\_runtime\\build_xuehai_draft.py",
+    "sha256": "cb72c2728940e68b767ca645e8adc2dd5c05c74279379430ff44c71557eb4c8b",
+    "reason": "临时生成旁路不进入默认流程"
+  },
+  {
+    "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\_runtime\\repair_panhan_toc.py",
+    "target": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\archive\\legacy_scripts\\20260922_223043\\_runtime\\repair_panhan_toc.py",
+    "sha256": "830234ab7a8c89007b44fb3bb9d376639ca14c34e6cfb602ef45d9fb4aeb576d",
+    "reason": "临时生成旁路不进入默认流程"
+  },
+  {
+    "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\scripts\\build_panhan_accounting_proposal.py",
+    "target": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\archive\\legacy_scripts\\20260922_223043\\scripts\\build_panhan_accounting_proposal.py",
+    "sha256": "17314c6f58ce38a1a9d90d379552ddca48530d3fd40323761fc1ab22ba1851de",
+    "reason": "临时生成旁路不进入默认流程"
+  },
+  {
+    "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\scripts\\build_qinyongming_proposal.py",
+    "target": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\archive\\legacy_scripts\\20260922_223043\\scripts\\build_qinyongming_proposal.py",
+    "sha256": "947f17eade8057703d71a052ca4b21bf7e1bba26fd176b5880c15fba26130368",
+    "reason": "临时生成旁路不进入默认流程"
+  },
+  {
+    "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\薛海华\\2545001202050_薛海华_土木工程_桂平市农村公路提升改造工程施工质量管理研究（论文初稿）.docx",
+    "sha256": "f1c104b3b41ee05f2b2ab3dd7031491a9262154adf7548a5b371729bba3f3230",
+    "error": "文件被占用，未移动，仍不合格"
+  },
+  {
+    "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\薛海华\\2545001202050_薛海华_土木工程_桂平市农村公路提升改造工程施工质量管理研究（论文初稿-重建）.docx",
+    "target": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\薛海华\\_artifacts\\blocked_drafts\\20260922_223043\\2545001202050_薛海华_土木工程_桂平市农村公路提升改造工程施工质量管理研究（论文初稿-重建）.docx",
+    "sha256": "1a43fd8972acb76b203c042dbf28bddcfaf1716f1a808dff2a2bd1f0103eb62b",
+    "reason": "既有文件未通过验收，撤回错误交付标记"
+  },
+  {
+    "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\薛海华\\2545001202050_薛海华_土木工程_桂平市农村公路提升改造工程施工质量管理研究（论文初稿-终稿格式）.docx",
+    "target": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\薛海华\\_artifacts\\blocked_drafts\\20260922_223043\\2545001202050_薛海华_土木工程_桂平市农村公路提升改造工程施工质量管理研究（论文初稿-终稿格式）.docx",
+    "sha256": "3d04463f8303c1f2bdae88e98bfb5658473c56878369c2bf35fad33c3637fbce",
+    "reason": "既有文件未通过验收，撤回错误交付标记"
+  }
+]

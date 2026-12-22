@@ -1,0 +1,147 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\潮州智联大厦空调工程设计_导师审阅精修版.docx",
+  "text_fixes": [],
+  "ref_auto_removed": 13,
+  "ref_cleaned": [],
+  "split_count": 53,
+  "headers_fixed": [
+    {
+      "name": "word/header1.xml",
+      "old": "第I页共VI页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    },
+    {
+      "name": "word/header10.xml",
+      "old": "第 1 页 共 46 页第 1 页 共 46 页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    },
+    {
+      "name": "word/header11.xml",
+      "old": "第26页共50页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    },
+    {
+      "name": "word/header2.xml",
+      "old": "第I页共VI页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    },
+    {
+      "name": "word/header3.xml",
+      "old": "第I页共VI页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    },
+    {
+      "name": "word/header4.xml",
+      "old": "第2页共50页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    },
+    {
+      "name": "word/header5.xml",
+      "old": "第3页共50页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    },
+    {
+      "name": "word/header6.xml",
+      "old": "第6页共50页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    },
+    {
+      "name": "word/header7.xml",
+      "old": "第12页共50页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    },
+    {
+      "name": "word/header8.xml",
+      "old": "第18页共50页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    },
+    {
+      "name": "word/header9.xml",
+      "old": "第25页共50页",
+      "new": "第 PAGE 页 共 NUMPAGES 页"
+    }
+  ],
+  "audit": {
+    "counts": {
+      "media": 77,
+      "embeddings": 55,
+      "drawings": 23,
+      "objects": 54,
+      "omml": 170,
+      "tables_xml": 1250,
+      "error_refs": 0,
+      "Arial": 0,
+      "等线": 0
+    },
+    "cited_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_reference_numbers": [],
+    "uncited_reference_numbers": [],
+    "bad_superscript_count": 0,
+    "bad_superscript_sample": [],
+    "weird_count": 2,
+    "weird_sample": [
+      {
+        "i": 730,
+        "text": "依据相关文献23，空调通风系统中的噪声源主要包括由新风机、空调机以及设备房等机械设备所产生的噪声、气流产生的噪声，还有入射到风管内进而传入室内的噪声等。空调系统消声设计是保障室内环境舒适性的关键环节。运用适宜的消声技术与措施，能够有效降低空调系统运行过程中产生的噪声，提高室内工作与生活的质量。"
+      },
+      {
+        "i": 731,
+        "text": "首先，在本次设计中，选用低噪声的空调设备是消声设计的首要考量因素17。优先选用品质可靠的空调设备，例如低振动、低噪声的风机、压缩机等，可降低系统运行时的机械噪声。其次，合理规划空调系统的布局与结构，采用吸声材料进行隔音处理。在布置空调设备时，将风冷冷水机组放在楼顶。同时，通过在空调设备周围设置吸音罩、吸音板等方式，减少空调设备产生噪声的传播，降低噪声对办公建筑内人员工作的影响。另外，通过合理的管道"
+      }
+    ],
+    "dup_ref_count": 0,
+    "dup_ref_sample": [],
+    "header_texts": {
+      "word/header1.xml": "第 1 页 共 1 页",
+      "word/header10.xml": "第 1 页 共 1 页",
+      "word/header11.xml": "第 1 页 共 1 页",
+      "word/header2.xml": "第 1 页 共 1 页",
+      "word/header3.xml": "第 1 页 共 1 页",
+      "word/header4.xml": "第 1 页 共 1 页",
+      "word/header5.xml": "第 1 页 共 1 页",
+      "word/header6.xml": "第 1 页 共 1 页",
+      "word/header7.xml": "第 1 页 共 1 页",
+      "word/header8.xml": "第 1 页 共 1 页",
+      "word/header9.xml": "第 1 页 共 1 页"
+    }
+  }
+}

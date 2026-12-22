@@ -1,0 +1,32 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_参考文献目录修订版_v16.docx",
+  "official_baseline": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+  "cover_table_grid_matches_official": true,
+  "cover_row_heights_match_official": true,
+  "cover_page_margins_match_official": true,
+  "cover_title_font_rule": {
+    "required": "宋体，小四，12pt",
+    "title_runs": [
+      {
+        "eastAsia": "宋体",
+        "size_pt": 12.0
+      }
+    ],
+    "passed": true
+  },
+  "required_cover_text_present": {
+    "国家开放大学": true,
+    "本科毕业": true,
+    "论文": true,
+    "原达鹏": true,
+    "2445001250583": true,
+    "水利水电工程": true,
+    "卢先程": true,
+    "广西开放大学": true,
+    "贵港开放大学": true,
+    "桂平市学习中心": true,
+    "广西平陆运河沿线水土保持措施在水利工程建设中的应用研究": true
+  },
+  "rendered_cover_png": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_参考文献目录修订版_v16_artifacts\\rendered_pages\\page-1-cover.png",
+  "passed": true
+}

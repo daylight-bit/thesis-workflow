@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "student_key": "2545001200672",
+  "resolved_identity": {
+    "student_id": "2545001200672",
+    "student_name": "黄云",
+    "major": "护理学",
+    "branch_school": "贵港开放大学",
+    "learning_center": "桂平市学习中心",
+    "teacher_name": "刘舒静",
+    "teacher_title": "讲师",
+    "thesis_title": "骨科护士中医护理技术培训现状调查与对策——以某医院为例",
+    "proposal_header_prefix": "桂平开放大学、学习中心",
+    "proposal_header": "桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心 专业：护理学"
+  },
+  "field_sources": {
+    "student_id": "chat_or_task_input",
+    "student_name": "chat_or_task_input",
+    "major": "chat_or_task_input",
+    "thesis_title": "chat_or_task_input",
+    "branch_school": "school_major_profile",
+    "learning_center": "school_major_profile",
+    "teacher_name": "chat_or_task_input",
+    "teacher_title": "chat_or_task_input",
+    "proposal_header_prefix": "school_major_profile"
+  },
+  "missing_fields": [],
+  "conflicts": [],
+  "formal_eligible": true
+}

@@ -1,0 +1,61 @@
+{
+  "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成_视觉对象段落按原稿恢复.docx",
+  "output": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_修复版_保留图表公式页眉.docx",
+  "body_start_before": 129,
+  "body_start_after": 122,
+  "removed_gap": [
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128
+  ],
+  "sect_sources": [
+    122,
+    123,
+    124,
+    126
+  ],
+  "section_updates": [
+    {
+      "idx": 150,
+      "start": 1
+    },
+    {
+      "idx": 166,
+      "start": null
+    },
+    {
+      "idx": 264,
+      "start": null
+    },
+    {
+      "idx": 319,
+      "start": null
+    },
+    {
+      "idx": 625,
+      "start": null
+    },
+    {
+      "idx": 642,
+      "start": null
+    },
+    {
+      "idx": 951,
+      "start": null
+    }
+  ],
+  "header_changed": [
+    "word/header10.xml",
+    "word/header11.xml",
+    "word/header4.xml",
+    "word/header5.xml",
+    "word/header6.xml",
+    "word/header7.xml",
+    "word/header8.xml",
+    "word/header9.xml"
+  ]
+}

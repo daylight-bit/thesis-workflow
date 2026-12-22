@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "delivery_status": "formal_eligible",
+  "formal_requested": true,
+  "identity_complete": true,
+  "task_contract": {
+    "passed": true,
+    "failures": [],
+    "contract_hash": "083cb3c3ed908c88fb9be5b8cb8607cacaf27f0b4f1891e1148c15b47fdb2829"
+  },
+  "task_package": {
+    "passed": true,
+    "failures": []
+  },
+  "structure_verification": {
+    "overall_result": "PASS",
+    "proposal_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\周敏丽\\2545001200671_周敏丽_护理学_母乳喂养宣教护理现状调查与对策——以某妇幼保健院为例（开题报告构建中).docx",
+    "official_template_fingerprint": {
+      "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+      "table_shape": [
+        7,
+        4
+      ],
+      "grid_spans": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "row_heights": [
+        [
+          "435",
+          null
+        ],
+        [
+          "469",
+          null
+        ],
+        [
+          "438",
+          null
+        ],
+        [
+          "438",
+          null
+        ],
+        [
+          "482",
+          null
+        ],
+        [
+          "8270",
+          null
+        ],
+        [
+          "11869",
+          null
+        ]
+      ],
+      "labels": [
+        "学号",
+        "指导教师姓名",
+        "论文(设计)题目",
+        "题目来源",
+        "是否来自学生的岗位实践"
+      ],
+      "page": [
+        914400,
+        914400,
+        1143000,
+        1143000,
+        540385,
+        629920
+      ],
+      "note": true,
+      "title": true
+    },
+    "checks": [
+      {
+        "name": "proposal_document_exists",
+        "status": "PASS",
+        "message": "开题报告 Word 存在。"
+      },
+      {
+        "name": "official_template_integrity",
+        "status": "PASS",
+        "message": "官方基线模板指纹必须未发生变化；变更后须重新核对并更新回归样本。"
+      },
+      {
+        "name": "proposal_table_shape",
+        "status": "PASS",
+        "message": "主表必须保持官方 7×4 结构。"
+      },
+      {
+        "name": "proposal_table_merge_fingerprint",
+        "status": "PASS",
+        "message": "主表合并单元格必须与官方基线一致。"
+      },
+      {
+        "name": "proposal_info_row_height_fingerprint",
+        "status": "PASS",
+        "message": "顶部五行须保持官方高度并采用 WPS 兼容的最小高度规则。"
+      },
+      {
+        "name": "proposal_content_rows_auto_height",
+        "status": "PASS",
+        "message": "两块内容大行必须使用自动高度，避免内容截断。"
+      },
+      {
+        "name": "proposal_rows_allow_page_split",
+        "status": "PASS",
+        "message": "表格行必须允许跨页，避免 WPS 留出大块空白。"
+      },
+      {
+        "name": "proposal_content_cells_no_manual_page_break",
+        "status": "PASS",
+        "message": "两块内容区不得插入手工分页符，避免 WPS 将整行推到下一页。"
+      },
+      {
+        "name": "proposal_content_cells_no_page_break_before",
+        "status": "PASS",
+        "message": "两块内容区不得设置段前分页，避免 WPS 产生大面积空白。"
+      },
+      {
+        "name": "proposal_page_fingerprint",
+        "status": "PASS",
+        "message": "页边距、页眉和页脚距离必须与官方模板一致。"
+      },
+      {
+        "name": "proposal_no_top_spacer_paragraph",
+        "status": "PASS",
+        "message": "顶部机构栏与主表之间不得残留空白占位段落。"
+      },
+      {
+        "name": "proposal_approved_sample_top_layout",
+        "status": "PASS",
+        "message": "顶部标题、机构栏、主表和附页提示的衔接必须与两份手工修正版一致。"
+      },
+      {
+        "name": "proposal_required_labels",
+        "status": "PASS",
+        "message": "官方字段和勾选提示必须保留。"
+      },
+      {
+        "name": "proposal_note_retained",
+        "status": "PASS",
+        "message": "必须保留“注：不够可另加附页。”"
+      },
+      {
+        "name": "proposal_main_cell_one_complete",
+        "status": "PASS",
+        "message": "背景、目的、意义和研究内容必须完整写入主表第一内容区。"
+      },
+      {
+        "name": "proposal_main_cell_two_complete",
+        "status": "PASS",
+        "message": "基本思路、研究方法、进度和论文框架必须完整写入主表第二内容区。"
+      },
+      {
+        "name": "proposal_no_summary_only_delivery",
+        "status": "PASS",
+        "message": "主表不得只写摘要或“见续页”后留下大面积空白。"
+      },
+      {
+        "name": "proposal_title_matches_metadata",
+        "status": "PASS",
+        "message": "开题题目必须与元数据一致。"
+      },
+      {
+        "name": "proposal_student_id_matches_metadata",
+        "status": "PASS",
+        "message": "student_id 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_student_name_matches_metadata",
+        "status": "PASS",
+        "message": "student_name 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_major_matches_metadata",
+        "status": "PASS",
+        "message": "major 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_branch_school_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 branch_school，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_learning_center_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 learning_center，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_teacher_name_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 teacher_name，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_teacher_title_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 teacher_title，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_identity_header_exact",
+        "status": "PASS",
+        "message": "顶部机构、学习中心和专业栏必须与当前身份档案完全一致。"
+      },
+      {
+        "name": "proposal_identity_formal_eligible",
+        "status": "PASS",
+        "message": "正式版身份解析必须完整且无冲突。"
+      },
+      {
+        "name": "proposal_identity_values_left_aligned",
+        "status": "PASS",
+        "message": "学号、姓名、指导教师和职称值必须在各自单元格内无缩进左对齐。"
+      },
+      {
+        "name": "proposal_task_contract_valid",
+        "status": "PASS",
+        "message": "正式版必须存在未被篡改且与 Word 身份字段一致的任务合同。"
+      },
+      {
+        "name": "proposal_topic_source_checked",
+        "status": "PASS",
+        "message": "题目来源必须且只能勾选一项。"
+      },
+      {
+        "name": "proposal_practice_checked",
+        "status": "PASS",
+        "message": "岗位实践必须且只能勾选一项。"
+      },
+      {
+        "name": "proposal_required_content_sections",
+        "status": "PASS",
+        "message": "续页必须包含全部规定栏目。"
+      },
+      {
+        "name": "proposal_nursing_plan_language",
+        "status": "PASS",
+        "message": "护理学开题只能使用计划性、中性表述，不得预设调查结论："
+      },
+      {
+        "name": "proposal_nursing_no_intro_structure_heading",
+        "status": "PASS",
+        "message": "刘舒静老师要求护理学非学位开题报告不在绪论中单列“（四）论文结构安排”。"
+      },
+      {
+        "name": "proposal_background_three_paragraphs",
+        "status": "PASS",
+        "message": "选题背景至少应有三个实质段落。"
+      },
+      {
+        "name": "proposal_four_real_methods",
+        "status": "PASS",
+        "message": "必须列明四种实际采用的方法，不得虚写访谈或问卷。"
+      },
+      {
+        "name": "proposal_school_schedule_lock_required",
+        "status": "PASS",
+        "message": "已有学校/导师进度证据时必须绑定锁定进度表，禁止回退为项目默认日期或重新推算日期。"
+      },
+      {
+        "name": "proposal_locked_school_schedule",
+        "status": "PASS",
+        "message": "已获学校或导师认可的进度表必须逐字沿用；后续修订不得重新生成时间安排。"
+      },
+      {
+        "name": "proposal_outline_contains_headings_only",
+        "status": "PASS",
+        "message": "论文框架只能逐行列出与论文目录一致的一级、二级标题，不得加入章节说明或空泛套话。"
+      },
+      {
+        "name": "proposal_outline_matches_thesis",
+        "status": "PASS",
+        "message": "论文框架必须与对应论文目录逐章逐节一致。"
+      },
+      {
+        "name": "proposal_advisor_required_outline_headings",
+        "status": "PASS",
+        "message": "本次导师明确要求的章节必须完整进入论文框架。"
+      },
+      {
+        "name": "proposal_advisor_required_logic_chain",
+        "status": "PASS",
+        "message": "研究内容、基本思路和论文框架必须共同形成导师要求的完整逻辑链。"
+      },
+      {
+        "name": "proposal_no_example_location_leak",
+        "status": "PASS",
+        "message": "不得残留与当前学校档案不一致的历史机构值。"
+      },
+      {
+        "name": "proposal_no_placeholder",
+        "status": "PASS",
+        "message": "不得残留占位符。"
+      },
+      {
+        "name": "proposal_render_validation",
+        "status": "PASS",
+        "message": "必须完成实际 PDF 渲染且无空白页、溢出或遮挡。"
+      },
+      {
+        "name": "proposal_no_sparse_content_pages",
+        "status": "PASS",
+        "message": "实际渲染的每一页必须至少有三行可见内容，禁止只剩一两行文字和大面积空白。"
+      },
+      {
+        "name": "proposal_no_note_only_page",
+        "status": "PASS",
+        "message": "附页提示不得单独占用一整页。"
+      },
+      {
+        "name": "proposal_rendered_outline_complete",
+        "status": "PASS",
+        "message": "实际 PDF 必须完整显示论文框架的每一章、每一节。"
+      },
+      {
+        "name": "proposal_rendered_note_visible",
+        "status": "PASS",
+        "message": "实际 PDF 必须显示官方附页提示。"
+      }
+    ],
+    "warnings": [
+      "已确认题目超长，待老师确认"
+    ]
+  },
+  "dual_render": {
+    "schema_version": 1,
+    "passed": true,
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\周敏丽\\2545001200671_周敏丽_护理学_母乳喂养宣教护理现状调查与对策——以某妇幼保健院为例（开题报告构建中).docx",
+    "wps": {
+      "available": true,
+      "success": true,
+      "backend": "wps_com",
+      "pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\周敏丽\\_artifacts\\2545001200671_周敏丽_护理学_母乳喂养宣教护理现状调查与对策——以某妇幼保健院为例（开题报告构建中)\\wps_render.pdf",
+      "size_bytes": 129565,
+      "message": "WPS COM PDF export succeeded.",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 54,
+          "text_length": 995,
+          "text": "广西开放大学\n本科毕业论文（设计）开题报告\n桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心专业：护理学\n学\n号\n2545001200671\n姓\n名\n周敏丽\n指导教师姓名\n刘舒静\n职称\n讲师\n论文(设计)题目\n母乳喂养宣教护理现状调查与对策——以某妇幼保健院为例\n题目来源\nA．教师出题□\nB.学生自拟☑\n请在□处打“√”\n是否来自学生的\n岗位实践\nA．是☑\nB.否□\n1.论文选题目的和意义，论文研究的主要内容、基本思路和方法；\n论文选题的目的和意义\n选题背景：\n母乳喂养宣教贯穿孕期准备、住院分娩、产后早期和出院后支持等环节。宣教\n内容既包括母乳喂养益处，也包括正确含接、哺乳姿势、乳房常见问题处理和异\n常情况转介。若各环节只是重复一般知识，产妇仍可能在实际操作时得不到针对\n性帮助，因此有必要把宣教时点、内容和责任衔接作为一个完整护理过程进行调\n查。\n妇幼保健院同时承担孕产保健、住院护理和健康教育任务，母乳喂养信息会在\n门诊、病房和出院指导之间传递。本课题以某妇幼保健院为例，调查不同阶段宣\n教内容是否连续、操作示范是否清楚、常见问题答疑是否统一以及出院后支持渠\n道是否明确，研究范围限定在宣教护理流程，不延伸到婴儿生长指标或临床疗效\n比较。\n本课题依据母乳喂养相关指南、护理规范以及能够合法取得的脱敏宣教资料开\n展分析。调查结果将按宣教环节归纳，不使用患者姓名、病历号等个人信息，也\n不把尚未取得的资料写成既有结论，以保证研究内容与非学位实践型论文的完成\n条件相适应。\n2.研究目的\n拟通过梳理某妇幼保健院母乳喂养宣教的实施环节，了解孕期告知、住院期操\n作指导、常见问题处理和出院后支持的基本情况，并从宣教内容衔接、操作指导、\n记录与转介等方面分析可能存在的问题，提出可落实到宣教清单、示范步骤、记\n录项目和随访提示的改进对策。\n研究意义\n理论意义：从连续护理视角把母乳喂养宣教拆分为时点、内容、方式、记录和\n转介五个维度，补充实践型护理研究对宣教过程衔接的分析。\n实践意义：为妇幼保健机构核对宣教内容、统一常见问题答疑、规范操作示范\n和完善出院后提示提供具体参考，便于护理人员按环节执行和复核。\n论文研究的主要内容、基本思路和方法\n研究内容\n（1）研究对象与范围：以某妇幼保健院母乳喂养宣教护理流程为对象，调查\n孕期、住院期、出院前及出院后的宣教安排，不涉及患者疗效评价。",
+          "lines": [
+            "广西开放大学",
+            "本科毕业论文（设计）开题报告",
+            "桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心专业：护理学",
+            "学",
+            "号",
+            "2545001200671",
+            "姓",
+            "名",
+            "周敏丽",
+            "指导教师姓名",
+            "刘舒静",
+            "职称"
+          ],
+          "image_count": 0
+        },
+        {
+          "page_number": 2,
+          "line_count": 44,
+          "text_length": 1049,
+          "text": "（2）现状调查内容：从宣教时点、核心知识、操作示范、个体化答疑、宣教\n记录和出院后支持六个方面整理现有做法，并核对各环节之间的衔接关系。\n（3）问题与原因分析：结合指南要求和后续资料调查结果，拟从宣教内容衔\n接、操作指导清晰度、记录项目设置以及后续支持渠道等方面分析可能存在的问\n题，并进一步讨论其形成原因。\n（4）对策设计：提出分阶段宣教清单、标准化操作示范要点、常见问题答疑\n口径、重点人群个体化提示以及出院后咨询与转介衔接措施。\n（5）研究重点：母乳喂养宣教在不同护理环节中的连续性和可操作性。研究\n难点：在保护隐私和不夸大调查资料的前提下，准确区分一般规范要求与案例单\n位的实际执行情况。\n2.基本思路\n本文按照“明确宣教环节—确定调查维度—整理现状资料—归纳问题及原因\n—提出对应对策”的思路展开。先依据指南和护理规范确定应调查的核心内容，\n再对可取得的脱敏宣教材料和流程记录进行分类，按照孕期、住院期、出院前和\n出院后四个阶段描述现状；随后把发现的问题与具体环节对应，分析人员分工、\n材料更新、操作示范和记录衔接方面的原因；最后形成一项问题对应一组措施的\n对策方案。\n3.研究方法\n（1）文献研究法：检索母乳喂养、孕产妇健康教育和延续护理相关文献，归纳宣\n教内容与实施要求。\n（2）指南与规范文本分析法：对母乳喂养和妇幼护理相关指南进行条目化整理，\n形成现状调查的核对依据。\n（3）资料调查法：在获得允许后，对脱敏的宣教单、操作指导材料、记录项目和\n流程文件进行分类，不采集个人健康信息。\n（4）流程分析法：按孕期、住院期、出院前和出院后梳理信息传递与岗位衔接，\n归纳问题并形成针对性对策。\n三、论文工作进度安排\n（1）8 月上旬—8 月21 日：确定选题，填写开题报告并上传综合实践平台，按照\n导师意见修改。\n（2）8 月下旬—9 月22 日：收集整理文献资料，设计调查提纲并开展资料收集，\n撰写论文初稿并上传平台。\n（3）9 月下旬—10 月24 日：按照导师意见修改，完成定稿；自行到知网或万方\n查重（重复率不超过30%），上传定稿和查重报告。\n（4）10 月下旬—12 月6 日：配合论文评审；初评80 分及以上者按要求参加答辩，\n答辩后上传答辩记录、修改稿和查重报告，等待终审。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n二、母乳喂养宣教护理现状调查设计\n（一）调查对象与范围\n（二）调查内容与评价维度\n（三）资料收集与隐私保护",
+          "lines": [
+            "（2）现状调查内容：从宣教时点、核心知识、操作示范、个体化答疑、宣教",
+            "记录和出院后支持六个方面整理现有做法，并核对各环节之间的衔接关系。",
+            "（3）问题与原因分析：结合指南要求和后续资料调查结果，拟从宣教内容衔",
+            "接、操作指导清晰度、记录项目设置以及后续支持渠道等方面分析可能存在的问",
+            "题，并进一步讨论其形成原因。",
+            "（4）对策设计：提出分阶段宣教清单、标准化操作示范要点、常见问题答疑",
+            "口径、重点人群个体化提示以及出院后咨询与转介衔接措施。",
+            "（5）研究重点：母乳喂养宣教在不同护理环节中的连续性和可操作性。研究",
+            "难点：在保护隐私和不夸大调查资料的前提下，准确区分一般规范要求与案例单",
+            "位的实际执行情况。",
+            "2.基本思路",
+            "本文按照“明确宣教环节—确定调查维度—整理现状资料—归纳问题及原因"
+          ],
+          "image_count": 0
+        },
+        {
+          "page_number": 3,
+          "line_count": 16,
+          "text_length": 242,
+          "text": "三、某妇幼保健院母乳喂养宣教护理现状及问题\n（一）孕期与住院期宣教安排\n（二）操作指导与常见问题答疑\n（三）出院后支持与记录衔接\n（四）现有宣教护理的主要问题\n四、母乳喂养宣教护理问题的原因分析\n（一）分阶段宣教内容缺少统筹\n（二）操作示范与个体化指导不足\n（三）记录反馈和后续支持衔接不清\n五、完善母乳喂养宣教护理的对策\n（一）建立分阶段宣教内容清单\n（二）规范操作示范与重点人群指导\n（三）统一宣教记录和常见问题答疑\n（四）完善出院后咨询与转介衔接\n六、结论\n注：不够可另加附页。",
+          "lines": [
+            "三、某妇幼保健院母乳喂养宣教护理现状及问题",
+            "（一）孕期与住院期宣教安排",
+            "（二）操作指导与常见问题答疑",
+            "（三）出院后支持与记录衔接",
+            "（四）现有宣教护理的主要问题",
+            "四、母乳喂养宣教护理问题的原因分析",
+            "（一）分阶段宣教内容缺少统筹",
+            "（二）操作示范与个体化指导不足",
+            "（三）记录反馈和后续支持衔接不清",
+            "五、完善母乳喂养宣教护理的对策",
+            "（一）建立分阶段宣教内容清单",
+            "（二）规范操作示范与重点人群指导"
+          ],
+          "image_count": 0
+        }
+      ]
+    },
+    "libreoffice": {
+      "available": true,
+      "passed": true,
+      "message": "未检测到空白编号页。",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 34,
+          "text_length": 558,
+          "lines": [
+            "广 西 开 放 大 学",
+            "本科毕业论文（设计）开题报告",
+            "桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心 专业：护理学",
+            "学　　号",
+            "2545001200671",
+            "姓   名",
+            "周敏丽",
+            "指导教师姓名",
+            "刘舒静",
+            "职称"
+          ],
+          "text": "广 西 开 放 大 学\n本科毕业论文（设计）开题报告\n桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心 专业：护理学\n学　　号\n2545001200671\n姓   名\n周敏丽\n指导教师姓名\n刘舒静\n职称\n讲师\n论文(设计)题目\n母乳喂养宣教护理现状调查与对策——以某妇幼保健院为例\n题目来源\nA．教师出题 □     B.学生自拟 ☑\n请在□处打“√”\n是否来自学生的\n岗位实践\nA．是 \n           \n☑\nB.否 □\n1.论文选题目的和意义，论文研究的主要内容、基本思路和方法；\n论文选题的目的和意义\n选题背景：\n母乳喂养宣教贯穿孕期准备、住院分娩、产后早期和出院后支持等环节。宣\n教内容既包括母乳喂养益处，也包括正确含接、哺乳姿势、乳房常见问题处理和\n异常情况转介。若各环节只是重复一般知识，产妇仍可能在实际操作时得不到针\n对性帮助，因此有必要把宣教时点、内容和责任衔接作为一个完整护理过程进行\n调查。\n妇幼保健院同时承担孕产保健、住院护理和健康教育任务，母乳喂养信息会\n在门诊、病房和出院指导之间传递。本课题以某妇幼保健院为例，调查不同阶段\n宣教内容是否连续、操作示范是否清楚、常见问题答疑是否统一以及出院后支持\n渠道是否明确，研究范围限定在宣教护理流程，不延伸到婴儿生长指标或临床疗\n效比较。",
+          "image_count": 0
+        },
+        {
+          "page_number": 2,
+          "line_count": 22,
+          "text_length": 606,
+          "lines": [
+            "本课题依据母乳喂养相关指南、护理规范以及能够合法取得的脱敏宣教资料",
+            "开展分析。调查结果将按宣教环节归纳，不使用患者姓名、病历号等个人信息，",
+            "也不把尚未取得的资料写成既有结论，以保证研究内容与非学位实践型论文的完",
+            "成条件相适应。",
+            "2.研究目的",
+            "拟通过梳理某妇幼保健院母乳喂养宣教的实施环节，了解孕期告知、住院期",
+            "操作指导、常见问题处理和出院后支持的基本情况，并从宣教内容衔接、操作指",
+            "导、记录与转介等方面分析可能存在的问题，提出可落实到宣教清单、示范步",
+            "骤、记录项目和随访提示的改进对策。",
+            "研究意义"
+          ],
+          "text": "本课题依据母乳喂养相关指南、护理规范以及能够合法取得的脱敏宣教资料\n开展分析。调查结果将按宣教环节归纳，不使用患者姓名、病历号等个人信息，\n也不把尚未取得的资料写成既有结论，以保证研究内容与非学位实践型论文的完\n成条件相适应。\n2.研究目的\n拟通过梳理某妇幼保健院母乳喂养宣教的实施环节，了解孕期告知、住院期\n操作指导、常见问题处理和出院后支持的基本情况，并从宣教内容衔接、操作指\n导、记录与转介等方面分析可能存在的问题，提出可落实到宣教清单、示范步\n骤、记录项目和随访提示的改进对策。\n研究意义\n理论意义：从连续护理视角把母乳喂养宣教拆分为时点、内容、方式、记录\n和转介五个维度，补充实践型护理研究对宣教过程衔接的分析。\n实践意义：为妇幼保健机构核对宣教内容、统一常见问题答疑、规范操作示\n范和完善出院后提示提供具体参考，便于护理人员按环节执行和复核。\n论文研究的主要内容、基本思路和方法\n研究内容\n（1）研究对象与范围：以某妇幼保健院母乳喂养宣教护理流程为对象，调查\n孕期、住院期、出院前及出院后的宣教安排，不涉及患者疗效评价。\n（2）现状调查内容：从宣教时点、核心知识、操作示范、个体化答疑、宣教\n记录和出院后支持六个方面整理现有做法，并核对各环节之间的衔接关系。\n（3）问题与原因分析：结合指南要求和后续资料调查结果，拟从宣教内容衔\n接、操作指导清晰度、记录项目设置以及后续支持渠道等方面分析可能存在的问",
+          "image_count": 0
+        },
+        {
+          "page_number": 3,
+          "line_count": 22,
+          "text_length": 561,
+          "lines": [
+            "题，并进一步讨论其形成原因。",
+            "（4）对策设计：提出分阶段宣教清单、标准化操作示范要点、常见问题答疑",
+            "口径、重点人群个体化提示以及出院后咨询与转介衔接措施。",
+            "（5）研究重点：母乳喂养宣教在不同护理环节中的连续性和可操作性。研究",
+            "难点：在保护隐私和不夸大调查资料的前提下，准确区分一般规范要求与案例单",
+            "位的实际执行情况。",
+            "2.基本思路",
+            "本文按照“明确宣教环节—确定调查维度—整理现状资料—归纳问题及原因",
+            "—提出对应对策”的思路展开。先依据指南和护理规范确定应调查的核心内容，",
+            "再对可取得的脱敏宣教材料和流程记录进行分类，按照孕期、住院期、出院前和"
+          ],
+          "text": "题，并进一步讨论其形成原因。\n（4）对策设计：提出分阶段宣教清单、标准化操作示范要点、常见问题答疑\n口径、重点人群个体化提示以及出院后咨询与转介衔接措施。\n（5）研究重点：母乳喂养宣教在不同护理环节中的连续性和可操作性。研究\n难点：在保护隐私和不夸大调查资料的前提下，准确区分一般规范要求与案例单\n位的实际执行情况。\n2.基本思路\n本文按照“明确宣教环节—确定调查维度—整理现状资料—归纳问题及原因\n—提出对应对策”的思路展开。先依据指南和护理规范确定应调查的核心内容，\n再对可取得的脱敏宣教材料和流程记录进行分类，按照孕期、住院期、出院前和\n出院后四个阶段描述现状；随后把发现的问题与具体环节对应，分析人员分工、\n材料更新、操作示范和记录衔接方面的原因；最后形成一项问题对应一组措施的\n对策方案。\n3.研究方法\n（1）文献研究法：检索母乳喂养、孕产妇健康教育和延续护理相关文献，归纳\n宣教内容与实施要求。\n（2）指南与规范文本分析法：对母乳喂养和妇幼护理相关指南进行条目化整\n理，形成现状调查的核对依据。\n（3）资料调查法：在获得允许后，对脱敏的宣教单、操作指导材料、记录项目\n和流程文件进行分类，不采集个人健康信息。\n（4）流程分析法：按孕期、住院期、出院前和出院后梳理信息传递与岗位衔\n接，归纳问题并形成针对性对策。",
+          "image_count": 0
+        },
+        {
+          "page_number": 4,
+          "line_count": 22,
+          "text_length": 412,
+          "lines": [
+            "三、论文工作进度安排",
+            "（1）8 月上旬—8 月21 日：确定选题，填写开题报告并上传综合实践平台，按照",
+            "导师意见修改。",
+            "（2）8 月下旬—9 月22 日：收集整理文献资料，设计调查提纲并开展资料收集，",
+            "撰写论文初稿并上传平台。",
+            "（3）9 月下旬—10 月24 日：按照导师意见修改，完成定稿；自行到知网或万方",
+            "查重（重复率不超过30%），上传定稿和查重报告。",
+            "（4）10 月下旬—12 月6 日：配合论文评审；初评80 分及以上者按要求参加答",
+            "辩，答辩后上传答辩记录、修改稿和查重报告，等待终审。",
+            "四、论文框架"
+          ],
+          "text": "三、论文工作进度安排\n（1）8 月上旬—8 月21 日：确定选题，填写开题报告并上传综合实践平台，按照\n导师意见修改。\n（2）8 月下旬—9 月22 日：收集整理文献资料，设计调查提纲并开展资料收集，\n撰写论文初稿并上传平台。\n（3）9 月下旬—10 月24 日：按照导师意见修改，完成定稿；自行到知网或万方\n查重（重复率不超过30%），上传定稿和查重报告。\n（4）10 月下旬—12 月6 日：配合论文评审；初评80 分及以上者按要求参加答\n辩，答辩后上传答辩记录、修改稿和查重报告，等待终审。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n二、母乳喂养宣教护理现状调查设计\n（一）调查对象与范围\n（二）调查内容与评价维度\n（三）资料收集与隐私保护\n三、某妇幼保健院母乳喂养宣教护理现状及问题\n（一）孕期与住院期宣教安排\n（二）操作指导与常见问题答疑\n（三）出院后支持与记录衔接",
+          "image_count": 0
+        },
+        {
+          "page_number": 5,
+          "line_count": 12,
+          "text_length": 177,
+          "lines": [
+            "（四）现有宣教护理的主要问题",
+            "四、母乳喂养宣教护理问题的原因分析",
+            "（一）分阶段宣教内容缺少统筹",
+            "（二）操作示范与个体化指导不足",
+            "（三）记录反馈和后续支持衔接不清",
+            "五、完善母乳喂养宣教护理的对策",
+            "（一）建立分阶段宣教内容清单",
+            "（二）规范操作示范与重点人群指导",
+            "（三）统一宣教记录和常见问题答疑",
+            "（四）完善出院后咨询与转介衔接"
+          ],
+          "text": "（四）现有宣教护理的主要问题\n四、母乳喂养宣教护理问题的原因分析\n（一）分阶段宣教内容缺少统筹\n（二）操作示范与个体化指导不足\n（三）记录反馈和后续支持衔接不清\n五、完善母乳喂养宣教护理的对策\n（一）建立分阶段宣教内容清单\n（二）规范操作示范与重点人群指导\n（三）统一宣教记录和常见问题答疑\n（四）完善出院后咨询与转介衔接\n六、结论\n注：不够可另加附页。",
+          "image_count": 0
+        }
+      ],
+      "render_backend": "libreoffice",
+      "timed_out_stage": "",
+      "phase_timings": {
+        "soffice_convert_sec": 7.095,
+        "render_validation_sec": 7.821
+      },
+      "pdf_export_succeeded": true,
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\\\_artifacts\\2545001200671__ѧ_ĸι̻״ԲߡĳױԺΪⱨ湹)\\libreoffice_source.docx as a Writer document -> E:\\Codex\\Generated\\Temp\\render_validate_5_mocakv\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+      "export_stderr": "Could not find platform independent libraries <prefix>\n",
+      "output_pdf_path": "E:\\Codex\\Generated\\Temp\\render_validate_5_mocakv\\libreoffice_source.pdf",
+      "full_render_regression_confirmed": false
+    },
+    "wps_page_count": 3,
+    "libreoffice_page_count": 5,
+    "pagination_difference_mode": {
+      "allow_known_table_pagination_difference": true,
+      "allow_compatible_pagination_difference": false
+    },
+    "failures": [],
+    "warnings": [
+      "wps_libreoffice_page_count_difference_over_one_known_table_pagination"
+    ]
+  }
+}

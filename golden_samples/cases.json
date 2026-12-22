@@ -1,0 +1,31 @@
+{
+  "format_truth": {
+    "xueguiqing_guokai_baseline": {
+      "mode": "baseline",
+      "school_profile": "guokai_default",
+      "description": "国家开放大学国开论文格式真值范文",
+      "baseline_path": "F:\\Data Set\\2445001250540_薛桂青_乡村振兴背景下地理标志产品的法律保护实证研究——以贺州市富川瑶族自治县脐橙产业为例_法学.docx"
+    }
+  },
+  "problem_cases": {
+    "fenghao_rebuild": {
+      "mode": "rebuild",
+      "school_profile": "guokai_default",
+      "description": "封浩问题样本重建验收",
+      "baseline_path": "F:\\Data Set\\2445001250540_薛桂青_乡村振兴背景下地理标志产品的法律保护实证研究——以贺州市富川瑶族自治县脐橙产业为例_法学.docx",
+      "source_path": "output/封浩/2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.docx",
+      "cover_metadata_file": "output/封浩/2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.cover.json"
+    }
+  },
+  "revision_cases": {
+    "fenghao_format_revision": {
+      "mode": "revision",
+      "school_profile": "guokai_default",
+      "description": "封浩问题样本格式修订验收",
+      "baseline_path": "F:\\Data Set\\2445001250540_薛桂青_乡村振兴背景下地理标志产品的法律保护实证研究——以贺州市富川瑶族自治县脐橙产业为例_法学.docx",
+      "source_path": "output/封浩/2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.docx",
+      "cover_metadata_file": "output/封浩/2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.cover.json",
+      "instruction_text": "按国家开放大学非学位论文格式统一目录、页码、三级标题、正文首行缩进和参考文献另起一页，只做排版和结构修订，不改正文事实内容。"
+    }
+  }
+}

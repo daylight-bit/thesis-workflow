@@ -1,0 +1,983 @@
+{
+  "available": true,
+  "mode": "final_build",
+  "rewrite_trace": [
+    {
+      "target": "document",
+      "mode": "off",
+      "changed": false
+    }
+  ],
+  "rewrite_mode": "none",
+  "quality_gate": {
+    "quality_profile": "demo",
+    "body_character_count": 8063,
+    "production_gate_required": false,
+    "approved_proposal_contract": {},
+    "title_length": {
+      "maximum": 25,
+      "actual": 19,
+      "over_limit": false,
+      "accepted_by_teacher_approved_proposal": false
+    },
+    "similarity_audit": {
+      "schema_version": 1,
+      "scope": "internal_project_similarity_only",
+      "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+      "engine": "rapidfuzz",
+      "thresholds": {
+        "fuzzy_ratio": 92.0,
+        "shingle_overlap": 0.58
+      },
+      "audited_paragraph_count": 40,
+      "skipped_protected_or_short_count": 92,
+      "high_risk_count": 0,
+      "requires_rewrite_confirmation": false,
+      "passed": true,
+      "matches": []
+    },
+    "visual_content_rendered": {
+      "available": true,
+      "required": false,
+      "passed": true,
+      "expected_figure_count": 0,
+      "actual_figure_count": 0,
+      "expected_table_count": 0,
+      "actual_table_count": 0,
+      "missing_titles": [],
+      "placeholder_count": 0,
+      "media_report": {
+        "available": true,
+        "figure_count": 0,
+        "body_image_count": 0,
+        "table_caption_count": 0,
+        "footnote_count": 0,
+        "caption_cross_references_required": false,
+        "figure_passed": true,
+        "table_passed": true,
+        "footnote_passed": true,
+        "failures": []
+      },
+      "failures": []
+    }
+  },
+  "finalization_report": {
+    "available": true,
+    "toc_sync": {
+      "available": true,
+      "entries": [
+        {
+          "title": "一、绪论",
+          "normalized_title": "绪论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（一）研究背景与意义",
+          "normalized_title": "研究背景与意义",
+          "level": 2,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（二）国内外研究现状",
+          "normalized_title": "国内外研究现状",
+          "level": 2,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（三）研究内容与方法",
+          "normalized_title": "研究内容与方法",
+          "level": 2,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "（四）论文结构安排",
+          "normalized_title": "论文结构安排",
+          "level": 2,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "二、相关概念、理论基础与施工管理依据",
+          "normalized_title": "相关概念、理论基础与施工管理依据",
+          "level": 1,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "（一）水库除险加固与施工管理相关概念",
+          "normalized_title": "水库除险加固与施工管理相关概念",
+          "level": 2,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "（二）施工管理的理论基础",
+          "normalized_title": "施工管理的理论基础",
+          "level": 2,
+          "page_number": 3,
+          "page_label": "3"
+        },
+        {
+          "title": "（三）水利工程施工管理制度与技术依据",
+          "normalized_title": "水利工程施工管理制度与技术依据",
+          "level": 2,
+          "page_number": 3,
+          "page_label": "3"
+        },
+        {
+          "title": "三、桂平市罗贤水库除险加固工程施工管理场景分析",
+          "normalized_title": "桂平市罗贤水库除险加固工程施工管理场景分析",
+          "level": 1,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（一）工程施工管理的主要环节",
+          "normalized_title": "工程施工管理的主要环节",
+          "level": 2,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（二）施工组织与参建单位职责",
+          "normalized_title": "施工组织与参建单位职责",
+          "level": 2,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（三）质量、安全、进度与资料管理要求",
+          "normalized_title": "质量、安全、进度与资料管理要求",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "四、罗贤水库除险加固工程施工管理的主要问题",
+          "normalized_title": "罗贤水库除险加固工程施工管理的主要问题",
+          "level": 1,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（一）施工准备与组织衔接问题",
+          "normalized_title": "施工准备与组织衔接问题",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（二）关键工序质量控制问题",
+          "normalized_title": "关键工序质量控制问题",
+          "level": 2,
+          "page_number": 6,
+          "page_label": "6"
+        },
+        {
+          "title": "（三）安全风险与进度协调问题",
+          "normalized_title": "安全风险与进度协调问题",
+          "level": 2,
+          "page_number": 6,
+          "page_label": "6"
+        },
+        {
+          "title": "（四）资料归集与整改闭环问题",
+          "normalized_title": "资料归集与整改闭环问题",
+          "level": 2,
+          "page_number": 6,
+          "page_label": "6"
+        },
+        {
+          "title": "五、罗贤水库除险加固工程施工管理问题的成因分析",
+          "normalized_title": "罗贤水库除险加固工程施工管理问题的成因分析",
+          "level": 1,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（一）责任界面与协同机制不够清晰",
+          "normalized_title": "责任界面与协同机制不够清晰",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（二）过程检查与验收衔接不够紧密",
+          "normalized_title": "过程检查与验收衔接不够紧密",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（三）风险预警与资源保障不足",
+          "normalized_title": "风险预警与资源保障不足",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（四）资料管理与信息沟通不够同步",
+          "normalized_title": "资料管理与信息沟通不够同步",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "六、罗贤水库除险加固工程施工管理优化措施",
+          "normalized_title": "罗贤水库除险加固工程施工管理优化措施",
+          "level": 1,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "（一）完善施工管理责任清单",
+          "normalized_title": "完善施工管理责任清单",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "（二）强化关键工序质量控制与验收",
+          "normalized_title": "强化关键工序质量控制与验收",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "（三）健全安全风险和进度协调机制",
+          "normalized_title": "健全安全风险和进度协调机制",
+          "level": 2,
+          "page_number": 11,
+          "page_label": "11"
+        },
+        {
+          "title": "（四）建立资料同步归集与整改闭环机制",
+          "normalized_title": "建立资料同步归集与整改闭环机制",
+          "level": 2,
+          "page_number": 12,
+          "page_label": "12"
+        },
+        {
+          "title": "七、结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 13,
+          "page_label": "13"
+        },
+        {
+          "title": "（一）研究结论",
+          "normalized_title": "研究结论",
+          "level": 2,
+          "page_number": 13,
+          "page_label": "13"
+        },
+        {
+          "title": "（二）研究局限与展望",
+          "normalized_title": "研究局限与展望",
+          "level": 2,
+          "page_number": 14,
+          "page_label": "14"
+        },
+        {
+          "title": "参考文献",
+          "normalized_title": "参考文献",
+          "level": 1,
+          "page_number": 15,
+          "page_label": "15"
+        }
+      ],
+      "body_start_page_number": 1,
+      "pagination_backend": "wps_com",
+      "included_front_matter_titles_in_toc": []
+    },
+    "toc_rewrite": {
+      "available": true,
+      "entry_count": 32
+    },
+    "toc_visible_check": {
+      "available": true,
+      "passed": true,
+      "expected_entry_count": 32,
+      "visible_entry_count": 32,
+      "mismatches": [],
+      "expected_entries": [
+        {
+          "title": "一、绪论",
+          "normalized_title": "绪论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（一）研究背景与意义",
+          "normalized_title": "研究背景与意义",
+          "level": 2,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（二）国内外研究现状",
+          "normalized_title": "国内外研究现状",
+          "level": 2,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（三）研究内容与方法",
+          "normalized_title": "研究内容与方法",
+          "level": 2,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "（四）论文结构安排",
+          "normalized_title": "论文结构安排",
+          "level": 2,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "二、相关概念、理论基础与施工管理依据",
+          "normalized_title": "相关概念、理论基础与施工管理依据",
+          "level": 1,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "（一）水库除险加固与施工管理相关概念",
+          "normalized_title": "水库除险加固与施工管理相关概念",
+          "level": 2,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "（二）施工管理的理论基础",
+          "normalized_title": "施工管理的理论基础",
+          "level": 2,
+          "page_number": 3,
+          "page_label": "3"
+        },
+        {
+          "title": "（三）水利工程施工管理制度与技术依据",
+          "normalized_title": "水利工程施工管理制度与技术依据",
+          "level": 2,
+          "page_number": 3,
+          "page_label": "3"
+        },
+        {
+          "title": "三、桂平市罗贤水库除险加固工程施工管理场景分析",
+          "normalized_title": "桂平市罗贤水库除险加固工程施工管理场景分析",
+          "level": 1,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（一）工程施工管理的主要环节",
+          "normalized_title": "工程施工管理的主要环节",
+          "level": 2,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（二）施工组织与参建单位职责",
+          "normalized_title": "施工组织与参建单位职责",
+          "level": 2,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（三）质量、安全、进度与资料管理要求",
+          "normalized_title": "质量、安全、进度与资料管理要求",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "四、罗贤水库除险加固工程施工管理的主要问题",
+          "normalized_title": "罗贤水库除险加固工程施工管理的主要问题",
+          "level": 1,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（一）施工准备与组织衔接问题",
+          "normalized_title": "施工准备与组织衔接问题",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（二）关键工序质量控制问题",
+          "normalized_title": "关键工序质量控制问题",
+          "level": 2,
+          "page_number": 6,
+          "page_label": "6"
+        },
+        {
+          "title": "（三）安全风险与进度协调问题",
+          "normalized_title": "安全风险与进度协调问题",
+          "level": 2,
+          "page_number": 6,
+          "page_label": "6"
+        },
+        {
+          "title": "（四）资料归集与整改闭环问题",
+          "normalized_title": "资料归集与整改闭环问题",
+          "level": 2,
+          "page_number": 6,
+          "page_label": "6"
+        },
+        {
+          "title": "五、罗贤水库除险加固工程施工管理问题的成因分析",
+          "normalized_title": "罗贤水库除险加固工程施工管理问题的成因分析",
+          "level": 1,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（一）责任界面与协同机制不够清晰",
+          "normalized_title": "责任界面与协同机制不够清晰",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（二）过程检查与验收衔接不够紧密",
+          "normalized_title": "过程检查与验收衔接不够紧密",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（三）风险预警与资源保障不足",
+          "normalized_title": "风险预警与资源保障不足",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（四）资料管理与信息沟通不够同步",
+          "normalized_title": "资料管理与信息沟通不够同步",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "六、罗贤水库除险加固工程施工管理优化措施",
+          "normalized_title": "罗贤水库除险加固工程施工管理优化措施",
+          "level": 1,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "（一）完善施工管理责任清单",
+          "normalized_title": "完善施工管理责任清单",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "（二）强化关键工序质量控制与验收",
+          "normalized_title": "强化关键工序质量控制与验收",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "（三）健全安全风险和进度协调机制",
+          "normalized_title": "健全安全风险和进度协调机制",
+          "level": 2,
+          "page_number": 11,
+          "page_label": "11"
+        },
+        {
+          "title": "（四）建立资料同步归集与整改闭环机制",
+          "normalized_title": "建立资料同步归集与整改闭环机制",
+          "level": 2,
+          "page_number": 12,
+          "page_label": "12"
+        },
+        {
+          "title": "七、结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 13,
+          "page_label": "13"
+        },
+        {
+          "title": "（一）研究结论",
+          "normalized_title": "研究结论",
+          "level": 2,
+          "page_number": 13,
+          "page_label": "13"
+        },
+        {
+          "title": "（二）研究局限与展望",
+          "normalized_title": "研究局限与展望",
+          "level": 2,
+          "page_number": 14,
+          "page_label": "14"
+        },
+        {
+          "title": "参考文献",
+          "normalized_title": "参考文献",
+          "level": 1,
+          "page_number": 15,
+          "page_label": "15"
+        }
+      ],
+      "visible_entries": [
+        {
+          "title": "一、绪论",
+          "normalized_title": "绪论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（一）研究背景与意义",
+          "normalized_title": "研究背景与意义",
+          "level": 2,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（二）国内外研究现状",
+          "normalized_title": "国内外研究现状",
+          "level": 2,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（三）研究内容与方法",
+          "normalized_title": "研究内容与方法",
+          "level": 2,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "（四）论文结构安排",
+          "normalized_title": "论文结构安排",
+          "level": 2,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "二、相关概念、理论基础与施工管理依据",
+          "normalized_title": "相关概念、理论基础与施工管理依据",
+          "level": 1,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "（一）水库除险加固与施工管理相关概念",
+          "normalized_title": "水库除险加固与施工管理相关概念",
+          "level": 2,
+          "page_number": 2,
+          "page_label": "2"
+        },
+        {
+          "title": "（二）施工管理的理论基础",
+          "normalized_title": "施工管理的理论基础",
+          "level": 2,
+          "page_number": 3,
+          "page_label": "3"
+        },
+        {
+          "title": "（三）水利工程施工管理制度与技术依据",
+          "normalized_title": "水利工程施工管理制度与技术依据",
+          "level": 2,
+          "page_number": 3,
+          "page_label": "3"
+        },
+        {
+          "title": "三、桂平市罗贤水库除险加固工程施工管理场景分析",
+          "normalized_title": "桂平市罗贤水库除险加固工程施工管理场景分析",
+          "level": 1,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（一）工程施工管理的主要环节",
+          "normalized_title": "工程施工管理的主要环节",
+          "level": 2,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（二）施工组织与参建单位职责",
+          "normalized_title": "施工组织与参建单位职责",
+          "level": 2,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（三）质量、安全、进度与资料管理要求",
+          "normalized_title": "质量、安全、进度与资料管理要求",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "四、罗贤水库除险加固工程施工管理的主要问题",
+          "normalized_title": "罗贤水库除险加固工程施工管理的主要问题",
+          "level": 1,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（一）施工准备与组织衔接问题",
+          "normalized_title": "施工准备与组织衔接问题",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（二）关键工序质量控制问题",
+          "normalized_title": "关键工序质量控制问题",
+          "level": 2,
+          "page_number": 6,
+          "page_label": "6"
+        },
+        {
+          "title": "（三）安全风险与进度协调问题",
+          "normalized_title": "安全风险与进度协调问题",
+          "level": 2,
+          "page_number": 6,
+          "page_label": "6"
+        },
+        {
+          "title": "（四）资料归集与整改闭环问题",
+          "normalized_title": "资料归集与整改闭环问题",
+          "level": 2,
+          "page_number": 6,
+          "page_label": "6"
+        },
+        {
+          "title": "五、罗贤水库除险加固工程施工管理问题的成因分析",
+          "normalized_title": "罗贤水库除险加固工程施工管理问题的成因分析",
+          "level": 1,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（一）责任界面与协同机制不够清晰",
+          "normalized_title": "责任界面与协同机制不够清晰",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（二）过程检查与验收衔接不够紧密",
+          "normalized_title": "过程检查与验收衔接不够紧密",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（三）风险预警与资源保障不足",
+          "normalized_title": "风险预警与资源保障不足",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（四）资料管理与信息沟通不够同步",
+          "normalized_title": "资料管理与信息沟通不够同步",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "六、罗贤水库除险加固工程施工管理优化措施",
+          "normalized_title": "罗贤水库除险加固工程施工管理优化措施",
+          "level": 1,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "（一）完善施工管理责任清单",
+          "normalized_title": "完善施工管理责任清单",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "（二）强化关键工序质量控制与验收",
+          "normalized_title": "强化关键工序质量控制与验收",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "（三）健全安全风险和进度协调机制",
+          "normalized_title": "健全安全风险和进度协调机制",
+          "level": 2,
+          "page_number": 11,
+          "page_label": "11"
+        },
+        {
+          "title": "（四）建立资料同步归集与整改闭环机制",
+          "normalized_title": "建立资料同步归集与整改闭环机制",
+          "level": 2,
+          "page_number": 12,
+          "page_label": "12"
+        },
+        {
+          "title": "七、结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 13,
+          "page_label": "13"
+        },
+        {
+          "title": "（一）研究结论",
+          "normalized_title": "研究结论",
+          "level": 2,
+          "page_number": 13,
+          "page_label": "13"
+        },
+        {
+          "title": "（二）研究局限与展望",
+          "normalized_title": "研究局限与展望",
+          "level": 2,
+          "page_number": 14,
+          "page_label": "14"
+        },
+        {
+          "title": "参考文献",
+          "normalized_title": "参考文献",
+          "level": 1,
+          "page_number": 15,
+          "page_label": "15"
+        }
+      ]
+    },
+    "toc_convergence": {
+      "available": true,
+      "passed": true,
+      "rounds": [
+        {
+          "round": 1,
+          "target_entry_count": 32,
+          "recomputed_entry_count": 32,
+          "pagination_backend": "wps_com",
+          "signatures_match": true,
+          "recompute_reason": ""
+        }
+      ],
+      "max_rounds": 3,
+      "reason": ""
+    },
+    "front_matter_cleanup": {
+      "available": true,
+      "removed_paragraph_count": 1,
+      "page_break_before_set": true
+    },
+    "citation_seed": {
+      "available": true,
+      "seeded": false,
+      "reason": "body_citations_already_present",
+      "existing_citation_count": 20,
+      "reference_count": 14
+    },
+    "citation_density_rewrite": {
+      "available": true,
+      "changed_paragraph_count": 3
+    },
+    "reference_order_normalization": {
+      "available": true,
+      "changed_body_paragraph_count": 17,
+      "changed_reference_count": 14,
+      "cited_numbers": [
+        1,
+        3,
+        5,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "reference_numbers": [
+        1,
+        3,
+        5,
+        2,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "mapping": {
+        "1": 1,
+        "3": 2,
+        "5": 3,
+        "2": 4,
+        "4": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14
+      },
+      "appendix_page_break_inserted": false
+    },
+    "heading_bridge_rewrite": {
+      "available": true,
+      "inserted_paragraph_count": 0,
+      "replaced_paragraph_count": 0,
+      "override_count": 0
+    },
+    "page_number_normalization": {
+      "available": true,
+      "changed_section_count": 0,
+      "changed_section_indexes": [],
+      "toc_present": true,
+      "abstract_present": true,
+      "first_front_matter_index": 1,
+      "body_section_index": 2,
+      "section_page_number_types": [
+        {
+          "format": "",
+          "start": null
+        },
+        {
+          "format": "upperRoman",
+          "start": 1
+        },
+        {
+          "format": "decimal",
+          "start": 1
+        }
+      ]
+    },
+    "proposal_alignment": {
+      "available": true,
+      "passed": true,
+      "message": "开题报告题目与章节结构均与论文一致。",
+      "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（开题报告）.docx",
+      "proposal_title_key": "2545001202052李军池水利水电工程桂平市罗贤水库除险加固工程施工管理研究",
+      "thesis_title_key": "桂平市罗贤水库除险加固工程施工管理研究",
+      "proposal_outline_text": "2.基本思路\n研究按照“提出问题—制度与文献梳理—工程施工管理场景分析—问题及成因识别—优化措施形成—结论归纳”的思路推进。先明确除险加固工程施工管理的分析边界，再以公开资料对应施工准备、过程控制和验收管理等环节；随后将发现的问题分别对应制度、责任、流程和资源等成因，最后提出能够落实到责任主体、工作步骤和检查方式的改进建议。\n3.研究方法\n（1）文献研究法：查阅水库除险加固、施工管理、工程质量与安全管理等领域文献，梳理已有研究成果和可借鉴的分析维度。\n（2）政策与规范分析法：梳理水利工程建设管理、质量管理、安全生产和竣工验收等公开制度、规范性文件，明确施工管理的基本要求。\n（3）案例分析法：以桂平市罗贤水库除险加固工程为对象，围绕施工组织、质量、安全、进度和资料管理等具体场景开展分析。\n（4）归纳分析法：对公开资料和制度要求反映的管理问题进行归纳，并形成与问题、成因相对应的优化措施。\n三、论文工作进度安排\n第一阶段（2026年7月20日—7月29日）：明确论文题目，查阅水库除险加固和施工管理相关资料，完成开题报告初稿。\n第二阶段（2026年7月30日—8月7日）：根据指导教师意见修改开题报告，梳理制度依据、研究思路和论文框架。\n第三阶段（2026年8月8日—8月17日）：收集公开资料和参考文献，完成论文初稿，形成工程施工管理问题与成因分析。\n第四阶段（2026年8月18日—8月27日）：根据指导教师意见修改论文，补充引用、完善问题—成因—对策对应关系并核对格式。\n第五阶段（2026年8月28日—9月5日）：完成终稿检查，核对目录、参考文献、图表（如使用）和版式，准备提交材料。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n（四）论文结构安排\n二、相关概念、理论基础与施工管理依据\n（一）水库除险加固与施工管理相关概念\n（二）施工管理的理论基础\n（三）水利工程施工管理制度与技术依据\n三、桂平市罗贤水库除险加固工程施工管理场景分析\n（一）工程施工管理的主要环节\n（二）施工组织与参建单位职责\n（三）质量、安全、进度与资料管理要求\n四、罗贤水库除险加固工程施工管理的主要问题\n（一）施工准备与组织衔接问题\n（二）关键工序质量控制问题\n（三）安全风险与进度协调问题\n（四）资料归集与整改闭环问题\n五、罗贤水库除险加固工程施工管理问题的成因分析\n（一）责任界面与协同机制不够清晰\n（二）过程检查与验收衔接不够紧密\n（三）风险预警与资源保障不足\n（四）资料管理与信息沟通不够同步\n六、罗贤水库除险加固工程施工管理优化措施\n（一）完善施工管理责任清单\n（二）强化关键工序质量控制与验收\n（三）健全安全风险和进度协调机制\n（四）建立资料同步归集与整改闭环机制\n七、结论\n（一）研究结论\n（二）研究局限与展望\n2.基本思路\n研究按照“提出问题—制度与文献梳理—工程施工管理场景分析—问题及成因识别—优化措施形成—结论归纳”的思路推进。先明确除险加固工程施工管理的分析边界，再以公开资料对应施工准备、过程控制和验收管理等环节；随后将发现的问题分别对应制度、责任、流程和资源等成因，最后提出能够落实到责任主体、工作步骤和检查方式的改进建议。\n3.研究方法\n（1）文献研究法：查阅水库除险加固、施工管理、工程质量与安全管理等领域文献，梳理已有研究成果和可借鉴的分析维度。\n（2）政策与规范分析法：梳理水利工程建设管理、质量管理、安全生产和竣工验收等公开制度、规范性文件，明确施工管理的基本要求。\n（3）案例分析法：以桂平市罗贤水库除险加固工程为对象，围绕施工组织、质量、安全、进度和资料管理等具体场景开展分析。\n（4）归纳分析法：对公开资料和制度要求反映的管理问题进行归纳，并形成与问题、成因相对应的优化措施。\n三、论文工作进度安排\n第一阶段（2026年7月20日—7月29日）：明确论文题目，查阅水库除险加固和施工管理相关资料，完成开题报告初稿。\n第二阶段（2026年7月30日—8月7日）：根据指导教师意见修改开题报告，梳理制度依据、研究思路和论文框架。\n第三阶段（2026年8月8日—8月17日）：收集公开资料和参考文献，完成论文初稿，形成工程施工管理问题与成因分析。\n第四阶段（2026年8月18日—8月27日）：根据指导教师意见修改论文，补充引用、完善问题—成因—对策对应关系并核对格式。\n第五阶段（2026年8月28日—9月5日）：完成终稿检查，核对目录、参考文献、图表（如使用）和版式，准备提交材料。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n（四）论文结构安排\n二、相关概念、理论基础与施工管理依据\n（一）水库除险加固与施工管理相关概念\n（二）施工管理的理论基础\n（三）水利工程施工管理制度与技术依据\n三、桂平市罗贤水库除险加固工程施工管理场景分析\n（一）工程施工管理的主要环节\n（二）施工组织与参建单位职责\n（三）质量、安全、进度与资料管理要求\n四、罗贤水库除险加固工程施工管理的主要问题\n（一）施工准备与组织衔接问题\n（二）关键工序质量控制问题\n（三）安全风险与进度协调问题\n（四）资料归集与整改闭环问题\n五、罗贤水库除险加固工程施工管理问题的成因分析\n（一）责任界面与协同机制不够清晰\n（二）过程检查与验收衔接不够紧密\n（三）风险预警与资源保障不足\n（四）资料管理与信息沟通不够同步\n六、罗贤水库除险加固工程施工管理优化措施\n（一）完善施工管理责任清单\n（二）强化关键工序质量控制与验收\n（三）健全安全风险和进度协调机制\n（四）建立资料同步归集与整改闭环机制\n七、结论\n（一）研究结论\n（二）研究局限与展望\n2.基本思路\n研究按照“提出问题—制度与文献梳理—工程施工管理场景分析—问题及成因识别—优化措施形成—结论归纳”的思路推进。先明确除险加固工程施工管理的分析边界，再以公开资料对应施工准备、过程控制和验收管理等环节；随后将发现的问题分别对应制度、责任、流程和资源等成因，最后提出能够落实到责任主体、工作步骤和检查方式的改进建议。\n3.研究方法\n（1）文献研究法：查阅水库除险加固、施工管理、工程质量与安全管理等领域文献，梳理已有研究成果和可借鉴的分析维度。\n（2）政策与规范分析法：梳理水利工程建设管理、质量管理、安全生产和竣工验收等公开制度、规范性文件，明确施工管理的基本要求。\n（3）案例分析法：以桂平市罗贤水库除险加固工程为对象，围绕施工组织、质量、安全、进度和资料管理等具体场景开展分析。\n（4）归纳分析法：对公开资料和制度要求反映的管理问题进行归纳，并形成与问题、成因相对应的优化措施。\n三、论文工作进度安排\n第一阶段（2026年7月20日—7月29日）：明确论文题目，查阅水库除险加固和施工管理相关资料，完成开题报告初稿。\n第二阶段（2026年7月30日—8月7日）：根据指导教师意见修改开题报告，梳理制度依据、研究思路和论文框架。\n第三阶段（2026年8月8日—8月17日）：收集公开资料和参考文献，完成论文初稿，形成工程施工管理问题与成因分析。\n第四阶段（2026年8月18日—8月27日）：根据指导教师意见修改论文，补充引用、完善问题—成因—对策对应关系并核对格式。\n第五阶段（2026年8月28日—9月5日）：完成终稿检查，核对目录、参考文献、图表（如使用）和版式，准备提交材料。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n（四）论文结构安排\n二、相关概念、理论基础与施工管理依据\n（一）水库除险加固与施工管理相关概念\n（二）施工管理的理论基础\n（三）水利工程施工管理制度与技术依据\n三、桂平市罗贤水库除险加固工程施工管理场景分析\n（一）工程施工管理的主要环节\n（二）施工组织与参建单位职责\n（三）质量、安全、进度与资料管理要求\n四、罗贤水库除险加固工程施工管理的主要问题\n（一）施工准备与组织衔接问题\n（二）关键工序质量控制问题\n（三）安全风险与进度协调问题\n（四）资料归集与整改闭环问题\n五、罗贤水库除险加固工程施工管理问题的成因分析\n（一）责任界面与协同机制不够清晰\n（二）过程检查与验收衔接不够紧密\n（三）风险预警与资源保障不足\n（四）资料管理与信息沟通不够同步\n六、罗贤水库除险加固工程施工管理优化措施\n（一）完善施工管理责任清单\n（二）强化关键工序质量控制与验收\n（三）健全安全风险和进度协调机制\n（四）建立资料同步归集与整改闭环机制\n七、结论\n（一）研究结论\n（二）研究局限与展望",
+      "proposal_chapters": [
+        "绪论",
+        "相关概念、理论基础与施工管理依据",
+        "桂平市罗贤水库除险加固工程施工管理场景分析",
+        "罗贤水库除险加固工程施工管理的主要问题",
+        "罗贤水库除险加固工程施工管理问题的成因分析",
+        "罗贤水库除险加固工程施工管理优化措施",
+        "结论"
+      ],
+      "thesis_chapters": [
+        "绪论",
+        "相关概念、理论基础与施工管理依据",
+        "桂平市罗贤水库除险加固工程施工管理场景分析",
+        "罗贤水库除险加固工程施工管理的主要问题",
+        "罗贤水库除险加固工程施工管理问题的成因分析",
+        "罗贤水库除险加固工程施工管理优化措施",
+        "结论"
+      ],
+      "title_passed": true,
+      "structure_available": true,
+      "structure_passed": true
+    },
+    "static_toc_enabled": true,
+    "included_front_matter_titles_in_toc": [],
+    "phase_timings": {
+      "word_fields_pre_finalize_sec": 2.371,
+      "word_fields_post_citation_normalization_sec": 2.335,
+      "word_fields_post_toc_rewrite_1_sec": 2.316,
+      "finalize_deliverable_sec": 18.4
+    },
+    "word_field_updates": [
+      {
+        "available": false,
+        "success": false,
+        "backend": "word_com",
+        "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+        "elapsed_sec": 2.371,
+        "timed_out_stage": "",
+        "phase_timings": {
+          "word_fields_update_sec": 2.371
+        },
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "returncode": 0,
+        "stage": "word_fields_pre_finalize"
+      },
+      {
+        "available": false,
+        "success": false,
+        "backend": "word_com",
+        "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+        "elapsed_sec": 2.335,
+        "timed_out_stage": "",
+        "phase_timings": {
+          "word_fields_update_sec": 2.335
+        },
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "returncode": 0,
+        "stage": "word_fields_post_citation_normalization"
+      },
+      {
+        "available": false,
+        "success": false,
+        "backend": "word_com",
+        "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+        "elapsed_sec": 2.316,
+        "timed_out_stage": "",
+        "phase_timings": {
+          "word_fields_update_sec": 2.316
+        },
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "returncode": 0,
+        "stage": "word_fields_post_toc_rewrite_1"
+      }
+    ]
+  }
+}

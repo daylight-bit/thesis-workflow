@@ -1,0 +1,7 @@
+{
+  "submissionUrl": "https://zhsj.ouc-online.com.cn/#/myDissertation/thesisDefense",
+  "fileInput": "input[type=\"file\"]",
+  "submitButton": "button[type=\"submit\"]",
+  "successMarker": "提交成功",
+  "stage": "论文终稿"
+}

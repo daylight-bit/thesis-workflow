@@ -1,0 +1,42 @@
+# 从已分类的计算机专业样稿中提炼的脱敏质量下限；不是官方模板，也不含样稿正文。
+reference_only: true
+allowed_learning_dimensions:
+  - section_structure
+  - content_density
+  - software_engineering_argumentation
+  - system_design_evidence
+  - tables_figures_layout
+  - testing_evidence
+  - toc_and_pagination
+forbidden_learning_dimensions:
+  - sentence_copy
+  - code_copy
+  - data_copy
+  - case_conclusion_copy
+  - reference_copy
+  - personal_information_copy
+quality_baseline:
+  engineering_chain:
+    - 需求分析
+    - 技术选型
+    - 总体设计
+    - 数据模型（适用时）
+    - 核心功能实现
+    - 运行页面或功能图
+    - 测试用例与结果
+  module_evidence:
+    - 功能目标或业务规则
+    - 实现依据（仅基于真实项目）
+    - 对应运行界面或结果图
+    - 对应测试用例编号
+  test_table_fields:
+    - 测试编号
+    - 测试环境
+    - 测试模块
+    - 测试步骤
+    - 预期结果
+    - 实际结果
+    - 结论
+  security_boundary:
+    - 不展示明文密码、令牌、密钥或Cookie
+    - 不展示真实用户账号、个人信息或生产数据

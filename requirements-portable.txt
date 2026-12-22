@@ -1,0 +1,8 @@
+# 外发运行版完整依赖；由 AI 在 F 盘构建，用户不需要运行安装命令。
+-r requirements.txt
+-r requirements-test.txt
+
+# 保留包内依赖自愈能力，避免目标机器缺模块时因无 pip 无法修复。
+pip>=25,<27
+setuptools>=75
+wheel>=0.45

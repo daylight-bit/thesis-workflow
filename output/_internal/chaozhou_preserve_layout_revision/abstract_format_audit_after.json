@@ -1,0 +1,1599 @@
+{
+  "PASS": true,
+  "start": 28,
+  "items": [
+    {
+      "index": 28,
+      "kind": "title",
+      "text": "摘  要",
+      "pPr": {
+        "pStyle": null,
+        "jc": "center",
+        "spacing": {
+          "line": "400",
+          "lineRule": "exact",
+          "before": "0",
+          "after": "0"
+        },
+        "indent": {
+          "firstLine": "0",
+          "firstLineChars": null,
+          "left": "0",
+          "leftChars": null,
+          "hanging": null,
+          "hangingChars": null
+        },
+        "p_rPr": {
+          "fonts": {
+            "ascii": "Times New Roman",
+            "hAnsi": "Times New Roman",
+            "eastAsia": "黑体",
+            "cs": "Times New Roman"
+          },
+          "size_half_pt": "32",
+          "size_pt": 16.0,
+          "sizeCs_half_pt": "32",
+          "bold": false
+        }
+      },
+      "runs": [
+        {
+          "text": "摘  要",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "黑体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "32",
+            "size_pt": 16.0,
+            "sizeCs_half_pt": "32",
+            "bold": false
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "index": 29,
+      "kind": "blank",
+      "text": "",
+      "pPr": {
+        "pStyle": null,
+        "jc": "left",
+        "spacing": {
+          "line": "400",
+          "lineRule": "exact",
+          "before": "0",
+          "after": "0"
+        },
+        "indent": {
+          "firstLine": "0",
+          "firstLineChars": null,
+          "left": "0",
+          "leftChars": null,
+          "hanging": null,
+          "hangingChars": null
+        },
+        "p_rPr": {
+          "fonts": {
+            "ascii": "Times New Roman",
+            "hAnsi": "Times New Roman",
+            "eastAsia": "宋体",
+            "cs": "Times New Roman"
+          },
+          "size_half_pt": "24",
+          "size_pt": 12.0,
+          "sizeCs_half_pt": "24",
+          "bold": false
+        }
+      },
+      "runs": [],
+      "errors": []
+    },
+    {
+      "index": 30,
+      "kind": "body",
+      "text": "本次研究设计项目为潮州智联大厦工程设计，建筑为广东潮州的办公楼，建筑分为一期和二期，一期建筑有四层，首层层高为4.2m，二到四层层高为3.6m，总高度为15m，二期建筑有五层，首层层高为3.9m，二到五层为3.6m，总高度为18.3m，一期建筑面积为4172m2；二期建筑面积5347m2，其中一期建筑空调区域面积为2687.26m2，二期建筑空调区域面积为4106.49m2。经计算一期冷负荷307.87kW，二期冷负荷504.82kW。工程总冷负荷一期为114.57W/m2，二期工程冷指标122.93W/m2。",
+      "pPr": {
+        "pStyle": null,
+        "jc": "both",
+        "spacing": {
+          "line": "400",
+          "lineRule": "exact",
+          "before": "0",
+          "after": "0"
+        },
+        "indent": {
+          "firstLine": "480",
+          "firstLineChars": "200",
+          "left": "0",
+          "leftChars": null,
+          "hanging": null,
+          "hangingChars": null
+        },
+        "p_rPr": {
+          "fonts": {
+            "ascii": "Times New Roman",
+            "hAnsi": "Times New Roman",
+            "eastAsia": "宋体",
+            "cs": "Times New Roman"
+          },
+          "size_half_pt": "24",
+          "size_pt": 12.0,
+          "sizeCs_half_pt": "24",
+          "bold": false
+        }
+      },
+      "runs": [
+        {
+          "text": "本次研究设计项目为",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "潮州智联大厦",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "工程设计，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "建筑为广东潮州的办公楼",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "，建筑分",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "为一期和二期",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "一期",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "建筑",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "有四层，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "首层",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "层高为4.2m，二到四层层高为3.6m，总高度为15m，二期建筑有五层",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "首层层高为3.9m，二到五层为3.6m，总高度为18.3m，一期",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "建筑面积",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "为4172",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "m",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "2",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "；",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "二期",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "建筑面积",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "5347",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "m",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "2",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "，其中",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "一期建筑",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "空调区域面积为",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "2687.26",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "m",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "2",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "二期建筑空调区域面积为4106.49",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "m",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "2",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "。经计算",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "一期",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "冷负荷",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "307.87",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "kW，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "二期",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "冷负荷",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "504.82",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "kW。工",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "程总冷负荷",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "一期为114.57",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "W/m",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "2",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "二期",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "工程冷指标",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "122.93",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "W/m",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "2",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "。",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "index": 31,
+      "kind": "body",
+      "text": "潮州智联大厦，拥有多种不同的功能房间。一期建筑一层至三层为营业大厅，业务洽谈室，电化教研室，办公室，总经理室，四层为会议室，二期建筑首层的房间类型有会客室，办公室，休息室，餐厅食堂，厨房，主要供员工用餐，二至四层的主要房间类型为软件制作室，办公室，休息厅，档案室，顶层的房间类型为计算机房。在本次设计中对于一期和二期建筑中的营业大厅，软件制作室，员工食堂，计算机房采用一次回风空调系统，其他的空调区域均采用风机盘管加独立新风空调系统，全空气一次回风空调系统采用方形散流器进行下送风，风机盘管加独立新风系统采用侧送风，上回风方式，为满足室内环境的舒适性要求，本设计通过Fluent模拟软件对一期建筑2001电化教研室散流器侧送风的气流组织进行了模拟分析。",
+      "pPr": {
+        "pStyle": null,
+        "jc": "both",
+        "spacing": {
+          "line": "400",
+          "lineRule": "exact",
+          "before": "0",
+          "after": "0"
+        },
+        "indent": {
+          "firstLine": "480",
+          "firstLineChars": "200",
+          "left": "0",
+          "leftChars": null,
+          "hanging": null,
+          "hangingChars": null
+        },
+        "p_rPr": {
+          "fonts": {
+            "ascii": "Times New Roman",
+            "hAnsi": "Times New Roman",
+            "eastAsia": "宋体",
+            "cs": "Times New Roman"
+          },
+          "size_half_pt": "24",
+          "size_pt": 12.0,
+          "sizeCs_half_pt": "24",
+          "bold": false
+        }
+      },
+      "runs": [
+        {
+          "text": "潮州智联大厦，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "拥有多种不同的功能房间。",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "一期建筑",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "一层",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "至三层",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "为",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "营业大厅，业务洽谈室，电化教研室",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "办公室，总经理室，四层为会议室，二期建筑首层的房间类型有会客室，办公室，休息室，餐厅食堂，厨房，主要供员工用餐，二至四层的主要房间类型为软件制作室，办公室，休息厅，档案室，顶层的房间类型为计算机房。",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "在本次",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "设计中对于",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "一期和二期建筑中的营业大厅，软件制作室，员工食堂，计算机房",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "采用一次",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "回风空调系统，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "其他的",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "空调区域",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "均",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "采用风机盘管加独立新风",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "空调系统，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "全空气一次回风",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "空调系统采用方形散流器进行下送风",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "风机盘管加独立新风系统采用侧送风",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "上回风方式，",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "为满足室内环境的舒适性要求，本设计通过",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "Fluent模拟软件",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "对",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "一期建筑2001电化教研室散流器侧送风的气流组织进行了模拟分析",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "。",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "index": 32,
+      "kind": "body",
+      "text": "在风管和水管设计中,本文结合潮州夏季湿热的气候条件,对管道保温、保冷和防潮措施进行了考虑。冷热源方案选用两台特灵RTAG系列螺杆式风冷冷水机组,以满足建筑供冷需求。设计过程中对风冷热泵、水冷冷水机组和风冷冷水机组三种方案的能效及运行费用进行比较,综合初投资、运行维护和场地条件后确定本工程冷热源形式。",
+      "pPr": {
+        "pStyle": null,
+        "jc": "both",
+        "spacing": {
+          "line": "400",
+          "lineRule": "exact",
+          "before": "0",
+          "after": "0"
+        },
+        "indent": {
+          "firstLine": "480",
+          "firstLineChars": "200",
+          "left": "0",
+          "leftChars": null,
+          "hanging": null,
+          "hangingChars": null
+        },
+        "p_rPr": {
+          "fonts": {
+            "ascii": "Times New Roman",
+            "hAnsi": "Times New Roman",
+            "eastAsia": "宋体",
+            "cs": "Times New Roman"
+          },
+          "size_half_pt": "24",
+          "size_pt": 12.0,
+          "sizeCs_half_pt": "24",
+          "bold": false
+        }
+      },
+      "runs": [
+        {
+          "text": "在风管和水管设计中,本文结合潮州夏季湿热的气候条件,对管道保温、保冷和防潮措施进行了考虑。冷热源方案选用两台特灵RTAG系列螺杆式风冷冷水机组,以满足建筑供冷需求。设计过程中对风冷热泵、水冷冷水机组和风冷冷水机组三种方案的能效及运行费用进行比较,综合初投资、运行维护和场地条件后确定本工程冷热源形式。",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "index": 33,
+      "kind": "blank",
+      "text": "",
+      "pPr": {
+        "pStyle": null,
+        "jc": "left",
+        "spacing": {
+          "line": "400",
+          "lineRule": "exact",
+          "before": "0",
+          "after": "0"
+        },
+        "indent": {
+          "firstLine": "0",
+          "firstLineChars": null,
+          "left": "0",
+          "leftChars": null,
+          "hanging": null,
+          "hangingChars": null
+        },
+        "p_rPr": {
+          "fonts": {
+            "ascii": "Times New Roman",
+            "hAnsi": "Times New Roman",
+            "eastAsia": "宋体",
+            "cs": "Times New Roman"
+          },
+          "size_half_pt": "24",
+          "size_pt": 12.0,
+          "sizeCs_half_pt": "24",
+          "bold": false
+        }
+      },
+      "runs": [],
+      "errors": []
+    },
+    {
+      "index": 34,
+      "kind": "keywords",
+      "text": "关键词：办公楼；空调系统；数值模拟；冷热源设计",
+      "pPr": {
+        "pStyle": null,
+        "jc": "both",
+        "spacing": {
+          "line": "400",
+          "lineRule": "exact",
+          "before": "0",
+          "after": "0"
+        },
+        "indent": {
+          "firstLine": "0",
+          "firstLineChars": null,
+          "left": "0",
+          "leftChars": null,
+          "hanging": null,
+          "hangingChars": null
+        },
+        "p_rPr": {
+          "fonts": {
+            "ascii": "Times New Roman",
+            "hAnsi": "Times New Roman",
+            "eastAsia": "宋体",
+            "cs": "Times New Roman"
+          },
+          "size_half_pt": "24",
+          "size_pt": 12.0,
+          "sizeCs_half_pt": "24",
+          "bold": false
+        }
+      },
+      "runs": [
+        {
+          "text": "关键词：",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "黑体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        },
+        {
+          "text": "办公楼；空调系统；数值模拟；冷热源设计",
+          "direct": {
+            "fonts": {
+              "ascii": "Times New Roman",
+              "hAnsi": "Times New Roman",
+              "eastAsia": "宋体",
+              "cs": "Times New Roman"
+            },
+            "size_half_pt": "24",
+            "size_pt": 12.0,
+            "sizeCs_half_pt": "24",
+            "bold": false
+          }
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "inventory": {
+    "media": 77,
+    "embeddings": 55,
+    "tables": 1248,
+    "objects": 54,
+    "drawings": 23,
+    "omml": 202
+  },
+  "font_hits_outside_fontTable": []
+}

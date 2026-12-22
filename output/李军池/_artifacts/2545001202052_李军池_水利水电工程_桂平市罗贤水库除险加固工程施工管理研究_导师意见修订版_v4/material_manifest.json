@@ -1,0 +1,4197 @@
+{
+  "schema_version": 2,
+  "task_id": "2545001202052",
+  "materials": [
+    {
+      "path": "F:\\Downloads\\Browser\\Edge\\2545001202052论文修改稿.docx",
+      "role": "user_draft",
+      "sha256": "5a0d9238d0fd057d0155238cc49b4561d7accc8dcbedf44ddd898fdee970ade8",
+      "size_bytes": 32074,
+      "authority": "user_content",
+      "allowed_uses": [
+        "content_revision",
+        "layout_preservation",
+        "fact_inventory"
+      ],
+      "forbidden_uses": [
+        "treat_as_official_rule"
+      ],
+      "school": "国家开放大学",
+      "major": "水利水电工程",
+      "document_type": "revision",
+      "source_label": "",
+      "parsing_status": "classified",
+      "notes": [
+        "classification=declared"
+      ],
+      "allowed_dimensions": [],
+      "classification_method": "declared",
+      "document_models": {
+        "schema_version": 1,
+        "source_sha256": "5a0d9238d0fd057d0155238cc49b4561d7accc8dcbedf44ddd898fdee970ade8",
+        "content_model": {
+          "paragraph_count": 176,
+          "nonempty_paragraph_count": 166,
+          "average_paragraph_chars": 66.05,
+          "paragraph_chars_p90": 171,
+          "heading_count_by_level": {
+            "1": 9,
+            "2": 24
+          },
+          "paragraph_style_usage": {
+            "toc 2": 24,
+            "heading 2": 24,
+            "heading 1": 9,
+            "toc 1": 8,
+            "标题名（不入目录）": 1
+          },
+          "table_count": 3,
+          "image_count": 0,
+          "formula_count": 0,
+          "citation_marker_count": 35,
+          "caption_count": 0,
+          "comment_anchor_count": 0,
+          "insert_revision_count": 0,
+          "delete_revision_count": 0,
+          "argumentation_markers": {
+            "首先": 2,
+            "其次": 0,
+            "再次": 0,
+            "因此": 2,
+            "然而": 0,
+            "一方面": 0,
+            "另一方面": 0,
+            "综上": 0
+          }
+        },
+        "layout_model": {
+          "sections": [
+            {
+              "index": 1,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId9"
+                }
+              ],
+              "footer_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId10"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "upperRoman",
+                "start": 1
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId13"
+                }
+              ],
+              "footer_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId14"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.54,
+                "bottom": 2.54,
+                "left": 3.175,
+                "right": 3.175,
+                "header": 1.501,
+                "footer": 1.75,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "decimal",
+                "start": 1
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId15"
+                }
+              ],
+              "footer_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId16"
+                }
+              ]
+            }
+          ],
+          "styles": {
+            "1": {
+              "name": "Normal",
+              "type": "paragraph",
+              "based_on": "",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": null,
+              "italic": null,
+              "alignment": "both",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "2": {
+              "name": "heading 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 22.0,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "578",
+              "line_rule": "auto",
+              "space_before_pt": 17.0,
+              "space_after_pt": 16.5,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": true,
+              "keep_lines": true,
+              "page_break_before": null
+            },
+            "3": {
+              "name": "heading 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "Cambria",
+              "font_east_asia": "",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": true,
+              "keep_lines": true,
+              "page_break_before": null
+            },
+            "4": {
+              "name": "heading 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": true,
+              "keep_lines": true,
+              "page_break_before": null
+            },
+            "13": {
+              "name": "Default Paragraph Font",
+              "type": "character",
+              "based_on": "",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "12": {
+              "name": "Normal Table",
+              "type": "table",
+              "based_on": "",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "5": {
+              "name": "annotation text",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "left",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "6": {
+              "name": "toc 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 12.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "400",
+              "line_rule": "exact",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": 1.481,
+              "first_line_indent_cm": 0.353,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "7": {
+              "name": "footer",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "left",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "8": {
+              "name": "header",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "center",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "9": {
+              "name": "toc 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "黑体",
+              "font_east_asia": "黑体",
+              "font_size_pt": 12.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "360",
+              "line_rule": "auto",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": 0.847,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "10": {
+              "name": "toc 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 12.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "400",
+              "line_rule": "exact",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": 0.741,
+              "first_line_indent_cm": 0.353,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "11": {
+              "name": "annotation subject",
+              "type": "paragraph",
+              "based_on": "5",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "14": {
+              "name": "Hyperlink",
+              "type": "character",
+              "based_on": "",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "15": {
+              "name": "annotation reference",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 10.5,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "16": {
+              "name": "页眉 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "17": {
+              "name": "页脚 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "18": {
+              "name": "标题名（不入目录）",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "center",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "19": {
+              "name": "标题名",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "center",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "20": {
+              "name": "正文（结尾部分）",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "320",
+              "line_rule": "exact",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": 0.353,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "21": {
+              "name": "批注文字 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "22": {
+              "name": "批注主题 字符",
+              "type": "character",
+              "based_on": "21",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            }
+          },
+          "tables": [
+            {
+              "index": 1,
+              "row_count": 5,
+              "max_column_count": 1,
+              "grid_widths_cm": [
+                15.501,
+                3.194
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "12812"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 3,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 2,
+              "row_count": 1,
+              "max_column_count": 2,
+              "grid_widths_cm": [
+                2.293,
+                12.028
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 3,
+              "row_count": 4,
+              "max_column_count": 4,
+              "grid_widths_cm": [
+                2.293,
+                4.938,
+                2.116,
+                4.974
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            }
+          ],
+          "numbering": {
+            "abstract_numbering_count": 2,
+            "numbering_instance_count": 2,
+            "levels": [
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              },
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              }
+            ]
+          },
+          "headers": [
+            {
+              "part": "word/header1.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/header2.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/header3.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/header4.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/header5.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/header6.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            }
+          ],
+          "footers": [
+            {
+              "part": "word/footer1.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/footer2.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/footer3.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/footer4.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/footer5.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": true,
+              "field_codes": [
+                "PAGE"
+              ],
+              "image_count": 0
+            }
+          ],
+          "pagination": {
+            "page_break_count": 0,
+            "keep_next_count": 0,
+            "keep_lines_count": 0,
+            "page_break_before_count": 2,
+            "widow_control_count": 5
+          }
+        },
+        "enforceable_spec": {
+          "page": {
+            "orientation": "portrait",
+            "width_cm": 20.998,
+            "height_cm": 29.697,
+            "margins_cm": {
+              "top": 2.501,
+              "bottom": 2.0,
+              "left": 2.801,
+              "right": 2.0,
+              "header": 1.6,
+              "footer": 1.501,
+              "gutter": 0.0
+            }
+          },
+          "sections": [
+            {
+              "index": 1,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId9"
+                }
+              ],
+              "footer_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId10"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "upperRoman",
+                "start": 1
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId13"
+                }
+              ],
+              "footer_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId14"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.54,
+                "bottom": 2.54,
+                "left": 3.175,
+                "right": 3.175,
+                "header": 1.501,
+                "footer": 1.75,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "decimal",
+                "start": 1
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId15"
+                }
+              ],
+              "footer_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId16"
+                }
+              ]
+            }
+          ],
+          "styles": {
+            "1": {
+              "name": "Normal",
+              "type": "paragraph",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "alignment": "both"
+            },
+            "2": {
+              "name": "heading 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 22.0,
+              "bold": true,
+              "line": "578",
+              "line_rule": "auto",
+              "space_before_pt": 17.0,
+              "space_after_pt": 16.5,
+              "keep_next": true,
+              "keep_lines": true
+            },
+            "3": {
+              "name": "heading 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "Cambria",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "keep_next": true,
+              "keep_lines": true
+            },
+            "4": {
+              "name": "heading 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "keep_next": true,
+              "keep_lines": true
+            },
+            "13": {
+              "name": "Default Paragraph Font",
+              "type": "character"
+            },
+            "12": {
+              "name": "Normal Table",
+              "type": "table"
+            },
+            "5": {
+              "name": "annotation text",
+              "type": "paragraph",
+              "based_on": "1",
+              "alignment": "left"
+            },
+            "6": {
+              "name": "toc 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 12.0,
+              "line": "400",
+              "line_rule": "exact",
+              "left_indent_cm": 1.481,
+              "first_line_indent_cm": 0.353
+            },
+            "7": {
+              "name": "footer",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 9.0,
+              "alignment": "left"
+            },
+            "8": {
+              "name": "header",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 9.0,
+              "alignment": "center"
+            },
+            "9": {
+              "name": "toc 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "黑体",
+              "font_east_asia": "黑体",
+              "font_size_pt": 12.0,
+              "line": "360",
+              "line_rule": "auto",
+              "first_line_indent_cm": 0.847
+            },
+            "10": {
+              "name": "toc 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 12.0,
+              "line": "400",
+              "line_rule": "exact",
+              "left_indent_cm": 0.741,
+              "first_line_indent_cm": 0.353
+            },
+            "11": {
+              "name": "annotation subject",
+              "type": "paragraph",
+              "based_on": "5",
+              "bold": true
+            },
+            "14": {
+              "name": "Hyperlink",
+              "type": "character"
+            },
+            "15": {
+              "name": "annotation reference",
+              "type": "character",
+              "based_on": "13",
+              "font_size_pt": 10.5
+            },
+            "16": {
+              "name": "页眉 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_size_pt": 9.0
+            },
+            "17": {
+              "name": "页脚 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_size_pt": 9.0
+            },
+            "18": {
+              "name": "标题名（不入目录）",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "alignment": "center",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0
+            },
+            "19": {
+              "name": "标题名",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "alignment": "center",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0
+            },
+            "20": {
+              "name": "正文（结尾部分）",
+              "type": "paragraph",
+              "based_on": "1",
+              "line": "320",
+              "line_rule": "exact",
+              "first_line_indent_cm": 0.353
+            },
+            "21": {
+              "name": "批注文字 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5
+            },
+            "22": {
+              "name": "批注主题 字符",
+              "type": "character",
+              "based_on": "21",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": true
+            }
+          },
+          "numbering": {
+            "abstract_numbering_count": 2,
+            "numbering_instance_count": 2,
+            "levels": [
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              },
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              }
+            ]
+          },
+          "table_layouts": [
+            {
+              "index": 1,
+              "row_count": 5,
+              "max_column_count": 1,
+              "grid_widths_cm": [
+                15.501,
+                3.194
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "12812"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 3,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 2,
+              "row_count": 1,
+              "max_column_count": 2,
+              "grid_widths_cm": [
+                2.293,
+                12.028
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 3,
+              "row_count": 4,
+              "max_column_count": 4,
+              "grid_widths_cm": [
+                2.293,
+                4.938,
+                2.116,
+                4.974
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            }
+          ],
+          "header_footer": {
+            "headers": [
+              {
+                "part": "word/header1.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/header2.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/header3.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/header4.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/header5.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/header6.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              }
+            ],
+            "footers": [
+              {
+                "part": "word/footer1.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/footer2.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/footer3.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/footer4.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/footer5.xml",
+                "text_length": 0,
+                "has_page_field": true,
+                "field_codes": [
+                  "PAGE"
+                ],
+                "image_count": 0
+              }
+            ]
+          },
+          "pagination": {
+            "page_break_count": 0,
+            "keep_next_count": 0,
+            "keep_lines_count": 0,
+            "page_break_before_count": 2,
+            "widow_control_count": 5
+          }
+        },
+        "reference_hints": {
+          "allowed_dimensions": []
+        },
+        "privacy": {
+          "stores_body_text": false,
+          "stores_personal_information": false,
+          "text_values_represented_as_counts_or_hashes": true
+        }
+      }
+    },
+    {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "role": "official_template",
+      "sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+      "size_bytes": 20241,
+      "authority": "official",
+      "allowed_uses": [
+        "word_layout",
+        "styles",
+        "sections",
+        "headers_footers"
+      ],
+      "forbidden_uses": [
+        "content_copy"
+      ],
+      "school": "",
+      "major": "水利水电工程",
+      "document_type": "revision",
+      "source_label": "",
+      "parsing_status": "classified",
+      "notes": [
+        "classification=declared"
+      ],
+      "allowed_dimensions": [],
+      "classification_method": "declared",
+      "document_models": {
+        "schema_version": 1,
+        "source_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+        "content_model": {
+          "paragraph_count": 118,
+          "nonempty_paragraph_count": 59,
+          "average_paragraph_chars": 13.68,
+          "paragraph_chars_p90": 52,
+          "heading_count_by_level": {
+            "1": 3,
+            "2": 2,
+            "3": 1
+          },
+          "paragraph_style_usage": {
+            "toc 3": 10,
+            "toc 1": 5,
+            "标题名（不入目录）": 3,
+            "heading 1": 3,
+            "toc 2": 2,
+            "标题名": 2,
+            "heading 2": 2,
+            "正文（结尾部分）": 2,
+            "heading 3": 1
+          },
+          "table_count": 3,
+          "image_count": 0,
+          "formula_count": 0,
+          "citation_marker_count": 4,
+          "caption_count": 0,
+          "comment_anchor_count": 0,
+          "insert_revision_count": 0,
+          "delete_revision_count": 0,
+          "argumentation_markers": {
+            "首先": 0,
+            "其次": 0,
+            "再次": 0,
+            "因此": 0,
+            "然而": 0,
+            "一方面": 0,
+            "另一方面": 0,
+            "综上": 0
+          }
+        },
+        "layout_model": {
+          "sections": [
+            {
+              "index": 1,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [],
+              "footer_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId3"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "lowerRoman",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId4"
+                }
+              ],
+              "footer_refs": []
+            },
+            {
+              "index": 3,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId5"
+                }
+              ],
+              "footer_refs": []
+            },
+            {
+              "index": 4,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.54,
+                "bottom": 2.54,
+                "left": 3.175,
+                "right": 3.175,
+                "header": 1.501,
+                "footer": 1.75,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [],
+              "footer_refs": []
+            }
+          ],
+          "styles": {
+            "1": {
+              "name": "Normal",
+              "type": "paragraph",
+              "based_on": "",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": null,
+              "italic": null,
+              "alignment": "both",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "2": {
+              "name": "heading 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 22.0,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "578",
+              "line_rule": "auto",
+              "space_before_pt": 17.0,
+              "space_after_pt": 16.5,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": true,
+              "keep_lines": true,
+              "page_break_before": null
+            },
+            "3": {
+              "name": "heading 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "Cambria",
+              "font_east_asia": "",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": true,
+              "keep_lines": true,
+              "page_break_before": null
+            },
+            "4": {
+              "name": "heading 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": true,
+              "keep_lines": true,
+              "page_break_before": null
+            },
+            "13": {
+              "name": "Default Paragraph Font",
+              "type": "character",
+              "based_on": "",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "12": {
+              "name": "Normal Table",
+              "type": "table",
+              "based_on": "",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "5": {
+              "name": "annotation text",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "left",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "6": {
+              "name": "toc 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 12.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "400",
+              "line_rule": "exact",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": 1.481,
+              "first_line_indent_cm": 0.353,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "7": {
+              "name": "footer",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "left",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "8": {
+              "name": "header",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "center",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "9": {
+              "name": "toc 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "黑体",
+              "font_east_asia": "黑体",
+              "font_size_pt": 12.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "360",
+              "line_rule": "auto",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": 0.847,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "10": {
+              "name": "toc 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 12.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "400",
+              "line_rule": "exact",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": 0.741,
+              "first_line_indent_cm": 0.353,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "11": {
+              "name": "annotation subject",
+              "type": "paragraph",
+              "based_on": "5",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "14": {
+              "name": "Hyperlink",
+              "type": "character",
+              "based_on": "",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "15": {
+              "name": "annotation reference",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 10.5,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "16": {
+              "name": "页眉 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "17": {
+              "name": "页脚 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "18": {
+              "name": "标题名（不入目录）",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "center",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "19": {
+              "name": "标题名",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "center",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "20": {
+              "name": "正文（结尾部分）",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "320",
+              "line_rule": "exact",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": 0.353,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "21": {
+              "name": "批注文字 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "22": {
+              "name": "批注主题 字符",
+              "type": "character",
+              "based_on": "21",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            }
+          },
+          "tables": [
+            {
+              "index": 1,
+              "row_count": 5,
+              "max_column_count": 6,
+              "grid_widths_cm": [
+                15.501,
+                3.194,
+                0.945,
+                0.847,
+                0.847,
+                0.847,
+                0.416
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "12812"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 3,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 2,
+              "row_count": 1,
+              "max_column_count": 2,
+              "grid_widths_cm": [
+                2.293,
+                12.028
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 3,
+              "row_count": 4,
+              "max_column_count": 4,
+              "grid_widths_cm": [
+                2.293,
+                4.938,
+                2.116,
+                4.974
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            }
+          ],
+          "numbering": {
+            "abstract_numbering_count": 2,
+            "numbering_instance_count": 2,
+            "levels": [
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              },
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              }
+            ]
+          },
+          "headers": [
+            {
+              "part": "word/header1.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/header2.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            }
+          ],
+          "footers": [
+            {
+              "part": "word/footer1.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            }
+          ],
+          "pagination": {
+            "page_break_count": 0,
+            "keep_next_count": 0,
+            "keep_lines_count": 0,
+            "page_break_before_count": 0,
+            "widow_control_count": 57
+          }
+        },
+        "enforceable_spec": {
+          "page": {
+            "orientation": "portrait",
+            "width_cm": 21.0,
+            "height_cm": 29.7,
+            "margins_cm": {
+              "top": 2.501,
+              "bottom": 2.0,
+              "left": 2.801,
+              "right": 2.0,
+              "header": 1.6,
+              "footer": 1.501,
+              "gutter": 0.0
+            }
+          },
+          "sections": [
+            {
+              "index": 1,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "footer_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId3"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "lowerRoman"
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId4"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId5"
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.54,
+                "bottom": 2.54,
+                "left": 3.175,
+                "right": 3.175,
+                "header": 1.501,
+                "footer": 1.75,
+                "gutter": 0.0
+              },
+              "column_count": 1,
+              "different_first_page": false
+            }
+          ],
+          "styles": {
+            "1": {
+              "name": "Normal",
+              "type": "paragraph",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "alignment": "both"
+            },
+            "2": {
+              "name": "heading 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 22.0,
+              "bold": true,
+              "line": "578",
+              "line_rule": "auto",
+              "space_before_pt": 17.0,
+              "space_after_pt": 16.5,
+              "keep_next": true,
+              "keep_lines": true
+            },
+            "3": {
+              "name": "heading 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "Cambria",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "keep_next": true,
+              "keep_lines": true
+            },
+            "4": {
+              "name": "heading 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "keep_next": true,
+              "keep_lines": true
+            },
+            "13": {
+              "name": "Default Paragraph Font",
+              "type": "character"
+            },
+            "12": {
+              "name": "Normal Table",
+              "type": "table"
+            },
+            "5": {
+              "name": "annotation text",
+              "type": "paragraph",
+              "based_on": "1",
+              "alignment": "left"
+            },
+            "6": {
+              "name": "toc 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 12.0,
+              "line": "400",
+              "line_rule": "exact",
+              "left_indent_cm": 1.481,
+              "first_line_indent_cm": 0.353
+            },
+            "7": {
+              "name": "footer",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 9.0,
+              "alignment": "left"
+            },
+            "8": {
+              "name": "header",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 9.0,
+              "alignment": "center"
+            },
+            "9": {
+              "name": "toc 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "黑体",
+              "font_east_asia": "黑体",
+              "font_size_pt": 12.0,
+              "line": "360",
+              "line_rule": "auto",
+              "first_line_indent_cm": 0.847
+            },
+            "10": {
+              "name": "toc 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 12.0,
+              "line": "400",
+              "line_rule": "exact",
+              "left_indent_cm": 0.741,
+              "first_line_indent_cm": 0.353
+            },
+            "11": {
+              "name": "annotation subject",
+              "type": "paragraph",
+              "based_on": "5",
+              "bold": true
+            },
+            "14": {
+              "name": "Hyperlink",
+              "type": "character"
+            },
+            "15": {
+              "name": "annotation reference",
+              "type": "character",
+              "based_on": "13",
+              "font_size_pt": 10.5
+            },
+            "16": {
+              "name": "页眉 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_size_pt": 9.0
+            },
+            "17": {
+              "name": "页脚 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_size_pt": 9.0
+            },
+            "18": {
+              "name": "标题名（不入目录）",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "alignment": "center",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0
+            },
+            "19": {
+              "name": "标题名",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "alignment": "center",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0
+            },
+            "20": {
+              "name": "正文（结尾部分）",
+              "type": "paragraph",
+              "based_on": "1",
+              "line": "320",
+              "line_rule": "exact",
+              "first_line_indent_cm": 0.353
+            },
+            "21": {
+              "name": "批注文字 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5
+            },
+            "22": {
+              "name": "批注主题 字符",
+              "type": "character",
+              "based_on": "21",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": true
+            }
+          },
+          "numbering": {
+            "abstract_numbering_count": 2,
+            "numbering_instance_count": 2,
+            "levels": [
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              },
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              }
+            ]
+          },
+          "table_layouts": [
+            {
+              "index": 1,
+              "row_count": 5,
+              "max_column_count": 6,
+              "grid_widths_cm": [
+                15.501,
+                3.194,
+                0.945,
+                0.847,
+                0.847,
+                0.847,
+                0.416
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "12812"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 3,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 2,
+              "row_count": 1,
+              "max_column_count": 2,
+              "grid_widths_cm": [
+                2.293,
+                12.028
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 3,
+              "row_count": 4,
+              "max_column_count": 4,
+              "grid_widths_cm": [
+                2.293,
+                4.938,
+                2.116,
+                4.974
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            }
+          ],
+          "header_footer": {
+            "headers": [
+              {
+                "part": "word/header1.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/header2.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              }
+            ],
+            "footers": [
+              {
+                "part": "word/footer1.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              }
+            ]
+          },
+          "pagination": {
+            "page_break_count": 0,
+            "keep_next_count": 0,
+            "keep_lines_count": 0,
+            "page_break_before_count": 0,
+            "widow_control_count": 57
+          }
+        },
+        "reference_hints": {
+          "allowed_dimensions": []
+        },
+        "privacy": {
+          "stores_body_text": false,
+          "stores_personal_information": false,
+          "text_values_represented_as_counts_or_hashes": true
+        }
+      }
+    },
+    {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\国家开放大学非学位毕业论文（设计）写作规范.docx",
+      "role": "official_guideline",
+      "sha256": "b949f378555c29e69ccdeee90965d95bbc7acec3c6d101c2cb474e27d84a632e",
+      "size_bytes": 27048,
+      "authority": "official",
+      "allowed_uses": [
+        "format_rules",
+        "structure_rules",
+        "delivery_rules"
+      ],
+      "forbidden_uses": [
+        "content_copy"
+      ],
+      "school": "",
+      "major": "水利水电工程",
+      "document_type": "revision",
+      "source_label": "",
+      "parsing_status": "classified",
+      "notes": [
+        "classification=declared"
+      ],
+      "allowed_dimensions": [],
+      "classification_method": "declared",
+      "document_models": {
+        "schema_version": 1,
+        "source_sha256": "b949f378555c29e69ccdeee90965d95bbc7acec3c6d101c2cb474e27d84a632e",
+        "content_model": {
+          "paragraph_count": 174,
+          "nonempty_paragraph_count": 112,
+          "average_paragraph_chars": 24.04,
+          "paragraph_chars_p90": 65,
+          "heading_count_by_level": {
+            "1": 3,
+            "2": 2,
+            "3": 1
+          },
+          "paragraph_style_usage": {
+            "toc 3": 10,
+            "toc 1": 5,
+            "标题名（不入目录）": 3,
+            "heading 1": 3,
+            "toc 2": 2,
+            "标题名": 2,
+            "heading 2": 2,
+            "正文（结尾部分）": 2,
+            "heading 3": 1
+          },
+          "table_count": 3,
+          "image_count": 0,
+          "formula_count": 0,
+          "citation_marker_count": 7,
+          "caption_count": 0,
+          "comment_anchor_count": 0,
+          "insert_revision_count": 0,
+          "delete_revision_count": 0,
+          "argumentation_markers": {
+            "首先": 0,
+            "其次": 0,
+            "再次": 0,
+            "因此": 0,
+            "然而": 0,
+            "一方面": 0,
+            "另一方面": 0,
+            "综上": 0
+          }
+        },
+        "layout_model": {
+          "sections": [
+            {
+              "index": 1,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [],
+              "footer_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId3"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "lowerRoman",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId4"
+                }
+              ],
+              "footer_refs": []
+            },
+            {
+              "index": 3,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId5"
+                }
+              ],
+              "footer_refs": []
+            },
+            {
+              "index": 4,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.54,
+                "bottom": 2.54,
+                "left": 3.175,
+                "right": 3.175,
+                "header": 1.501,
+                "footer": 1.75,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [],
+              "footer_refs": []
+            }
+          ],
+          "styles": {
+            "1": {
+              "name": "Normal",
+              "type": "paragraph",
+              "based_on": "",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": null,
+              "italic": null,
+              "alignment": "both",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "2": {
+              "name": "heading 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 22.0,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "578",
+              "line_rule": "auto",
+              "space_before_pt": 17.0,
+              "space_after_pt": 16.5,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": true,
+              "keep_lines": true,
+              "page_break_before": null
+            },
+            "3": {
+              "name": "heading 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "Cambria",
+              "font_east_asia": "",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": true,
+              "keep_lines": true,
+              "page_break_before": null
+            },
+            "4": {
+              "name": "heading 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": true,
+              "keep_lines": true,
+              "page_break_before": null
+            },
+            "13": {
+              "name": "Default Paragraph Font",
+              "type": "character",
+              "based_on": "",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "12": {
+              "name": "Normal Table",
+              "type": "table",
+              "based_on": "",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "5": {
+              "name": "annotation text",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "left",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "6": {
+              "name": "toc 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 12.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "400",
+              "line_rule": "exact",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": 1.481,
+              "first_line_indent_cm": 0.353,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "7": {
+              "name": "footer",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "left",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "8": {
+              "name": "header",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "center",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "9": {
+              "name": "toc 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "黑体",
+              "font_east_asia": "黑体",
+              "font_size_pt": 12.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "360",
+              "line_rule": "auto",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": 0.847,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "10": {
+              "name": "toc 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 12.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "400",
+              "line_rule": "exact",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": 0.741,
+              "first_line_indent_cm": 0.353,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "11": {
+              "name": "annotation subject",
+              "type": "paragraph",
+              "based_on": "5",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "14": {
+              "name": "Hyperlink",
+              "type": "character",
+              "based_on": "",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "15": {
+              "name": "annotation reference",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 10.5,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "16": {
+              "name": "页眉 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "17": {
+              "name": "页脚 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": 9.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "18": {
+              "name": "标题名（不入目录）",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "center",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "19": {
+              "name": "标题名",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "bold": null,
+              "italic": null,
+              "alignment": "center",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "20": {
+              "name": "正文（结尾部分）",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "",
+              "font_east_asia": "",
+              "font_size_pt": null,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "320",
+              "line_rule": "exact",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": 0.353,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "21": {
+              "name": "批注文字 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": null,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            },
+            "22": {
+              "name": "批注主题 字符",
+              "type": "character",
+              "based_on": "21",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": true,
+              "italic": null,
+              "alignment": "",
+              "line": "",
+              "line_rule": "",
+              "space_before_pt": null,
+              "space_after_pt": null,
+              "left_indent_cm": null,
+              "first_line_indent_cm": null,
+              "hanging_indent_cm": null,
+              "keep_next": null,
+              "keep_lines": null,
+              "page_break_before": null
+            }
+          },
+          "tables": [
+            {
+              "index": 1,
+              "row_count": 5,
+              "max_column_count": 6,
+              "grid_widths_cm": [
+                15.501,
+                3.194,
+                0.945,
+                0.847,
+                0.847,
+                0.847,
+                0.416
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "12812"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 3,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 2,
+              "row_count": 1,
+              "max_column_count": 2,
+              "grid_widths_cm": [
+                2.293,
+                12.028
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 3,
+              "row_count": 4,
+              "max_column_count": 4,
+              "grid_widths_cm": [
+                2.293,
+                4.938,
+                2.116,
+                4.974
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            }
+          ],
+          "numbering": {
+            "abstract_numbering_count": 2,
+            "numbering_instance_count": 2,
+            "levels": [
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              },
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              }
+            ]
+          },
+          "headers": [
+            {
+              "part": "word/header1.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            },
+            {
+              "part": "word/header2.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            }
+          ],
+          "footers": [
+            {
+              "part": "word/footer1.xml",
+              "text_length": 0,
+              "text_sha256_16": "",
+              "has_page_field": false,
+              "field_codes": [],
+              "image_count": 0
+            }
+          ],
+          "pagination": {
+            "page_break_count": 0,
+            "keep_next_count": 0,
+            "keep_lines_count": 0,
+            "page_break_before_count": 0,
+            "widow_control_count": 59
+          }
+        },
+        "enforceable_spec": {
+          "page": {
+            "orientation": "portrait",
+            "width_cm": 21.0,
+            "height_cm": 29.7,
+            "margins_cm": {
+              "top": 2.501,
+              "bottom": 2.0,
+              "left": 2.801,
+              "right": 2.0,
+              "header": 1.6,
+              "footer": 1.501,
+              "gutter": 0.0
+            }
+          },
+          "sections": [
+            {
+              "index": 1,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "footer_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId3"
+                }
+              ]
+            },
+            {
+              "index": 2,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "lowerRoman"
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId4"
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 21.0,
+              "page_height_cm": 29.7,
+              "margins_cm": {
+                "top": 2.501,
+                "bottom": 2.0,
+                "left": 2.801,
+                "right": 2.0,
+                "header": 1.6,
+                "footer": 1.501,
+                "gutter": 0.0
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [
+                {
+                  "type": "default",
+                  "relationship_id": "rId5"
+                }
+              ]
+            },
+            {
+              "index": 4,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.54,
+                "bottom": 2.54,
+                "left": 3.175,
+                "right": 3.175,
+                "header": 1.501,
+                "footer": 1.75,
+                "gutter": 0.0
+              },
+              "column_count": 1,
+              "different_first_page": false
+            }
+          ],
+          "styles": {
+            "1": {
+              "name": "Normal",
+              "type": "paragraph",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "alignment": "both"
+            },
+            "2": {
+              "name": "heading 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 22.0,
+              "bold": true,
+              "line": "578",
+              "line_rule": "auto",
+              "space_before_pt": 17.0,
+              "space_after_pt": 16.5,
+              "keep_next": true,
+              "keep_lines": true
+            },
+            "3": {
+              "name": "heading 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "Cambria",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "keep_next": true,
+              "keep_lines": true
+            },
+            "4": {
+              "name": "heading 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 16.0,
+              "bold": true,
+              "line": "416",
+              "line_rule": "auto",
+              "space_before_pt": 13.0,
+              "space_after_pt": 13.0,
+              "keep_next": true,
+              "keep_lines": true
+            },
+            "13": {
+              "name": "Default Paragraph Font",
+              "type": "character"
+            },
+            "12": {
+              "name": "Normal Table",
+              "type": "table"
+            },
+            "5": {
+              "name": "annotation text",
+              "type": "paragraph",
+              "based_on": "1",
+              "alignment": "left"
+            },
+            "6": {
+              "name": "toc 3",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 12.0,
+              "line": "400",
+              "line_rule": "exact",
+              "left_indent_cm": 1.481,
+              "first_line_indent_cm": 0.353
+            },
+            "7": {
+              "name": "footer",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 9.0,
+              "alignment": "left"
+            },
+            "8": {
+              "name": "header",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 9.0,
+              "alignment": "center"
+            },
+            "9": {
+              "name": "toc 1",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_ascii": "黑体",
+              "font_east_asia": "黑体",
+              "font_size_pt": 12.0,
+              "line": "360",
+              "line_rule": "auto",
+              "first_line_indent_cm": 0.847
+            },
+            "10": {
+              "name": "toc 2",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_size_pt": 12.0,
+              "line": "400",
+              "line_rule": "exact",
+              "left_indent_cm": 0.741,
+              "first_line_indent_cm": 0.353
+            },
+            "11": {
+              "name": "annotation subject",
+              "type": "paragraph",
+              "based_on": "5",
+              "bold": true
+            },
+            "14": {
+              "name": "Hyperlink",
+              "type": "character"
+            },
+            "15": {
+              "name": "annotation reference",
+              "type": "character",
+              "based_on": "13",
+              "font_size_pt": 10.5
+            },
+            "16": {
+              "name": "页眉 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_size_pt": 9.0
+            },
+            "17": {
+              "name": "页脚 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_size_pt": 9.0
+            },
+            "18": {
+              "name": "标题名（不入目录）",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "alignment": "center",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0
+            },
+            "19": {
+              "name": "标题名",
+              "type": "paragraph",
+              "based_on": "1",
+              "font_east_asia": "黑体",
+              "font_size_pt": 16.0,
+              "alignment": "center",
+              "space_before_pt": 24.0,
+              "space_after_pt": 18.0
+            },
+            "20": {
+              "name": "正文（结尾部分）",
+              "type": "paragraph",
+              "based_on": "1",
+              "line": "320",
+              "line_rule": "exact",
+              "first_line_indent_cm": 0.353
+            },
+            "21": {
+              "name": "批注文字 字符",
+              "type": "character",
+              "based_on": "13",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5
+            },
+            "22": {
+              "name": "批注主题 字符",
+              "type": "character",
+              "based_on": "21",
+              "font_ascii": "Times New Roman",
+              "font_east_asia": "宋体",
+              "font_size_pt": 10.5,
+              "bold": true
+            }
+          },
+          "numbering": {
+            "abstract_numbering_count": 2,
+            "numbering_instance_count": 2,
+            "levels": [
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              },
+              {
+                "level": 0,
+                "format": "decimal",
+                "text": "%1.",
+                "start": "1"
+              },
+              {
+                "level": 1,
+                "format": "lowerLetter",
+                "text": "%2)",
+                "start": "1"
+              },
+              {
+                "level": 2,
+                "format": "lowerRoman",
+                "text": "%3.",
+                "start": "1"
+              },
+              {
+                "level": 3,
+                "format": "decimal",
+                "text": "%4.",
+                "start": "1"
+              },
+              {
+                "level": 4,
+                "format": "lowerLetter",
+                "text": "%5)",
+                "start": "1"
+              },
+              {
+                "level": 5,
+                "format": "lowerRoman",
+                "text": "%6.",
+                "start": "1"
+              },
+              {
+                "level": 6,
+                "format": "decimal",
+                "text": "%7.",
+                "start": "1"
+              },
+              {
+                "level": 7,
+                "format": "lowerLetter",
+                "text": "%8)",
+                "start": "1"
+              },
+              {
+                "level": 8,
+                "format": "lowerRoman",
+                "text": "%9.",
+                "start": "1"
+              }
+            ]
+          },
+          "table_layouts": [
+            {
+              "index": 1,
+              "row_count": 5,
+              "max_column_count": 6,
+              "grid_widths_cm": [
+                15.501,
+                3.194,
+                0.945,
+                0.847,
+                0.847,
+                0.847,
+                0.416
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "12812"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 3,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 2,
+              "row_count": 1,
+              "max_column_count": 2,
+              "grid_widths_cm": [
+                2.293,
+                12.028
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            },
+            {
+              "index": 3,
+              "row_count": 4,
+              "max_column_count": 4,
+              "grid_widths_cm": [
+                2.293,
+                4.938,
+                2.116,
+                4.974
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8120"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 0,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            }
+          ],
+          "header_footer": {
+            "headers": [
+              {
+                "part": "word/header1.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              },
+              {
+                "part": "word/header2.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              }
+            ],
+            "footers": [
+              {
+                "part": "word/footer1.xml",
+                "text_length": 0,
+                "has_page_field": false,
+                "image_count": 0
+              }
+            ]
+          },
+          "pagination": {
+            "page_break_count": 0,
+            "keep_next_count": 0,
+            "keep_lines_count": 0,
+            "page_break_before_count": 0,
+            "widow_control_count": 59
+          }
+        },
+        "reference_hints": {
+          "allowed_dimensions": []
+        },
+        "privacy": {
+          "stores_body_text": false,
+          "stores_personal_information": false,
+          "text_values_represented_as_counts_or_hashes": true
+        }
+      }
+    }
+  ],
+  "conflicts": [],
+  "unclassified_paths": [],
+  "ready_for_final_build": true
+}

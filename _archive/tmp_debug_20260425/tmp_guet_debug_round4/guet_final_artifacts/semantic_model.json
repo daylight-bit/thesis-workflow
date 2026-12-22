@@ -1,0 +1,157 @@
+{
+  "mode": "thesis",
+  "school_profile": "guet_building_environment_2024_undergrad",
+  "source_docx": "",
+  "cover_metadata": {
+    "school_name": "桂林电子科技大学",
+    "branch_school": "建筑与交通工程学院",
+    "college": "建筑与交通工程学院",
+    "learning_center": "",
+    "student_name": "李明轩",
+    "student_id": "2024001001",
+    "major": "建筑环境与能源应用工程",
+    "thesis_title": "校园综合楼暖通空调系统设计与节能优化研究",
+    "advisor": "张建华",
+    "advisor_title": "教授"
+  },
+  "front_matter_blocks": [
+    {
+      "kind": "abstract",
+      "title": "摘要",
+      "content": "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中文摘要内容。摘要文本专门用于验证桂林电子科技大学建环专业 2024 版规则包在排版、分节、摘要、目录、页眉和参考文献等环节的最终构建能力。",
+      "paragraphs": [
+        "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中文摘要内容。摘要文本专门用于验证桂林电子科技大学建环专业 2024 版规则包在排版、分节、摘要、目录、页眉和参考文献等环节的最终构建能力。"
+      ]
+    },
+    {
+      "kind": "keywords",
+      "title": "关键词",
+      "items": [
+        "建筑环境",
+        "暖通空调",
+        "节能优化"
+      ]
+    }
+  ],
+  "body_sections": [
+    {
+      "order": 1,
+      "title": "引言",
+      "normalized_title": "引言",
+      "level": 1,
+      "content": "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内外发展现状以及论文研究路线。为了满足文档校验，正文段落采用完整叙述，并保持规范的章节结构。",
+      "paragraphs": [
+        "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内外发展现状以及论文研究路线。为了满足文档校验，正文段落采用完整叙述，并保持规范的章节结构。"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "建筑环境方案设计",
+      "normalized_title": "建筑环境方案设计",
+      "level": 1,
+      "content": "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论述，补充设计边界条件、负荷分析和系统协同原则。",
+      "paragraphs": [
+        "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论述，补充设计边界条件、负荷分析和系统协同原则。"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "运行优化与节能分析",
+      "normalized_title": "运行优化与节能分析",
+      "level": 1,
+      "content": "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，用于支撑建环专业论文主体章节的排版验证。",
+      "paragraphs": [
+        "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，用于支撑建环专业论文主体章节的排版验证。"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "结论",
+      "normalized_title": "结论",
+      "level": 1,
+      "content": "结论部分总结设计要点、运行优化结论和后续研究方向。",
+      "paragraphs": [
+        "结论部分总结设计要点、运行优化结论和后续研究方向。"
+      ]
+    }
+  ],
+  "references": [
+    "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+    "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+    "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+    "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+    "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+    "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+    "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+    "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76.",
+    "[9] 孙立. 校园建筑设备运维协同研究[J]. 工业建筑, 2022(3): 82-88.",
+    "[10] 郭磊. 暖通空调系统调试管理[J]. 建设科技, 2025(1): 44-49.",
+    "[11] Smith J, Brown T. Energy performance optimization of campus HVAC systems[J]. Building and Environment, 2024, 256: 111245.",
+    "[12] Miller A, Wilson P. Thermal comfort evaluation in educational buildings[J]. Energy and Buildings, 2023, 285: 112930.",
+    "[13] 唐宇. 既有建筑空调节能改造研究[J]. 建筑节能, 2024(10): 20-27.",
+    "[14] 邓琳. 建筑环境监测与控制集成[J]. 建筑电气, 2025(3): 33-39.",
+    "[15] 何涛. 空调末端系统运行评价[J]. 暖通空调, 2024(12): 90-96."
+  ],
+  "revision_marks": [],
+  "validation_context": {
+    "rule_pack": {
+      "rule_pack_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad",
+      "profile_name": "guet_building_environment_2024_undergrad",
+      "display_name": "桂林电子科技大学-建筑环境与能源应用工程-本科论文（2024）",
+      "school_scope_name": "桂林电子科技大学",
+      "major_scope_name": "建筑环境与能源应用工程",
+      "degree_level": "本科",
+      "document_type": "thesis",
+      "discipline_category": "工学",
+      "strict_scope_match": true,
+      "style_anchor_count": 1
+    },
+    "scope_match": {
+      "passed": true,
+      "strict": true,
+      "expected": {
+        "school_name": "桂林电子科技大学",
+        "major_name": "建筑环境与能源应用工程",
+        "education_level": "本科"
+      },
+      "actual": {
+        "school_name": "桂林电子科技大学",
+        "major_name": "建筑环境与能源应用工程",
+        "education_level": "本科"
+      },
+      "checks": {
+        "school_name": true,
+        "major_name": true,
+        "education_level": true
+      }
+    }
+  },
+  "rewrite_trace": [
+    {
+      "target": "document",
+      "mode": "off",
+      "changed": false
+    }
+  ],
+  "source_manifest": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\tmp_guet_debug_round4\\content.md",
+    "source_type": "md",
+    "character_count": 363,
+    "body_section_count": 4,
+    "has_preamble_text": false
+  },
+  "required_section_status": {
+    "required_sections": [
+      "引言",
+      "结论"
+    ],
+    "present_sections": [
+      "引言",
+      "建筑环境方案设计",
+      "运行优化与节能分析",
+      "结论"
+    ],
+    "missing_sections": [],
+    "passed": true
+  }
+}

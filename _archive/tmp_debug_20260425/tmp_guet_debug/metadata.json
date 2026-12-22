@@ -1,0 +1,28 @@
+﻿{
+  "student": {
+    "school_name": "桂林电子科技大学",
+    "college": "建筑与交通工程学院",
+    "name": "李明轩",
+    "student_id": "2024001001",
+    "major": "建筑环境与能源应用工程",
+    "supervisor": "张建华",
+    "advisor_title": "教授",
+    "level": "本科"
+  },
+  "thesis": {
+    "title": "校园综合楼暖通空调系统设计与节能优化研究",
+    "keywords": [
+      "建筑环境",
+      "暖通空调",
+      "节能优化"
+    ],
+    "keywords_en": [
+      "Building Environment",
+      "HVAC",
+      "Energy Optimization"
+    ],
+    "abstract": "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中文摘要内容。摘要文本专门用于验证桂林电子科技大学建环专业 2024 版规则包在排版、分节、摘要、目录、页眉和参考文献等环节的最终构建能力。",
+    "abstract_en": "This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin. This study investigates the design workflow, energy analysis, thermal comfort strategy, equipment selection, operation control, and lifecycle optimization of a campus building environment system in Guilin.",
+    "acknowledgement": "感谢指导教师张建华教授在课题确定、系统方案分析、论文修改和工程表达规范方面给予的帮助。感谢建筑与交通工程学院老师的专业指导。"
+  }
+}

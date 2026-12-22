@@ -1,0 +1,690 @@
+{
+  "available": true,
+  "toc_sync": {
+    "available": true,
+    "entries": [
+      {
+        "title": "一、绪论",
+        "normalized_title": "绪论",
+        "level": 1,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（一）研究背景与意义",
+        "normalized_title": "研究背景与意义",
+        "level": 2,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（二）国内外研究现状",
+        "normalized_title": "国内外研究现状",
+        "level": 2,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（三）研究内容与方法",
+        "normalized_title": "研究内容与方法",
+        "level": 2,
+        "page_number": 2,
+        "page_label": "2"
+      },
+      {
+        "title": "二、骨科护士中医护理技术培训公开资料分析设计",
+        "normalized_title": "骨科护士中医护理技术培训公开资料分析设计",
+        "level": 1,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（一）分析对象与范围",
+        "normalized_title": "分析对象与范围",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（二）分析内容与评价维度",
+        "normalized_title": "分析内容与评价维度",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（三）资料整理与质量控制",
+        "normalized_title": "资料整理与质量控制",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "三、公开资料反映的中医护理技术培训现状及问题",
+        "normalized_title": "公开资料反映的中医护理技术培训现状及问题",
+        "level": 1,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "（一）培训需求与课程设置",
+        "normalized_title": "培训需求与课程设置",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "（二）实操带教与操作安全",
+        "normalized_title": "实操带教与操作安全",
+        "level": 2,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（三）考核反馈与培训后支持",
+        "normalized_title": "考核反馈与培训后支持",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "（四）现有培训管理的主要问题",
+        "normalized_title": "现有培训管理的主要问题",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "四、骨科护士中医护理技术培训问题的原因分析",
+        "normalized_title": "骨科护士中医护理技术培训问题的原因分析",
+        "level": 1,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（一）需求分析与课程更新机制不完善",
+        "normalized_title": "需求分析与课程更新机制不完善",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（二）实操带教和安全核查不够细化",
+        "normalized_title": "实操带教和安全核查不够细化",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（三）考核结果与课程改进衔接不足",
+        "normalized_title": "考核结果与课程改进衔接不足",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "五、改进骨科护士中医护理技术培训的对策",
+        "normalized_title": "改进骨科护士中医护理技术培训的对策",
+        "level": 1,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（一）依据岗位需求设置分层课程",
+        "normalized_title": "依据岗位需求设置分层课程",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（二）完善实操带教和安全核查清单",
+        "normalized_title": "完善实操带教和安全核查清单",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（三）建立过程考核与反馈改进机制",
+        "normalized_title": "建立过程考核与反馈改进机制",
+        "level": 2,
+        "page_number": 10,
+        "page_label": "10"
+      },
+      {
+        "title": "（四）加强培训后的技术支持",
+        "normalized_title": "加强培训后的技术支持",
+        "level": 2,
+        "page_number": 11,
+        "page_label": "11"
+      },
+      {
+        "title": "六、结论",
+        "normalized_title": "结论",
+        "level": 1,
+        "page_number": 12,
+        "page_label": "12"
+      },
+      {
+        "title": "参考文献",
+        "normalized_title": "参考文献",
+        "level": 1,
+        "page_number": 13,
+        "page_label": "13"
+      }
+    ],
+    "body_start_page_number": 1,
+    "pagination_backend": "wps_com",
+    "included_front_matter_titles_in_toc": []
+  },
+  "toc_rewrite": {
+    "available": true,
+    "entry_count": 24
+  },
+  "toc_visible_check": {
+    "available": true,
+    "passed": true,
+    "expected_entry_count": 24,
+    "visible_entry_count": 24,
+    "mismatches": [],
+    "expected_entries": [
+      {
+        "title": "一、绪论",
+        "normalized_title": "绪论",
+        "level": 1,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（一）研究背景与意义",
+        "normalized_title": "研究背景与意义",
+        "level": 2,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（二）国内外研究现状",
+        "normalized_title": "国内外研究现状",
+        "level": 2,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（三）研究内容与方法",
+        "normalized_title": "研究内容与方法",
+        "level": 2,
+        "page_number": 2,
+        "page_label": "2"
+      },
+      {
+        "title": "二、骨科护士中医护理技术培训公开资料分析设计",
+        "normalized_title": "骨科护士中医护理技术培训公开资料分析设计",
+        "level": 1,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（一）分析对象与范围",
+        "normalized_title": "分析对象与范围",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（二）分析内容与评价维度",
+        "normalized_title": "分析内容与评价维度",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（三）资料整理与质量控制",
+        "normalized_title": "资料整理与质量控制",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "三、公开资料反映的中医护理技术培训现状及问题",
+        "normalized_title": "公开资料反映的中医护理技术培训现状及问题",
+        "level": 1,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "（一）培训需求与课程设置",
+        "normalized_title": "培训需求与课程设置",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "（二）实操带教与操作安全",
+        "normalized_title": "实操带教与操作安全",
+        "level": 2,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（三）考核反馈与培训后支持",
+        "normalized_title": "考核反馈与培训后支持",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "（四）现有培训管理的主要问题",
+        "normalized_title": "现有培训管理的主要问题",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "四、骨科护士中医护理技术培训问题的原因分析",
+        "normalized_title": "骨科护士中医护理技术培训问题的原因分析",
+        "level": 1,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（一）需求分析与课程更新机制不完善",
+        "normalized_title": "需求分析与课程更新机制不完善",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（二）实操带教和安全核查不够细化",
+        "normalized_title": "实操带教和安全核查不够细化",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（三）考核结果与课程改进衔接不足",
+        "normalized_title": "考核结果与课程改进衔接不足",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "五、改进骨科护士中医护理技术培训的对策",
+        "normalized_title": "改进骨科护士中医护理技术培训的对策",
+        "level": 1,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（一）依据岗位需求设置分层课程",
+        "normalized_title": "依据岗位需求设置分层课程",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（二）完善实操带教和安全核查清单",
+        "normalized_title": "完善实操带教和安全核查清单",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（三）建立过程考核与反馈改进机制",
+        "normalized_title": "建立过程考核与反馈改进机制",
+        "level": 2,
+        "page_number": 10,
+        "page_label": "10"
+      },
+      {
+        "title": "（四）加强培训后的技术支持",
+        "normalized_title": "加强培训后的技术支持",
+        "level": 2,
+        "page_number": 11,
+        "page_label": "11"
+      },
+      {
+        "title": "六、结论",
+        "normalized_title": "结论",
+        "level": 1,
+        "page_number": 12,
+        "page_label": "12"
+      },
+      {
+        "title": "参考文献",
+        "normalized_title": "参考文献",
+        "level": 1,
+        "page_number": 13,
+        "page_label": "13"
+      }
+    ],
+    "visible_entries": [
+      {
+        "title": "一、绪论",
+        "normalized_title": "绪论",
+        "level": 1,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（一）研究背景与意义",
+        "normalized_title": "研究背景与意义",
+        "level": 2,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（二）国内外研究现状",
+        "normalized_title": "国内外研究现状",
+        "level": 2,
+        "page_number": 1,
+        "page_label": "1"
+      },
+      {
+        "title": "（三）研究内容与方法",
+        "normalized_title": "研究内容与方法",
+        "level": 2,
+        "page_number": 2,
+        "page_label": "2"
+      },
+      {
+        "title": "二、骨科护士中医护理技术培训公开资料分析设计",
+        "normalized_title": "骨科护士中医护理技术培训公开资料分析设计",
+        "level": 1,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（一）分析对象与范围",
+        "normalized_title": "分析对象与范围",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（二）分析内容与评价维度",
+        "normalized_title": "分析内容与评价维度",
+        "level": 2,
+        "page_number": 3,
+        "page_label": "3"
+      },
+      {
+        "title": "（三）资料整理与质量控制",
+        "normalized_title": "资料整理与质量控制",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "三、公开资料反映的中医护理技术培训现状及问题",
+        "normalized_title": "公开资料反映的中医护理技术培训现状及问题",
+        "level": 1,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "（一）培训需求与课程设置",
+        "normalized_title": "培训需求与课程设置",
+        "level": 2,
+        "page_number": 4,
+        "page_label": "4"
+      },
+      {
+        "title": "（二）实操带教与操作安全",
+        "normalized_title": "实操带教与操作安全",
+        "level": 2,
+        "page_number": 5,
+        "page_label": "5"
+      },
+      {
+        "title": "（三）考核反馈与培训后支持",
+        "normalized_title": "考核反馈与培训后支持",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "（四）现有培训管理的主要问题",
+        "normalized_title": "现有培训管理的主要问题",
+        "level": 2,
+        "page_number": 6,
+        "page_label": "6"
+      },
+      {
+        "title": "四、骨科护士中医护理技术培训问题的原因分析",
+        "normalized_title": "骨科护士中医护理技术培训问题的原因分析",
+        "level": 1,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（一）需求分析与课程更新机制不完善",
+        "normalized_title": "需求分析与课程更新机制不完善",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（二）实操带教和安全核查不够细化",
+        "normalized_title": "实操带教和安全核查不够细化",
+        "level": 2,
+        "page_number": 7,
+        "page_label": "7"
+      },
+      {
+        "title": "（三）考核结果与课程改进衔接不足",
+        "normalized_title": "考核结果与课程改进衔接不足",
+        "level": 2,
+        "page_number": 8,
+        "page_label": "8"
+      },
+      {
+        "title": "五、改进骨科护士中医护理技术培训的对策",
+        "normalized_title": "改进骨科护士中医护理技术培训的对策",
+        "level": 1,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（一）依据岗位需求设置分层课程",
+        "normalized_title": "依据岗位需求设置分层课程",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（二）完善实操带教和安全核查清单",
+        "normalized_title": "完善实操带教和安全核查清单",
+        "level": 2,
+        "page_number": 9,
+        "page_label": "9"
+      },
+      {
+        "title": "（三）建立过程考核与反馈改进机制",
+        "normalized_title": "建立过程考核与反馈改进机制",
+        "level": 2,
+        "page_number": 10,
+        "page_label": "10"
+      },
+      {
+        "title": "（四）加强培训后的技术支持",
+        "normalized_title": "加强培训后的技术支持",
+        "level": 2,
+        "page_number": 11,
+        "page_label": "11"
+      },
+      {
+        "title": "六、结论",
+        "normalized_title": "结论",
+        "level": 1,
+        "page_number": 12,
+        "page_label": "12"
+      },
+      {
+        "title": "参考文献",
+        "normalized_title": "参考文献",
+        "level": 1,
+        "page_number": 13,
+        "page_label": "13"
+      }
+    ]
+  },
+  "toc_convergence": {
+    "available": true,
+    "passed": true,
+    "rounds": [
+      {
+        "round": 1,
+        "target_entry_count": 24,
+        "recomputed_entry_count": 24,
+        "pagination_backend": "wps_com",
+        "signatures_match": true,
+        "recompute_reason": ""
+      }
+    ],
+    "max_rounds": 3,
+    "reason": ""
+  },
+  "front_matter_cleanup": {
+    "available": true,
+    "removed_paragraph_count": 1,
+    "page_break_before_set": true
+  },
+  "citation_seed": {
+    "available": true,
+    "seeded": false,
+    "reason": "disabled_for_production"
+  },
+  "citation_density_rewrite": {
+    "available": true,
+    "changed_paragraph_count": 0,
+    "reason": "disabled_for_production"
+  },
+  "reference_order_normalization": {
+    "available": true,
+    "changed_body_paragraph_count": 0,
+    "changed_reference_count": 0,
+    "reason": "disabled_for_production"
+  },
+  "heading_bridge_rewrite": {
+    "available": true,
+    "inserted_paragraph_count": 0,
+    "replaced_paragraph_count": 0,
+    "override_count": 0
+  },
+  "page_number_normalization": {
+    "available": true,
+    "changed_section_count": 0,
+    "changed_section_indexes": [],
+    "toc_present": true,
+    "abstract_present": true,
+    "first_front_matter_index": 1,
+    "body_section_index": 2,
+    "section_page_number_types": [
+      {
+        "format": "",
+        "start": null
+      },
+      {
+        "format": "upperRoman",
+        "start": 1
+      },
+      {
+        "format": "decimal",
+        "start": 1
+      }
+    ]
+  },
+  "proposal_alignment": {
+    "available": false,
+    "passed": true,
+    "message": "未检测到对应开题报告，跳过开题一致性校验。"
+  },
+  "static_toc_enabled": true,
+  "included_front_matter_titles_in_toc": [],
+  "phase_timings": {
+    "word_fields_pre_finalize_sec": 2.437,
+    "word_fields_post_citation_normalization_sec": 1.015,
+    "word_fields_post_toc_rewrite_1_sec": 1.075,
+    "finalize_deliverable_sec": 16.498
+  },
+  "word_field_updates": [
+    {
+      "available": false,
+      "success": false,
+      "backend": "word_com",
+      "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+      "elapsed_sec": 2.437,
+      "timed_out_stage": "",
+      "phase_timings": {
+        "word_fields_update_sec": 2.437
+      },
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 2,
+        "new_process_count": 2,
+        "new_processes": [
+          {
+            "image_name": "soffice.exe",
+            "pid": 27692
+          },
+          {
+            "image_name": "soffice.bin",
+            "pid": 18500
+          }
+        ],
+        "terminated_pids": [
+          27692
+        ],
+        "failed_pids": [
+          18500
+        ],
+        "clean": false
+      },
+      "returncode": 0,
+      "stage": "word_fields_pre_finalize"
+    },
+    {
+      "available": false,
+      "success": false,
+      "backend": "word_com",
+      "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+      "elapsed_sec": 1.015,
+      "timed_out_stage": "",
+      "phase_timings": {
+        "word_fields_update_sec": 1.015
+      },
+      "cleanup": {
+        "before_count": 2,
+        "after_count": 2,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "returncode": 0,
+      "stage": "word_fields_post_citation_normalization"
+    },
+    {
+      "available": false,
+      "success": false,
+      "backend": "word_com",
+      "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+      "elapsed_sec": 1.075,
+      "timed_out_stage": "",
+      "phase_timings": {
+        "word_fields_update_sec": 1.075
+      },
+      "cleanup": {
+        "before_count": 2,
+        "after_count": 2,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "returncode": 0,
+      "stage": "word_fields_post_toc_rewrite_1"
+    }
+  ]
+}

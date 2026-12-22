@@ -1,0 +1,35 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_格式题注交叉引用修正版.docx",
+  "split_hyperlink_22_replaced": 2,
+  "package_before": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0,
+    "raw_22": 4,
+    "raw_30": 7
+  },
+  "package_after": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 2,
+    "drawings": 3,
+    "tables_xml": 10,
+    "omml": 19,
+    "error_refs": 0,
+    "raw_22": 0,
+    "raw_30": 0
+  },
+  "package_counts_preserved": {
+    "media": true,
+    "embeddings": true,
+    "objects": false,
+    "drawings": false,
+    "tables_xml": false,
+    "omml": false,
+    "error_refs": true
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "word_only": true,
+  "pdf_generated": false,
+  "before_counts": {
+    "paragraphs_xml": 8873,
+    "tables_xml": 43,
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "after_counts": {
+    "paragraphs_xml": 10578,
+    "tables_xml": 43,
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "core_object_counts_preserved": {
+    "tables_xml": true,
+    "media": true,
+    "embeddings": true,
+    "objects": true,
+    "drawings": true,
+    "omml": true,
+    "error_refs": true
+  },
+  "superscript_fixed": 1,
+  "toc_result": {
+    "toc_entries": 856,
+    "inserted_before": "引言"
+  },
+  "verify": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成.docx",
+    "package_counts": {
+      "paragraphs_xml": 10578,
+      "tables_xml": 43,
+      "media": 77,
+      "embeddings": 55,
+      "objects": 54,
+      "drawings": 23,
+      "omml": 170,
+      "error_refs": 0
+    },
+    "old_reference_markers": [],
+    "old_reference_marker_count": 0,
+    "cited_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_reference_numbers": [],
+    "uncited_reference_numbers": [
+      11
+    ],
+    "bad_superscript_count": 1,
+    "bad_superscript_sample": [
+      {
+        "index": 4052,
+        "marker": "[6]",
+        "text": "同理可得,方案二型号LSBLGRF360/R4的风冷热泵的能效比为3.3,方案三型号为LSBL350HE的水冷冷水机组的能效比为6.05,根据文献建筑节能与可再生能源利用通用规范[6]查得,夏热冬暖地区定频螺杆式水冷冷水机组COP≫5.60,定频螺杆式风冷机组应COP≫3.20,可得所选用的机组均满足机组能效比要求。方"
+      }
+    ],
+    "toc_present": true
+  }
+}

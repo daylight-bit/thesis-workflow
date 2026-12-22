@@ -1,0 +1,84 @@
+﻿{
+  "source_path": "F:\\Downloads\\（重要）潮州智联大厦空调工程设计说明书第一版.docx",
+  "generated_at": "2026-05-18T19:19:36",
+  "parsed_summary": {
+    "paragraph_count": 856,
+    "table_count": 43,
+    "heading_count": 51,
+    "word_count_hint": 1149,
+    "section_count": 8,
+    "verification_titles": [
+      "引言",
+      "结论"
+    ]
+  },
+  "ooxml_complexity": {
+    "media_file_count": 77,
+    "embedding_file_count": 55,
+    "drawing_count": 23,
+    "object_count": 54,
+    "field_instruction_count": 174,
+    "section_property_count": 15
+  },
+  "metadata": {
+    "student": {
+      "school_name": "桂林电子科技大学",
+      "college": "建筑与交通工程学院",
+      "name": "金寿朋",
+      "student_id": "2201520114",
+      "major": "建筑环境与能源应用工程",
+      "supervisor": "张学静",
+      "advisor_title": "副教授",
+      "level": "本科"
+    },
+    "thesis": {
+      "title": "潮州智联大厦空调工程设计",
+      "keywords": [
+        "办公楼",
+        "空调系统",
+        "数值模拟",
+        "冷热源设计"
+      ],
+      "keywords_en": [
+        "办公楼",
+        "Air Conditioning System",
+        "数值模拟",
+        "冷热源设计"
+      ],
+      "abstract": "本次研究设计项目为潮州智联大厦工程设计，建筑为广东潮州的办公楼，建筑分为一期和二期，一期建筑有四层，首层层高为4.2m，二到四层层高为3.6m，总高度为15m，二期建筑建筑有五层，首层层高为3.9m，二到五层为3.6m，总高度为18.3m，一期建筑面积为4172m2；二期建筑面积5347m2，其中一期建筑空调区域面积为2687.26m2，二期建筑空调区域面积为4106.49m2。经计算一期冷负荷307.87kW，二期冷负荷504.82kW。工程总冷负荷一期为114.57W/m2，二期工程冷指标122.93W/m2。\n潮州智联大厦，拥有多种不同的功能房间。一期建筑一层至三层为营业大厅，业务洽谈室，电化教研室，办公室，总经理室，四层为会议室，二期建筑首层的房间类型有会客室，办公室，休息室，餐厅食堂，厨房，主要供员工用餐，二至四层的主要房间类型为软件制作室，办公室，休息厅，档案室，顶层的房间类型为计算机房。在本次设计中对于一期和二期建筑中的营业大厅，软件制作室，员工食堂，计算机房采用一次回风空调系统，其他的空调区域均采用风机盘管加独立新风空调系统，全空气一次回风空调系统采用方形散流器进行下送风，风机盘管加独立新风系统采用测送风，上回风方式，为满足室内环境的舒适性要求，本设计通过Fluent模拟软件对一期建筑2001电化教研室散流器侧送风的气流组织进行了模拟分析。\n此外，本设计对办公楼的风管与水管进行了合理规划。结合潮州的气候特点及特定环境因素，风管与水管均需采取保温、保冷及防潮措施。冷热源系统选用螺杆式风冷冷水机组，具体采用特灵公司两台RTAG系列螺杆式风冷冷水机组，以充分满足建筑的空调需求，并在提升能效、降低能耗方面发挥重要作用。最终，通过对比单纯采用风冷热泵系统、水冷冷水机组及风冷冷水机组三种方案的能效比与运行效益，确定了本项目的冷热源系统，实现了系统的节能设计目标。",
+      "abstract_en": "This thesis focuses on the air-conditioning engineering design of Chaozhou Zhilian Building and organizes the work around practical building-environment design requirements.\n\nThe study starts from the architectural function, outdoor design parameters, indoor thermal and humidity targets, envelope characteristics and operating conditions of different rooms.\n\nOn this basis, the cooling load, moisture load and fresh-air load are calculated, and the design boundary of the air-conditioning system is clarified before equipment selection and hydraulic calculation.\n\nThe design compares the applicability of air-side and water-side system schemes for office, teaching and public service spaces in the building.\n\nThe analysis considers comfort, reliability, maintenance convenience, installation coordination and operating energy consumption.\n\nFor rooms with different usage patterns, the thesis links the calculated load with air distribution, terminal arrangement, duct layout and chilled-water system organization, so that each design decision can be traced back to a clear engineering requirement.\n\nIn the calculation part, the thesis keeps the original engineering logic of the draft and further standardizes the expression of load composition, outdoor air treatment, air volume determination, duct resistance, water-system hydraulic balance, noise control, insulation and vibration reduction.\n\nThe discussion of the cold and heat source scheme is connected with equipment operating conditions and annual cost, which makes the economic comparison closer to the actual operation of a public building.\n\nThe revised content also strengthens the explanation of automatic control and energy-saving operation.\n\nFresh-air demand, partial-load operation, pump and fan regulation, temperature setting and seasonal switching are discussed as coordinated measures rather than isolated suggestions.\n\nThese measures are intended to maintain indoor environmental quality while reducing unnecessary energy use during ordinary operation.\n\nThe results show that a systematic HVAC design route can satisfy the thermal comfort and ventilation requirements of Chaozhou Zhilian Building while improving the clarity of system selection and operation management.\n\nThe thesis provides a complete undergraduate engineering design document covering load calculation, system selection, equipment selection, air distribution, air and water hydraulic calculation, cold and heat source analysis, noise control, automatic control and economic evaluation.",
+      "acknowledgement": "在本次毕业设计和论文撰写过程中，张学静老师在课题理解、工程方案确定、计算过程梳理、图表表达和论文格式规范等方面给予了耐心指导。同时感谢建筑与交通工程学院相关课程教师在暖通空调系统设计、建筑设备运行和工程表达方面打下的专业基础。感谢同学在资料核对、计算复查和文档整理过程中的帮助。本人将在后续学习和工作中继续保持严谨的工程态度。"
+    }
+  },
+  "reference_count": 18,
+  "english_reference_count": 6,
+  "supplemental_references_added": [
+    "GB 50189-2015, 公共建筑节能设计标准[S].",
+    "GB 50736-2012, 民用建筑供暖通风与空气调节设计规范[S].",
+    "GB 55015-2021, 建筑节能与可再生能源利用通用规范[S].",
+    "GB 50016-2014, 建筑设计防火规范: 2018年版[S].",
+    "GB 50243-2016, 通风与空调工程施工质量验收规范[S].",
+    "GB/T 18883-2022, 室内空气质量标准[S].",
+    "汪淑雅. 建筑暖通设计中的噪声与振动控制[J]. 设备管理与维修, 2025(24): 165-167.",
+    "张曌. 暖通系统中风量调节装置的气流组织与优化设计[J]. 安装, 2026(02): 87-89.",
+    "黎藤诚, 罗仁杰, 汪彬. 大空间建筑空调气流组织及数值模拟分析[J]. 城市建设理论研究(电子版), 2025(31): 78-80.",
+    "GB 55037-2022, 建筑防火通用规范[S].",
+    "GB 55036-2022, 消防设施通用规范[S].",
+    "GB 55016-2021, 建筑环境通用规范[S].",
+    "ANSI/ASHRAE/IES Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings[S]. Atlanta: ASHRAE, 2022.",
+    "ANSI/ASHRAE Standard 15-2022, Safety Standard for Refrigeration Systems[S]. Atlanta: ASHRAE, 2022.",
+    "ASHRAE. 2023 ASHRAE Handbook-HVAC Applications[M]. Atlanta: ASHRAE, 2023.",
+    "ASHRAE. 2021 ASHRAE Handbook-Fundamentals[M]. Atlanta: ASHRAE, 2021.",
+    "ANSI/ASHRAE Standard 62.1-2022, Ventilation and Acceptable Indoor Air Quality[S]. Atlanta: ASHRAE, 2022.",
+    "ANSI/ASHRAE Standard 55-2023, Thermal Environmental Conditions for Human Occupancy[S]. Atlanta: ASHRAE, 2023."
+  ],
+  "generated_inputs": {
+    "content_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\（重要）潮州智联大厦空调工程设计说明书第一版\\guet_build_inputs\\content.md",
+    "metadata_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\（重要）潮州智联大厦空调工程设计说明书第一版\\guet_build_inputs\\metadata.json",
+    "references_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\（重要）潮州智联大厦空调工程设计说明书第一版\\guet_build_inputs\\references.json"
+  },
+  "risk_notes": [
+    "源 DOCX 含嵌入对象、图片或公式对象时，正式构建链路会重建正文排版；复杂对象需以渲染报告和人工抽查确认是否需要逐项补插。",
+    "目录由最终 DOCX 渲染后的真实标题和页码校验，不沿用初稿中的手工目录。"
+  ]
+}

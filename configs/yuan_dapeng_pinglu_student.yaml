@@ -1,0 +1,26 @@
+student:
+  school: 国家开放大学
+  branch_school: 贵港开放大学
+  learning_center: 桂平市学习中心
+  name: 原达鹏
+  student_id: "2445001250583"
+  major: 水利水电工程
+  education_level: 本科
+  is_degree: 非学位
+  supervisor: ""
+
+task:
+  topic: 广西平陆运河沿线水土保持措施在水利工程建设中的应用研究
+  mode: thesis_only
+  strict_references: false
+  offline_mode: false
+
+generation:
+  ai_engine: codex
+  subsection_word_count:
+    - 800
+    - 1200
+  abstract_word_count:
+    - 300
+    - 500
+  chapter_retry_limit: 3

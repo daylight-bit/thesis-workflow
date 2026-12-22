@@ -1,0 +1,36 @@
+{
+  "body_characters": 8348,
+  "body_length_passed": true,
+  "body_paragraphs": 49,
+  "short_paragraphs": [],
+  "reference_count": 12,
+  "source_card_count": 12,
+  "chapter_count": 6,
+  "delivery_status": "needs_revision",
+  "blocking_items": [
+    "已批准题目包含现状调查与匿名院内案例，但当前仅有公开资料；方法及第二、三章标题已经按用户授权调整，尚无导师确认此调整的证据。"
+  ],
+  "not_fabricated": "无院内样本、问卷、访谈、疗效、满意度和培训通过率；未上传平台。",
+  "formal_research_scope": {
+    "passed": false,
+    "reason": "正式论文禁止使用虚构或占位研究对象：某医院"
+  },
+  "similarity": {
+    "schema_version": 1,
+    "scope": "internal_project_similarity_only",
+    "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+    "engine": "rapidfuzz",
+    "thresholds": {
+      "fuzzy_ratio": 92.0,
+      "shingle_overlap": 0.58
+    },
+    "audited_paragraph_count": 48,
+    "skipped_protected_or_short_count": 13,
+    "high_risk_count": 0,
+    "requires_rewrite_confirmation": false,
+    "passed": true,
+    "matches": []
+  },
+  "word_exists": true,
+  "word_bytes": 33832
+}

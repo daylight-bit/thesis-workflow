@@ -1,0 +1,49 @@
+{
+  "task_id": "20260927_223907_thesis_广西柳州医药股份有限公司供应链管理优化研究",
+  "memory_bucket": "guokai_guangxi__business_administration__thesis",
+  "memory_hits": [],
+  "observed_count": 5,
+  "observed_rule_ids": [
+    "rule_275665bef226",
+    "rule_fd346b654b8a",
+    "rule_6e2090f33105",
+    "rule_8642cf1eea6c",
+    "rule_03bbfc1cb62e"
+  ],
+  "verification_gate_summary": {
+    "passed": false,
+    "overall_result": "FAIL",
+    "check_count": 49,
+    "failed_checks": [
+      "format_contract_compliant",
+      "reference_recency_compliant"
+    ],
+    "render_validation_required": true,
+    "render_validation_passed": true,
+    "style_lint_passed": true,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "final_candidate_integrity": {
+      "passed": true,
+      "issues": [],
+      "artifact_complete": true,
+      "missing_artifacts": [],
+      "final_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\覃泳铭\\_artifacts\\blocked_drafts\\78d5844f4c07469b8824b78df5dadd97\\candidate.docx",
+      "final_docx_exists": true,
+      "final_docx_suffix_ok": true,
+      "final_docx_size_bytes": 31779,
+      "final_docx_size_ok": true,
+      "final_docx_parseable": true,
+      "parse_summary": {
+        "paragraph_count": 135,
+        "nonempty_paragraph_count": 131,
+        "heading_count": 27,
+        "table_count": 1,
+        "section_count": 4
+      },
+      "path_mismatches": []
+    },
+    "full_render_regression_confirmed": false
+  },
+  "updated_at": "2026-09-27T22:39:07"
+}

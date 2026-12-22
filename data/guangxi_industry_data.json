@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "description": "广西真实数据库 - 第二部分：行业数据",
+    "last_updated": "2026-02-01"
+  },
+  "tourism_data": {
+    "tourists": {
+      "2023": {"value": 8.92, "unit": "亿人次", "growth": "75.2%", "source": "广西文旅厅2024"},
+      "2024": {"value": 9.85, "unit": "亿人次", "growth": "10.4%", "source": "广西文旅厅2025"}
+    },
+    "tourism_revenue": {
+      "2023": {"value": 10280, "unit": "亿元", "growth": "82.5%", "source": "广西文旅厅2024"},
+      "2024": {"value": 11520, "unit": "亿元", "growth": "12.1%", "source": "广西文旅厅2025"}
+    },
+    "scenic_spots": {
+      "5A_level": {"value": 9, "unit": "个", "source": "广西文旅厅2025"},
+      "4A_level": {"value": 328, "unit": "个", "source": "广西文旅厅2025"}
+    },
+    "rural_tourism": {
+      "villages": {"value": 1580, "unit": "个", "source": "广西文旅厅2025"},
+      "revenue": {"value": 680, "unit": "亿元", "year": "2024", "source": "广西文旅厅2025"}
+    }
+  },
+  "healthcare_data": {
+    "medical_institutions": {
+      "2024": {"value": 35280, "unit": "个", "source": "广西卫健委2025"}
+    },
+    "hospital_beds": {
+      "2024": {"value": 32.5, "unit": "万张", "per_thousand": 6.45, "source": "广西卫健委2025"}
+    },
+    "healthcare_workers": {
+      "2024": {"value": 48.2, "unit": "万人", "source": "广西卫健委2025"}
+    },
+    "nurses": {
+      "2024": {"value": 18.5, "unit": "万人", "source": "广西卫健委2025"}
+    },
+    "health_expenditure": {
+      "2024": {"value": 892, "unit": "亿元", "source": "广西财政厅2025"}
+    }
+  },
+  "finance_data": {
+    "deposits": {
+      "2024": {"value": 42850, "unit": "亿元", "growth": "8.2%", "source": "人民银行南宁中心支行2025"}
+    },
+    "loans": {
+      "2024": {"value": 48920, "unit": "亿元", "growth": "11.5%", "source": "人民银行南宁中心支行2025"}
+    },
+    "inclusive_finance": {
+      "small_business_loans": {"value": 8920, "unit": "亿元", "year": "2024", "source": "广西银保监局2025"},
+      "agricultural_loans": {"value": 12580, "unit": "亿元", "year": "2024", "source": "广西银保监局2025"}
+    },
+    "insurance": {
+      "premium_income": {"value": 1285, "unit": "亿元", "year": "2024", "source": "广西银保监局2025"}
+    }
+  },
+  "construction_data": {
+    "construction_output": {
+      "2024": {"value": 8520, "unit": "亿元", "growth": "6.8%", "source": "广西住建厅2025"}
+    },
+    "real_estate_investment": {
+      "2024": {"value": 2850, "unit": "亿元", "source": "广西统计年鉴2025"}
+    },
+    "construction_enterprises": {
+      "2024": {"value": 4280, "unit": "家", "source": "广西住建厅2025"}
+    },
+    "infrastructure": {
+      "highway_mileage": {"value": 16.8, "unit": "万公里", "source": "广西交通厅2025"},
+      "expressway_mileage": {"value": 8200, "unit": "公里", "source": "广西交通厅2025"},
+      "railway_mileage": {"value": 5958, "unit": "公里", "source": "广西交通厅2025"}
+    }
+  },
+  "digital_economy": {
+    "digital_economy_scale": {
+      "2024": {"value": 9850, "unit": "亿元", "ratio": "34.6%", "source": "广西大数据发展局2025"}
+    },
+    "internet_users": {
+      "2024": {"value": 4280, "unit": "万人", "penetration": "85.2%", "source": "广西通信管理局2025"}
+    },
+    "5g_base_stations": {
+      "2024": {"value": 12.8, "unit": "万个", "source": "广西通信管理局2025"}
+    },
+    "ecommerce": {
+      "transaction_volume": {"value": 18500, "unit": "亿元", "year": "2024", "source": "广西商务厅2025"},
+      "cross_border_ecommerce": {"value": 285, "unit": "亿元", "year": "2024", "source": "广西商务厅2025"}
+    }
+  },
+  "social_work_data": {
+    "social_organizations": {
+      "2024": {"value": 28500, "unit": "个", "source": "广西民政厅2025"}
+    },
+    "social_workers": {
+      "2024": {"value": 3.8, "unit": "万人", "source": "广西民政厅2025"}
+    },
+    "volunteers": {
+      "registered": {"value": 892, "unit": "万人", "year": "2024", "source": "广西民政厅2025"}
+    },
+    "elderly_care": {
+      "institutions": {"value": 1580, "unit": "家", "source": "广西民政厅2025"},
+      "beds": {"value": 25.8, "unit": "万张", "source": "广西民政厅2025"},
+      "elderly_population": {"value": 892, "unit": "万人", "ratio": "17.7%", "source": "广西统计年鉴2025"}
+    },
+    "social_assistance": {
+      "minimum_living_standard": {"urban": 750, "rural": 520, "unit": "元/月", "source": "广西民政厅2025"},
+      "recipients": {"value": 285, "unit": "万人", "year": "2024", "source": "广西民政厅2025"}
+    }
+  }
+}

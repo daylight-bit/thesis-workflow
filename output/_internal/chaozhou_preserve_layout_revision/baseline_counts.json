@@ -1,0 +1,30 @@
+{
+  "source": {
+    "path": "F:\\Downloads\\（重要）潮州智联大厦空调工程设计说明书第一版.docx",
+    "size": 8887233,
+    "paragraphs": 856,
+    "tables": 43,
+    "sections": 15,
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "working": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_原稿版式保留修正版.docx",
+    "size": 8887233,
+    "paragraphs": 856,
+    "tables": 43,
+    "sections": 15,
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0
+  }
+}

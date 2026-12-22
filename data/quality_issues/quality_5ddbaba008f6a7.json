@@ -1,0 +1,69 @@
+{
+  "schema_version": 2,
+  "issue_id": "quality_5ddbaba008f6a7",
+  "user_report": "正式论文交付文件名必须包含学号、姓名、专业、完整题目和论文类型，不能使用泛化名称。",
+  "evidence_paths": [
+    "evidence_01:cc59ce27fa94.png"
+  ],
+  "evidence_paths_redacted": true,
+  "affected_file": "论文正式发布命名规则",
+  "location": "src/core/output_organization.py:publish_submission_copy",
+  "root_cause": "发布器对所有 production 论文硬编码使用可提交终稿.docx，覆盖了学生可识别的原始文件名。",
+  "impact_scope": "school",
+  "task_id": "delivery_filename_standardization_20260806",
+  "status": "已晋升",
+  "status_history": [
+    {
+      "status": "已记录",
+      "at": "2026-08-06T14:14:37+08:00"
+    },
+    {
+      "status": "已复现",
+      "at": "2026-08-06T14:14:37+08:00"
+    },
+    {
+      "status": "已修复",
+      "at": "2026-08-06T14:14:37+08:00"
+    },
+    {
+      "status": "回归通过",
+      "at": "2026-08-06T14:14:37+08:00"
+    },
+    {
+      "status": "已晋升",
+      "at": "2026-08-06T14:14:37+08:00"
+    }
+  ],
+  "updated_at": "2026-08-06T14:14:37+08:00",
+  "document_fix": {
+    "passed": true,
+    "structure_passed": true,
+    "render_passed": true,
+    "evidence": "当前正确命名的论文 Word 与已通过终检重建稿 SHA-256 一致；结构和 WPS 双渲染报告均通过。"
+  },
+  "project_fix": {
+    "paths": [
+      "src/core/output_organization.py",
+      "src/core/output_coordinator.py",
+      "src/core/final_build_service.py",
+      "docs/CODEX_START_HERE.md",
+      "AGENTS.md"
+    ],
+    "summary": "统一论文与开题报告的学生识别型正式文件名，并由终稿发布器强制执行。"
+  },
+  "regression": {
+    "failed_before": "旧发布回归断言正式论文名称为可提交终稿.docx，证明存在泛名称行为。",
+    "passed_after": true,
+    "tests": [
+      "tests/root_regression/test_output_organization.py",
+      "tests/root_regression/test_rule_pack_final_build.py"
+    ],
+    "normal_cases_replayed": true
+  },
+  "promotion": {
+    "target_scope": "school",
+    "user_confirmed": true,
+    "modifies_existing_formal_doc": false,
+    "conflicts_with_official_spec": false
+  }
+}

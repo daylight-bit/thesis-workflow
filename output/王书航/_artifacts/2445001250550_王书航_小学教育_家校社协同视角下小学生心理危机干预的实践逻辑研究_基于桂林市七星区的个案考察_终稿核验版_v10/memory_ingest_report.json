@@ -1,0 +1,26 @@
+{
+  "task_id": "20260424_152945_revision_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察",
+  "memory_bucket": "国家开放大学__小学教育__thesis",
+  "memory_hits": [
+    "rule_51c2267de6f1",
+    "rule_099d31e6df5d"
+  ],
+  "observed_count": 2,
+  "observed_rule_ids": [
+    "rule_51c2267de6f1",
+    "rule_099d31e6df5d"
+  ],
+  "verification_gate_summary": {
+    "passed": true,
+    "overall_result": "PASS",
+    "check_count": 37,
+    "failed_checks": [],
+    "render_validation_required": true,
+    "render_validation_passed": true,
+    "style_lint_passed": true,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "full_render_regression_confirmed": false
+  },
+  "updated_at": "2026-04-24T15:30:36"
+}

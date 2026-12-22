@@ -1,0 +1,122 @@
+[
+  {
+    "reference_number": 1,
+    "reference": "国家卫生健康委. 全国护理事业发展规划（2021—2025年）[EB/OL].(2022-04-29)[2026-09-07].",
+    "url": "https://www.gov.cn/gongbao/content/2022/content_5705846.htm",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_nursing_plan_browser.json",
+    "sha256": "f187e22b9eace97d3cdb0c1965ba4ee75bbde8ed096323536b7752fc974c5f17",
+    "body_anchor": "中医护理技术培训既包含理论知识和操作步骤，也涉及适用条件、患者评估和异常情况处理。骨科患者的活动限制、局部皮肤状态和其他治疗安排，会影响操作准备。《全国护理事业发展规划（2021—2025年）》关注岗位需求、护士培训与中医护理服务发展，为培训与临床任务相衔接提供了政策背景。[1]本研究围绕骨科护士需要完成的实际任务讨论课程安排，避免把学习技术名称等同于具备应用能力。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_nursing_plan_browser.json",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 2,
+    "reference": "徐翠,吴培香,肖利允,等. 护理人员中医护理培训现状的研究进展[J]. 中国医药导报,2019,16(16):50-53.",
+    "url": "https://med.wanfangdata.com.cn/Paper/Detail?id=PeriodicalPaper_yycyzx201916014",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_training_review_browser.json",
+    "sha256": "073d2ba7f642a646a3592012556c9a11dd26f5b96e41add1576f1e05abe73921",
+    "body_anchor": "国内中医护理培训研究关注课程内容、教学形式和效果评价。徐翠等从这些方面梳理护理人员中医护理培训现状，强调规范化培训与中医理论、专业技能学习之间的关系。[2]这提示骨科培训需要整体组织：先明确护士需要解决什么问题，再安排理论和实践，最后观察是否掌握相应判断与操作。若讲课、示范和考核彼此分离，即使各环节都开展，也难以解释学习中的具体困难。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_training_review_browser.json",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 3,
+    "reference": "广西中医药大学. 第二附属医院承办2026年广西中医护理传承骨干人才培养项目培训班[EB/OL].(2026-05-20)[2026-09-07].",
+    "url": "https://www.gxtcmu.edu.cn/xwzx/xyxw/fsdw/content_87150",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\gx_training2_browser.json",
+    "sha256": "0b3509878c20bf678aa7581d6d1cf7be3c7de4053071e0c7046363e810be1f9a",
+    "body_anchor": "广西的中医护理人才培养已将理论与临床实践结合。广西中医药大学关于中医护理传承骨干人才培训的报道，介绍了中医理论、护理技术及相关实践学习的安排。[3]对骨科科室而言，可以借鉴理论和实践相互配合的组织方式，根据护士基础和岗位任务确定学习重点。已有操作经验者需要补足原理与风险判断，新接触相关技术者则需要更多示范和受监督练习。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\gx_training2_browser.json",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 4,
+    "reference": "南宁市中医医院. 南宁市中医医院成功举办中医护理适宜技术在骨科围术期的应用与推广学习班[EB/OL].(2026-06-29)[2026-09-07].",
+    "url": "https://www.nnszyy.cn/html/2026/tzgg_0629/6472.html",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\gx_training.json",
+    "sha256": "1a024089a6a57a324e982065c7b77edea2570569c11c71ab8aec637f7ee0d129",
+    "body_anchor": "与骨科直接相关的公开案例来自南宁市中医医院。其骨科围术期中医护理适宜技术学习班采用理论讲授、案例讨论和实操工作坊等方式，并安排具体技术的现场指导。[4]这个案例的参考价值在于课堂内容与骨科应用情境相联系，而不是仅凭学习班举办就推断临床效果。科室引入相应培训时，应先核对本单位实际开展的项目，再围绕常见护理任务设置练习。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\gx_training.txt",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 5,
+    "reference": "国家卫生计生委办公厅. 新入职护士培训大纲（试行）[EB/OL].(2016-01-22)[2026-09-07].",
+    "url": "https://www.nhc.gov.cn/yzygj/c100068/201602/7a5e03aa89a548e78f86fbbdf0b3c3b2.shtml",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_new_nurse_browser.json",
+    "sha256": "4c9084260cdfd4441556896e3c2a358aff0953391025b3d8dbbf71be11e42171",
+    "body_anchor": "一般护士培训也能提供教学方法参考。《新入职护士培训大纲（试行）》采用理论与实践相结合的安排，并强调相应考核。[5]本文借鉴其中将知识、沟通与操作联系起来的方法，不把新入职人员的培训要求直接等同于所有在职骨科护士的统一任务。对已有基础者，可重点检查适用条件与关键判断；对操作尚不熟悉者，则增加示范、练习与反馈。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_new_nurse_browser.json",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 6,
+    "reference": "广西桂东人民医院. 广西桂东人民医院：举办今年第一期糖尿病专科护士培训班[EB/OL].(2025-03-17)[2026-09-07].",
+    "url": "https://wsjkw.gxzf.gov.cn/xwdt_49370/gs/t19721249.shtml",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\gx_diabetes_training_browser.json",
+    "sha256": "508c491e71f6bd516791395b02c3c56417ae28f9b4c4199bb69c692fe09ee6fe",
+    "body_anchor": "广西桂东人民医院的糖尿病专科护士培训报道包含案例教学和情景模拟。[6]虽然其专业内容不同于骨科中医护理，但把常见工作问题转成教学情境的方式具有借鉴价值。例如，培训组织者可以依据本科室现行规范设置需要进一步核查的操作条件，让学员解释判断依据，而不是单纯背诵步骤。跨专科借鉴限于教学方式，具体技术要求仍应依据本专业规范。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\gx_diabetes_training_browser.json",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 7,
+    "reference": "右江民族医学院附属医院. 糖尿病专科护士培训基地[EB/OL].[2026-09-07].",
+    "url": "https://www.gxyyfy.cn/Category_508/Index_1.aspx",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\gx_diabetes_base_browser.json",
+    "sha256": "4963d7b3488a437461b6215c3593c3db5a678f1b60b15370183cd52476e10d83",
+    "body_anchor": "实操训练的价值在于让能力被观察。右江民族医学院附属医院糖尿病专科护士培训基地介绍了使用实物工具、床边教育和操作训练等培养内容。[7]这种贴近任务的训练思路可以用于骨科课程设计：带教者示范后，让学员独立说明准备和判断过程，再围绕实际遗漏反馈。教学器材应与训练目的相符，不以设备多少衡量质量，也不把其他专科操作清单直接移用于中医护理。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\gx_diabetes_base_browser.json",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 8,
+    "reference": "国家中医药管理局办公室,国家卫生计生委办公厅. 关于印发中医医疗技术相关性感染预防与控制指南（试行）的通知[EB/OL].(2017-07-03)[2026-09-07].",
+    "url": "http://www.natcm.gov.cn/bangongshi/zhengcewenjian/2018-03-24/838.html",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_tcm_infection_browser.json",
+    "sha256": "2b95a1307aa6e07c06a407b57c8dd24c7f789762ce4909697b6615119e0d4a90",
+    "body_anchor": "安全要求应进入具体技术培训。国家中医药管理部门发布中医医疗技术相关性感染预防与控制指南的通知，要求规范相关技术操作并防范感染风险。[8]骨科培训需要据此核对实际开展技术的适用规范，安排必要的物品准备和操作观察。课程组织者不能只展示特色动作而略过基础防护，也不能根据活动报道自行制定消毒参数，应采用本机构经确认的现行操作要求。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_tcm_infection_browser.json",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 9,
+    "reference": "国家卫生健康委员会. 医务人员手卫生规范：WS/T 313—2019[S].2019.",
+    "url": "https://www.nhc.gov.cn/fzs/c100048/201912/2d76e0867a514056be5bfc3b21221e7d/files/1733125444510_79069.pdf",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_hand.json",
+    "sha256": "2e9025437cdb99092a26257c3919a564460b69c7c2fc324b94d0646f429ff150",
+    "body_anchor": "手卫生是不同护理技术都需要落实的基础要求。《医务人员手卫生规范》适用于医疗机构的相关管理与实践，对培训及手卫生行为提出要求。[9]中医护理实操课程可将手卫生安排放在相应操作时点观察，而不是课前单独讲完就不再核对。带教者发现遗漏时，应说明遗漏发生在哪个环节并安排再次练习，使基础安全要求与技术学习保持一致。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_hand.txt",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 10,
+    "reference": "潘雨晴,胡小素,胡何晶,等. 医院开展健康教育工作的现状与启示[J]. 中国公共卫生,2023,39(10):1363-1368.",
+    "url": "https://www.zgggws.com/article/doi/10.11847/zgggws1142907",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_health_education_browser.json",
+    "sha256": "f7556c29007392143d446fb229abacf5cb56e869036f0029eb53f0aa3e341a1d",
+    "body_anchor": "培训后的沟通能力同样值得评价。医院健康教育工作的研究提示，教育形式需要组织机制支持，人员能够获得并运用相应资源才便于开展工作。[10]在骨科教学中，可以让学员尝试向患者解释技术目的、配合事项和求助方式，由带教者观察是否通俗、是否有过度承诺。评价不必设计复杂活动，但应记录实际表现，使反馈能够指向下一次练习。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_health_education_browser.json",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 11,
+    "reference": "国家卫生健康委,国家中医药局. 进一步改善护理服务行动计划（2023—2025年）[EB/OL].(2023-06-15)[2026-09-07].",
+    "url": "https://www.nhc.gov.cn/yzygj/c100068/202306/8fe28be0f8e241cb8444b4f242706495.shtml",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_improve_nursing_browser.json",
+    "sha256": "cfff71e0da8e440de3cd7a0a2b5ea315c82e5084faf3477b42da31e7d3e58b5b",
+    "body_anchor": "进一步改善护理服务行动计划提出加强相关培训、重视沟通观察，并关注护理服务的连续性。[11]科室培训可据此把技术学习和岗位职责联系起来：由谁负责带教，完成课程后在哪些任务中仍需监督，发现异常时联系谁，都应有实际安排。培训没有相应支持条件时，应先解决带教和监督问题，不能让结业记录替代能力确认。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\cn_improve_nursing_browser.json",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  },
+  {
+    "reference_number": 12,
+    "reference": "广西壮族自治区中医药管理局. 2025年广西中医专科护士培训班顺利开班[EB/OL].(2025-07-23)[2026-09-07].",
+    "url": "http://zyyj.gxzf.gov.cn/xwdt/GZDT/ZZQ/t23345678.shtml",
+    "cache_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\gx_tcm_specialist_browser.json",
+    "sha256": "1c4cc0b89c0498178af10913f6f9fd44995dfe5828849c9a498ec4742e5aebf8",
+    "body_anchor": "广西中医专科护士培训采用“中医理论培训、基地临床实践、原单位强化提升”的阶段安排，说明学习并未止于集中授课。[12]骨科科室可借鉴原单位继续支持的思路，把返岗后的常见疑问、受监督练习和再次评价纳入现有带教。学员遇到暂时无法解决的问题，应有明确咨询渠道；多个学员反复出现的困难，则反馈到下一轮课程，调整相应讲解和训练。",
+    "source_text_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\private_state\\nursing_public_20260907\\revision_v3\\gx_tcm_specialist_browser.json",
+    "verification_scope": "已核验原文或摘要，未将案例报道用作效果证据"
+  }
+]

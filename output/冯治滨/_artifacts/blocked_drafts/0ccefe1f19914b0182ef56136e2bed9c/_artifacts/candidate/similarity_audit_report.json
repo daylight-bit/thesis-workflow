@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "scope": "internal_project_similarity_only",
+  "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+  "engine": "rapidfuzz",
+  "thresholds": {
+    "fuzzy_ratio": 92.0,
+    "shingle_overlap": 0.58
+  },
+  "audited_paragraph_count": 47,
+  "skipped_protected_or_short_count": 1,
+  "high_risk_count": 0,
+  "requires_rewrite_confirmation": false,
+  "passed": true,
+  "matches": []
+}

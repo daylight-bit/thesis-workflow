@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "issue_id": "quality_8d69b472cb4db0",
+  "user_report": "已通过的开题报告必须作为论文题目和章节结构真值，正文不得被旧默认绪论规则拦截或擅自改动。",
+  "evidence_paths": [
+    "evidence_01:76eca17e2354.docx"
+  ],
+  "evidence_paths_redacted": true,
+  "affected_file": "src/core/final_build_service.py",
+  "location": "production 题目与大纲门禁",
+  "root_cause": "终稿门禁只读取通用默认值，未核验老师已通过的开题报告合同。",
+  "impact_scope": "school_major",
+  "task_id": "2545001202074",
+  "status": "已记录",
+  "status_history": [
+    {
+      "status": "已记录",
+      "at": "2026-08-06T00:16:31+08:00"
+    }
+  ],
+  "updated_at": "2026-08-06T00:16:31+08:00",
+  "document_fix": {},
+  "project_fix": {},
+  "regression": {}
+}

@@ -1,0 +1,500 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\潮州智联大厦空调工程设计_原稿冻结式修订版.docx",
+  "pdf": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\origin_locked_revision.pdf",
+  "pdf_pages": 59,
+  "rendered_pngs": [
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p001.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p002.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p003.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p004.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p005.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p006.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p007.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p008.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p009.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p010.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p011.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p012.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p013.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p014.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p015.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p020.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p021.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p028.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p029.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p031.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p035.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p040.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p041.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p045.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p047.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p048.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p049.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p055.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p057.png",
+    "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\render_check\\p059.png"
+  ],
+  "blank_pages": [],
+  "counts": {
+    "media": 76,
+    "embeddings": 53,
+    "drawings": 23,
+    "objects": 53,
+    "omml": 170,
+    "tables_xml": 363,
+    "error_refs": 0,
+    "Arial": 0,
+    "等线": 0,
+    "Calibri": 0,
+    "上海达顺": 0,
+    "达顺办公楼": 0,
+    "测送": 0
+  },
+  "citation": {
+    "cited_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_reference_numbers": [],
+    "uncited_reference_numbers": [],
+    "bad_superscript_count": 0,
+    "bad_superscript_sample": []
+  },
+  "contains": {
+    "图4-1": true,
+    "图 4-1": false,
+    "图2-1": true,
+    "图 2-1": false,
+    "参考文献": true,
+    "摘  要": false,
+    "Abstract": true,
+    "目录": true,
+    "引言": true,
+    "结论": true
+  },
+  "headings_count": 77,
+  "headings_sample": [
+    {
+      "i": 25,
+      "style": "Normal",
+      "text": "2026年5月20日"
+    },
+    {
+      "i": 28,
+      "style": "Normal",
+      "text": "摘要"
+    },
+    {
+      "i": 36,
+      "style": "Normal",
+      "text": "Abstract"
+    },
+    {
+      "i": 53,
+      "style": "Normal",
+      "text": "引言"
+    },
+    {
+      "i": 62,
+      "style": "Normal",
+      "text": "1工程简介"
+    },
+    {
+      "i": 64,
+      "style": "Normal",
+      "text": "1.1建筑概况"
+    },
+    {
+      "i": 67,
+      "style": "Normal",
+      "text": "1.2室外的设计相关参数"
+    },
+    {
+      "i": 73,
+      "style": "Normal",
+      "text": "1.3室内的设计相关参数"
+    },
+    {
+      "i": 80,
+      "style": "Normal",
+      "text": "2负荷计算"
+    },
+    {
+      "i": 82,
+      "style": "Normal",
+      "text": "2.1建筑围护结构资料"
+    },
+    {
+      "i": 88,
+      "style": "Normal",
+      "text": "2.2冷、湿负荷的计算"
+    },
+    {
+      "i": 95,
+      "style": "Normal",
+      "text": "2.2.1外墙瞬变传热形成的逐时冷负荷"
+    },
+    {
+      "i": 110,
+      "style": "Normal",
+      "text": "2.2.2设备冷负荷"
+    },
+    {
+      "i": 124,
+      "style": "Normal",
+      "text": "2.2.2外窗温差传热形成的逐时冷负荷"
+    },
+    {
+      "i": 152,
+      "style": "Normal",
+      "text": "2.2.3人体负荷"
+    },
+    {
+      "i": 173,
+      "style": "Normal",
+      "text": "2.2.4照明冷负荷"
+    },
+    {
+      "i": 187,
+      "style": "Body Text",
+      "text": "2.2.6新风冷负荷"
+    },
+    {
+      "i": 208,
+      "style": "Normal",
+      "text": "2.3一期2001电化教研室冷负荷汇总"
+    },
+    {
+      "i": 220,
+      "style": "Normal",
+      "text": "3空调系统方案"
+    },
+    {
+      "i": 225,
+      "style": "Normal",
+      "text": "4空气处理过程计算和设备选型"
+    },
+    {
+      "i": 227,
+      "style": "Normal",
+      "text": "4.1风机盘管加独立新风系统"
+    },
+    {
+      "i": 229,
+      "style": "Normal",
+      "text": "4.1.1夏季处理过程"
+    },
+    {
+      "i": 259,
+      "style": "Normal",
+      "text": "4.1.2风机盘管供冷量校核"
+    },
+    {
+      "i": 276,
+      "style": "Normal",
+      "text": "4.2一次回风系统"
+    },
+    {
+      "i": 278,
+      "style": "Normal",
+      "text": "4.2.1夏季处理过程"
+    },
+    {
+      "i": 295,
+      "style": "Normal",
+      "text": "4.2.2 1001营业大厅空气处理机组选择"
+    },
+    {
+      "i": 301,
+      "style": "Normal",
+      "text": "4.3选取新风机"
+    },
+    {
+      "i": 315,
+      "style": "Normal",
+      "text": "5气流组织设计计算及校核"
+    },
+    {
+      "i": 322,
+      "style": "Normal",
+      "text": "5.1房间送、回风方式的确定"
+    },
+    {
+      "i": 327,
+      "style": "Normal",
+      "text": "5.2气流组织设计与校核"
+    },
+    {
+      "i": 329,
+      "style": "Normal",
+      "text": "5.2.1风机盘管加新风系统的双层百叶侧送风气流组织校核计算"
+    },
+    {
+      "i": 394,
+      "style": "Body Text",
+      "text": "5.2.2一次回风系统使用的散流器气流组织的校核计算"
+    },
+    {
+      "i": 426,
+      "style": "Normal",
+      "text": "5.3Fluent气流组织模拟计算分析"
+    },
+    {
+      "i": 428,
+      "style": "Normal",
+      "text": "5.3.1模拟方案与边界条件设定"
+    },
+    {
+      "i": 450,
+      "style": "Normal",
+      "text": "5.3.2网格划分与计算方法"
+    },
+    {
+      "i": 473,
+      "style": "Normal",
+      "text": "5.3.3模拟结果分析与对比"
+    },
+    {
+      "i": 521,
+      "style": "Normal",
+      "text": "5.3.4结论"
+    },
+    {
+      "i": 524,
+      "style": "Normal",
+      "text": "6空调风系统设计及水力计算"
+    },
+    {
+      "i": 526,
+      "style": "Normal",
+      "text": "6.1风管和空气流速的确定"
+    },
+    {
+      "i": 534,
+      "style": "Normal",
+      "text": "6.2 送风管水力计算"
+    },
+    {
+      "i": 562,
+      "style": "Normal",
+      "text": "6.3 送风管道的校核计算"
+    },
+    {
+      "i": 579,
+      "style": "Normal",
+      "text": "6.4 新风系统的水力计算"
+    },
+    {
+      "i": 588,
+      "style": "Normal",
+      "text": "7空调水系统设计及水力计算"
+    },
+    {
+      "i": 590,
+      "style": "Normal",
+      "text": "7.1水系统方案"
+    },
+    {
+      "i": 594,
+      "style": "Normal",
+      "text": "7.2送水管管径计算"
+    },
+    {
+      "i": 603,
+      "style": "Normal",
+      "text": "7.3水系统水力计算"
+    },
+    {
+      "i": 637,
+      "style": "Normal",
+      "text": "7.4冷凝水管道设计计算"
+    },
+    {
+      "i": 639,
+      "style": "Normal",
+      "text": "7.4.1冷凝水管选择与布置方式"
+    },
+    {
+      "i": 645,
+      "style": "Normal",
+      "text": "7.4.2冷凝水管管径确定"
+    },
+    {
+      "i": 652,
+      "style": "Normal",
+      "text": "8.2厨房排风量计算"
+    },
+    {
+      "i": 662,
+      "style": "Normal",
+      "text": "9冷热源系统的设计"
+    },
+    {
+      "i": 664,
+      "style": "Normal",
+      "text": "9.1冷热源的选择"
+    },
+    {
+      "i": 666,
+      "style": "Normal",
+      "text": "9.1.1提出冷热源方案"
+    },
+    {
+      "i": 671,
+      "style": "Normal",
+      "text": "9.1.2选择冷热源设备"
+    },
+    {
+      "i": 681,
+      "style": "Normal",
+      "text": "9.2冷冻水泵选择设计"
+    },
+    {
+      "i": 684,
+      "style": "Normal",
+      "text": "9.2.1水泵流量计算"
+    },
+    {
+      "i": 691,
+      "style": "Normal",
+      "text": "9.2.2水泵扬程计算"
+    },
+    {
+      "i": 706,
+      "style": "Normal",
+      "text": "9.2.3管网特性曲线"
+    },
+    {
+      "i": 714,
+      "style": "Normal",
+      "text": "9.3膨胀水箱的设计"
+    },
+    {
+      "i": 726,
+      "style": "Normal",
+      "text": "10空调系统的消音、保温与减振"
+    },
+    {
+      "i": 728,
+      "style": "Normal",
+      "text": "10.1空调系统的消音设计"
+    },
+    {
+      "i": 733,
+      "style": "Normal",
+      "text": "10.2空调系统的保温设计"
+    },
+    {
+      "i": 735,
+      "style": "Normal",
+      "text": "10.2.1保温的目的"
+    },
+    {
+      "i": 739,
+      "style": "Normal",
+      "text": "10.2.2管道保温设计"
+    },
+    {
+      "i": 744,
+      "style": "Normal",
+      "text": "10.3空调设备防振设计"
+    },
+    {
+      "i": 746,
+      "style": "Normal",
+      "text": "10.3.1减振材料和减振器的选取"
+    },
+    {
+      "i": 749,
+      "style": "Normal",
+      "text": "10.3.2设备和管道减振的设计"
+    },
+    {
+      "i": 753,
+      "style": "List Paragraph",
+      "text": "11  空调系统自动化设计"
+    },
+    {
+      "i": 780,
+      "style": "Normal",
+      "text": "12空调冷热源的经济性分析"
+    },
+    {
+      "i": 783,
+      "style": "Normal",
+      "text": "12.1系统方案对比选择"
+    },
+    {
+      "i": 796,
+      "style": "Normal",
+      "text": "12.2制冷机组COP分析"
+    },
+    {
+      "i": 805,
+      "style": "Normal",
+      "text": "12.3三种方案初投资分析"
+    },
+    {
+      "i": 811,
+      "style": "Normal",
+      "text": "12.4运行效益分析"
+    },
+    {
+      "i": 818,
+      "style": "Normal",
+      "text": "12.5 综合经济性对比"
+    },
+    {
+      "i": 826,
+      "style": "Normal",
+      "text": "12.6总结"
+    },
+    {
+      "i": 838,
+      "style": "Body Text",
+      "text": "结论"
+    },
+    {
+      "i": 841,
+      "style": "Normal",
+      "text": "参考文献"
+    }
+  ],
+  "last_page_text": "第26页\n共50页 \n \n参考文献 \n[1] [1] GB 50736-2012, 民用建筑供暖通风与空气调节设计规范[S]. \n[2] [2] GB 50189-2015, 公共建筑节能设计标准[S]. \n[3] [3] GB 55015-2021, 建筑节能与可再生能源利用通用规范[S]. \n[4] [4] GB 50016-2014, 建筑设计防火规范: 2018年版[S]. \n[5] [5] 陆耀庆. 实用供热空调设计手册: 第三版[M]. 北京: 中国建筑工业出版社, 2018. \n[6] [6] GB/T 18883-2022, 室内空气质量标准[S]. \n[7] [7] 路延魁. 空气调节设计手册: 第三版[M]. 北京: 中国建筑工业出版社, 2017. \n[8] ASHRAE. 2021 ASHRAE Handbook-Fundamentals[M]. Atlanta: ASHRAE, 2021. \n[8] [9] 张曌. 暖通系统中风量调节装置的气流组织与优化设计[J]. 安装, 2026(02): 87-89. \n[9] [10] 黎藤诚, 罗仁杰, 汪彬. 大空间建筑空调气流组织及数值模拟分析[J]. 城市建设理\n论研究(电子版), 2025(31): 78-80. \n[10] [11] ANSI/ASHRAE Standard 55-2023, Thermal Environmental Conditions for Human\n Occupancy[S]. Atlanta: ASHRAE, 2023. \n[11] [12] ANSI/ASHRAE Standard 62.1-2022, Ventilation and Acceptable Indoor Air Quali\nty[S]. Atlanta: ASHRAE, 2022. \n[13] GB 50243-2016, 通风与空调工程施工质量验收规范[S]. \n[14] 汪淑雅. 建筑暖通设计中的噪声与振动控制[J]. 设备管理与维修, 2025(24): 165-167. \n[15] GB 55016-2021, 建筑环境通用规范[S]. \n[16] Shi S, Miyata S, Akashi Y. Event-driven model-based optimal demand-controlled ventilation \nfor multizone VAV systems: Enhancing energy efficiency and indoor environmental quality[J]. \nApplied Energy, 2025, 377: 124683. \n[17] ASHRAE. 2023 ASHRAE Handbook-HVAC Applicat"
+}

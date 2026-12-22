@@ -1,0 +1,263 @@
+{
+  "passed": true,
+  "issue_count": 4,
+  "issues": [
+    {
+      "issue_type": "transition_overuse",
+      "severity": "error",
+      "message": "连接词堆叠过多，当前 7 次，建议不超过 4 次。",
+      "evidence": "首先:2, 其次:3, 再次:1, 最后:1",
+      "chapter": "三、宜州区铜鼓传承保护中心公共文化服务绩效考核现状、问题及成因"
+    },
+    {
+      "issue_type": "overlong_paragraph",
+      "severity": "error",
+      "message": "存在过长段落，超过锚点建议上限 260 字。",
+      "evidence": "破解“同质化”与“短视化”问题的关键，在于构建符合非遗类公共文化机构特性的差异化指标体系。首先，设立“基础服务”与“特色传承”双轨并行的一级指标。在基础服务维度，保留必要的公共文化供给指标，但将重点从 | 考核结果的公信力取决于评价程序的科学性与主体的多元性。第一，引入多元评价主体，改变行政主管“一言堂”的局面，组建由文旅部门主管人员、高校非遗研究专家、铜鼓技艺代表性传承人及公众代表共同组成的复合型考评 | 如果考核结果不能触动切身利益，再完备的指标体系也容易流于空转。首先，应建立考核等级与预算拨款的关联机制，对考核结果较好的年度，在下一年度预算安排中给予一定倾斜；对连续表现较差的项目，则通过经费压减或重",
+      "chapter": "三、宜州区铜鼓传承保护中心公共文化服务绩效考核现状、问题及成因"
+    },
+    {
+      "issue_type": "transition_overuse",
+      "severity": "error",
+      "message": "连接词堆叠过多，当前 5 次，建议不超过 4 次。",
+      "evidence": "首先:2, 其次:2, 最后:1",
+      "chapter": "四、宜州区铜鼓传承保护中心公共文化服务绩效考核改革的对策建议"
+    },
+    {
+      "issue_type": "overlong_paragraph",
+      "severity": "error",
+      "message": "存在过长段落，超过锚点建议上限 260 字。",
+      "evidence": "绩效考核改革是一项系统性管理变革，需要配套保障。首先，强化制度保障，建议地方政府或相关部门出台更具针对性的县级及以下公共文化服务效能评价指导文件，从制度层面明确基层文化机构绩效考核的定位、程序和责任边 | 本文以新型城镇化为宏观背景，聚焦基层公共文化服务体系建设中的薄弱环节，对宜州区铜鼓传承保护中心的绩效考核改革进行了系统讨论。研究认为，在新型城镇化推进过程中，基层公共文化服务机构的职能正在发生深刻转变",
+      "chapter": "四、宜州区铜鼓传承保护中心公共文化服务绩效考核改革的对策建议"
+    }
+  ],
+  "chapter_count": 4,
+  "chapters": {
+    "一、绪论": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 15,
+        "average_paragraph_length": 89,
+        "transition_counts": {
+          "首先": 1,
+          "其次": 1,
+          "再次": 1,
+          "最后": 1,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "宜州区铜鼓传",
+            "count": 5
+          },
+          {
+            "phrase": "州区铜鼓传承",
+            "count": 5
+          },
+          {
+            "phrase": "区铜鼓传承保",
+            "count": 5
+          },
+          {
+            "phrase": "铜鼓传承保护",
+            "count": 5
+          },
+          {
+            "phrase": "鼓传承保护中",
+            "count": 5
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": false
+        }
+      }
+    },
+    "二、相关概念与理论基础": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 15,
+        "average_paragraph_length": 111.2,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "公共文化服务",
+            "count": 7
+          },
+          {
+            "phrase": "铜鼓传承保护",
+            "count": 6
+          },
+          {
+            "phrase": "鼓传承保护中",
+            "count": 6
+          },
+          {
+            "phrase": "传承保护中心",
+            "count": 6
+          },
+          {
+            "phrase": "共文化服务绩",
+            "count": 5
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": false
+        }
+      }
+    },
+    "三、宜州区铜鼓传承保护中心公共文化服务绩效考核现状、问题及成因": {
+      "passed": false,
+      "issue_count": 2,
+      "issues": [
+        {
+          "issue_type": "transition_overuse",
+          "severity": "error",
+          "message": "连接词堆叠过多，当前 7 次，建议不超过 4 次。",
+          "evidence": "首先:2, 其次:3, 再次:1, 最后:1"
+        },
+        {
+          "issue_type": "overlong_paragraph",
+          "severity": "error",
+          "message": "存在过长段落，超过锚点建议上限 260 字。",
+          "evidence": "破解“同质化”与“短视化”问题的关键，在于构建符合非遗类公共文化机构特性的差异化指标体系。首先，设立“基础服务”与“特色传承”双轨并行的一级指标。在基础服务维度，保留必要的公共文化供给指标，但将重点从 | 考核结果的公信力取决于评价程序的科学性与主体的多元性。第一，引入多元评价主体，改变行政主管“一言堂”的局面，组建由文旅部门主管人员、高校非遗研究专家、铜鼓技艺代表性传承人及公众代表共同组成的复合型考评 | 如果考核结果不能触动切身利益，再完备的指标体系也容易流于空转。首先，应建立考核等级与预算拨款的关联机制，对考核结果较好的年度，在下一年度预算安排中给予一定倾斜；对连续表现较差的项目，则通过经费压减或重"
+        }
+      ],
+      "metrics": {
+        "paragraph_count": 14,
+        "average_paragraph_length": 167.79,
+        "transition_counts": {
+          "首先": 2,
+          "其次": 3,
+          "再次": 1,
+          "最后": 1,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "公共文化服务",
+            "count": 6
+          },
+          {
+            "phrase": "考核结果运用",
+            "count": 3
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": false
+        }
+      }
+    },
+    "四、宜州区铜鼓传承保护中心公共文化服务绩效考核改革的对策建议": {
+      "passed": false,
+      "issue_count": 2,
+      "issues": [
+        {
+          "issue_type": "transition_overuse",
+          "severity": "error",
+          "message": "连接词堆叠过多，当前 5 次，建议不超过 4 次。",
+          "evidence": "首先:2, 其次:2, 最后:1"
+        },
+        {
+          "issue_type": "overlong_paragraph",
+          "severity": "error",
+          "message": "存在过长段落，超过锚点建议上限 260 字。",
+          "evidence": "绩效考核改革是一项系统性管理变革，需要配套保障。首先，强化制度保障，建议地方政府或相关部门出台更具针对性的县级及以下公共文化服务效能评价指导文件，从制度层面明确基层文化机构绩效考核的定位、程序和责任边 | 本文以新型城镇化为宏观背景，聚焦基层公共文化服务体系建设中的薄弱环节，对宜州区铜鼓传承保护中心的绩效考核改革进行了系统讨论。研究认为，在新型城镇化推进过程中，基层公共文化服务机构的职能正在发生深刻转变"
+        }
+      ],
+      "metrics": {
+        "paragraph_count": 9,
+        "average_paragraph_length": 110.67,
+        "transition_counts": {
+          "首先": 2,
+          "其次": 2,
+          "再次": 0,
+          "最后": 1,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "公共文化服务",
+            "count": 4
+          },
+          {
+            "phrase": "铜鼓传承保护",
+            "count": 4
+          },
+          {
+            "phrase": "鼓传承保护中",
+            "count": 4
+          },
+          {
+            "phrase": "传承保护中心",
+            "count": 4
+          },
+          {
+            "phrase": "基层公共文化",
+            "count": 4
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": false
+        }
+      }
+    }
+  },
+  "source": "word_modifier",
+  "observed_passed": false,
+  "gating_enabled": false,
+  "message": "当前为纯格式修订，style lint 结果保留但不纳入硬门禁。"
+}

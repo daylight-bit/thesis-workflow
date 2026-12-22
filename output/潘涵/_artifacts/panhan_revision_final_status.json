@@ -1,0 +1,12 @@
+{
+  "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\潘涵\\2445001250595_潘涵_会计学_广西柳工机械股份有限公司存货核算与管理问题研究（正文）.docx",
+  "wps_success": true,
+  "wps_pages": 22,
+  "libreoffice_pages": 25,
+  "toc_visual_alignment": "PASS",
+  "toc_entry_count": 34,
+  "isolated_pages": [],
+  "compatible_pagination_warning": "WPS 与 LibreOffice 页数差异，项目已标记为兼容布局警告",
+  "accounting_template_gate": "BLOCKED",
+  "accounting_gate_reason": "会计学官方模板 manifest 仍为空，formal_build_enabled=false"
+}

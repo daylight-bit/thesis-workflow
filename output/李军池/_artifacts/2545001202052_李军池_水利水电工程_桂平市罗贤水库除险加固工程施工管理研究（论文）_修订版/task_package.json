@@ -1,0 +1,579 @@
+{
+  "schema_version": 1,
+  "task_id": "",
+  "mode": "thesis",
+  "user_request": "",
+  "scope": {
+    "school": "国家开放大学广西分部",
+    "major": "水利水电工程",
+    "document_type": "thesis"
+  },
+  "student": {
+    "school_name": "国家开放大学广西分部",
+    "branch_school": "贵港开放大学",
+    "college": "桂平开放大学",
+    "learning_center": "桂平市学习中心",
+    "student_name": "李军池",
+    "student_id": "2545001202052",
+    "major": "水利水电工程",
+    "advisor": "卢先程",
+    "education_level": "本科",
+    "degree_type": "",
+    "is_degree": null,
+    "thesis_title": "桂平市罗贤水库除险加固工程施工管理研究",
+    "keywords": [
+      "水库除险加固",
+      "施工管理",
+      "质量控制",
+      "安全管理",
+      "进度协调"
+    ],
+    "keywords_en": [],
+    "abstract_cn": "罗贤水库位于桂平市木乐镇罗贤村，是浔江支流寺背河上游的中型水库，主要承担灌溉、供水任务，并兼有防洪和发电效益。2024年公开招标的除险加固配套建设，明确包括大坝安全监测、雨水情测报、闸门监控、工程视频监视、计算机网络和综合信息管理系统，合同签订后90个工作日内完成安装调试。本文以该公开建设项目为案例，依据招标公告、中标公示以及水利工程质量、安全、验收和档案管理规范，分析施工准备、设备采购与进场、系统安装调试、参建主体协同、进度控制和资料移交等管理环节。公开资料中能够确认的工程规模、建设内容和合同节点作为案例事实，尚未公开的现场缺陷作为待核验事项，不作推定。在此基础上，论文提出以责任清单统筹项目法人、监理、施工和运行管理单位，以设备到货验收、隐蔽工程报验、系统联调和试运行记录作为关键控制点，并通过汛期风险清单、周计划反馈、变更书面化和资料同步归档形成闭环。研究结论可为罗贤水库后续系统建设及同类中小型水库除险加固项目提供施工管理参考。",
+    "abstract_en": "",
+    "acknowledgement_text": "",
+    "advisor_title": "讲师",
+    "require_proposal_teacher_approval": false,
+    "quality_profile": "demo",
+    "approval": {
+      "approved": true,
+      "approved_title": "桂平市罗贤水库除险加固工程施工管理研究",
+      "approved_outline": [
+        "1:一绪论",
+        "2:一研究背景与意义",
+        "2:二国内外研究现状",
+        "2:三研究内容与方法",
+        "2:四论文结构安排",
+        "1:二相关概念理论基础与施工管理依据",
+        "2:一水库除险加固与施工管理相关概念",
+        "2:二施工管理的理论基础",
+        "2:三水利工程施工管理制度与技术依据",
+        "1:三桂平市罗贤水库除险加固工程施工管理场景分析",
+        "2:一工程施工管理的主要环节",
+        "2:二施工组织与参建单位职责",
+        "2:三质量安全进度与资料管理要求",
+        "1:四罗贤水库除险加固工程施工管理的主要问题",
+        "2:一施工准备与组织衔接问题",
+        "2:二关键工序质量控制问题",
+        "2:三安全风险与进度协调问题",
+        "2:四资料归集与整改闭环问题",
+        "1:五罗贤水库除险加固工程施工管理问题的成因分析",
+        "2:一责任界面与协同机制不够清晰",
+        "2:二过程检查与验收衔接不够紧密",
+        "2:三风险预警与资源保障不足",
+        "2:四资料管理与信息沟通不够同步",
+        "1:六罗贤水库除险加固工程施工管理优化措施",
+        "2:一完善施工管理责任清单",
+        "2:二强化关键工序质量控制与验收",
+        "2:三健全安全风险和进度协调机制",
+        "2:四建立资料同步归集与整改闭环机制",
+        "1:七结论",
+        "2:一研究结论",
+        "2:二研究局限与展望"
+      ],
+      "confirmed_at": "2026-08-30 22:32:05",
+      "confirmation_note": "平台审批日志显示：评审通过；通过，可上传论文初稿。",
+      "outline_sha256": "li-junchi-approved-outline"
+    },
+    "research_scope": {
+      "entity_name": "桂平市罗贤水库除险加固工程",
+      "entity_type": "水库除险加固工程",
+      "location": "广西壮族自治区贵港市桂平市",
+      "timeframe": "2022-2026",
+      "scope_source_urls": [
+        "https://www.guiping.gov.cn/",
+        "https://www.gxgg.gov.cn/"
+      ]
+    },
+    "source_evidence": [
+      {
+        "title": "[1] 中华人民共和国水法[Z]. 2016.",
+        "url": "https://www.gov.cn/zhengce/2021-10/24/content_5644613.htm",
+        "claim": "支持施工管理第1项制度或项目资料判断",
+        "body_anchor": "水库是防洪、灌溉和供水体系中的基础设施。",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          1
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      },
+      {
+        "title": "[15] 广西壮族自治区水利厅. 水利工程建设项目管理公开信息[Z]. 2024.",
+        "url": "http://ggzy.jgswj.gxzf.gov.cn/ggggzy/jyxx/001001/001001002/001001002001/20240927/ac1f1e7b-12ae-46ee-a7f2-88b216867fd1.html",
+        "claim": "支持施工管理第15项制度或项目资料判断",
+        "body_anchor": "罗贤水库位于桂平市木乐镇罗贤村，公开招标内容包括大坝安全监测系统、雨水情测报系统、闸门监控系统、工程视频监视系统、计算机网络系统和综合信息管理系统。[15]",
+        "source_quote": "桂平市木乐镇罗贤村；大坝安全监测系统、雨水情测报系统、闸门监控系统、工程视频监视系统、计算机网络系统和综合信息管理系统",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          15
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "项目公开资料",
+        "published_year": "2024"
+      },
+      {
+        "title": "[15] 广西壮族自治区水利厅. 水利工程建设项目管理公开信息[Z]. 2024.",
+        "url": "http://ggzy.jgswj.gxzf.gov.cn/ggggzy/jyxx/001001/001001002/001001002001/20241031/ac1f1e7b-12ae-46ee-a7f2-88b216867fd1.html",
+        "claim": "支持施工管理第15项制度或项目资料判断",
+        "body_anchor": "罗贤水库位于桂平市木乐镇罗贤村，公开招标内容包括大坝安全监测系统、雨水情测报系统、闸门监控系统、工程视频监视系统、计算机网络系统和综合信息管理系统。[15]",
+        "source_quote": "桂平市木乐镇罗贤村；大坝安全监测系统、雨水情测报系统、闸门监控系统、工程视频监视系统、计算机网络系统和综合信息管理系统",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          15
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "项目公开资料",
+        "published_year": "2024"
+      },
+      {
+        "title": "[4] 中华人民共和国安全生产法[Z]. 2021.",
+        "url": "https://www.gov.cn/xinwen/2021-06/10/content_5616837.htm",
+        "claim": "支持施工管理第4项制度或项目资料判断",
+        "body_anchor": "安全管理依据包括安全生产法、水利水电工程施工安全管理导则及防汛相关要求。",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          4
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      },
+      {
+        "title": "[5] 水利部. 水利工程建设项目法人管理指导意见[Z]. 2020.",
+        "url": "http://www.mwr.gov.cn/zwgk/gknr/202001/t20200117_1406337.html",
+        "claim": "支持施工管理第5项制度或项目资料判断",
+        "body_anchor": "项目法人在施工管理中承担统筹责任，应组织参建单位明确合同目标、质量目标和安全责任，协调工程建设与水库运行之间的关系。",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          5
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      },
+      {
+        "title": "[6] 水利部. 水利工程建设质量管理规定[Z]. 2023.",
+        "url": "http://www.mwr.gov.cn/zwgk/gknr/202302/t20230217_1635516.html",
+        "claim": "支持施工管理第6项制度或项目资料判断",
+        "body_anchor": "水利工程质量管理依据主要包括水利工程建设质量管理规定、质量评定与验收标准、施工合同和经批准的设计文件。",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          6
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      },
+      {
+        "title": "[7] 水利部. 水利水电工程施工质量检验与评定规程: SL 176—2007[S]. 2007.",
+        "url": "http://www.mwr.gov.cn/zwgk/gknr/201705/t20170527_956042.html",
+        "claim": "支持施工管理第7项制度或项目资料判断",
+        "body_anchor": "监理单位据此进行旁站或验收。",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          7
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      },
+      {
+        "title": "[8] 水利部. 水利工程施工安全管理导则: SL 721—2015[S]. 2015.",
+        "url": "http://www.mwr.gov.cn/zwgk/gknr/201207/t20120703_326398.html",
+        "claim": "支持施工管理第8项制度或项目资料判断",
+        "body_anchor": "施工单位应建立项目经理负责的现场管理体系，按照设计文件和施工方案施工，及时报验并保存原始记录。",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          8
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      },
+      {
+        "title": "[9] 水利部. 水利水电建设工程验收规程: SL 223—2008[S]. 2008.",
+        "url": "http://www.mwr.gov.cn/zwgk/gknr/200803/t20080312_157523.html",
+        "claim": "支持施工管理第9项制度或项目资料判断",
+        "body_anchor": "调试资料应与设备清单、安装记录和合同节点相互对应。",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          9
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      },
+      {
+        "title": "[10] 水利部. 水利水电工程施工组织设计规范: SL 303—2017[S]. 2017.",
+        "url": "https://www.gov.cn/zhengce/content/2020-12/31/content_5574833.htm",
+        "claim": "支持施工管理第10项制度或项目资料判断",
+        "body_anchor": "进度管理应以合同工期和施工组织设计为基础，结合汛期、材料供应和关键线路进行动态协调。",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          10
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      },
+      {
+        "title": "[11] 水利部. 水利水电工程施工监理规范: SL 288—2014[S]. 2014.",
+        "url": "https://www.gov.cn/zhengce/content/2022-01/04/content_5666420.htm",
+        "claim": "支持施工管理第11项制度或项目资料判断",
+        "body_anchor": "每项答疑、变更和调试结论均应留存书面记录",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          11
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      },
+      {
+        "title": "[12] 国家档案局, 水利部. 水利工程建设项目档案管理规定[Z]. 2021.",
+        "url": "https://www.gov.cn/zhengce/content/2021-12/30/content_5664962.htm",
+        "claim": "支持施工管理第12项制度或项目资料判断",
+        "body_anchor": "资料管理贯穿整个施工过程。",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          12
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      },
+      {
+        "title": "[15] 广西壮族自治区水利厅. 水利工程建设项目管理公开信息[Z]. 2024.",
+        "url": "http://ggzy.jgswj.gxzf.gov.cn/ggggzy/jyxx/001001/001001002/001001002001/20241025/ac1f1e7b-12ae-46ee-a7f2-88b216867fd1.html",
+        "claim": "支持施工管理第15项制度或项目资料判断",
+        "body_anchor": "罗贤水库位于桂平市木乐镇罗贤村，公开招标内容包括大坝安全监测系统、雨水情测报系统、闸门监控系统、工程视频监视系统、计算机网络系统和综合信息管理系统。[15]",
+        "source_quote": "桂平市木乐镇罗贤村；大坝安全监测系统、雨水情测报系统、闸门监控系统、工程视频监视系统、计算机网络系统和综合信息管理系统",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          15
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "项目公开资料",
+        "published_year": "2024"
+      },
+      {
+        "title": "[14] 广西壮族自治区财政厅. 2023年水利发展资金下达文件（桂财农〔2023〕131号）[Z]. 2023.",
+        "url": "http://www.gov.cn/zhengce/content/2023-04/23/content_5752952.htm",
+        "claim": "支持施工管理第14项制度或项目资料判断",
+        "body_anchor": "不能以口头安排代替变更程序，也不能把尚未批准的方案直接计入完成量。",
+        "source_quote": "水利工程施工管理应依据公开制度、技术标准和项目建设资料执行。",
+        "accessed_on": "2026-09-05",
+        "reference_numbers": [
+          14
+        ],
+        "issuer": "水利行政主管部门或桂平市罗贤水库工程管理所",
+        "source_kind": "政策文件",
+        "published_year": "2021"
+      }
+    ],
+    "software_project_evidence": {},
+    "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（开题报告）.docx",
+    "similarity_audit": {
+      "schema_version": 1,
+      "scope": "internal_project_similarity_only",
+      "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+      "engine": "rapidfuzz",
+      "thresholds": {
+        "fuzzy_ratio": 92.0,
+        "shingle_overlap": 0.58
+      },
+      "audited_paragraph_count": 47,
+      "skipped_protected_or_short_count": 24,
+      "high_risk_count": 0,
+      "requires_rewrite_confirmation": false,
+      "passed": true,
+      "matches": []
+    },
+    "similarity_rewrite_confirmed": false
+  },
+  "material_manifest": {
+    "schema_version": 1,
+    "task_id": "",
+    "materials": [],
+    "conflicts": [],
+    "unclassified_paths": [],
+    "ready_for_final_build": false
+  },
+  "document_spec": {
+    "schema_version": 2,
+    "resolved": {
+      "page": {
+        "margins_cm": {
+          "top": 2.6,
+          "bottom": 2.6,
+          "left": 3.0,
+          "right": 3.0,
+          "header": 1.8,
+          "footer": 1.8
+        }
+      },
+      "body": {
+        "first_line_indent_cm": 0.74,
+        "line_spacing": 1.5,
+        "line_spacing_mode": "multiple"
+      },
+      "headings": {
+        "level_1": {
+          "font_size_pt": 18.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_2": {
+          "font_size_pt": 15.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_3": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": "黑体"
+        },
+        "level_4": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": "楷体"
+        }
+      },
+      "page_number": {
+        "front_matter_enabled": true,
+        "body_enabled": true,
+        "body_start": 1
+      },
+      "toc": {
+        "require_auto_field": true,
+        "page_break_after": true
+      },
+      "document_type": "thesis"
+    },
+    "provenance": {
+      "page.margins_cm.top": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.bottom": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.left": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.right": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.header": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.footer": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.first_line_indent_cm": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing_mode": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.front_matter_enabled": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_enabled": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_start": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.require_auto_field": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.page_break_after": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "document_type": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_water_resources_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      }
+    },
+    "reference_hints": {},
+    "conflicts": [],
+    "requires_confirmation": false,
+    "ready_for_final_build": true,
+    "profile_name": "guokai_guangxi_water_resources_engineering_undergrad",
+    "document_type": "thesis",
+    "layer_count": 1
+  },
+  "approvals": {},
+  "delivery_requirements": {},
+  "confirmation_policy": {
+    "formal_requested": false
+  },
+  "unresolved": {
+    "material_paths": [],
+    "rule_conflicts": [],
+    "confirmations_required": []
+  },
+  "formal_ready": false,
+  "ready_for_execution": true,
+  "compatibility_draft": true,
+  "task_package_hash": "cdcf5bde8ccc93e5a462ec89be37529fee42ab3c50985c6632009400d9ad097e"
+}

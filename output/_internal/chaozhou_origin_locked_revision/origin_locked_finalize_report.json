@@ -1,0 +1,111 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\潮州智联大厦空调工程设计_原稿冻结式修订版.docx",
+  "before": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 246,
+    "等线": 5380,
+    "Calibri": 0,
+    "上海达顺": 0,
+    "测送": 0,
+    "文献23": 0,
+    "文献17": 0
+  },
+  "after": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 246,
+    "等线": 5380,
+    "Calibri": 0,
+    "上海达顺": 0,
+    "测送": 0,
+    "文献23": 0,
+    "文献17": 0
+  },
+  "counts_preserved": {
+    "media": true,
+    "embeddings": true,
+    "drawings": true,
+    "objects": true,
+    "omml": true,
+    "tables_xml": true,
+    "error_refs": true
+  },
+  "inline_fixed": [
+    {
+      "i": 651,
+      "text": "针对潮州智联大厦各层洗手间的通风规划[6]，每层洗手间都配备了专用的通风井。这些通风井用于洗手间的排气，目的是维持洗手间内部的负压环境。这样的设计可以有效地避免洗手间的异味扩散到建筑的其他部分，从而确保整个建筑的室内空气维持良好的品质。"
+    },
+    {
+      "i": 730,
+      "text": "依据文献[9]，空调通风系统中的噪声源主要包括由新风机、空调机以及设备房等机械设备所产生的噪声、气流产生的噪声，还有入射到风管内进而传入室内的噪声等。空调系统消声设计是保障室内环境舒适性的关键环节。运用适宜的消声技术与措施，能够有效降低空调系统运行过程中产生的噪声，提高室内工作与生活的质量。"
+    },
+    {
+      "i": 741,
+      "text": "依据文献[17]，工程中常用的保温材料涵盖膨胀珍珠岩、岩棉、矿渣棉、玻璃纤维棉、聚苯乙烯泡沫塑料、发泡橡塑材料等。在选取水管保温材料时，除需确保良好的保温效果外，还应考量材料成本、使用寿命等特性。在众多保温材料中，玻璃纤维棉凭借其卓越的保温性能与耐久性而备受关注。针对潮州智联大厦的空调系统水管，决定采用玻璃纤维棉进行保"
+    }
+  ],
+  "ref_result": {
+    "start": 841,
+    "written": 18,
+    "expected": 18
+  },
+  "font_runs_normalized": 2906,
+  "citation_report": {
+    "cited_numbers": [
+      6,
+      7,
+      9,
+      12,
+      16,
+      17
+    ],
+    "reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "bad_superscript_count": 0,
+    "bad_superscript_sample": [],
+    "uncited_reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      18
+    ],
+    "missing_reference_numbers": []
+  }
+}

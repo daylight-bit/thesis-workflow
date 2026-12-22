@@ -1,0 +1,33 @@
+{
+  "accountInput": [
+    "#username",
+    "input[name=\"username\"]"
+  ],
+  "passwordInput": [
+    "#password",
+    "input[type=\"password\"]"
+  ],
+  "captchaInput": [
+    "#captcha",
+    "input[placeholder*=\"验证码\"]"
+  ],
+  "submitButton": [
+    "button[type=\"submit\"]",
+    "button:has-text(\"登录\")"
+  ],
+  "practicePlatformLink": [
+    "text=综合实践平台",
+    "a:has-text(\"综合实践平台\")"
+  ],
+  "statusText": [
+    ".business-progress .status-value",
+    ".business-progress .el-tag",
+    "text=待修改",
+    "text=已通过",
+    "text=待审"
+  ],
+  "myThesisLink": [
+    "text=我的论文",
+    "a:has-text(\"我的论文\")"
+  ]
+}

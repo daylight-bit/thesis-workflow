@@ -1,0 +1,2162 @@
+{
+  "overall_result": "PASS",
+  "check_count": 37,
+  "pass_count": 37,
+  "fail_count": 0,
+  "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11.docx",
+  "include_summary_consistency": false,
+  "school_profile": "guokai_default",
+  "layout_template": {
+    "layout_template_source": "guokaida_template.docx",
+    "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+    "layout_template_mode": "revision_existing_docx",
+    "runtime_template_name": "guokaida_template.docx",
+    "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "legacy_reference_sample_used": false,
+    "toc_delivery_mode": "static_sync",
+    "template_version": "official-v1",
+    "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+    "official_baseline_signature": {
+      "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "runtime_template_signature": {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "official_template_baseline_check": true,
+    "official_template_baseline_mismatches": []
+  },
+  "checks": [
+    {
+      "name": "document_exists",
+      "status": "PASS",
+      "details": "文档存在，大小 35448 字节。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11.docx",
+        "file_size_bytes": 35448,
+        "school_profile": "guokai_default"
+      }
+    },
+    {
+      "name": "cover_fields",
+      "status": "PASS",
+      "details": "封面核心字段存在。",
+      "payload": {
+        "student_name": "王书航",
+        "thesis_title": "家校社协同视角下小学生心理危机干预的实践逻辑研究——基于桂林市七星区的个案考察"
+      }
+    },
+    {
+      "name": "cover_metadata_complete",
+      "status": "PASS",
+      "details": "封面元数据完整，所有必填字段均已落盘。",
+      "payload": {
+        "required_fields": {
+          "school_name": "学校",
+          "branch_school": "分校",
+          "college": "分部/学院（分校）",
+          "learning_center": "学习中心",
+          "student_name": "姓名",
+          "student_id": "学号",
+          "major": "专业",
+          "thesis_title": "题目",
+          "advisor": "指导老师"
+        },
+        "provided_fields": {
+          "school_name": "国家开放大学",
+          "branch_school": "贵港开放大学",
+          "college": "广西开放大学",
+          "learning_center": "桂平市学习中心",
+          "student_name": "王书航",
+          "student_id": "2445001250550",
+          "major": "小学教育",
+          "thesis_title": "家校社协同视角下小学生心理危机干预的实践逻辑研究——基于桂林市七星区的个案考察",
+          "advisor": "王伟",
+          "advisor_title": "",
+          "education_level": "本科",
+          "degree_type": "非学位",
+          "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察（开题报告）.docx",
+          "output_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航",
+          "output_stem": "2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版"
+        },
+        "missing_labels": [],
+        "absent_in_document": []
+      }
+    },
+    {
+      "name": "layout_template_source_locked",
+      "status": "PASS",
+      "details": "模板真值来源已锁定为国开官方同构模板。",
+      "payload": {
+        "layout_template_source": "guokaida_template.docx",
+        "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+        "layout_template_mode": "revision_existing_docx",
+        "runtime_template_name": "guokaida_template.docx",
+        "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "legacy_reference_sample_used": false,
+        "toc_delivery_mode": "static_sync",
+        "template_version": "official-v1",
+        "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "official_baseline_signature": {
+          "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "runtime_template_signature": {
+          "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "official_template_baseline_check": true,
+        "official_template_baseline_mismatches": []
+      }
+    },
+    {
+      "name": "official_template_baseline_locked",
+      "status": "PASS",
+      "details": "国开官方样式基线已锁定，仓库镜像模板与外部官方文档结构一致。",
+      "payload": {
+        "layout_template_source": "guokaida_template.docx",
+        "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+        "layout_template_mode": "revision_existing_docx",
+        "runtime_template_name": "guokaida_template.docx",
+        "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "legacy_reference_sample_used": false,
+        "toc_delivery_mode": "static_sync",
+        "template_version": "official-v1",
+        "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "official_baseline_signature": {
+          "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "runtime_template_signature": {
+          "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "official_template_baseline_check": true,
+        "official_template_baseline_mismatches": []
+      }
+    },
+    {
+      "name": "page_margins_compliant",
+      "status": "PASS",
+      "details": "页边距校验通过。",
+      "payload": {
+        "target_cm": [
+          {
+            "top": 2.5,
+            "bottom": 2.0,
+            "left": 2.8,
+            "right": 2.0
+          },
+          {
+            "top": 2.5,
+            "bottom": 2.0,
+            "left": 2.8,
+            "right": 2.0
+          },
+          {
+            "top": 2.54,
+            "bottom": 2.54,
+            "left": 3.17,
+            "right": 3.17
+          }
+        ],
+        "sections": [
+          {
+            "section_index": 1,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            }
+          },
+          {
+            "section_index": 2,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            }
+          },
+          {
+            "section_index": 3,
+            "actual": {
+              "top": 2.54,
+              "bottom": 2.54,
+              "left": 3.17,
+              "right": 3.17
+            },
+            "target": {
+              "top": 2.54,
+              "bottom": 2.54,
+              "left": 3.17,
+              "right": 3.17
+            }
+          }
+        ],
+        "source": "guokai_official_template"
+      }
+    },
+    {
+      "name": "abstract_quality",
+      "status": "PASS",
+      "details": "摘要长度满足要求，当前 377 字。",
+      "payload": {
+        "abstract_length": 377,
+        "abstract_source": "unknown"
+      }
+    },
+    {
+      "name": "english_abstract_compliant",
+      "status": "PASS",
+      "details": "英文摘要校验通过。",
+      "payload": {
+        "word_count": 0,
+        "required": false,
+        "min_words": 0
+      }
+    },
+    {
+      "name": "acknowledgement_compliant",
+      "status": "PASS",
+      "details": "谢辞校验通过。",
+      "payload": {
+        "has_acknowledgement": false,
+        "advisor_name": ""
+      }
+    },
+    {
+      "name": "chapter_presence",
+      "status": "PASS",
+      "details": "一级章节命中 5 个。",
+      "payload": {
+        "chapter_count": 5,
+        "present_chapters": [
+          "一、绪论",
+          "二、相关概念与理论基础",
+          "三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题",
+          "四、对策建议",
+          "五、结论与展望"
+        ]
+      }
+    },
+    {
+      "name": "reference_count",
+      "status": "PASS",
+      "details": "参考文献数量满足要求，当前 12 条。",
+      "payload": {
+        "reference_count": 12,
+        "qualified_reference_count": 0
+      }
+    },
+    {
+      "name": "english_reference_count",
+      "status": "PASS",
+      "details": "英文参考文献数量校验通过。",
+      "payload": {
+        "english_reference_count": 0,
+        "min_count": 0
+      }
+    },
+    {
+      "name": "reference_heading_unique",
+      "status": "PASS",
+      "details": "参考文献标题数量唯一。",
+      "payload": {
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "reference_page_no_source_note",
+      "status": "PASS",
+      "details": "参考文献标题后首条内容为正式编号文献条目。",
+      "payload": {
+        "first_reference_line": "[1] 教育部等十七部门. 关于印发《全面加强和改进新时代学生心理健康工作专项行动计划（2023—2025年）》的通知[Z]. 北京: 教育部, 2023."
+      }
+    },
+    {
+      "name": "body_paragraph_indent_compliant",
+      "status": "PASS",
+      "details": "正文首行缩进合规，目标 0.74 cm，当前合规率 100.0%。",
+      "payload": {
+        "body_paragraph_count": 40,
+        "compliant_paragraph_count": 40,
+        "compliant_ratio": 1.0,
+        "target_indent_cm": 0.74,
+        "tolerance_cm": 0.15,
+        "required_ratio": 0.85,
+        "missing_indent_count": 0,
+        "noncompliant_examples": []
+      }
+    },
+    {
+      "name": "body_line_spacing_compliant",
+      "status": "PASS",
+      "details": "正文行距校验通过。",
+      "payload": {
+        "target_mode": "multiple",
+        "target_exact_pt": 20.0,
+        "inspected": 0,
+        "matched": 0,
+        "samples": []
+      }
+    },
+    {
+      "name": "body_citation_superscript_compliant",
+      "status": "PASS",
+      "details": "正文引用序号均为右上角上标。",
+      "payload": {
+        "citation_run_count": 24,
+        "bad_examples": []
+      }
+    },
+    {
+      "name": "reference_recency_compliant",
+      "status": "PASS",
+      "details": "近 5 年参考文献占比合规，当前 75.0%。",
+      "payload": {
+        "reference_count": 12,
+        "recent_reference_count": 9,
+        "recent_ratio": 0.75,
+        "recent_year_window": 5,
+        "recent_year_start": 2022,
+        "recent_year_end": 2026,
+        "required_recent_ratio": 0.6,
+        "unparsed_year_count": 0,
+        "stale_examples": [
+          {
+            "text": "[2] 姚建龙. 协同共治：未成年人心理健康问题治理的路径依赖[J]. 中国青年社会科学, 2021, 40(03): 33-40.",
+            "year": 2021
+          },
+          {
+            "text": "[5] 林崇德. 发展心理学[M]. 北京: 人民教育出版社, 2018.",
+            "year": 2018
+          },
+          {
+            "text": "[8] 李晓敏, 王晓华. 学校与社区协同开展青少年心理服务：问题、机制与路径[J]. 教育理论与实践, 2021, 41(26): 29-33.",
+            "year": 2021
+          }
+        ]
+      }
+    },
+    {
+      "name": "reference_no_duplicates",
+      "status": "PASS",
+      "details": "参考文献去重校验通过。",
+      "payload": {
+        "reference_count": 12,
+        "normalized_count": 12,
+        "duplicate_count": 0
+      }
+    },
+    {
+      "name": "reference_only_cited_items",
+      "status": "PASS",
+      "details": "正文引用与参考文献列表一一对应。",
+      "payload": {
+        "enforced": true,
+        "cited_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "expected_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "used_citation_id_count": 0
+      }
+    },
+    {
+      "name": "style_lint_passed",
+      "status": "PASS",
+      "details": "style lint 校验通过。",
+      "payload": {
+        "passed": true,
+        "issue_count": 0,
+        "issues": [],
+        "chapter_count": 5,
+        "chapters": {
+          "一、绪论": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 14,
+              "average_paragraph_length": 96.36,
+              "transition_counts": {
+                "首先": 1,
+                "其次": 1,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 1,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "学生心理危机",
+                  "count": 7
+                },
+                {
+                  "phrase": "小学生心理危",
+                  "count": 6
+                },
+                {
+                  "phrase": "心理危机干预",
+                  "count": 6
+                },
+                {
+                  "phrase": "生心理危机干",
+                  "count": 3
+                },
+                {
+                  "phrase": "桂林市七星区",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          },
+          "二、相关概念与理论基础": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 11,
+              "average_paragraph_length": 109.55,
+              "transition_counts": {
+                "首先": 1,
+                "其次": 0,
+                "再次": 0,
+                "最后": 1,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "心理危机干预",
+                  "count": 7
+                },
+                {
+                  "phrase": "桂林市七星区",
+                  "count": 6
+                },
+                {
+                  "phrase": "小学生心理危",
+                  "count": 5
+                },
+                {
+                  "phrase": "学生心理危机",
+                  "count": 5
+                },
+                {
+                  "phrase": "生心理危机干",
+                  "count": 4
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          },
+          "三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 14,
+              "average_paragraph_length": 110.5,
+              "transition_counts": {
+                "首先": 1,
+                "其次": 1,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 1,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 1
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "心理危机干预",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          },
+          "四、对策建议": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 14,
+              "average_paragraph_length": 101.43,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "未成年人心理",
+                  "count": 3
+                },
+                {
+                  "phrase": "心理危机干预",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          },
+          "五、结论与展望": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 4,
+              "average_paragraph_length": 103.75,
+              "transition_counts": {
+                "首先": 1,
+                "其次": 1,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "",
+              "anchor_average_paragraph_length": 0.0,
+              "protected_phrases": [],
+              "required_context_terms": [],
+              "redline_hits": [],
+              "ignored_term_like_repetitions": [],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          }
+        },
+        "source": "word_modifier",
+        "gating_enabled": true
+      }
+    },
+    {
+      "name": "render_validation_required",
+      "status": "PASS",
+      "details": "render_validation 已生成且可用。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "message": "未检测到空白编号页。",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 22,
+            "text_length": 143,
+            "lines": [
+              "国家开放大学",
+              "本科毕业论文",
+              "题目",
+              "家校社协同视角下小学生心理危机干预的实践",
+              "逻辑研究——基于桂林市七星区的个案考察",
+              "姓名",
+              "王书航",
+              "教育层次",
+              "本科",
+              "学号"
+            ]
+          },
+          {
+            "page_number": 2,
+            "line_count": 25,
+            "text_length": 2340,
+            "lines": [
+              "IX",
+              "目 录",
+              "一、绪论.......................................................................................................................................1",
+              "（一）研究背景....................................................................................................................1",
+              "（二）研究目的与意义........................................................................................................1",
+              "（三）国内外研究现状........................................................................................................2",
+              "（四）研究内容与方法........................................................................................................2",
+              "二、相关概念与理论基础...........................................................................................................3",
+              "（一）核心概念界定............................................................................................................3",
+              "（二）家校社协同视角下小学生心理危机干预的理论基础............................................3"
+            ]
+          },
+          {
+            "page_number": 3,
+            "line_count": 16,
+            "text_length": 430,
+            "lines": [
+              "IIX",
+              "摘 要",
+              "随着基础教育向学生全面发展转型，小学生心理健康问题的识别与干预",
+              "日益成为教育治理的核心议题。单一的学校心理辅导模式已难以应对当前",
+              "复杂的未成年人心理风险挑战，构建家庭、学校、社区多方联动的综合治",
+              "理体系成为必然趋势。本研究立足家校社协同视角，以兼具城区教育资源",
+              "集聚与社区治理转型特征的桂林市七星区为个案考察对象，探讨小学生心",
+              "理危机干预的实践逻辑。结合文献分析与实地调研，系统梳理了该区域内",
+              "心理危机干预的运作流程及多元主体的互动关系。研究发现，当前基层实",
+              "践中仍存在协同主体职责边界模糊、专业支持力量匮乏、干预机制衔接不"
+            ]
+          },
+          {
+            "page_number": 4,
+            "line_count": 25,
+            "text_length": 722,
+            "lines": [
+              "1X",
+              "一、绪论",
+              "（一）研究背景",
+              "近年来，随着社会结构变迁、家庭模式重组以及学业竞争压力的下移，未",
+              "成年人心理健康问题呈现出低龄化、复杂化和隐蔽化的趋势。从相关政策导向",
+              "和实践情况来看，国家层面高度重视未成年人心理健康教育工作，相继出台多",
+              "项指导性文件，明确提出要构建学校、家庭、社会“三位一体”的学生心理健",
+              "康支持体系[1]。在这一宏观背景下，小学生心理危机的预警、识别与干预工作，",
+              "逐渐从以学校为主体的封闭式内部处置，转向依托多方力量参与的开放式协同",
+              "治理模式。"
+            ]
+          },
+          {
+            "page_number": 5,
+            "line_count": 26,
+            "text_length": 773,
+            "lines": [
+              "2X",
+              "为基层学校、社区及教育行政部门提供优化预警联动、资源整合与长效保障机",
+              "制的具体建议，助力区域未成年人心理健康防护网的织牢织密。",
+              "（三）国内外研究现状",
+              "综合已有研究可知，学界关于学生心理危机干预的探讨起步较早，但视角",
+              "与重心经历了明显的演变。国外研究多依托成熟的社区心理卫生服务体系，强",
+              "调驻校社工、临床心理学家与家庭的深度绑定，注重危机干预程序的标准化和",
+              "法律责任的清晰界定。国内研究早期则高度集中于高校或中学阶段，侧重于校",
+              "园心理危机干预体系的模块化建设，如“班级—院系—学校”三级网络构建。",
+              "随着基础教育心理健康问题的凸显，近年的研究逐渐向小学阶段延伸，并"
+            ]
+          },
+          {
+            "page_number": 6,
+            "line_count": 24,
+            "text_length": 687,
+            "lines": [
+              "3X",
+              "过程收集质性资料。在实地调研中，辅以对学校管理者、一线教师、社区工作",
+              "者及家长的半结构化访谈，同时向相关群体发放问卷以获取具有支撑性的量化",
+              "数据，确保研究结论的客观性与可靠性。",
+              "二、相关概念与理论基础",
+              "为避免后文讨论失焦，本章先对小学生心理危机、家校社协同等概念作出",
+              "界定，并说明本文分析所依据的理论基础和研究框架。",
+              "（一）核心概念界定",
+              "小学生心理危机，是指处于童年期晚期阶段的儿童，在遭遇个人能力与资",
+              "源难以克服的突发性生活事件、持续性心理压力或重大家庭变故时，所表现出"
+            ]
+          },
+          {
+            "page_number": 7,
+            "line_count": 25,
+            "text_length": 714,
+            "lines": [
+              "4X",
+              "环境的压力，以及家庭与学校这两个微观系统之间互动的断裂。因此，危机干",
+              "预不能仅对儿童个体进行矫治，必须修复和优化其所在的生态系统[5]。",
+              "协同治理理论则为干预机制的运行提供了方法论指导。该理论强调多元主",
+              "体在面对复杂公共问题时，通过制度化的安排与信任机制，实现资源的有效整",
+              "合与优势互补。将此理论引入心理危机干预，意味着学校不再是唯一的责任主",
+              "体，家庭也不应处于被动接受指导的地位，社区更不是局外人。三者需要围绕",
+              "危机预警、信息通报、转介治疗与康复支持，形成具有明确规则和互信基础的",
+              "治理共同体[6]。",
+              "（三）研究的分析框架与案例选取依据"
+            ]
+          },
+          {
+            "page_number": 8,
+            "line_count": 27,
+            "text_length": 789,
+            "lines": [
+              "5X",
+              "（一）桂林市七星区家校社协同参与小学生心理危机干预的实",
+              "践现状",
+              "结合实地调研发现，近年来桂林市七星区在构建小学生心理健康防护网络",
+              "方面进行了积极探索。在学校层面，辖区内绝大多数公办小学已按规定配备了",
+              "心理辅导室，并普遍设立了专兼职心理健康教师岗位，初步建立了每学期常态",
+              "化的心理测评与建档制度。在家庭层面，学校通过家长会、家长学校等形式，",
+              "定期推送心理健康教育常识，部分学校开通了针对家长的心理热线咨询服务。",
+              "在社区层面，依托新时代文明实践中心和街道社工站，部分社区开始尝试",
+              "将儿童心理关爱纳入网格化管理，利用寒暑假开展儿童心理团辅或亲子沟通活"
+            ]
+          },
+          {
+            "page_number": 9,
+            "line_count": 25,
+            "text_length": 761,
+            "lines": [
+              "6X",
+              "（三）专业支持力量不足，危机识别与干预能力较弱",
+              "在心理危机干预的全链条中，“早发现”与“专业处置”是核心，但目前",
+              "七星区基层仍面临专业支持力量薄弱的困境。首先，一线班主任与学科教师作",
+              "为儿童在校表现的最直接观察者，普遍缺乏系统的临床心理学培训，难以准确",
+              "区分普通的行为偏差与严重的心理危机前兆，导致漏报或误判现象时有发生",
+              "[9]。其次，辖区内部分小学虽配有心理教师，但大多兼任其他行政或教学工作，",
+              "面临师生比过高、精力分散的问题，面对深度心理创伤或重度抑郁等危机个案",
+              "时，显得力不从心。",
+              "再者，社区社工及网格员在儿童心理危机干预领域的专业化程度亦有待提"
+            ]
+          },
+          {
+            "page_number": 10,
+            "line_count": 25,
+            "text_length": 736,
+            "lines": [
+              "7X",
+              "四、对策建议",
+              "前文已经呈现七星区家校社协同干预中的主要短板，本章据此从职责划分、",
+              "队伍建设、跟踪评估和制度保障四个方面提出改进思路。",
+              "（一）明晰协同主体职责，健全家校社联动运行机制",
+              "打破目前协同干预中的职责推诿与机制阻滞，首要前提是厘清家校社三方",
+              "的角色定位与责任边界。地方教育行政部门应联合民政、卫健、街道办等相关",
+              "机构，出台具有区域针对性的小学生心理危机干预操作指南，明确“家庭是第",
+              "一防线、学校是枢纽平台、社区是支持依托”的功能划分[2]。在机制建设上，",
+              "应在街道或区级层面建立由教育部门牵头、多部门联动的“未成年人心理健康"
+            ]
+          },
+          {
+            "page_number": 11,
+            "line_count": 26,
+            "text_length": 766,
+            "lines": [
+              "8X",
+              "针对家庭层面，学校与社区应联合办好“家长学校”，摒弃单一的说教模式，",
+              "通过工作坊、心理沙龙等体验式活动，向家长普及儿童心理发展规律及危机求",
+              "助路径，提升家庭作为避风港的功能[12]。",
+              "（三）完善跟踪评估体系，强化心理危机干预资源保障",
+              "心理危机干预必须打通“预警—干预—康复—跟踪”的闭环。针对有过心",
+              "理危机记录或处于复学阶段的小学生，家校社应联合制定个性化的跟踪支持计",
+              "划。学校心理辅导室应建立持续追踪档案，班主任密切观察其在校情绪与人际",
+              "交往状态，实施弹性学业要求，避免施加额外压力。社区社工或心理志愿者应",
+              "定期入户探访，评估家庭养育环境的改善情况，为家长提供持续的压力疏导与"
+            ]
+          },
+          {
+            "page_number": 12,
+            "line_count": 24,
+            "text_length": 639,
+            "lines": [
+              "9X",
+              "作，从而为小学生的心理健康成长提供坚实而持久的制度屏障[2]。",
+              "五、结论与展望",
+              "在前述分析基础上，本文对研究结论进行归纳，并对样本范围、资料获取",
+              "和后续研究方向作出说明。",
+              "（一）研究结论",
+              "基础教育阶段是儿童心理健康防线的关键期。本研究基于对桂林市七星区",
+              "小学生心理危机干预实践的个案考察得出，当前基层针对小学生心理危机的干",
+              "预正经历由学校单一主导向家校社多元协同的转型。然而，由于协同机制的内",
+              "生动力不足与制度规范不善，实践中普遍存在边界模糊、专业匮乏、衔接断裂"
+            ]
+          },
+          {
+            "page_number": 13,
+            "line_count": 4,
+            "text_length": 86,
+            "lines": [
+              "10X",
+              "县域的比较研究；同时，可采用更为长期的纵向追踪设计，以精准评估家校社",
+              "协同干预机制长效运行的实际成效，持续深化中国语境下未成年人心理健康协",
+              "同治理的理论与实践探索。"
+            ]
+          },
+          {
+            "page_number": 14,
+            "line_count": 25,
+            "text_length": 828,
+            "lines": [
+              "11X",
+              "参考文献",
+              "[1] 教育部等十七部门. 关于印发《全面加强和改进新时代学生心理健康工作专",
+              "项行动计划（2023—2025 年）》的通知[Z]. 北京: 教育部, 2023.",
+              "[2] 姚建龙. 协同共治：未成年人心理健康问题治理的路径依赖[J]. 中国青年社",
+              "会科学, 2021, 40(03): 33-40.",
+              "[3] 杨桂红. 县域基础教育家校社协同育人的挑战与对策研究[J]. 基础教育论坛,",
+              "2023(15): 9-11.",
+              "[4] 边玉芳, 田一, 王锃. 家校社协同视域下中小学生心理危机预防的系统构建",
+              "[J]. 中国特殊教育, 2023(02): 76-82."
+            ]
+          }
+        ],
+        "render_backend": "libreoffice",
+        "timed_out_stage": "",
+        "phase_timings": {
+          "soffice_convert_sec": 3.536,
+          "render_validation_sec": 4.967
+        },
+        "pdf_export_succeeded": true,
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\麽\\2445001250550_麽_Сѧ_УЭͬӽСѧΣԤʵ߼о_ڹĸ_ո_v11.docx as a Writer document -> C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_li8g33b0\\2445001250550_麽_Сѧ_УЭͬӽСѧΣԤʵ߼о_ڹĸ_ո_v11.pdf using filter : writer_pdf_Export\n",
+        "export_stderr": "Could not find platform independent libraries <prefix>\n",
+        "output_pdf_path": "C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_li8g33b0\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11.pdf",
+        "full_render_regression_confirmed": false
+      }
+    },
+    {
+      "name": "toc_visible_matches_body",
+      "status": "PASS",
+      "details": "目录可见内容与正文标题和页码一致。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "expected_entry_count": 23,
+        "visible_entry_count": 23,
+        "mismatches": [],
+        "expected_entries": [
+          {
+            "title": "一、绪论",
+            "normalized_title": "绪论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（一）研究背景",
+            "normalized_title": "研究背景",
+            "level": 2,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（二）研究目的与意义",
+            "normalized_title": "研究目的与意义",
+            "level": 2,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（三）国内外研究现状",
+            "normalized_title": "国内外研究现状",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "（四）研究内容与方法",
+            "normalized_title": "研究内容与方法",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "二、相关概念与理论基础",
+            "normalized_title": "相关概念与理论基础",
+            "level": 1,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "（一）核心概念界定",
+            "normalized_title": "核心概念界定",
+            "level": 2,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "（二）家校社协同视角下小学生心理危机干预的理论基础",
+            "normalized_title": "家校社协同视角下小学生心理危机干预的理论基础",
+            "level": 2,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "（三）研究的分析框架与案例选取依据",
+            "normalized_title": "研究的分析框架与案例选取依据",
+            "level": 2,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题",
+            "normalized_title": "桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题",
+            "level": 1,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "（一）桂林市七星区家校社协同参与小学生心理危机干预的实践现状",
+            "normalized_title": "桂林市七星区家校社协同参与小学生心理危机干预的实践现状",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（二）协同主体职责边界模糊，联动机制有待完善",
+            "normalized_title": "协同主体职责边界模糊，联动机制有待完善",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（三）专业支持力量不足，危机识别与干预能力较弱",
+            "normalized_title": "专业支持力量不足，危机识别与干预能力较弱",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "（四）跟踪评估与资源保障薄弱，干预持续性不足",
+            "normalized_title": "跟踪评估与资源保障薄弱，干预持续性不足",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "四、对策建议",
+            "normalized_title": "对策建议",
+            "level": 1,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "（一）明晰协同主体职责，健全家校社联动运行机制",
+            "normalized_title": "明晰协同主体职责，健全家校社联动运行机制",
+            "level": 2,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "（二）加强专业队伍建设，提升心理危机识别与干预能力",
+            "normalized_title": "加强专业队伍建设，提升心理危机识别与干预能力",
+            "level": 2,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "（三）完善跟踪评估体系，强化心理危机干预资源保障",
+            "normalized_title": "完善跟踪评估体系，强化心理危机干预资源保障",
+            "level": 2,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "（四）健全制度支持与长效保障机制",
+            "normalized_title": "健全制度支持与长效保障机制",
+            "level": 2,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "五、结论与展望",
+            "normalized_title": "结论与展望",
+            "level": 1,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（一）研究结论",
+            "normalized_title": "研究结论",
+            "level": 2,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（二）研究不足与展望",
+            "normalized_title": "研究不足与展望",
+            "level": 2,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "参考文献",
+            "normalized_title": "参考文献",
+            "level": 1,
+            "page_number": 11,
+            "page_label": "11"
+          }
+        ],
+        "visible_entries": [
+          {
+            "title": "一、绪论",
+            "normalized_title": "绪论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（一）研究背景",
+            "normalized_title": "研究背景",
+            "level": 2,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（二）研究目的与意义",
+            "normalized_title": "研究目的与意义",
+            "level": 2,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（三）国内外研究现状",
+            "normalized_title": "国内外研究现状",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "（四）研究内容与方法",
+            "normalized_title": "研究内容与方法",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "二、相关概念与理论基础",
+            "normalized_title": "相关概念与理论基础",
+            "level": 1,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "（一）核心概念界定",
+            "normalized_title": "核心概念界定",
+            "level": 2,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "（二）家校社协同视角下小学生心理危机干预的理论基础",
+            "normalized_title": "家校社协同视角下小学生心理危机干预的理论基础",
+            "level": 2,
+            "page_number": 3,
+            "page_label": "3"
+          },
+          {
+            "title": "（三）研究的分析框架与案例选取依据",
+            "normalized_title": "研究的分析框架与案例选取依据",
+            "level": 2,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题",
+            "normalized_title": "桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题",
+            "level": 1,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "（一）桂林市七星区家校社协同参与小学生心理危机干预的实践现状",
+            "normalized_title": "桂林市七星区家校社协同参与小学生心理危机干预的实践现状",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（二）协同主体职责边界模糊，联动机制有待完善",
+            "normalized_title": "协同主体职责边界模糊，联动机制有待完善",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（三）专业支持力量不足，危机识别与干预能力较弱",
+            "normalized_title": "专业支持力量不足，危机识别与干预能力较弱",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "（四）跟踪评估与资源保障薄弱，干预持续性不足",
+            "normalized_title": "跟踪评估与资源保障薄弱，干预持续性不足",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "四、对策建议",
+            "normalized_title": "对策建议",
+            "level": 1,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "（一）明晰协同主体职责，健全家校社联动运行机制",
+            "normalized_title": "明晰协同主体职责，健全家校社联动运行机制",
+            "level": 2,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "（二）加强专业队伍建设，提升心理危机识别与干预能力",
+            "normalized_title": "加强专业队伍建设，提升心理危机识别与干预能力",
+            "level": 2,
+            "page_number": 7,
+            "page_label": "7"
+          },
+          {
+            "title": "（三）完善跟踪评估体系，强化心理危机干预资源保障",
+            "normalized_title": "完善跟踪评估体系，强化心理危机干预资源保障",
+            "level": 2,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "（四）健全制度支持与长效保障机制",
+            "normalized_title": "健全制度支持与长效保障机制",
+            "level": 2,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "五、结论与展望",
+            "normalized_title": "结论与展望",
+            "level": 1,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（一）研究结论",
+            "normalized_title": "研究结论",
+            "level": 2,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（二）研究不足与展望",
+            "normalized_title": "研究不足与展望",
+            "level": 2,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "参考文献",
+            "normalized_title": "参考文献",
+            "level": 1,
+            "page_number": 11,
+            "page_label": "11"
+          }
+        ]
+      }
+    },
+    {
+      "name": "toc_field_present",
+      "status": "PASS",
+      "details": "未检测到 TOC 域，当前按静态同步目录验收。",
+      "payload": {
+        "toc_field_count": 0,
+        "static_toc_mode": true
+      }
+    },
+    {
+      "name": "toc_result_error_absent",
+      "status": "PASS",
+      "details": "目录结果未检测到书签错误文本。",
+      "payload": {
+        "matched_lines": []
+      }
+    },
+    {
+      "name": "no_visible_generation_note",
+      "status": "PASS",
+      "details": "文档可见内容未检测到系统说明文本。",
+      "payload": {
+        "matched_markers": []
+      }
+    },
+    {
+      "name": "page_number_field_present",
+      "status": "PASS",
+      "details": "检测到页码域，数量 4。",
+      "payload": {
+        "page_number_field_count": 4,
+        "page_number_start_values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "page_number_formats",
+      "status": "PASS",
+      "details": "页码格式校验通过。",
+      "payload": {
+        "section_page_number_formats": [
+          "",
+          "upperRoman",
+          "decimal"
+        ],
+        "toc_format": "upperRoman",
+        "body_format": "decimal"
+      }
+    },
+    {
+      "name": "heading_has_body_content",
+      "status": "PASS",
+      "details": "所有标题后均有正文承接。",
+      "payload": {
+        "failure_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "citation_density_compliant",
+      "status": "PASS",
+      "details": "正文引用密度合规，未检测到单句多重引用堆叠。",
+      "payload": {
+        "issue_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "proposal_alignment_compliant",
+      "status": "PASS",
+      "details": "论文与开题报告题目一致。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "message": "开题报告题目与章节结构均与论文一致。",
+        "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察（开题报告）.docx",
+        "proposal_title_key": "2445001250550王书航小学教育家校社协同视角下小学生心理危机干预的实践逻辑研究基于桂林市七星区的个案考察",
+        "thesis_title_key": "家校社协同视角下小学生心理危机干预的实践逻辑研究基于桂林市七星区的个案考察",
+        "proposal_outline_text": "2.基本思路\n研究拟以家校社协同治理理论、儿童发展理论与危机干预理论为基础，围绕桂林市七星区小学生心理危机干预实践展开个案考察。首先，通过文献梳理与政策分析界定家校社协同干预的核心要素，进而在实地访谈、案例追踪与材料收集基础上，识别当前小学生心理危机干预中的责任分配、信息传递、资源整合与联动机制等现实问题。其次，从危机发现、风险研判、干预实施到跟踪反馈的全过程入手，分析家校社三方在实践中的互动方式及其运行障碍。最后，通过归纳个案经验与问题成因，提炼家校社协同干预的实践逻辑，形成优化协同机制、提升干预实效的研究结论，为小学心理危机防控体系建设提供参考。\n3.研究方法\n1.文献研究法：系统梳理家校社协同育人、儿童心理健康教育、心理危机识别与干预等领域的相关政策文本、学术成果与实践资料，提炼小学生心理危机干预的核心概念、理论基础与分析维度，为个案研究提供理论支撑。\n2.个案研究法：以桂林市七星区为具体考察场域，选择具有代表性的学校、家庭及社区协同干预案例作为研究对象，研究心理危机干预的组织过程、实施机制、行动主体关系及现实成效，揭示其实践逻辑与运行特点。\n3.访谈法：围绕学校管理者、班主任、心理教师、家长及社区相关工作人员开展半结构化访谈，全面了解各主体在小学生心理危机预警、转介、干预与跟踪中的职责分工、协同方式及实际困境，增强研究资料的真实性与深度。\n4.问卷调查法：面向小学教师、家长及相关协同主体设计调查问卷，收集对心理危机识别能力、协同干预参与程度、沟通机制运行情况及效果评价等方面的数据，以量化资料辅助验证个案分析结论，提高研究结论的可靠性。\n三、论文工作进度安排\n第一阶段：2026年03月01日至03月15日：确定选题，查阅文献，收集资料，撰写开题报告。\n第二阶段：2026年03月16日至03月31日：精读文献，构建理论框架，初步归纳研究要点。\n第三阶段：2026年04月01日至04月09日：深入分析，完成论文初稿。\n第四阶段：2026年04月10日至04月15日：根据指导教师意见修改论文，完善论证逻辑和文字表达。\n第五阶段：2026年04月16日至05月01日：完成论文定稿，准备答辩材料。\n四、论文框架\n一、绪论\n（一）研究背景\n（二）研究目的与意义\n（三）国内外研究现状\n（四）研究内容与方法\n二、相关概念与理论基础\n（一）核心概念界定\n（二）家校社协同视角下小学生心理危机干预的理论基础\n（三）研究的分析框架与案例选取依据\n三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题\n（一）桂林市七星区家校社协同参与小学生心理危机干预的实践现状\n（二）协同主体职责边界模糊，联动机制有待完善\n（三）专业支持力量不足，危机识别与干预能力较弱\n（四）跟踪评估与资源保障薄弱，干预持续性不足\n四、家校社协同推进桂林市七星区小学生心理危机干预的对策建议\n（一）明晰协同主体职责，健全家校社联动运行机制\n（二）加强专业队伍建设，提升心理危机识别与干预能力\n（三）完善跟踪评估体系，强化心理危机干预资源保障\n（四）健全制度支持与长效保障机制\n五、结论与展望\n（一）研究结论\n（二）研究不足与展望\n2.基本思路\n研究拟以家校社协同治理理论、儿童发展理论与危机干预理论为基础，围绕桂林市七星区小学生心理危机干预实践展开个案考察。首先，通过文献梳理与政策分析界定家校社协同干预的核心要素，进而在实地访谈、案例追踪与材料收集基础上，识别当前小学生心理危机干预中的责任分配、信息传递、资源整合与联动机制等现实问题。其次，从危机发现、风险研判、干预实施到跟踪反馈的全过程入手，分析家校社三方在实践中的互动方式及其运行障碍。最后，通过归纳个案经验与问题成因，提炼家校社协同干预的实践逻辑，形成优化协同机制、提升干预实效的研究结论，为小学心理危机防控体系建设提供参考。\n3.研究方法\n1.文献研究法：系统梳理家校社协同育人、儿童心理健康教育、心理危机识别与干预等领域的相关政策文本、学术成果与实践资料，提炼小学生心理危机干预的核心概念、理论基础与分析维度，为个案研究提供理论支撑。\n2.个案研究法：以桂林市七星区为具体考察场域，选择具有代表性的学校、家庭及社区协同干预案例作为研究对象，研究心理危机干预的组织过程、实施机制、行动主体关系及现实成效，揭示其实践逻辑与运行特点。\n3.访谈法：围绕学校管理者、班主任、心理教师、家长及社区相关工作人员开展半结构化访谈，全面了解各主体在小学生心理危机预警、转介、干预与跟踪中的职责分工、协同方式及实际困境，增强研究资料的真实性与深度。\n4.问卷调查法：面向小学教师、家长及相关协同主体设计调查问卷，收集对心理危机识别能力、协同干预参与程度、沟通机制运行情况及效果评价等方面的数据，以量化资料辅助验证个案分析结论，提高研究结论的可靠性。\n三、论文工作进度安排\n第一阶段：2026年03月01日至03月15日：确定选题，查阅文献，收集资料，撰写开题报告。\n第二阶段：2026年03月16日至03月31日：精读文献，构建理论框架，初步归纳研究要点。\n第三阶段：2026年04月01日至04月09日：深入分析，完成论文初稿。\n第四阶段：2026年04月10日至04月15日：根据指导教师意见修改论文，完善论证逻辑和文字表达。\n第五阶段：2026年04月16日至05月01日：完成论文定稿，准备答辩材料。\n四、论文框架\n一、绪论\n（一）研究背景\n（二）研究目的与意义\n（三）国内外研究现状\n（四）研究内容与方法\n二、相关概念与理论基础\n（一）核心概念界定\n（二）家校社协同视角下小学生心理危机干预的理论基础\n（三）研究的分析框架与案例选取依据\n三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题\n（一）桂林市七星区家校社协同参与小学生心理危机干预的实践现状\n（二）协同主体职责边界模糊，联动机制有待完善\n（三）专业支持力量不足，危机识别与干预能力较弱\n（四）跟踪评估与资源保障薄弱，干预持续性不足\n四、家校社协同推进桂林市七星区小学生心理危机干预的对策建议\n（一）明晰协同主体职责，健全家校社联动运行机制\n（二）加强专业队伍建设，提升心理危机识别与干预能力\n（三）完善跟踪评估体系，强化心理危机干预资源保障\n（四）健全制度支持与长效保障机制\n五、结论与展望\n（一）研究结论\n（二）研究不足与展望\n2.基本思路\n研究拟以家校社协同治理理论、儿童发展理论与危机干预理论为基础，围绕桂林市七星区小学生心理危机干预实践展开个案考察。首先，通过文献梳理与政策分析界定家校社协同干预的核心要素，进而在实地访谈、案例追踪与材料收集基础上，识别当前小学生心理危机干预中的责任分配、信息传递、资源整合与联动机制等现实问题。其次，从危机发现、风险研判、干预实施到跟踪反馈的全过程入手，分析家校社三方在实践中的互动方式及其运行障碍。最后，通过归纳个案经验与问题成因，提炼家校社协同干预的实践逻辑，形成优化协同机制、提升干预实效的研究结论，为小学心理危机防控体系建设提供参考。\n3.研究方法\n1.文献研究法：系统梳理家校社协同育人、儿童心理健康教育、心理危机识别与干预等领域的相关政策文本、学术成果与实践资料，提炼小学生心理危机干预的核心概念、理论基础与分析维度，为个案研究提供理论支撑。\n2.个案研究法：以桂林市七星区为具体考察场域，选择具有代表性的学校、家庭及社区协同干预案例作为研究对象，研究心理危机干预的组织过程、实施机制、行动主体关系及现实成效，揭示其实践逻辑与运行特点。\n3.访谈法：围绕学校管理者、班主任、心理教师、家长及社区相关工作人员开展半结构化访谈，全面了解各主体在小学生心理危机预警、转介、干预与跟踪中的职责分工、协同方式及实际困境，增强研究资料的真实性与深度。\n4.问卷调查法：面向小学教师、家长及相关协同主体设计调查问卷，收集对心理危机识别能力、协同干预参与程度、沟通机制运行情况及效果评价等方面的数据，以量化资料辅助验证个案分析结论，提高研究结论的可靠性。\n三、论文工作进度安排\n第一阶段：2026年03月01日至03月15日：确定选题，查阅文献，收集资料，撰写开题报告。\n第二阶段：2026年03月16日至03月31日：精读文献，构建理论框架，初步归纳研究要点。\n第三阶段：2026年04月01日至04月09日：深入分析，完成论文初稿。\n第四阶段：2026年04月10日至04月15日：根据指导教师意见修改论文，完善论证逻辑和文字表达。\n第五阶段：2026年04月16日至05月01日：完成论文定稿，准备答辩材料。\n四、论文框架\n一、绪论\n（一）研究背景\n（二）研究目的与意义\n（三）国内外研究现状\n（四）研究内容与方法\n二、相关概念与理论基础\n（一）核心概念界定\n（二）家校社协同视角下小学生心理危机干预的理论基础\n（三）研究的分析框架与案例选取依据\n三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题\n（一）桂林市七星区家校社协同参与小学生心理危机干预的实践现状\n（二）协同主体职责边界模糊，联动机制有待完善\n（三）专业支持力量不足，危机识别与干预能力较弱\n（四）跟踪评估与资源保障薄弱，干预持续性不足\n四、家校社协同推进桂林市七星区小学生心理危机干预的对策建议\n（一）明晰协同主体职责，健全家校社联动运行机制\n（二）加强专业队伍建设，提升心理危机识别与干预能力\n（三）完善跟踪评估体系，强化心理危机干预资源保障\n（四）健全制度支持与长效保障机制\n五、结论与展望\n（一）研究结论\n（二）研究不足与展望",
+        "proposal_chapters": [
+          "绪论",
+          "相关概念与理论基础",
+          "桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题",
+          "家校社协同推进桂林市七星区小学生心理危机干预的对策建议",
+          "结论与展望"
+        ],
+        "thesis_chapters": [
+          "绪论",
+          "相关概念与理论基础",
+          "桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题",
+          "对策建议",
+          "结论与展望"
+        ],
+        "title_passed": true,
+        "structure_available": true,
+        "structure_passed": true
+      }
+    },
+    {
+      "name": "section_structure_present",
+      "status": "PASS",
+      "details": "检测到分节结构，当前 3 个分节。",
+      "payload": {
+        "section_count": 3
+      }
+    },
+    {
+      "name": "reference_section_new_page",
+      "status": "PASS",
+      "details": "检测到参考文献标题前存在分页控制。",
+      "payload": {
+        "page_break_count": 2,
+        "has_reference_page_break_before_title": true,
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "blank_numbered_page_absent",
+      "status": "PASS",
+      "details": "未检测到空白编号页。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "message": "未检测到空白编号页。",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 22,
+            "text_length": 143,
+            "lines": [
+              "国家开放大学",
+              "本科毕业论文",
+              "题目",
+              "家校社协同视角下小学生心理危机干预的实践",
+              "逻辑研究——基于桂林市七星区的个案考察",
+              "姓名",
+              "王书航",
+              "教育层次",
+              "本科",
+              "学号"
+            ]
+          },
+          {
+            "page_number": 2,
+            "line_count": 25,
+            "text_length": 2340,
+            "lines": [
+              "IX",
+              "目 录",
+              "一、绪论.......................................................................................................................................1",
+              "（一）研究背景....................................................................................................................1",
+              "（二）研究目的与意义........................................................................................................1",
+              "（三）国内外研究现状........................................................................................................2",
+              "（四）研究内容与方法........................................................................................................2",
+              "二、相关概念与理论基础...........................................................................................................3",
+              "（一）核心概念界定............................................................................................................3",
+              "（二）家校社协同视角下小学生心理危机干预的理论基础............................................3"
+            ]
+          },
+          {
+            "page_number": 3,
+            "line_count": 16,
+            "text_length": 430,
+            "lines": [
+              "IIX",
+              "摘 要",
+              "随着基础教育向学生全面发展转型，小学生心理健康问题的识别与干预",
+              "日益成为教育治理的核心议题。单一的学校心理辅导模式已难以应对当前",
+              "复杂的未成年人心理风险挑战，构建家庭、学校、社区多方联动的综合治",
+              "理体系成为必然趋势。本研究立足家校社协同视角，以兼具城区教育资源",
+              "集聚与社区治理转型特征的桂林市七星区为个案考察对象，探讨小学生心",
+              "理危机干预的实践逻辑。结合文献分析与实地调研，系统梳理了该区域内",
+              "心理危机干预的运作流程及多元主体的互动关系。研究发现，当前基层实",
+              "践中仍存在协同主体职责边界模糊、专业支持力量匮乏、干预机制衔接不"
+            ]
+          },
+          {
+            "page_number": 4,
+            "line_count": 25,
+            "text_length": 722,
+            "lines": [
+              "1X",
+              "一、绪论",
+              "（一）研究背景",
+              "近年来，随着社会结构变迁、家庭模式重组以及学业竞争压力的下移，未",
+              "成年人心理健康问题呈现出低龄化、复杂化和隐蔽化的趋势。从相关政策导向",
+              "和实践情况来看，国家层面高度重视未成年人心理健康教育工作，相继出台多",
+              "项指导性文件，明确提出要构建学校、家庭、社会“三位一体”的学生心理健",
+              "康支持体系[1]。在这一宏观背景下，小学生心理危机的预警、识别与干预工作，",
+              "逐渐从以学校为主体的封闭式内部处置，转向依托多方力量参与的开放式协同",
+              "治理模式。"
+            ]
+          },
+          {
+            "page_number": 5,
+            "line_count": 26,
+            "text_length": 773,
+            "lines": [
+              "2X",
+              "为基层学校、社区及教育行政部门提供优化预警联动、资源整合与长效保障机",
+              "制的具体建议，助力区域未成年人心理健康防护网的织牢织密。",
+              "（三）国内外研究现状",
+              "综合已有研究可知，学界关于学生心理危机干预的探讨起步较早，但视角",
+              "与重心经历了明显的演变。国外研究多依托成熟的社区心理卫生服务体系，强",
+              "调驻校社工、临床心理学家与家庭的深度绑定，注重危机干预程序的标准化和",
+              "法律责任的清晰界定。国内研究早期则高度集中于高校或中学阶段，侧重于校",
+              "园心理危机干预体系的模块化建设，如“班级—院系—学校”三级网络构建。",
+              "随着基础教育心理健康问题的凸显，近年的研究逐渐向小学阶段延伸，并"
+            ]
+          },
+          {
+            "page_number": 6,
+            "line_count": 24,
+            "text_length": 687,
+            "lines": [
+              "3X",
+              "过程收集质性资料。在实地调研中，辅以对学校管理者、一线教师、社区工作",
+              "者及家长的半结构化访谈，同时向相关群体发放问卷以获取具有支撑性的量化",
+              "数据，确保研究结论的客观性与可靠性。",
+              "二、相关概念与理论基础",
+              "为避免后文讨论失焦，本章先对小学生心理危机、家校社协同等概念作出",
+              "界定，并说明本文分析所依据的理论基础和研究框架。",
+              "（一）核心概念界定",
+              "小学生心理危机，是指处于童年期晚期阶段的儿童，在遭遇个人能力与资",
+              "源难以克服的突发性生活事件、持续性心理压力或重大家庭变故时，所表现出"
+            ]
+          },
+          {
+            "page_number": 7,
+            "line_count": 25,
+            "text_length": 714,
+            "lines": [
+              "4X",
+              "环境的压力，以及家庭与学校这两个微观系统之间互动的断裂。因此，危机干",
+              "预不能仅对儿童个体进行矫治，必须修复和优化其所在的生态系统[5]。",
+              "协同治理理论则为干预机制的运行提供了方法论指导。该理论强调多元主",
+              "体在面对复杂公共问题时，通过制度化的安排与信任机制，实现资源的有效整",
+              "合与优势互补。将此理论引入心理危机干预，意味着学校不再是唯一的责任主",
+              "体，家庭也不应处于被动接受指导的地位，社区更不是局外人。三者需要围绕",
+              "危机预警、信息通报、转介治疗与康复支持，形成具有明确规则和互信基础的",
+              "治理共同体[6]。",
+              "（三）研究的分析框架与案例选取依据"
+            ]
+          },
+          {
+            "page_number": 8,
+            "line_count": 27,
+            "text_length": 789,
+            "lines": [
+              "5X",
+              "（一）桂林市七星区家校社协同参与小学生心理危机干预的实",
+              "践现状",
+              "结合实地调研发现，近年来桂林市七星区在构建小学生心理健康防护网络",
+              "方面进行了积极探索。在学校层面，辖区内绝大多数公办小学已按规定配备了",
+              "心理辅导室，并普遍设立了专兼职心理健康教师岗位，初步建立了每学期常态",
+              "化的心理测评与建档制度。在家庭层面，学校通过家长会、家长学校等形式，",
+              "定期推送心理健康教育常识，部分学校开通了针对家长的心理热线咨询服务。",
+              "在社区层面，依托新时代文明实践中心和街道社工站，部分社区开始尝试",
+              "将儿童心理关爱纳入网格化管理，利用寒暑假开展儿童心理团辅或亲子沟通活"
+            ]
+          },
+          {
+            "page_number": 9,
+            "line_count": 25,
+            "text_length": 761,
+            "lines": [
+              "6X",
+              "（三）专业支持力量不足，危机识别与干预能力较弱",
+              "在心理危机干预的全链条中，“早发现”与“专业处置”是核心，但目前",
+              "七星区基层仍面临专业支持力量薄弱的困境。首先，一线班主任与学科教师作",
+              "为儿童在校表现的最直接观察者，普遍缺乏系统的临床心理学培训，难以准确",
+              "区分普通的行为偏差与严重的心理危机前兆，导致漏报或误判现象时有发生",
+              "[9]。其次，辖区内部分小学虽配有心理教师，但大多兼任其他行政或教学工作，",
+              "面临师生比过高、精力分散的问题，面对深度心理创伤或重度抑郁等危机个案",
+              "时，显得力不从心。",
+              "再者，社区社工及网格员在儿童心理危机干预领域的专业化程度亦有待提"
+            ]
+          },
+          {
+            "page_number": 10,
+            "line_count": 25,
+            "text_length": 736,
+            "lines": [
+              "7X",
+              "四、对策建议",
+              "前文已经呈现七星区家校社协同干预中的主要短板，本章据此从职责划分、",
+              "队伍建设、跟踪评估和制度保障四个方面提出改进思路。",
+              "（一）明晰协同主体职责，健全家校社联动运行机制",
+              "打破目前协同干预中的职责推诿与机制阻滞，首要前提是厘清家校社三方",
+              "的角色定位与责任边界。地方教育行政部门应联合民政、卫健、街道办等相关",
+              "机构，出台具有区域针对性的小学生心理危机干预操作指南，明确“家庭是第",
+              "一防线、学校是枢纽平台、社区是支持依托”的功能划分[2]。在机制建设上，",
+              "应在街道或区级层面建立由教育部门牵头、多部门联动的“未成年人心理健康"
+            ]
+          },
+          {
+            "page_number": 11,
+            "line_count": 26,
+            "text_length": 766,
+            "lines": [
+              "8X",
+              "针对家庭层面，学校与社区应联合办好“家长学校”，摒弃单一的说教模式，",
+              "通过工作坊、心理沙龙等体验式活动，向家长普及儿童心理发展规律及危机求",
+              "助路径，提升家庭作为避风港的功能[12]。",
+              "（三）完善跟踪评估体系，强化心理危机干预资源保障",
+              "心理危机干预必须打通“预警—干预—康复—跟踪”的闭环。针对有过心",
+              "理危机记录或处于复学阶段的小学生，家校社应联合制定个性化的跟踪支持计",
+              "划。学校心理辅导室应建立持续追踪档案，班主任密切观察其在校情绪与人际",
+              "交往状态，实施弹性学业要求，避免施加额外压力。社区社工或心理志愿者应",
+              "定期入户探访，评估家庭养育环境的改善情况，为家长提供持续的压力疏导与"
+            ]
+          },
+          {
+            "page_number": 12,
+            "line_count": 24,
+            "text_length": 639,
+            "lines": [
+              "9X",
+              "作，从而为小学生的心理健康成长提供坚实而持久的制度屏障[2]。",
+              "五、结论与展望",
+              "在前述分析基础上，本文对研究结论进行归纳，并对样本范围、资料获取",
+              "和后续研究方向作出说明。",
+              "（一）研究结论",
+              "基础教育阶段是儿童心理健康防线的关键期。本研究基于对桂林市七星区",
+              "小学生心理危机干预实践的个案考察得出，当前基层针对小学生心理危机的干",
+              "预正经历由学校单一主导向家校社多元协同的转型。然而，由于协同机制的内",
+              "生动力不足与制度规范不善，实践中普遍存在边界模糊、专业匮乏、衔接断裂"
+            ]
+          },
+          {
+            "page_number": 13,
+            "line_count": 4,
+            "text_length": 86,
+            "lines": [
+              "10X",
+              "县域的比较研究；同时，可采用更为长期的纵向追踪设计，以精准评估家校社",
+              "协同干预机制长效运行的实际成效，持续深化中国语境下未成年人心理健康协",
+              "同治理的理论与实践探索。"
+            ]
+          },
+          {
+            "page_number": 14,
+            "line_count": 25,
+            "text_length": 828,
+            "lines": [
+              "11X",
+              "参考文献",
+              "[1] 教育部等十七部门. 关于印发《全面加强和改进新时代学生心理健康工作专",
+              "项行动计划（2023—2025 年）》的通知[Z]. 北京: 教育部, 2023.",
+              "[2] 姚建龙. 协同共治：未成年人心理健康问题治理的路径依赖[J]. 中国青年社",
+              "会科学, 2021, 40(03): 33-40.",
+              "[3] 杨桂红. 县域基础教育家校社协同育人的挑战与对策研究[J]. 基础教育论坛,",
+              "2023(15): 9-11.",
+              "[4] 边玉芳, 田一, 王锃. 家校社协同视域下中小学生心理危机预防的系统构建",
+              "[J]. 中国特殊教育, 2023(02): 76-82."
+            ]
+          }
+        ],
+        "render_backend": "libreoffice",
+        "timed_out_stage": "",
+        "phase_timings": {
+          "soffice_convert_sec": 3.536,
+          "render_validation_sec": 4.967
+        },
+        "pdf_export_succeeded": true,
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\麽\\2445001250550_麽_Сѧ_УЭͬӽСѧΣԤʵ߼о_ڹĸ_ո_v11.docx as a Writer document -> C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_li8g33b0\\2445001250550_麽_Сѧ_УЭͬӽСѧΣԤʵ߼о_ڹĸ_ո_v11.pdf using filter : writer_pdf_Export\n",
+        "export_stderr": "Could not find platform independent libraries <prefix>\n",
+        "output_pdf_path": "C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_li8g33b0\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v11.pdf",
+        "full_render_regression_confirmed": false
+      }
+    },
+    {
+      "name": "header_image_present",
+      "status": "PASS",
+      "details": "页眉图片校验通过。",
+      "payload": {
+        "header_drawing_count": 0,
+        "required": false
+      }
+    },
+    {
+      "name": "appendix_new_page",
+      "status": "PASS",
+      "details": "未提供附录标题，跳过附录另起页校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "revision_verification_nonempty",
+      "status": "PASS",
+      "details": "验收检查项已实际执行。",
+      "payload": {
+        "check_count": 36
+      }
+    }
+  ],
+  "parsed_summary": {
+    "paragraph_count": 104,
+    "nonempty_paragraph_count": 101,
+    "heading_count": 24,
+    "table_count": 1,
+    "page_count": 13,
+    "page_break_count": 2,
+    "section_count": 3,
+    "toc_field_count": 0,
+    "static_toc_mode": true,
+    "static_toc_entry_count": 23,
+    "page_number_field_count": 4,
+    "page_number_start_values": [
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": true
+  }
+}

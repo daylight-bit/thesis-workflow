@@ -1,0 +1,93 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\潮州智联大厦空调工程设计_导师审阅精修版.docx",
+  "added_ref5": {
+    "i": 105,
+    "old": "根据文献[7]，因为外墙的衰减系数β为0.68，所以可得，建筑外墙、架空楼板或屋面传热形成计算时刻冷负荷Qτ（W）按照公式（2-1）计算：",
+    "new": "根据文献[5][7]，因为外墙的衰减系数β为0.68，所以可得，建筑外墙、架空楼板或屋面传热形成计算时刻冷负荷Qτ（W）按照公式（2-1）计算："
+  },
+  "counts": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 169,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 0,
+    "等线": 0
+  },
+  "body_cited_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "reference_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "missing_reference_numbers": [],
+  "uncited_reference_numbers": [],
+  "bad_superscript_count": 0,
+  "bad_place_count": 0,
+  "caption_not_center_count": 0,
+  "weird_count": 0,
+  "fonts_top": [
+    [
+      "Times New Roman",
+      13291
+    ],
+    [
+      "宋体",
+      11916
+    ],
+    [
+      "Cambria Math",
+      4595
+    ],
+    [
+      "黑体",
+      759
+    ],
+    [
+      "楷体",
+      516
+    ]
+  ],
+  "samples": {
+    "bad_sup": [],
+    "bad_place": [],
+    "capbad": [],
+    "weird": []
+  }
+}

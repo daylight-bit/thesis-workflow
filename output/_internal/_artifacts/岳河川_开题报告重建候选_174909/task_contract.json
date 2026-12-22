@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "document_type": "proposal",
+  "created_at": "2026-08-01T17:49:07+08:00",
+  "identity": {
+    "student_id": "2545001202074",
+    "student_name": "岳河川",
+    "major": "行政管理",
+    "branch_school": "贵港开放大学",
+    "learning_center": "桂平市学习中心",
+    "teacher_name": "李岸",
+    "teacher_title": "讲师",
+    "thesis_title": "乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例"
+  },
+  "identity_sources": {
+    "student_id": "chat_or_task_input",
+    "student_name": "chat_or_task_input",
+    "major": "chat_or_task_input",
+    "thesis_title": "chat_or_task_input",
+    "branch_school": "school_major_profile",
+    "learning_center": "school_major_profile",
+    "teacher_name": "student_assignment",
+    "teacher_title": "teacher_profile:李岸",
+    "proposal_header_prefix": "school_major_profile"
+  },
+  "approvals": {
+    "topic_confirmed": true,
+    "outline_confirmed": true,
+    "approval_note": "题目和大纲已在当前聊天中由用户明确确认。"
+  },
+  "official_baseline": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guangxi_open_university_proposal_official_baseline.docx",
+    "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08"
+  },
+  "school_profile": "guokai_default",
+  "rule_priority": [
+    "official_school_rules",
+    "current_user_requirements",
+    "teacher_closed_rules",
+    "approved_exemplar_dimensions",
+    "project_defaults"
+  ],
+  "approved_exemplars": [
+    {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\2545001202073_腾德飞_行政管理_乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例（开题报告).docx",
+      "sha256": "373aacf5dff490703c4b21c9a71131dfdf32387754753fa582fb09711b095f32",
+      "allowed_dimensions": [
+        "top_heading_positioning",
+        "identity_text_arrangement",
+        "identity_table_structure",
+        "table_widths",
+        "page_margins",
+        "fonts",
+        "font_sizes",
+        "alignment",
+        "content_table_transition"
+      ]
+    },
+    {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\2545001202074_岳河川_行政管理_乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例（开题报告).docx",
+      "sha256": "69abfab3ba2fb44c197b35b2420d8b1089948f5d4609f91b7297efc8963eaab2",
+      "allowed_dimensions": [
+        "top_heading_positioning",
+        "identity_text_arrangement",
+        "identity_table_structure",
+        "table_widths",
+        "page_margins",
+        "fonts",
+        "font_sizes",
+        "alignment",
+        "content_table_transition"
+      ]
+    }
+  ],
+  "teacher_requirements": [],
+  "material_manifest_digest": "33d5ac40e2ac0e9fe5490e7d474f5055e84fb8e84e904ffbfc231bb7cbf7d1f1",
+  "quality_gates": {
+    "identity_complete": true,
+    "task_contract_required": true,
+    "wps_render_required": true,
+    "libreoffice_cross_check_required": true,
+    "user_issues_must_be_closed": true,
+    "reference_facts_must_be_verifiable": true
+  },
+  "release_state": {
+    "proposal": "待老师确认",
+    "thesis": "未放行"
+  },
+  "ready_for_formal_build": true,
+  "contract_hash": "4bf186f0b306e7e58c57b48e369ad6982d54e362e3187ed9efee7fa535de90c9"
+}

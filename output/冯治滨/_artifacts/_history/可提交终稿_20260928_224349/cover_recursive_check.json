@@ -1,0 +1,35 @@
+{
+  "cover_expected_texts_present": true,
+  "cover_title_font": {
+    "font": "宋体",
+    "size_pt": 12.0,
+    "bold": false
+  },
+  "cover_fields": {
+    "农村老年助餐服务存在的问题及对策研究——以桂平市寻旺乡南津村为例": {
+      "font": "宋体",
+      "size_pt": 12.0,
+      "bold": false
+    },
+    "冯治滨": {
+      "font": "宋体",
+      "size_pt": 12.0,
+      "bold": null
+    },
+    "2445001200636": {
+      "font": "宋体",
+      "size_pt": 12.0,
+      "bold": null
+    },
+    "行政管理": {
+      "font": "宋体",
+      "size_pt": 12.0,
+      "bold": null
+    },
+    "唐玉英": {
+      "font": "宋体",
+      "size_pt": 12.0,
+      "bold": null
+    }
+  }
+}

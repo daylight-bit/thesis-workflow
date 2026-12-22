@@ -1,0 +1,405 @@
+{
+  "started_at": "2026-04-23T20:20:20",
+  "finished_at": "2026-04-23T20:32:08",
+  "elapsed_sec": 708.039,
+  "overall_timeout_sec": 1800,
+  "render_env": {
+    "libreoffice": true,
+    "win32com": true,
+    "soffice": "E:\\Codex\\tools\\LibreOffice\\program\\soffice.exe"
+  },
+  "timing_probe": {
+    "word_fields": {
+      "available": true,
+      "success": false,
+      "backend": "word_com",
+      "message": "Word ֶθʧܣcom_error: (-2146959355, 'ʧ', None, None)",
+      "elapsed_sec": 4.54,
+      "timed_out_stage": "",
+      "phase_timings": {
+        "word_fields_update_sec": 4.54
+      },
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "returncode": 0
+    },
+    "render_validation": {
+      "available": true,
+      "passed": true,
+      "message": "未检测到空白编号页。",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 1,
+          "text_length": 12,
+          "lines": [
+            "长时回归 warm-up"
+          ]
+        }
+      ],
+      "render_backend": "libreoffice",
+      "timed_out_stage": "",
+      "phase_timings": {
+        "soffice_convert_sec": 9.363,
+        "render_validation_sec": 10.568
+      },
+      "pdf_export_succeeded": true,
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "export_stdout": "convert C:\\Users\\28127\\AppData\\Local\\Temp\\long_regression_probe_hifq3psy\\warmup.docx as a Writer document -> C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_gwh2__su\\warmup.pdf using filter : writer_pdf_Export\n",
+      "export_stderr": "Could not find platform independent libraries <prefix>\n",
+      "output_pdf_path": "C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_gwh2__su\\warmup.pdf",
+      "full_render_regression_confirmed": false
+    }
+  },
+  "suites": [
+    {
+      "suite_name": "test_rebuild_artifacts.py",
+      "status": "passed",
+      "start_time": "2026-04-23T20:20:37",
+      "end_time": "2026-04-23T20:21:34",
+      "elapsed_sec": 56.518,
+      "exit_code": 0,
+      "stdout_log_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\workflow_states\\long_regression_logs\\test_rebuild_artifacts.py.stdout.log",
+      "stderr_log_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\workflow_states\\long_regression_logs\\test_rebuild_artifacts.py.stderr.log",
+      "timing_probe": {
+        "word_fields": {
+          "available": true,
+          "success": false,
+          "backend": "word_com",
+          "message": "Word ֶθʧܣcom_error: (-2146959355, 'ʧ', None, None)",
+          "elapsed_sec": 4.54,
+          "timed_out_stage": "",
+          "phase_timings": {
+            "word_fields_update_sec": 4.54
+          },
+          "cleanup": {
+            "before_count": 0,
+            "after_count": 0,
+            "new_process_count": 0,
+            "new_processes": [],
+            "terminated_pids": [],
+            "failed_pids": [],
+            "clean": true
+          },
+          "returncode": 0
+        },
+        "render_validation": {
+          "available": true,
+          "passed": true,
+          "message": "未检测到空白编号页。",
+          "page_metrics": [
+            {
+              "page_number": 1,
+              "line_count": 1,
+              "text_length": 12,
+              "lines": [
+                "长时回归 warm-up"
+              ]
+            }
+          ],
+          "render_backend": "libreoffice",
+          "timed_out_stage": "",
+          "phase_timings": {
+            "soffice_convert_sec": 9.363,
+            "render_validation_sec": 10.568
+          },
+          "pdf_export_succeeded": true,
+          "cleanup": {
+            "before_count": 0,
+            "after_count": 0,
+            "new_process_count": 0,
+            "new_processes": [],
+            "terminated_pids": [],
+            "failed_pids": [],
+            "clean": true
+          },
+          "export_stdout": "convert C:\\Users\\28127\\AppData\\Local\\Temp\\long_regression_probe_hifq3psy\\warmup.docx as a Writer document -> C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_gwh2__su\\warmup.pdf using filter : writer_pdf_Export\n",
+          "export_stderr": "Could not find platform independent libraries <prefix>\n",
+          "output_pdf_path": "C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_gwh2__su\\warmup.pdf",
+          "full_render_regression_confirmed": false
+        }
+      },
+      "render_env": {
+        "libreoffice": true,
+        "win32com": true,
+        "soffice": "E:\\Codex\\tools\\LibreOffice\\program\\soffice.exe"
+      },
+      "timeout_sec": 240,
+      "office_cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      }
+    },
+    {
+      "suite_name": "test_rule_pack_final_build.py",
+      "status": "passed",
+      "start_time": "2026-04-23T20:21:34",
+      "end_time": "2026-04-23T20:22:51",
+      "elapsed_sec": 77.606,
+      "exit_code": 0,
+      "stdout_log_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\workflow_states\\long_regression_logs\\test_rule_pack_final_build.py.stdout.log",
+      "stderr_log_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\workflow_states\\long_regression_logs\\test_rule_pack_final_build.py.stderr.log",
+      "timing_probe": {
+        "word_fields": {
+          "available": true,
+          "success": false,
+          "backend": "word_com",
+          "message": "Word ֶθʧܣcom_error: (-2146959355, 'ʧ', None, None)",
+          "elapsed_sec": 4.54,
+          "timed_out_stage": "",
+          "phase_timings": {
+            "word_fields_update_sec": 4.54
+          },
+          "cleanup": {
+            "before_count": 0,
+            "after_count": 0,
+            "new_process_count": 0,
+            "new_processes": [],
+            "terminated_pids": [],
+            "failed_pids": [],
+            "clean": true
+          },
+          "returncode": 0
+        },
+        "render_validation": {
+          "available": true,
+          "passed": true,
+          "message": "未检测到空白编号页。",
+          "page_metrics": [
+            {
+              "page_number": 1,
+              "line_count": 1,
+              "text_length": 12,
+              "lines": [
+                "长时回归 warm-up"
+              ]
+            }
+          ],
+          "render_backend": "libreoffice",
+          "timed_out_stage": "",
+          "phase_timings": {
+            "soffice_convert_sec": 9.363,
+            "render_validation_sec": 10.568
+          },
+          "pdf_export_succeeded": true,
+          "cleanup": {
+            "before_count": 0,
+            "after_count": 0,
+            "new_process_count": 0,
+            "new_processes": [],
+            "terminated_pids": [],
+            "failed_pids": [],
+            "clean": true
+          },
+          "export_stdout": "convert C:\\Users\\28127\\AppData\\Local\\Temp\\long_regression_probe_hifq3psy\\warmup.docx as a Writer document -> C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_gwh2__su\\warmup.pdf using filter : writer_pdf_Export\n",
+          "export_stderr": "Could not find platform independent libraries <prefix>\n",
+          "output_pdf_path": "C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_gwh2__su\\warmup.pdf",
+          "full_render_regression_confirmed": false
+        }
+      },
+      "render_env": {
+        "libreoffice": true,
+        "win32com": true,
+        "soffice": "E:\\Codex\\tools\\LibreOffice\\program\\soffice.exe"
+      },
+      "timeout_sec": 360,
+      "office_cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      }
+    },
+    {
+      "suite_name": "test_document_pipeline_contract.py",
+      "status": "passed",
+      "start_time": "2026-04-23T20:22:51",
+      "end_time": "2026-04-23T20:24:44",
+      "elapsed_sec": 112.534,
+      "exit_code": 0,
+      "stdout_log_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\workflow_states\\long_regression_logs\\test_document_pipeline_contract.py.stdout.log",
+      "stderr_log_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\workflow_states\\long_regression_logs\\test_document_pipeline_contract.py.stderr.log",
+      "timing_probe": {
+        "word_fields": {
+          "available": true,
+          "success": false,
+          "backend": "word_com",
+          "message": "Word ֶθʧܣcom_error: (-2146959355, 'ʧ', None, None)",
+          "elapsed_sec": 4.54,
+          "timed_out_stage": "",
+          "phase_timings": {
+            "word_fields_update_sec": 4.54
+          },
+          "cleanup": {
+            "before_count": 0,
+            "after_count": 0,
+            "new_process_count": 0,
+            "new_processes": [],
+            "terminated_pids": [],
+            "failed_pids": [],
+            "clean": true
+          },
+          "returncode": 0
+        },
+        "render_validation": {
+          "available": true,
+          "passed": true,
+          "message": "未检测到空白编号页。",
+          "page_metrics": [
+            {
+              "page_number": 1,
+              "line_count": 1,
+              "text_length": 12,
+              "lines": [
+                "长时回归 warm-up"
+              ]
+            }
+          ],
+          "render_backend": "libreoffice",
+          "timed_out_stage": "",
+          "phase_timings": {
+            "soffice_convert_sec": 9.363,
+            "render_validation_sec": 10.568
+          },
+          "pdf_export_succeeded": true,
+          "cleanup": {
+            "before_count": 0,
+            "after_count": 0,
+            "new_process_count": 0,
+            "new_processes": [],
+            "terminated_pids": [],
+            "failed_pids": [],
+            "clean": true
+          },
+          "export_stdout": "convert C:\\Users\\28127\\AppData\\Local\\Temp\\long_regression_probe_hifq3psy\\warmup.docx as a Writer document -> C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_gwh2__su\\warmup.pdf using filter : writer_pdf_Export\n",
+          "export_stderr": "Could not find platform independent libraries <prefix>\n",
+          "output_pdf_path": "C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_gwh2__su\\warmup.pdf",
+          "full_render_regression_confirmed": false
+        }
+      },
+      "render_env": {
+        "libreoffice": true,
+        "win32com": true,
+        "soffice": "E:\\Codex\\tools\\LibreOffice\\program\\soffice.exe"
+      },
+      "timeout_sec": 420,
+      "office_cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      }
+    },
+    {
+      "suite_name": "test_word_modifier_revision_behaviors.py",
+      "status": "passed",
+      "start_time": "2026-04-23T20:24:44",
+      "end_time": "2026-04-23T20:32:08",
+      "elapsed_sec": 444.75,
+      "exit_code": 0,
+      "stdout_log_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\workflow_states\\long_regression_logs\\test_word_modifier_revision_behaviors.py.stdout.log",
+      "stderr_log_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\workflow_states\\long_regression_logs\\test_word_modifier_revision_behaviors.py.stderr.log",
+      "timing_probe": {
+        "word_fields": {
+          "available": true,
+          "success": false,
+          "backend": "word_com",
+          "message": "Word ֶθʧܣcom_error: (-2146959355, 'ʧ', None, None)",
+          "elapsed_sec": 4.54,
+          "timed_out_stage": "",
+          "phase_timings": {
+            "word_fields_update_sec": 4.54
+          },
+          "cleanup": {
+            "before_count": 0,
+            "after_count": 0,
+            "new_process_count": 0,
+            "new_processes": [],
+            "terminated_pids": [],
+            "failed_pids": [],
+            "clean": true
+          },
+          "returncode": 0
+        },
+        "render_validation": {
+          "available": true,
+          "passed": true,
+          "message": "未检测到空白编号页。",
+          "page_metrics": [
+            {
+              "page_number": 1,
+              "line_count": 1,
+              "text_length": 12,
+              "lines": [
+                "长时回归 warm-up"
+              ]
+            }
+          ],
+          "render_backend": "libreoffice",
+          "timed_out_stage": "",
+          "phase_timings": {
+            "soffice_convert_sec": 9.363,
+            "render_validation_sec": 10.568
+          },
+          "pdf_export_succeeded": true,
+          "cleanup": {
+            "before_count": 0,
+            "after_count": 0,
+            "new_process_count": 0,
+            "new_processes": [],
+            "terminated_pids": [],
+            "failed_pids": [],
+            "clean": true
+          },
+          "export_stdout": "convert C:\\Users\\28127\\AppData\\Local\\Temp\\long_regression_probe_hifq3psy\\warmup.docx as a Writer document -> C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_gwh2__su\\warmup.pdf using filter : writer_pdf_Export\n",
+          "export_stderr": "Could not find platform independent libraries <prefix>\n",
+          "output_pdf_path": "C:\\Users\\28127\\AppData\\Local\\Temp\\render_validate_gwh2__su\\warmup.pdf",
+          "full_render_regression_confirmed": false
+        }
+      },
+      "render_env": {
+        "libreoffice": true,
+        "win32com": true,
+        "soffice": "E:\\Codex\\tools\\LibreOffice\\program\\soffice.exe"
+      },
+      "timeout_sec": 900,
+      "office_cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      }
+    }
+  ],
+  "full_render_regression_confirmed": true,
+  "overall_status": "passed"
+}

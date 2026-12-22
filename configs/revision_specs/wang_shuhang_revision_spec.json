@@ -1,0 +1,168 @@
+{
+  "school_profile": "guokai_default",
+  "revision_type": "advisor_feedback",
+  "writing_spec_docx": "F:\\xwechat_files\\wxid_4l2l13085fgc22_96f6\\msg\\file\\2026-04\\附件4：国家开放大学非学位毕业论文（设计）写作规范.docx",
+  "revision_instructions": [
+    "按国家开放大学非学位论文格式统一封面、目录、页码、正文首行缩进、标题和参考文献页排版。",
+    "正文引用统一为具体位置单次右上角上标，参考文献按正文首次出现顺序编号。",
+    "王书航论文的引用标注按《国家开放大学非学位毕业论文（设计）写作规范》细化到具体判断句，避免引用支撑不准确或覆盖不全面。"
+  ],
+  "advisor_feedback_items": [
+    {
+      "id": "F01",
+      "category": "citation",
+      "instruction": "正文具体判断句必须在对应位置标注单次右上角引用，参考文献编号应与正文使用情况一致。",
+      "target": "正文引用与参考文献",
+      "expected_evidence": [
+        "明确提出要构建学校、家庭、社会“三位一体”的学生心理健康支持体系",
+        "建立标准化的问题上报、会商研判与转介流程",
+        "才能切实提升小学生心理危机的预警准确率与干预有效性"
+      ],
+      "required_document_checks": [
+        "body_citation_superscript_compliant"
+      ]
+    }
+  ],
+  "citation_edits": [
+    {
+      "paragraph_index": 32,
+      "citations": "[1]",
+      "anchor_text": "明确提出要构建学校、家庭、社会“三位一体”的学生心理健康支持体系"
+    },
+    {
+      "paragraph_index": 39,
+      "citations": "[2]",
+      "anchor_text": "指出了信息壁垒、责任边界不清与专业资源错配是当前协同育人的主要障碍"
+    },
+    {
+      "paragraph_index": 47,
+      "citations": "[8]",
+      "anchor_text": "其心理危机往往不以内在的深度抑郁或哲理性反思为主要特征，而是更多地外化为躯体症状、行为异常及学业成绩的骤降"
+    },
+    {
+      "paragraph_index": 48,
+      "citations": "[4]",
+      "anchor_text": "实现对儿童心理风险的早期筛查、联合研判、精准干预与长效陪伴"
+    },
+    {
+      "paragraph_index": 50,
+      "citations": "[3]",
+      "anchor_text": "危机干预不能仅对儿童个体进行矫治，必须修复和优化其所在的生态系统"
+    },
+    {
+      "paragraph_index": 51,
+      "citations": "[5]",
+      "anchor_text": "形成具有明确规则和互信基础的治理共同体"
+    },
+    {
+      "paragraph_index": 59,
+      "citations": "[10]",
+      "anchor_text": "总体来看，家校社多方参与的初步框架已经搭建，干预意识较以往有显著提升"
+    },
+    {
+      "paragraph_index": 62,
+      "citations": "[9]",
+      "anchor_text": "导致联动机制流于形式"
+    },
+    {
+      "paragraph_index": 65,
+      "citations": "[11]",
+      "anchor_text": "家长普遍缺乏识别孩子求救信号的敏锐度，往往将躯体化症状误认为装病，错失了最佳干预时机"
+    },
+    {
+      "paragraph_index": 68,
+      "citations": "[7]",
+      "anchor_text": "导致许多处于危机边缘的小学生难以获得持续、免费或低成本的专业心理援助"
+    },
+    {
+      "paragraph_index": 61,
+      "citations": "[8]",
+      "anchor_text": "出现“学校全包全揽”或“家校相互推诿”的极端情况"
+    },
+    {
+      "paragraph_index": 62,
+      "citations": "[6]",
+      "anchor_text": "未能形成早期预警的合力"
+    },
+    {
+      "paragraph_index": 64,
+      "citations": "[9]",
+      "anchor_text": "导致漏报或误判现象时有发生"
+    },
+    {
+      "paragraph_index": 65,
+      "citations": "[10]",
+      "anchor_text": "缺乏专业的辅导技术与沟通策略"
+    },
+    {
+      "paragraph_index": 72,
+      "citations": "[2]",
+      "anchor_text": "明确“家庭是第一防线、学校是枢纽平台、社区是支持依托”的功能划分"
+    },
+    {
+      "paragraph_index": 73,
+      "citations": "[6]",
+      "anchor_text": "建立标准化的问题上报、会商研判与转介流程"
+    },
+    {
+      "paragraph_index": 75,
+      "citations": "[9]",
+      "anchor_text": "切实提升其对躯体化症状、非正常情绪表达的敏锐度与初步安抚能力"
+    },
+    {
+      "paragraph_index": 78,
+      "citations": "[12]",
+      "anchor_text": "为家长提供持续的压力疏导与育儿支持"
+    },
+    {
+      "paragraph_index": 81,
+      "citations": "[12]",
+      "anchor_text": "形成常态化的志愿服务与专业支持网络"
+    },
+    {
+      "paragraph_index": 73,
+      "citations": "[6]",
+      "anchor_text": "确保危机信号不脱节、干预行动有回音"
+    },
+    {
+      "paragraph_index": 76,
+      "citations": "[12]",
+      "anchor_text": "提升家庭作为避风港的功能"
+    },
+    {
+      "paragraph_index": 87,
+      "citations": "[4]",
+      "anchor_text": "才能切实提升小学生心理危机的预警准确率与干预有效性，避免危机升级，护航未成年人健康成长"
+    }
+  ],
+  "verify_cover_fields": [
+    "school_name",
+    "branch_school",
+    "college",
+    "learning_center",
+    "student_name",
+    "student_id",
+    "major",
+    "thesis_title",
+    "advisor"
+  ],
+  "require_citation_superscript": true,
+  "require_citation_alignment_report": true,
+  "require_reference_order_match": true,
+  "required_body_citation_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "require_all_references_cited_or_removed": true,
+  "forbid_question_marks_in_cover": true
+}

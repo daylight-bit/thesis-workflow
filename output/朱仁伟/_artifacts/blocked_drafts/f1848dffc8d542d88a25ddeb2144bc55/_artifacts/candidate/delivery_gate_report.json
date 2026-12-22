@@ -1,0 +1,601 @@
+{
+  "schema_version": 1,
+  "delivery_status": "blocked",
+  "formal_requested": false,
+  "identity_complete": true,
+  "task_contract": {
+    "passed": false,
+    "failures": [
+      "task_contract_not_ready",
+      "unresolved_quality_issues"
+    ],
+    "contract_hash": "91e7ba4be1cd8e49f8248dfcf8acc7a7238295f3cb12a3d3fc3169ca83ee42d3"
+  },
+  "task_package": {
+    "passed": true,
+    "failures": []
+  },
+  "structure_verification": {
+    "overall_result": "FAIL",
+    "source_sha256": "914b2d1b803d0dfc49319f2e8eac444e969e96b7b3f856fa7404bb8b22394e01",
+    "proposal_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\朱仁伟\\_artifacts\\blocked_drafts\\f1848dffc8d542d88a25ddeb2144bc55\\candidate.docx",
+    "official_template_fingerprint": {
+      "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+      "table_shape": [
+        7,
+        4
+      ],
+      "grid_spans": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "row_heights": [
+        [
+          "435",
+          null
+        ],
+        [
+          "469",
+          null
+        ],
+        [
+          "438",
+          null
+        ],
+        [
+          "438",
+          null
+        ],
+        [
+          "482",
+          null
+        ],
+        [
+          "8270",
+          null
+        ],
+        [
+          "11869",
+          null
+        ]
+      ],
+      "labels": [
+        "学号",
+        "指导教师姓名",
+        "论文(设计)题目",
+        "题目来源",
+        "是否来自学生的岗位实践"
+      ],
+      "page": [
+        914400,
+        914400,
+        1143000,
+        1143000,
+        540385,
+        629920
+      ],
+      "note": true,
+      "title": true
+    },
+    "checks": [
+      {
+        "name": "proposal_document_exists",
+        "status": "PASS",
+        "message": "开题报告 Word 存在。"
+      },
+      {
+        "name": "official_template_integrity",
+        "status": "PASS",
+        "message": "官方基线模板指纹必须未发生变化；变更后须重新核对并更新回归样本。"
+      },
+      {
+        "name": "proposal_table_shape",
+        "status": "PASS",
+        "message": "主表必须保持官方 7×4 结构。"
+      },
+      {
+        "name": "proposal_table_merge_fingerprint",
+        "status": "PASS",
+        "message": "主表合并单元格必须与官方基线一致。"
+      },
+      {
+        "name": "proposal_info_row_height_fingerprint",
+        "status": "PASS",
+        "message": "顶部五行须保持官方高度并采用 WPS 兼容的最小高度规则。"
+      },
+      {
+        "name": "proposal_content_rows_auto_height",
+        "status": "PASS",
+        "message": "两块内容大行必须使用自动高度，避免内容截断。"
+      },
+      {
+        "name": "proposal_rows_allow_page_split",
+        "status": "PASS",
+        "message": "表格行必须允许跨页，避免 WPS 留出大块空白。"
+      },
+      {
+        "name": "proposal_content_cells_no_manual_page_break",
+        "status": "PASS",
+        "message": "两块内容区不得插入手工分页符，避免 WPS 将整行推到下一页。"
+      },
+      {
+        "name": "proposal_content_cells_no_page_break_before",
+        "status": "PASS",
+        "message": "两块内容区不得设置段前分页，避免 WPS 产生大面积空白。"
+      },
+      {
+        "name": "proposal_page_fingerprint",
+        "status": "PASS",
+        "message": "页边距、页眉和页脚距离必须与官方模板一致。"
+      },
+      {
+        "name": "proposal_no_top_spacer_paragraph",
+        "status": "PASS",
+        "message": "顶部机构栏与主表之间不得残留空白占位段落。"
+      },
+      {
+        "name": "proposal_approved_sample_top_layout",
+        "status": "PASS",
+        "message": "顶部标题、机构栏、主表和附页提示的衔接必须与两份手工修正版一致。"
+      },
+      {
+        "name": "proposal_required_labels",
+        "status": "PASS",
+        "message": "官方字段和勾选提示必须保留。"
+      },
+      {
+        "name": "proposal_note_retained",
+        "status": "PASS",
+        "message": "必须保留“注：不够可另加附页。”"
+      },
+      {
+        "name": "proposal_main_cell_one_complete",
+        "status": "PASS",
+        "message": "背景、目的、意义和研究内容必须完整写入主表第一内容区。"
+      },
+      {
+        "name": "proposal_main_cell_two_complete",
+        "status": "PASS",
+        "message": "基本思路、研究方法、进度和论文框架必须完整写入主表第二内容区。"
+      },
+      {
+        "name": "proposal_no_summary_only_delivery",
+        "status": "PASS",
+        "message": "主表不得只写摘要或“见续页”后留下大面积空白。"
+      },
+      {
+        "name": "proposal_title_matches_metadata",
+        "status": "PASS",
+        "message": "开题题目必须与元数据一致。"
+      },
+      {
+        "name": "proposal_student_id_matches_metadata",
+        "status": "PASS",
+        "message": "student_id 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_student_name_matches_metadata",
+        "status": "PASS",
+        "message": "student_name 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_major_matches_metadata",
+        "status": "PASS",
+        "message": "major 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_branch_school_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 branch_school，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_learning_center_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 learning_center，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_teacher_name_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 teacher_name，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_teacher_title_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 teacher_title，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_identity_header_exact",
+        "status": "PASS",
+        "message": "顶部机构、学习中心和专业栏必须与当前身份档案完全一致。"
+      },
+      {
+        "name": "proposal_identity_formal_eligible",
+        "status": "PASS",
+        "message": "正式版身份解析必须完整且无冲突。"
+      },
+      {
+        "name": "proposal_identity_values_left_aligned",
+        "status": "PASS",
+        "message": "学号、姓名、指导教师和职称值必须在各自单元格内无缩进左对齐。"
+      },
+      {
+        "name": "proposal_task_contract_valid",
+        "status": "PASS",
+        "message": "正式版必须存在未被篡改且与 Word 身份字段一致的任务合同。"
+      },
+      {
+        "name": "proposal_topic_source_checked",
+        "status": "PASS",
+        "message": "题目来源必须且只能勾选一项。"
+      },
+      {
+        "name": "proposal_practice_checked",
+        "status": "PASS",
+        "message": "岗位实践必须且只能勾选一项。"
+      },
+      {
+        "name": "proposal_required_content_sections",
+        "status": "FAIL",
+        "message": "续页必须包含全部规定栏目。"
+      },
+      {
+        "name": "proposal_nursing_plan_language",
+        "status": "PASS",
+        "message": "护理学开题只能使用计划性、中性表述，不得预设调查结论："
+      },
+      {
+        "name": "proposal_nursing_no_intro_structure_heading",
+        "status": "PASS",
+        "message": "刘舒静老师要求护理学非学位开题报告不在绪论中单列“（四）论文结构安排”。"
+      },
+      {
+        "name": "proposal_background_three_paragraphs",
+        "status": "FAIL",
+        "message": "选题背景至少应有三个实质段落。"
+      },
+      {
+        "name": "proposal_four_real_methods",
+        "status": "FAIL",
+        "message": "必须列明四种实际采用的方法，不得虚写访谈或问卷。"
+      },
+      {
+        "name": "proposal_school_schedule_lock_required",
+        "status": "FAIL",
+        "message": "已有学校/导师进度证据时必须绑定锁定进度表，禁止回退为项目默认日期或重新推算日期。"
+      },
+      {
+        "name": "proposal_fixed_five_stage_schedule",
+        "status": "FAIL",
+        "message": "必须完整保留默认五阶段固定日期。"
+      },
+      {
+        "name": "proposal_outline_contains_headings_only",
+        "status": "PASS",
+        "message": "论文框架只能逐行列出与论文目录一致的一级、二级标题，不得加入章节说明或空泛套话。"
+      },
+      {
+        "name": "proposal_outline_matches_thesis",
+        "status": "PASS",
+        "message": "论文框架必须与对应论文目录逐章逐节一致。"
+      },
+      {
+        "name": "proposal_advisor_required_outline_headings",
+        "status": "PASS",
+        "message": "本次导师明确要求的章节必须完整进入论文框架。"
+      },
+      {
+        "name": "proposal_advisor_required_logic_chain",
+        "status": "PASS",
+        "message": "研究内容、基本思路和论文框架必须共同形成导师要求的完整逻辑链。"
+      },
+      {
+        "name": "proposal_no_example_location_leak",
+        "status": "PASS",
+        "message": "不得残留与当前学校档案不一致的历史机构值。"
+      },
+      {
+        "name": "proposal_no_placeholder",
+        "status": "PASS",
+        "message": "不得残留占位符。"
+      },
+      {
+        "name": "proposal_render_validation",
+        "status": "PASS",
+        "message": "必须完成实际 PDF 渲染且无空白页、溢出或遮挡。"
+      },
+      {
+        "name": "proposal_no_sparse_content_pages",
+        "status": "PASS",
+        "message": "实际渲染的每一页必须至少有三行可见内容，禁止只剩一两行文字和大面积空白。"
+      },
+      {
+        "name": "proposal_no_note_only_page",
+        "status": "PASS",
+        "message": "附页提示不得单独占用一整页。"
+      },
+      {
+        "name": "proposal_rendered_outline_complete",
+        "status": "PASS",
+        "message": "实际 PDF 必须完整显示论文框架的每一章、每一节。"
+      },
+      {
+        "name": "proposal_rendered_note_visible",
+        "status": "PASS",
+        "message": "实际 PDF 必须显示官方附页提示。"
+      }
+    ],
+    "warnings": [
+      "已确认题目超长，待老师确认"
+    ]
+  },
+  "dual_render": {
+    "schema_version": 1,
+    "passed": true,
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\朱仁伟\\_artifacts\\blocked_drafts\\f1848dffc8d542d88a25ddeb2144bc55\\candidate.docx",
+    "source_sha256": "914b2d1b803d0dfc49319f2e8eac444e969e96b7b3f856fa7404bb8b22394e01",
+    "toc_visual_alignment": {
+      "available": false,
+      "passed": true,
+      "pages": []
+    },
+    "wps": {
+      "available": true,
+      "success": true,
+      "backend": "wps_com",
+      "pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\朱仁伟\\_artifacts\\blocked_drafts\\f1848dffc8d542d88a25ddeb2144bc55\\_artifacts\\candidate\\wps_render.pdf",
+      "size_bytes": 134834,
+      "message": "WPS COM PDF export succeeded.",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 54,
+          "text_length": 1079,
+          "text": "广西开放大学\n本科毕业论文（设计）开题报告\n桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心专业：护理学\n学\n号\n2545001203253\n姓\n名\n朱仁伟\n指导教师姓名\n刘舒静\n职称\n讲师\n论文(设计)题目\n门诊高血压患者健康教育现状调查与对策——以某医院为例\n题目来源\nA．教师出题□\nB.学生自拟☑\n请在□处打“√”\n是否来自学生的\n岗位实践\nA．是□\nB.否☑\n1.论文选题目的和意义，论文研究的主要内容、基本思路和方法；\n论文选题的目的和意义\n选题背景：\n高血压需要长期管理，门诊健康教育承担着帮助患者理解疾病、规范用药和建\n立日常自我管理习惯的任务。患者除了解基本疾病知识外，还需要掌握家庭血压\n测量与记录、饮食和运动管理、复诊安排以及出现异常情况时的处理原则。门诊\n就诊时间有限，护理人员需要在有限沟通中把重点讲清楚，因此有必要了解患者\n实际接触到的教育内容、接受方式和后续需求。\n2.研究目的\n本研究拟以某医院门诊高血压患者为对象，通过匿名问卷了解其健康教育的接\n触渠道、内容覆盖、理解情况和进一步需求，并据调查资料归纳当前教育工作中\n需要改进的环节，分析可能原因，提出与门诊护理工作相衔接的改进建议。研究\n不预设调查结果，也不评价治疗效果。\n研究意义\n理论意义：理论意义：围绕门诊患者日常管理任务，将高血压健康教育分解为\n疾病认知、规范用药、家庭血压监测、生活方式指导、复诊管理和需求反馈等观\n察维度，为现状调查提供较清楚的分析框架。\n实践意义：实践意义：调查资料可帮助护理人员了解患者希望获得哪些信息、\n哪些指导需要进一步解释，为调整宣教重点、沟通方式和复诊提醒提供参考；具\n体建议将以实际回收问卷所支持的发现为依据。\n论文研究的主要内容、基本思路和方法\n研究内容\n（1）调查对象与范围：拟面向某医院门诊就诊的成年高血压患者开展调查。\n取得机构许可并完成知情告知后，采用方便抽样，计划回收约100 份有效问卷；\n该数字是调查目标，不代表已经完成的样本。研究不收集姓名、身份证号、联系\n方式等直接身份信息，不调用与研究无关的病历资料。\\n（2）调查内容：问卷拟\n设置约20 题，涵盖基本情况、健康教育渠道与接受频次、疾病知识和规范用药指\n导、家庭血压监测、饮食运动指导、复诊及异常情况处理、患者自评理解情况和\n后续教育需求。问卷以单选、多选和少量等级题为主，经指导教师审阅并小范围\n试填后调整表述。\\n（3）资料整理与分析：回收后核查问卷完整性和作答逻辑，\n排除明显漏答或相互矛盾的问卷；使用Excel 进行编码、录入和复核，按频数、",
+          "lines": [
+            "广西开放大学",
+            "本科毕业论文（设计）开题报告",
+            "桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心专业：护理学",
+            "学",
+            "号",
+            "2545001203253",
+            "姓",
+            "名",
+            "朱仁伟",
+            "指导教师姓名",
+            "刘舒静",
+            "职称"
+          ],
+          "image_count": 0
+        },
+        {
+          "page_number": 2,
+          "line_count": 44,
+          "text_length": 1066,
+          "text": "构成比及各题选项比例作描述性统计。调查结果用于描述样本中的教育经历与需\n求，不据此推断因果关系或治疗效果。\\n（4）问题与对策：依据实际数据归纳教\n育内容覆盖、患者理解、操作指导和复诊衔接方面需要改进的环节，再分析可能\n与门诊沟通时间、宣教材料组织和反馈流程有关的原因，提出逐项对应的护理建\n议。开题阶段不把待调查的问题写成既成结论。\n2.基本思路\n研究按照“查阅相关文献与规范—确定调查维度—编制并审阅问卷—取得许\n可后开展匿名调查—核查和统计资料—依据结果归纳问题及原因—提出改进建\n议”的顺序推进。首先梳理高血压门诊健康教育的主要内容，形成问卷初稿；经\n指导教师审阅和小范围试填后修改题目。正式调查前完成机构许可和知情告知，\n调查后进行完整性检查、数据录入复核和描述性统计。分析时区分规范要求与调\n查对象实际反馈，所有问题判断均以有效问卷资料为依据。\n3.研究方法\n（1）文献研究法：查阅高血压健康教育、门诊护理和患者自我管理相关研究及规\n范资料，提炼问卷观察维度，为问题分析提供依据。\\n（2）问卷调查法：在取得\n机构许可并完成知情告知后，面向符合条件的门诊高血压患者发放匿名问卷，了\n解健康教育接触情况、内容理解和服务需求；调查过程坚持自愿参与，不采集直\n接身份标识。\\n（3）描述性统计法：使用Excel 对有效问卷进行编码、复核和汇\n总，以频数、构成比和题项选择比例呈现调查情况。统计结果只用于描述本次样\n本，不外推为所有高血压患者的总体情况，也不作疗效或因果判断。\n三、论文工作进度安排\n（1）8 月上旬—8 月21 日：确定选题与研究范围，查阅资料，完成开题报告并根\n据指导意见修改。\n（2）8 月下旬—9 月22 日：完善问卷和调查方案；在取得机构许可后开展问卷调\n查，整理回收资料。\n（3）9 月下旬—10 月24 日：完成问卷筛查、数据录入复核和描述性统计，依据\n实际资料撰写论文初稿。\n（4）10 月下旬—12 月6 日：根据指导意见修改论文，核对数据、引用和格式，\n完成定稿及学校安排的评审、答辩相关材料。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n二、门诊高血压患者健康教育现状调查设计\n（一）调查对象与范围\n（二）调查内容与评价维度\n（三）问卷编制与资料收集\n（四）资料整理与质量控制\n三、某医院门诊高血压患者健康教育现状及问题\n（一）健康教育途径与接受情况\n（二）疾病认知与规范用药指导\n（三）家庭血压监测与生活方式指导\n（四）复诊管理与患者教育需求",
+          "lines": [
+            "构成比及各题选项比例作描述性统计。调查结果用于描述样本中的教育经历与需",
+            "求，不据此推断因果关系或治疗效果。\\n（4）问题与对策：依据实际数据归纳教",
+            "育内容覆盖、患者理解、操作指导和复诊衔接方面需要改进的环节，再分析可能",
+            "与门诊沟通时间、宣教材料组织和反馈流程有关的原因，提出逐项对应的护理建",
+            "议。开题阶段不把待调查的问题写成既成结论。",
+            "2.基本思路",
+            "研究按照“查阅相关文献与规范—确定调查维度—编制并审阅问卷—取得许",
+            "可后开展匿名调查—核查和统计资料—依据结果归纳问题及原因—提出改进建",
+            "议”的顺序推进。首先梳理高血压门诊健康教育的主要内容，形成问卷初稿；经",
+            "指导教师审阅和小范围试填后修改题目。正式调查前完成机构许可和知情告知，",
+            "调查后进行完整性检查、数据录入复核和描述性统计。分析时区分规范要求与调",
+            "查对象实际反馈，所有问题判断均以有效问卷资料为依据。"
+          ],
+          "image_count": 0
+        },
+        {
+          "page_number": 3,
+          "line_count": 12,
+          "text_length": 198,
+          "text": "（五）现状调查中需要改进的环节\n四、门诊高血压患者健康教育问题的原因分析\n（一）门诊宣教安排与患者需求匹配不足\n（二）沟通方式和个体化指导有待完善\n（三）教育反馈与复诊提醒衔接不够\n五、完善门诊高血压患者健康教育的对策\n（一）按患者管理任务优化分层宣教内容\n（二）改进沟通方式并强化重点指导\n（三）细化家庭血压监测和生活方式指导\n（四）完善宣教记录、反馈与复诊提醒\n六、结论\n注：不够可另加附页。",
+          "lines": [
+            "（五）现状调查中需要改进的环节",
+            "四、门诊高血压患者健康教育问题的原因分析",
+            "（一）门诊宣教安排与患者需求匹配不足",
+            "（二）沟通方式和个体化指导有待完善",
+            "（三）教育反馈与复诊提醒衔接不够",
+            "五、完善门诊高血压患者健康教育的对策",
+            "（一）按患者管理任务优化分层宣教内容",
+            "（二）改进沟通方式并强化重点指导",
+            "（三）细化家庭血压监测和生活方式指导",
+            "（四）完善宣教记录、反馈与复诊提醒",
+            "六、结论",
+            "注：不够可另加附页。"
+          ],
+          "image_count": 0
+        }
+      ],
+      "pdf_sha256": "7e0599068fe50018991f324c0e33f065127dc6dc7a750acbc93efbae710675e4"
+    },
+    "libreoffice": {
+      "available": true,
+      "passed": true,
+      "message": "未检测到空白编号页。",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 32,
+          "text_length": 559,
+          "lines": [
+            "广 西 开 放 大 学",
+            "本科毕业论文（设计）开题报告",
+            "桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心 专业：护理学",
+            "学　　号",
+            "2545001203253",
+            "姓   名",
+            "朱仁伟",
+            "指导教师姓名",
+            "刘舒静",
+            "职称"
+          ],
+          "text": "广 西 开 放 大 学\n本科毕业论文（设计）开题报告\n桂平开放大学、学习中心: 贵港开放大学、桂平市学习中心 专业：护理学\n学　　号\n2545001203253\n姓   名\n朱仁伟\n指导教师姓名\n刘舒静\n职称\n讲师\n论文(设计)题目\n门诊高血压患者健康教育现状调查与对策——以某医院为例\n题目来源\nA．教师出题 □     B.学生自拟 ☑\n请在□处打“√”\n是否来自学生的\n岗位实践\nA．是 □           B.否 ☑\n1.论文选题目的和意义，论文研究的主要内容、基本思路和方法；\n论文选题的目的和意义\n选题背景：\n高血压需要长期管理，门诊健康教育承担着帮助患者理解疾病、规范用药和\n建立日常自我管理习惯的任务。患者除了解基本疾病知识外，还需要掌握家庭血\n压测量与记录、饮食和运动管理、复诊安排以及出现异常情况时的处理原则。门\n诊就诊时间有限，护理人员需要在有限沟通中把重点讲清楚，因此有必要了解患\n者实际接触到的教育内容、接受方式和后续需求。\n2.研究目的\n本研究拟以某医院门诊高血压患者为对象，通过匿名问卷了解其健康教育的\n接触渠道、内容覆盖、理解情况和进一步需求，并据调查资料归纳当前教育工作\n中需要改进的环节，分析可能原因，提出与门诊护理工作相衔接的改进建议。研\n究不预设调查结果，也不评价治疗效果。",
+          "image_count": 0
+        },
+        {
+          "page_number": 2,
+          "line_count": 22,
+          "text_length": 688,
+          "lines": [
+            "研究意义",
+            "理论意义：理论意义：围绕门诊患者日常管理任务，将高血压健康教育分解",
+            "为疾病认知、规范用药、家庭血压监测、生活方式指导、复诊管理和需求反馈等",
+            "观察维度，为现状调查提供较清楚的分析框架。",
+            "实践意义：实践意义：调查资料可帮助护理人员了解患者希望获得哪些信",
+            "息、哪些指导需要进一步解释，为调整宣教重点、沟通方式和复诊提醒提供参",
+            "考；具体建议将以实际回收问卷所支持的发现为依据。",
+            "论文研究的主要内容、基本思路和方法",
+            "研究内容",
+            "（1）调查对象与范围：拟面向某医院门诊就诊的成年高血压患者开展调查。"
+          ],
+          "text": "研究意义\n理论意义：理论意义：围绕门诊患者日常管理任务，将高血压健康教育分解\n为疾病认知、规范用药、家庭血压监测、生活方式指导、复诊管理和需求反馈等\n观察维度，为现状调查提供较清楚的分析框架。\n实践意义：实践意义：调查资料可帮助护理人员了解患者希望获得哪些信\n息、哪些指导需要进一步解释，为调整宣教重点、沟通方式和复诊提醒提供参\n考；具体建议将以实际回收问卷所支持的发现为依据。\n论文研究的主要内容、基本思路和方法\n研究内容\n（1）调查对象与范围：拟面向某医院门诊就诊的成年高血压患者开展调查。\n取得机构许可并完成知情告知后，采用方便抽样，计划回收约100 份有效问卷；\n该数字是调查目标，不代表已经完成的样本。研究不收集姓名、身份证号、联系\n方式等直接身份信息，不调用与研究无关的病历资料。\\n（2）调查内容：问卷\n拟设置约20 题，涵盖基本情况、健康教育渠道与接受频次、疾病知识和规范用\n药指导、家庭血压监测、饮食运动指导、复诊及异常情况处理、患者自评理解情\n况和后续教育需求。问卷以单选、多选和少量等级题为主，经指导教师审阅并小\n范围试填后调整表述。\\n（3）资料整理与分析：回收后核查问卷完整性和作答\n逻辑，排除明显漏答或相互矛盾的问卷；使用Excel 进行编码、录入和复核，按\n频数、构成比及各题选项比例作描述性统计。调查结果用于描述样本中的教育经\n历与需求，不据此推断因果关系或治疗效果。\\n（4）问题与对策：依据实际数\n据归纳教育内容覆盖、患者理解、操作指导和复诊衔接方面需要改进的环节，再\n分析可能与门诊沟通时间、宣教材料组织和反馈流程有关的原因，提出逐项对应",
+          "image_count": 0
+        },
+        {
+          "page_number": 3,
+          "line_count": 22,
+          "text_length": 651,
+          "lines": [
+            "的护理建议。开题阶段不把待调查的问题写成既成结论。",
+            "2.基本思路",
+            "研究按照“查阅相关文献与规范—确定调查维度—编制并审阅问卷—取得许",
+            "可后开展匿名调查—核查和统计资料—依据结果归纳问题及原因—提出改进建",
+            "议”的顺序推进。首先梳理高血压门诊健康教育的主要内容，形成问卷初稿；经",
+            "指导教师审阅和小范围试填后修改题目。正式调查前完成机构许可和知情告知，",
+            "调查后进行完整性检查、数据录入复核和描述性统计。分析时区分规范要求与调",
+            "查对象实际反馈，所有问题判断均以有效问卷资料为依据。",
+            "3.研究方法",
+            "（1）文献研究法：查阅高血压健康教育、门诊护理和患者自我管理相关研究及"
+          ],
+          "text": "的护理建议。开题阶段不把待调查的问题写成既成结论。\n2.基本思路\n研究按照“查阅相关文献与规范—确定调查维度—编制并审阅问卷—取得许\n可后开展匿名调查—核查和统计资料—依据结果归纳问题及原因—提出改进建\n议”的顺序推进。首先梳理高血压门诊健康教育的主要内容，形成问卷初稿；经\n指导教师审阅和小范围试填后修改题目。正式调查前完成机构许可和知情告知，\n调查后进行完整性检查、数据录入复核和描述性统计。分析时区分规范要求与调\n查对象实际反馈，所有问题判断均以有效问卷资料为依据。\n3.研究方法\n（1）文献研究法：查阅高血压健康教育、门诊护理和患者自我管理相关研究及\n规范资料，提炼问卷观察维度，为问题分析提供依据。\\n（2）问卷调查法：在\n取得机构许可并完成知情告知后，面向符合条件的门诊高血压患者发放匿名问\n卷，了解健康教育接触情况、内容理解和服务需求；调查过程坚持自愿参与，不\n采集直接身份标识。\\n（3）描述性统计法：使用Excel 对有效问卷进行编码、\n复核和汇总，以频数、构成比和题项选择比例呈现调查情况。统计结果只用于描\n述本次样本，不外推为所有高血压患者的总体情况，也不作疗效或因果判断。\n三、论文工作进度安排\n（1）8 月上旬—8 月21 日：确定选题与研究范围，查阅资料，完成开题报告并根\n据指导意见修改。\n（2）8 月下旬—9 月22 日：完善问卷和调查方案；在取得机构许可后开展问卷调\n查，整理回收资料。\n（3）9 月下旬—10 月24 日：完成问卷筛查、数据录入复核和描述性统计，依据",
+          "image_count": 0
+        },
+        {
+          "page_number": 4,
+          "line_count": 22,
+          "text_length": 346,
+          "lines": [
+            "实际资料撰写论文初稿。",
+            "（4）10 月下旬—12 月6 日：根据指导意见修改论文，核对数据、引用和格式，",
+            "完成定稿及学校安排的评审、答辩相关材料。",
+            "四、论文框架",
+            "一、绪论",
+            "（一）研究背景与意义",
+            "（二）国内外研究现状",
+            "（三）研究内容与方法",
+            "二、门诊高血压患者健康教育现状调查设计",
+            "（一）调查对象与范围"
+          ],
+          "text": "实际资料撰写论文初稿。\n（4）10 月下旬—12 月6 日：根据指导意见修改论文，核对数据、引用和格式，\n完成定稿及学校安排的评审、答辩相关材料。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n二、门诊高血压患者健康教育现状调查设计\n（一）调查对象与范围\n（二）调查内容与评价维度\n（三）问卷编制与资料收集\n（四）资料整理与质量控制\n三、某医院门诊高血压患者健康教育现状及问题\n（一）健康教育途径与接受情况\n（二）疾病认知与规范用药指导\n（三）家庭血压监测与生活方式指导\n（四）复诊管理与患者教育需求\n（五）现状调查中需要改进的环节\n四、门诊高血压患者健康教育问题的原因分析\n（一）门诊宣教安排与患者需求匹配不足\n（二）沟通方式和个体化指导有待完善",
+          "image_count": 0
+        },
+        {
+          "page_number": 5,
+          "line_count": 8,
+          "text_length": 124,
+          "lines": [
+            "（三）教育反馈与复诊提醒衔接不够",
+            "五、完善门诊高血压患者健康教育的对策",
+            "（一）按患者管理任务优化分层宣教内容",
+            "（二）改进沟通方式并强化重点指导",
+            "（三）细化家庭血压监测和生活方式指导",
+            "（四）完善宣教记录、反馈与复诊提醒",
+            "六、结论",
+            "注：不够可另加附页。"
+          ],
+          "text": "（三）教育反馈与复诊提醒衔接不够\n五、完善门诊高血压患者健康教育的对策\n（一）按患者管理任务优化分层宣教内容\n（二）改进沟通方式并强化重点指导\n（三）细化家庭血压监测和生活方式指导\n（四）完善宣教记录、反馈与复诊提醒\n六、结论\n注：不够可另加附页。",
+          "image_count": 0
+        }
+      ],
+      "render_backend": "libreoffice",
+      "timed_out_stage": "",
+      "phase_timings": {
+        "soffice_convert_sec": 13.152,
+        "render_validation_sec": 13.861
+      },
+      "pdf_export_succeeded": true,
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\ΰ\\_artifacts\\blocked_drafts\\f1848dffc8d542d88a25ddeb2144bc55\\_artifacts\\candidate\\libreoffice_source.docx as a Writer document -> F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\ΰ\\_artifacts\\blocked_drafts\\f1848dffc8d542d88a25ddeb2144bc55\\_artifacts\\candidate\\libreoffice\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+      "export_stderr": "Could not find platform independent libraries <prefix>\n",
+      "output_pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\朱仁伟\\_artifacts\\blocked_drafts\\f1848dffc8d542d88a25ddeb2144bc55\\_artifacts\\candidate\\libreoffice\\libreoffice_source.pdf",
+      "full_render_regression_confirmed": false,
+      "pdf_sha256": "bef83b432cbba0fa64ad74d82feac2f2eda40f928e560ecb1687137134a95775"
+    },
+    "wps_page_count": 3,
+    "libreoffice_page_count": 5,
+    "pagination_difference_mode": {
+      "allow_known_table_pagination_difference": true,
+      "allow_compatible_pagination_difference": false
+    },
+    "failures": [],
+    "warnings": [
+      "wps_libreoffice_page_count_difference_over_one_known_table_pagination"
+    ]
+  },
+  "teacher_requirements": {
+    "passed": true,
+    "teacher_name": "刘舒静",
+    "applied_requirement_ids": [
+      "teacher_2cf26be5839bb5",
+      "teacher_8149cd983f8244",
+      "teacher_1061854e75ee6d",
+      "teacher_8a494d3de8c542",
+      "teacher_9e4def341a1573",
+      "teacher_c6b44bb58eca68",
+      "teacher_487cae6f17fced"
+    ],
+    "deferred_requirements": []
+  }
+}

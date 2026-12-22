@@ -1,0 +1,1958 @@
+{
+  "overall_result": "FAIL",
+  "check_count": 47,
+  "pass_count": 46,
+  "fail_count": 1,
+  "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\重建论文_已验收_v2.docx",
+  "include_summary_consistency": false,
+  "school_profile": "guokai_guangxi_administration_undergrad",
+  "layout_template": {
+    "layout_template_source": "guokaida_template.docx",
+    "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+    "layout_template_mode": "official_builder",
+    "runtime_template_name": "guokaida_template.docx",
+    "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+    "legacy_reference_sample_used": false,
+    "toc_delivery_mode": "static_sync",
+    "template_version": "official-v1",
+    "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+    "official_baseline_signature": {
+      "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "runtime_template_signature": {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "table_count": 1,
+      "section_count": 4,
+      "toc_field_count": 14,
+      "page_number_field_count": 5,
+      "has_reference_page_break_before_title": true,
+      "first_table_shape": [
+        1,
+        6
+      ],
+      "first_table_texts": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "cover_table_key_labels": [
+        "国家开放大学 / 本科毕业论文",
+        "题目"
+      ],
+      "front_matter_titles": [
+        "目录",
+        "摘要",
+        "参考文献"
+      ],
+      "front_matter_positions": {
+        "目录": 0,
+        "摘要": 18,
+        "参考文献": 34
+      },
+      "section_page_number_formats": [
+        "",
+        "lowerRoman",
+        "",
+        ""
+      ],
+      "section_page_number_starts": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "section_layouts": [
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.5,
+          "bottom_margin_cm": 2.0,
+          "left_margin_cm": 2.8,
+          "right_margin_cm": 2.0,
+          "header_distance_cm": 1.6,
+          "footer_distance_cm": 1.5
+        },
+        {
+          "top_margin_cm": 2.54,
+          "bottom_margin_cm": 2.54,
+          "left_margin_cm": 3.17,
+          "right_margin_cm": 3.17,
+          "header_distance_cm": 1.5,
+          "footer_distance_cm": 1.75
+        }
+      ],
+      "heading_titles": [
+        "目录",
+        "摘要",
+        "一、",
+        "（一）",
+        "二、",
+        "（一）",
+        "1.1 4级标题",
+        "参考文献"
+      ]
+    },
+    "official_template_baseline_check": true,
+    "official_template_baseline_mismatches": []
+  },
+  "checks": [
+    {
+      "name": "document_exists",
+      "status": "PASS",
+      "details": "文档存在，大小 32614 字节。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\重建论文_已验收_v2.docx",
+        "file_size_bytes": 32614,
+        "school_profile": "guokai_guangxi_administration_undergrad"
+      }
+    },
+    {
+      "name": "cover_fields",
+      "status": "PASS",
+      "details": "封面核心字段存在。",
+      "payload": {
+        "student_name": "腾德飞",
+        "thesis_title": "乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例"
+      }
+    },
+    {
+      "name": "cover_metadata_complete",
+      "status": "PASS",
+      "details": "封面元数据完整，所有必填字段均已落盘。",
+      "payload": {
+        "required_fields": {
+          "school_name": "学校",
+          "branch_school": "分校",
+          "college": "分部/学院（分校）",
+          "learning_center": "学习中心",
+          "student_name": "姓名",
+          "student_id": "学号",
+          "major": "专业",
+          "thesis_title": "题目",
+          "advisor": "指导老师"
+        },
+        "provided_fields": {
+          "school_name": "国家开放大学",
+          "branch_school": "国家开放大学广西分部",
+          "college": "国家开放大学广西分部",
+          "learning_center": "学习中心",
+          "student_name": "腾德飞",
+          "student_id": "2545001202073",
+          "major": "行政管理",
+          "thesis_title": "乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例",
+          "advisor": "指导教师",
+          "advisor_title": ""
+        },
+        "missing_labels": [],
+        "absent_in_document": []
+      }
+    },
+    {
+      "name": "layout_template_source_locked",
+      "status": "PASS",
+      "details": "模板真值来源已锁定为国开官方同构模板。",
+      "payload": {
+        "layout_template_source": "guokaida_template.docx",
+        "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+        "layout_template_mode": "official_builder",
+        "runtime_template_name": "guokaida_template.docx",
+        "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "legacy_reference_sample_used": false,
+        "toc_delivery_mode": "static_sync",
+        "template_version": "official-v1",
+        "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "official_baseline_signature": {
+          "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "runtime_template_signature": {
+          "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "official_template_baseline_check": true,
+        "official_template_baseline_mismatches": []
+      }
+    },
+    {
+      "name": "official_template_baseline_locked",
+      "status": "PASS",
+      "details": "国开官方样式基线已锁定，仓库镜像模板与外部官方文档结构一致。",
+      "payload": {
+        "layout_template_source": "guokaida_template.docx",
+        "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "layout_template_sha256": "bfb842547ebdee8b4095d165a3b17b46b9dde2c1bd41fbddf4e08a0999a207e7",
+        "layout_template_mode": "official_builder",
+        "runtime_template_name": "guokaida_template.docx",
+        "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "legacy_reference_sample_used": false,
+        "toc_delivery_mode": "static_sync",
+        "template_version": "official-v1",
+        "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "official_baseline_signature": {
+          "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "runtime_template_signature": {
+          "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+          "table_count": 1,
+          "section_count": 4,
+          "toc_field_count": 14,
+          "page_number_field_count": 5,
+          "has_reference_page_break_before_title": true,
+          "first_table_shape": [
+            1,
+            6
+          ],
+          "first_table_texts": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "cover_table_key_labels": [
+            "国家开放大学 / 本科毕业论文",
+            "题目"
+          ],
+          "front_matter_titles": [
+            "目录",
+            "摘要",
+            "参考文献"
+          ],
+          "front_matter_positions": {
+            "目录": 0,
+            "摘要": 18,
+            "参考文献": 34
+          },
+          "section_page_number_formats": [
+            "",
+            "lowerRoman",
+            "",
+            ""
+          ],
+          "section_page_number_starts": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.0,
+              "left_margin_cm": 2.8,
+              "right_margin_cm": 2.0,
+              "header_distance_cm": 1.6,
+              "footer_distance_cm": 1.5
+            },
+            {
+              "top_margin_cm": 2.54,
+              "bottom_margin_cm": 2.54,
+              "left_margin_cm": 3.17,
+              "right_margin_cm": 3.17,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 1.75
+            }
+          ],
+          "heading_titles": [
+            "目录",
+            "摘要",
+            "一、",
+            "（一）",
+            "二、",
+            "（一）",
+            "1.1 4级标题",
+            "参考文献"
+          ]
+        },
+        "official_template_baseline_check": true,
+        "official_template_baseline_mismatches": []
+      }
+    },
+    {
+      "name": "guet_format_baseline_locked",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电官方格式基线校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_cover_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电封面专项校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_cover_table_shape_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电封面表格结构校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_cover_skeleton_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电封面骨架校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_no_extra_cover_lines_before_abstract",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过摘要前冗余封面字段校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_front_matter_order_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电前置页顺序校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_abstract_pages_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电摘要页专项校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_toc_separate_from_body",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过目录正文分页专项校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_reference_font_size_compliant",
+      "status": "PASS",
+      "details": "非桂电建环档案，跳过桂电参考文献字号专项校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "page_margins_compliant",
+      "status": "PASS",
+      "details": "页边距校验通过。",
+      "payload": {
+        "target_cm": [
+          {
+            "top": 2.5,
+            "bottom": 2.0,
+            "left": 2.8,
+            "right": 2.0
+          },
+          {
+            "top": 2.5,
+            "bottom": 2.0,
+            "left": 2.8,
+            "right": 2.0
+          },
+          {
+            "top": 2.54,
+            "bottom": 2.54,
+            "left": 3.17,
+            "right": 3.17
+          }
+        ],
+        "sections": [
+          {
+            "section_index": 1,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "skipped": true,
+            "reason": "cover_section_uses_attachment4_visual_layout"
+          },
+          {
+            "section_index": 2,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.0,
+              "left": 2.8,
+              "right": 2.0
+            }
+          },
+          {
+            "section_index": 3,
+            "actual": {
+              "top": 2.54,
+              "bottom": 2.54,
+              "left": 3.17,
+              "right": 3.17
+            },
+            "target": {
+              "top": 2.54,
+              "bottom": 2.54,
+              "left": 3.17,
+              "right": 3.17
+            }
+          }
+        ],
+        "source": "guokai_official_template"
+      }
+    },
+    {
+      "name": "abstract_quality",
+      "status": "PASS",
+      "details": "摘要长度满足要求，当前 359 字。",
+      "payload": {
+        "abstract_length": 359,
+        "abstract_source": "md"
+      }
+    },
+    {
+      "name": "english_abstract_compliant",
+      "status": "PASS",
+      "details": "英文摘要校验通过。",
+      "payload": {
+        "word_count": 0,
+        "required": false,
+        "min_words": 0
+      }
+    },
+    {
+      "name": "acknowledgement_compliant",
+      "status": "PASS",
+      "details": "谢辞校验通过。",
+      "payload": {
+        "has_acknowledgement": false,
+        "advisor_name": "指导教师"
+      }
+    },
+    {
+      "name": "chapter_presence",
+      "status": "PASS",
+      "details": "一级章节命中 5 个。",
+      "payload": {
+        "chapter_count": 5,
+        "present_chapters": [
+          "绪论",
+          "高标准农田建后管护的制度基础与协同责任边界",
+          "隆安县高标准农田建后管护的运行现状与协同堵点",
+          "隆安县高标准农田建后管护协同机制的完善路径",
+          "结论"
+        ]
+      }
+    },
+    {
+      "name": "reference_count",
+      "status": "PASS",
+      "details": "参考文献数量满足要求，当前 13 条。",
+      "payload": {
+        "reference_count": 13,
+        "qualified_reference_count": 13
+      }
+    },
+    {
+      "name": "english_reference_count",
+      "status": "PASS",
+      "details": "英文参考文献数量校验通过。",
+      "payload": {
+        "english_reference_count": 1,
+        "min_count": 0
+      }
+    },
+    {
+      "name": "guet_reference_count_compliant",
+      "status": "PASS",
+      "details": "桂电参考文献数量与英文文献数量达标。",
+      "payload": {
+        "reference_count": 13,
+        "min_reference_count": 12,
+        "english_reference_count": 1,
+        "min_english_reference_count": 0
+      }
+    },
+    {
+      "name": "reference_heading_unique",
+      "status": "PASS",
+      "details": "参考文献标题数量唯一。",
+      "payload": {
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "reference_page_no_source_note",
+      "status": "PASS",
+      "details": "参考文献标题后首条内容为正式编号文献条目。",
+      "payload": {
+        "first_reference_line": "[1] 中共中央, 国务院. 乡村全面振兴规划（2024—2027年）[EB/OL]. 2025."
+      }
+    },
+    {
+      "name": "body_paragraph_indent_compliant",
+      "status": "PASS",
+      "details": "正文首行缩进合规，目标 0.74 cm，当前合规率 100.0%。",
+      "payload": {
+        "body_paragraph_count": 55,
+        "compliant_paragraph_count": 55,
+        "compliant_ratio": 1.0,
+        "target_indent_cm": 0.74,
+        "tolerance_cm": 0.15,
+        "required_ratio": 0.85,
+        "missing_indent_count": 0,
+        "noncompliant_examples": []
+      }
+    },
+    {
+      "name": "body_line_spacing_compliant",
+      "status": "PASS",
+      "details": "正文行距校验通过。",
+      "payload": {
+        "target_mode": "multiple",
+        "target_exact_pt": 20.0,
+        "inspected": 0,
+        "matched": 0,
+        "samples": []
+      }
+    },
+    {
+      "name": "body_citation_superscript_compliant",
+      "status": "PASS",
+      "details": "正文引用序号均为右上角上标。",
+      "payload": {
+        "citation_run_count": 23,
+        "bad_examples": []
+      }
+    },
+    {
+      "name": "reference_recency_compliant",
+      "status": "PASS",
+      "details": "近 5 年参考文献占比合规，当前 84.6%。",
+      "payload": {
+        "reference_count": 13,
+        "recent_reference_count": 11,
+        "recent_ratio": 0.8462,
+        "recent_year_window": 5,
+        "recent_year_start": 2022,
+        "recent_year_end": 2026,
+        "required_recent_ratio": 0.6,
+        "unparsed_year_count": 0,
+        "stale_examples": [
+          {
+            "text": "[2] 南宁市财政局. 市财政筹措专项资金支持高标准农田建设[EB/OL]. 2020.",
+            "year": 2020
+          },
+          {
+            "text": "[6] 王春海. 浅析农田水利灌溉渠道工程运行维护及管理[J]. 水电科技, 2021, 4(2): 126-128.",
+            "year": 2021
+          }
+        ]
+      }
+    },
+    {
+      "name": "reference_no_duplicates",
+      "status": "PASS",
+      "details": "参考文献去重校验通过。",
+      "payload": {
+        "reference_count": 13,
+        "normalized_count": 13,
+        "duplicate_count": 0
+      }
+    },
+    {
+      "name": "reference_only_cited_items",
+      "status": "PASS",
+      "details": "正文引用与参考文献列表一一对应。",
+      "payload": {
+        "enforced": true,
+        "cited_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "expected_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "used_citation_id_count": 0
+      }
+    },
+    {
+      "name": "style_lint_passed",
+      "status": "PASS",
+      "details": "style lint 校验通过。",
+      "payload": {
+        "passed": true,
+        "issue_count": 0,
+        "issues": [],
+        "metrics": {
+          "paragraph_count": 60,
+          "average_paragraph_length": 150.97,
+          "transition_counts": {
+            "首先": 1,
+            "其次": 0,
+            "再次": 0,
+            "最后": 1,
+            "综上所述": 0,
+            "值得注意的是": 0,
+            "需要指出的是": 0,
+            "另外": 0,
+            "此外": 0,
+            "与此同时": 0,
+            "总体而言": 0,
+            "总体来看": 0
+          },
+          "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+          "anchor_average_paragraph_length": 149.33,
+          "protected_phrases": [
+            "乡村振兴",
+            "协同治理",
+            "建后管护",
+            "高标准农田"
+          ],
+          "required_context_terms": [],
+          "redline_hits": [],
+          "ignored_term_like_repetitions": [
+            {
+              "phrase": "高标准农田建",
+              "count": 18
+            },
+            {
+              "phrase": "南宁市隆安县",
+              "count": 15
+            },
+            {
+              "phrase": "标准农田建后",
+              "count": 10
+            },
+            {
+              "phrase": "准农田建后管",
+              "count": 10
+            },
+            {
+              "phrase": "农田建后管护",
+              "count": 10
+            }
+          ],
+          "external_linters": {
+            "zhlint": false,
+            "language_tool_python": false
+          }
+        }
+      }
+    },
+    {
+      "name": "render_validation_required",
+      "status": "PASS",
+      "details": "render_validation 已生成且可用。",
+      "payload": {
+        "available": true,
+        "passed": false,
+        "message": "检测到疑似空白页且仍带页码，页码页：24",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 22,
+            "text_length": 144,
+            "lines": [
+              "国家开放大学",
+              "本科毕业论文",
+              "题目",
+              "乡村振兴背景下高标准农田建后管护协同机制研究——以南宁",
+              "市隆安县为例",
+              "姓名",
+              "腾德飞",
+              "教育层次",
+              "本科",
+              "学号"
+            ]
+          },
+          {
+            "page_number": 2,
+            "line_count": 22,
+            "text_length": 2030,
+            "lines": [
+              "目 录",
+              "一、绪论.......................................................................................................................................1",
+              "（一）研究背景与意义........................................................................................................1",
+              "（二）国内外研究现状........................................................................................................2",
+              "（三）研究内容与方法........................................................................................................4",
+              "（四）论文结构安排............................................................................................................5",
+              "二、高标准农田建后管护的制度基础与协同责任边界...........................................................5",
+              "（一）高标准农田建后管护的对象与责任链条................................................................5",
+              "（二）建设验收、资产移交与后续维护的衔接要求........................................................6",
+              "（三）县、乡镇、村集体与经营主体的协同职责............................................................8"
+            ]
+          },
+          {
+            "page_number": 3,
+            "line_count": 14,
+            "text_length": 403,
+            "lines": [
+              "摘 要",
+              "高标准农田建成后能否持续发挥灌排、通行和稳产保障作用，关键不只",
+              "在于工程建设质量，也在于项目验收后责任、资产、资金和日常维护能否",
+              "形成闭环。本文以南宁市隆安县为例，梳理国家粮食安全、乡村全面振兴",
+              "和南宁市农田建设管护制度，分析建设移交、设施维护、资金保障和多主",
+              "体协同四个环节。",
+              "研究认为，县域建后管护的难点主要表现为建设资料与资产台账衔接不",
+              "够细、乡镇与村级组织的职责边界需要进一步落到具体设施、零星维修的",
+              "报修处置链条不够顺畅、受益主体参与缺少稳定规则。为此，本文提出同",
+              "步确认移交清单、责任清单和管护台账，建立县级统筹、乡镇协调、村级"
+            ]
+          },
+          {
+            "page_number": 4,
+            "line_count": 15,
+            "text_length": 415,
+            "lines": [
+              "1",
+              "一、绪论",
+              "（一）研究背景与意义",
+              "乡村振兴并不是单纯增加建设项目，而是要把已经形成的公共基础设施稳",
+              "定地嵌入农业生产和村庄治理。高标准农田中的灌排沟渠、田间道路、配套建",
+              "筑物和标识设施具有公共性、分散性和长期使用性。工程竣工能够解决“有没",
+              "有”的问题，但设施在雨季、春耕、收获和机械作业中的损耗如何发现、由谁",
+              "处置、资金从哪里来，则决定了“能不能一直用”。因此，建后管护不是建设",
+              "环节的附属事项，而是连接农业农村部门、财政资金、乡镇政府、村集体和受",
+              "益经营主体的持续治理任务。"
+            ]
+          },
+          {
+            "page_number": 5,
+            "line_count": 16,
+            "text_length": 459,
+            "lines": [
+              "2",
+              "讨论，有助于避免把工程项目的验收合格等同于治理任务的完成。",
+              "南宁市隆安县是本文的具体研究对象。南宁市财政局公开信息明确把隆安",
+              "县列入高标准农田和农田水利建设支持范围。[2] 同时，邕北灌区工程范围涉及",
+              "隆安县，灌排条件改善与田间末端设施运行之间需要加强衔接。[3] 这两项材料",
+              "分别证明隆安县进入农田建设支持范围并处于区域灌排治理场景中。本文不编",
+              "造村庄访谈、项目亩数或维修统计，而是以能够逐页核验的公开制度和地方资",
+              "料为边界，分析可由责任衔接和日常流程改进解决的问题。",
+              "研究该问题具有两方面意义。理论上，可把协同治理的关注点由建设期的",
+              "部门配合延伸到验收后的常态运行，说明责任移交、资产资料、资金使用和群"
+            ]
+          },
+          {
+            "page_number": 6,
+            "line_count": 16,
+            "text_length": 482,
+            "lines": [
+              "3",
+              "效节水灌溉、土地整治、水资源综合利用和生态保护等方面讨论高标准农田水",
+              "利工程建设，说明建设环节本身包含多类设施和持续利用要求。[4] 这一研究为",
+              "本文区分灌排、道路和配套设施的管护对象提供了工程层面的依据。",
+              "焦贺丽从审计监督角度指出，高标准农田建设存在制度性滞后、数据壁垒",
+              "和管理协同缺位等结构性矛盾，并主张把规划、建设和管护纳入全周期监督。",
+              "[5] 王春海针对农田水利灌溉渠道提出，运行维护需要考核奖惩机制、规范标准",
+              "和专门管理制度共同支撑。[6] 这两项研究表明，设施寿命不仅受工程质量影响",
+              "也受后续制度和组织能力影响。",
+              "国外研究更强调使用者组织和集体行动。Bruns 对灌溉与排水领域用水户"
+            ]
+          },
+          {
+            "page_number": 7,
+            "line_count": 16,
+            "text_length": 479,
+            "lines": [
+              "4",
+              "一些对策停留在“加强协同”“完善机制”等表述，缺少县、乡镇、村和",
+              "受益主体分别做什么、按什么顺序做的说明。针对具体县域的公开资料分析还",
+              "需要把本地工程和上位制度对应起来，不能以抽象结论替代真实案例。本文据",
+              "此把重点放在南宁市隆安县高标准农田建后管护的责任链条和运行节点上。",
+              "（三）研究内容与方法",
+              "本文围绕“建成后的设施由谁管、怎么管、出了问题怎么处理、资金和监",
+              "督如何跟上”展开。文章先梳理高标准农田建后管护的制度基础，明确建设验",
+              "收、资产移交、日常维护和监督评价之间的关系；再结合南宁市隆安县所处的",
+              "农田建设与灌排治理背景，识别项目资料衔接、设施维护、资金运行和群众参"
+            ]
+          },
+          {
+            "page_number": 8,
+            "line_count": 15,
+            "text_length": 383,
+            "lines": [
+              "5",
+              "职责衔接。本文的事实判断均以公开来源为依据，对没有公开证据支撑的具体",
+              "村庄名称、资金数额、损毁比例和访谈结论不作推定性表述。",
+              "（四）论文结构安排",
+              "以下内容围绕论文结构安排展开。",
+              "二、高标准农田建后管护的制度基础与协同责任边界",
+              "（一）高标准农田建后管护的对象与责任链条",
+              "高标准农田建后管护的对象并不只是某一条渠道或一段道路，而是围绕农",
+              "业生产形成的一组工程设施及其附属资料。南宁市有关办法将田间道路、灌排",
+              "设施、农田防护和生态环境保持工程、输配电工程、公示标牌、配套建筑物等"
+            ]
+          },
+          {
+            "page_number": 9,
+            "line_count": 16,
+            "text_length": 491,
+            "lines": [
+              "6",
+              "部门应当把建后管护纳入项目全生命周期管理，负责制度制定、资金统筹、监",
+              "督检查和疑难问题协调；乡镇政府应当承担日常监管、组织协调和向上反馈的",
+              "职责；村集体或受益组织应当承担近距离巡查、初步报修、群众沟通和一般性",
+              "维护组织工作；农户、新型经营主体等实际使用者则应遵守使用规则，发现问",
+              "题及时报告并避免人为损坏。责任链条的关键不在于层级越多越好，而在于每",
+              "一层都能对应具体事项和处理时限。",
+              "南宁市已提出“县负总责、乡镇监管、村为主体”的建后管护机制，并明",
+              "确“谁受益、谁管护，谁使用、谁管护”的原则。[8] 对南宁市隆安县而言，这",
+              "一规则提供了基本框架，但还需把原则转化为项目台账中的责任人、联系方式、"
+            ]
+          },
+          {
+            "page_number": 10,
+            "line_count": 16,
+            "text_length": 451,
+            "lines": [
+              "7",
+              "便难以判断某处损坏属于保修问题、一般维护问题还是需要较大维修的事项。",
+              "因而，移交不仅是签字手续，更是把工程信息转化为基层可使用管理资料的过",
+              "程。",
+              "南宁市的管护办法要求县级农业农村部门在项目验收合格后与受益单位办",
+              "理工程设施移交，并在移交协议中列明设施内容、规格和项目总平图，明确管",
+              "护责任与监管责任。[8] 这一规定为隆安县建立“项目一册、设施一表、责任一",
+              "单”的基础资料提供了制度依据。实践中可以把总平图与村级日常巡查表结合，",
+              "把容易发生淤积、破损或争议的点位单独标注，使后续报修不必重新确认工程",
+              "范围。"
+            ]
+          },
+          {
+            "page_number": 11,
+            "line_count": 16,
+            "text_length": 487,
+            "lines": [
+              "8",
+              "（三）县、乡镇、村集体与经营主体的协同职责",
+              "县级层面应当建立跨部门的统筹机制。农业农村部门掌握项目建设和农田",
+              "设施信息，财政部门涉及资金保障和绩效管理，自然资源、水利等部门的相关",
+              "工作也会与耕地保护、灌排条件相联系。国家粮食安全保障法规定，县级以上",
+              "地方政府承担本行政区域粮食安全的具体责任，相关主管部门应当依职责协同",
+              "配合。[10] 这为县级统筹提供了法治依据。对隆安县而言，协同的重点不是临时",
+              "开会，而是形成可共享的基础台账和问题清单。",
+              "乡镇层面宜承担“接单、协调、督办”的枢纽作用。村级组织发现问题后，",
+              "可以先将设施名称、位置、损坏现象、发现时间和现场照片按统一表单报送乡"
+            ]
+          },
+          {
+            "page_number": 12,
+            "line_count": 16,
+            "text_length": 437,
+            "lines": [
+              "9",
+              "录和协调使用纠纷发挥作用。经营主体、合作社和种植大户使用设施频率较高，",
+              "应在承包、流转或用水协商中明确合理使用和及时报告义务。把参与写入规则，",
+              "不等于把公共责任转嫁给农户，而是让受益者的现场信息能够进入正式处置链",
+              "条。",
+              "三、隆安县高标准农田建后管护的运行现状与协同堵",
+              "点",
+              "（一）项目建成后设施移交和台账管理的实际环节",
+              "南宁市隆安县的建后管护首先面对的是信息如何从项目建设资料转到日常",
+              "治理资料的问题。高标准农田项目通常包含多个设施类型，施工图、验收资料"
+            ]
+          },
+          {
+            "page_number": 13,
+            "line_count": 16,
+            "text_length": 492,
+            "lines": [
+              "10",
+              "和受益主体可读、可用的转换环节。建议在移交时形成县级档案、乡镇管理册、",
+              "村级巡查表三类材料：县级档案保留完整技术资料，乡镇管理册用于组织协调，",
+              "村级巡查表突出设施名称、位置、责任单位和报修方式。",
+              "目前公开资料能够说明南宁市对高标准农田建设持续投入并强化质量监管，",
+              "但不能据此推断南宁市隆安县每个项目都已实现同等程度的数字化台账管理。",
+              "论文在此把“资料衔接不足”界定为需要预防的流程风险，而不是对具体项目",
+              "作未经公开证据支持的否定评价。治理改进的切入点应是核验移交清单是否与",
+              "现场设施相符、责任信息是否能被村级组织获取、台账更新是否有固定责任人。",
+              "（二）灌排设施、田间道路等日常维护的责任落实"
+            ]
+          },
+          {
+            "page_number": 14,
+            "line_count": 16,
+            "text_length": 472,
+            "lines": [
+              "11",
+              "隆安县处在邕北灌区工程涉及范围内，灌排条件改善的长期效益需要与田",
+              "间末端设施的日常管护相协调。[3] 县级层面应当避免把大型水利工程建设与田",
+              "间设施维护割裂开来：前者关注骨干工程和总体调度，后者关注末端沟渠、道",
+              "路和使用秩序，两者在信息反馈和问题会商上可以建立接口。例如，村级巡查",
+              "发现影响排灌的末端问题时，乡镇应能区分属于一般清淤、项目设施维修还是",
+              "需要与水利部门协商的事项。",
+              "责任落实的难点还在于“小问题无人管、大问题来不及管”。相关审计研",
+              "究将制度滞后、数据壁垒和管理协同缺位视为高标准农田全周期治理中的结构",
+              "性问题。[5] 隆安县可据此把问题分级：对杂草清理、垃圾清运、轻微淤积等日"
+            ]
+          },
+          {
+            "page_number": 15,
+            "line_count": 16,
+            "text_length": 512,
+            "lines": [
+              "12",
+              "能难以精准使用；若一味要求村集体自行筹集，又可能造成基层负担。南宁市",
+              "农业农村部门公开答复显示，南宁市正在筹措资金支持新建、提升改造高标准",
+              "农田项目并整治提升农田基础设施和生产条件。[12] 对隆安县而言，建设资金与",
+              "建后小修维护资金应当在项目全周期中分别管理、相互衔接。",
+              "可行的做法是建立“发现—登记—核实—处置—复核—公开”的报修闭环。",
+              "村级巡查员、受益农户或经营主体发现问题后，先在台账中登记设施位置和损",
+              "坏情况；乡镇在限定时间内核实并确定责任类别；涉及县级部门的事项进入专",
+              "项清单；维修完成后由村级组织和受益代表复核，并在村务公开栏或便民渠道",
+              "公开处置结果。该流程不必依赖复杂平台，纸质表单、照片留存和统一台账也"
+            ]
+          },
+          {
+            "page_number": 16,
+            "line_count": 16,
+            "text_length": 439,
+            "lines": [
+              "13",
+              "县可在此基础上公布本县、乡镇和村级的管护联系人，使问题反映更接近日常",
+              "使用场景。",
+              "（四）部门协同与群众参与中的主要堵点",
+              "部门协同的第一个堵点是信息口径不一致。建设阶段关注项目名称、合同",
+              "和工程量，后续管护阶段关注设施位置、使用状态和维修记录，二者如果没有",
+              "共享台账，就会出现“资料在不同部门、问题在现场无人核对”的情况。第二",
+              "个堵点是职责边界表达过于原则化。县级负责统筹、乡镇负责监管、村级负责",
+              "主体，并不自动等于每一项设施都有明确处置人；仍需要通过清单把责任落到",
+              "具体事项。"
+            ]
+          },
+          {
+            "page_number": 17,
+            "line_count": 15,
+            "text_length": 431,
+            "lines": [
+              "14",
+              "立稳定的保险或社会化维修机制，因此不宜把其他县区做法直接写成隆安县现",
+              "状。更可行的处理是先明确建设质量责任与后续维修责任的边界，再依据本县",
+              "资金、设施类型和服务供给条件评估风险分担方式。后续机制设计应优先解决",
+              "责任可追溯、问题可处理、结果可核验这些基础问题。",
+              "四、隆安县高标准农田建后管护协同机制的完善路径",
+              "（一）建立建设移交与管护责任同步确认机制",
+              "南宁市隆安县应把项目验收作为建立管护机制的起点，而不是终点。建议",
+              "由县级农业农村部门统一制作移交清单模板，至少载明设施类别、位置、主要",
+              "功能、建设资料索引、保修责任、日常管护主体、乡镇联系人和报修渠道。移"
+            ]
+          },
+          {
+            "page_number": 18,
+            "line_count": 16,
+            "text_length": 488,
+            "lines": [
+              "15",
+              "下组织；需要较大维修或跨村协调的事项，由乡镇汇总后报县级部门统筹。南",
+              "宁市的质量管理办法明确项目法人对初步设计、招标投标、施工建设和项目验",
+              "收承担组织、监督管理职责。[9] 在此基础上，隆安县可把质量责任的反馈渠道",
+              "保留到移交后的使用阶段，防止质量问题被误作一般管护问题消化。",
+              "为防止台账“建而不用”，应建立年度核对机制。乡镇可在农忙前和汛期",
+              "前组织村级组织对设施清单进行核验，发现设施增减、责任人变化或联系方式",
+              "失效的及时更新。县级部门则对台账完整性和抽查结果进行汇总，把更新责任",
+              "纳入相关工作考核。这样的机制不追求一次建立覆盖所有细节的系统，而是通",
+              "过固定时间、固定表单和固定责任人保持资料可用。"
+            ]
+          },
+          {
+            "page_number": 19,
+            "line_count": 16,
+            "text_length": 478,
+            "lines": [
+              "16",
+              "乡镇协调应突出“首接负责”。无论问题由村级组织、农户还是经营主体",
+              "反映，乡镇都应先完成登记、核实和分类，不以“不是本部门项目”为由直接",
+              "退回。对于可以由村级组织处理的事项，乡镇明确处理要求和复核方式；对于",
+              "需要县级协调的事项，乡镇附上现场材料、初步判断和紧急程度，减少重复跑",
+              "动。乡镇还可结合农业生产时序制定巡查计划，将灌排设施检查、道路通行检",
+              "查和安全提示纳入日常工作。",
+              "村级落实应突出现场信息和群众协商。村集体可以在村务公开中公布管护",
+              "范围、联系人和报修方式，组织受益农户参与重点设施巡查；对共用沟渠、道",
+              "路的使用纠纷，可通过村民议事或经营主体协商形成使用规则。南宁市有关办"
+            ]
+          },
+          {
+            "page_number": 20,
+            "line_count": 16,
+            "text_length": 462,
+            "lines": [
+              "17",
+              "用方式、资金不足还是组织协调造成的，再调整相应规则。这样形成的闭环比",
+              "临时性整治更能减少同一问题反复出现。",
+              "（三）健全管护资金保障、绩效评价与公开监督机制",
+              "资金保障应坚持专款统筹、分类使用和过程公开。县级层面可以根据设施",
+              "类型和风险程度安排必要的日常管护经费，对一般巡查、清理和小修事项设定",
+              "简明支出规则；对需要专业施工或跨区域协调的维修事项，建立专项申报和审",
+              "核程序。资金安排既要防止因程序过多错过农时，也要防止无记录、无核验的",
+              "随意支出。对于社会化服务、保险等方式，应先评估其适用范围、费用承担和",
+              "理赔衔接，再决定是否推广。"
+            ]
+          },
+          {
+            "page_number": 21,
+            "line_count": 16,
+            "text_length": 466,
+            "lines": [
+              "18",
+              "评价结果与下一年度资金安排、乡镇工作提醒和村级公开相衔接。监督方式可",
+              "以包括县级抽查、乡镇自查、村级公开和群众反馈。公开内容应以问题清单、",
+              "处理进度和结果说明为主，避免公开与管护无关的个人信息。",
+              "对投诉、举报和意见反馈，应建立受理后的闭环机制。广西已经公布高标",
+              "准农田建设问题的投诉举报渠道，目的在于强化质量监管和拓宽问题反映渠道。",
+              "[13] 隆安县可在不增加群众负担的前提下，将县级渠道与乡镇、村级联系人衔接：",
+              "群众可以就近报告，乡镇负责首接登记，县级部门负责对重点和疑难事项督办，",
+              "处理结果向反映人和受益群体反馈。这样才能使监督从“有入口”变成“有回",
+              "应”。"
+            ]
+          },
+          {
+            "page_number": 22,
+            "line_count": 16,
+            "text_length": 452,
+            "lines": [
+              "19",
+              "参与不应只停留在义务分配，还应给予清晰的反馈和合理激励。对及时报",
+              "告并协助核实问题的农户，可在村务公开中予以说明；对共同维护公共设施、",
+              "减少损毁的经营主体，可在后续服务协调中给予便利。更重要的是，报修后必",
+              "须有结果反馈，否则群众参与很快会流于形式。对于需要多方协商的灌排使用",
+              "和道路通行问题，乡镇和村级组织应提供议事平台，避免把生产矛盾积累为治",
+              "理矛盾。",
+              "农田水利灌溉渠道研究指出，运行维护需要考核奖惩、规范标准和专门管",
+              "理制度共同支撑。[6] 这一认识提示隆安县，设施长效管护要与农业生产者的实",
+              "际使用相连接。只有让使用者能够看见规则、参与巡查、得到回应，才能把"
+            ]
+          },
+          {
+            "page_number": 23,
+            "line_count": 16,
+            "text_length": 438,
+            "lines": [
+              "20",
+              "五、结论",
+              "本文以南宁市隆安县为例，围绕高标准农田建后管护的责任链条、运行堵",
+              "点和协同路径进行分析。高标准农田建成后的关键并非继续重复建设，而是让",
+              "已形成的灌排、道路等设施在农业生产中持续发挥功能。南宁市现有管护办法",
+              "和质量管理制度已经提供了县级统筹、乡镇监管、村级落实以及建设移交、质",
+              "量责任衔接的制度依据；南宁市隆安县下一步需要把这些原则落实为可使用的",
+              "台账、可追踪的报修流程和可核验的责任清单。",
+              "完善机制应抓住四项重点：验收时同步完成资产资料、设施清单和管护责",
+              "任移交；建立县级统筹、乡镇首接协调、村级巡查落实、受益主体参与反馈的"
+            ]
+          },
+          {
+            "page_number": 24,
+            "line_count": 1,
+            "text_length": 2,
+            "lines": [
+              "21"
+            ]
+          },
+          {
+            "page_number": 25,
+            "line_count": 20,
+            "text_length": 683,
+            "lines": [
+              "22",
+              "参考文献",
+              "[1] 中共中央, 国务院. 乡村全面振兴规划（2024—2027 年）[EB/OL]. 2025.",
+              "[2] 南宁市财政局. 市财政筹措专项资金支持高标准农田建设[EB/OL]. 2020.",
+              "[3] 南宁市水利局. 南宁市水利局关于市十五届人大七次会议第DH232 号代表",
+              "建议的答复[EB/OL]. 2026.",
+              "[4] 王建红. 高标准农田水利工程建设探讨[J]. 水利电力技术与应用, 2024,",
+              "6(11): 22-24.",
+              "[5] 焦贺丽. 审计视角下高标准农田建设中存在的问题与对策探析[J]. 现代经济",
+              "管理, 2025, 6(3): 58-60."
+            ]
+          },
+          {
+            "page_number": 26,
+            "line_count": 7,
+            "text_length": 182,
+            "lines": [
+              "23",
+              "[11] 南宁日报. 深耕脚下田 端牢手中碗：南宁市科学有序推进高标准农田建设",
+              "[N/OL]. 2022.",
+              "[12] 南宁市农业农村局. 南宁市农业农村局关于市十五届人大七次会议第",
+              "DH199 号代表建议的答复[EB/OL]. 2026.",
+              "[13] 广西壮族自治区农业农村厅. 广西壮族自治区农业农村厅公布高标准农田",
+              "投诉举报电话[EB/OL]. 2026."
+            ]
+          }
+        ],
+        "render_backend": "libreoffice",
+        "timed_out_stage": "",
+        "phase_timings": {
+          "soffice_convert_sec": 7.46,
+          "render_validation_sec": 8.144
+        },
+        "pdf_export_succeeded": true,
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\ڵ·\\ؽ__v2.docx as a Writer document -> E:\\Codex\\Generated\\Temp\\render_validate_pson892t\\ؽ__v2.pdf using filter : writer_pdf_Export\n",
+        "export_stderr": "Could not find platform independent libraries <prefix>\n",
+        "output_pdf_path": "E:\\Codex\\Generated\\Temp\\render_validate_pson892t\\重建论文_已验收_v2.pdf",
+        "full_render_regression_confirmed": false
+      }
+    },
+    {
+      "name": "toc_visible_matches_body",
+      "status": "PASS",
+      "details": "目录可见内容与正文标题和页码一致。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "expected_entry_count": 21,
+        "visible_entry_count": 21,
+        "mismatches": [],
+        "expected_entries": [
+          {
+            "title": "一、绪论",
+            "normalized_title": "绪论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（一）研究背景与意义",
+            "normalized_title": "研究背景与意义",
+            "level": 2,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（二）国内外研究现状",
+            "normalized_title": "国内外研究现状",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "（三）研究内容与方法",
+            "normalized_title": "研究内容与方法",
+            "level": 2,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "（四）论文结构安排",
+            "normalized_title": "论文结构安排",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "二、高标准农田建后管护的制度基础与协同责任边界",
+            "normalized_title": "高标准农田建后管护的制度基础与协同责任边界",
+            "level": 1,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（一）高标准农田建后管护的对象与责任链条",
+            "normalized_title": "高标准农田建后管护的对象与责任链条",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（二）建设验收、资产移交与后续维护的衔接要求",
+            "normalized_title": "建设验收、资产移交与后续维护的衔接要求",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "（三）县、乡镇、村集体与经营主体的协同职责",
+            "normalized_title": "县、乡镇、村集体与经营主体的协同职责",
+            "level": 2,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "三、隆安县高标准农田建后管护的运行现状与协同堵点",
+            "normalized_title": "隆安县高标准农田建后管护的运行现状与协同堵点",
+            "level": 1,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（一）项目建成后设施移交和台账管理的实际环节",
+            "normalized_title": "项目建成后设施移交和台账管理的实际环节",
+            "level": 2,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（二）灌排设施、田间道路等日常维护的责任落实",
+            "normalized_title": "灌排设施、田间道路等日常维护的责任落实",
+            "level": 2,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "（三）管护资金、巡查报修和问题处置的运行情况",
+            "normalized_title": "管护资金、巡查报修和问题处置的运行情况",
+            "level": 2,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "（四）部门协同与群众参与中的主要堵点",
+            "normalized_title": "部门协同与群众参与中的主要堵点",
+            "level": 2,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "四、隆安县高标准农田建后管护协同机制的完善路径",
+            "normalized_title": "隆安县高标准农田建后管护协同机制的完善路径",
+            "level": 1,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "（一）建立建设移交与管护责任同步确认机制",
+            "normalized_title": "建立建设移交与管护责任同步确认机制",
+            "level": 2,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "（二）完善县级统筹、乡镇协调、村级落实的联动流程",
+            "normalized_title": "完善县级统筹、乡镇协调、村级落实的联动流程",
+            "level": 2,
+            "page_number": 15,
+            "page_label": "15"
+          },
+          {
+            "title": "（三）健全管护资金保障、绩效评价与公开监督机制",
+            "normalized_title": "健全管护资金保障、绩效评价与公开监督机制",
+            "level": 2,
+            "page_number": 17,
+            "page_label": "17"
+          },
+          {
+            "title": "（四）引导受益农户和经营主体参与设施长效管护",
+            "normalized_title": "引导受益农户和经营主体参与设施长效管护",
+            "level": 2,
+            "page_number": 18,
+            "page_label": "18"
+          },
+          {
+            "title": "五、结论",
+            "normalized_title": "结论",
+            "level": 1,
+            "page_number": 20,
+            "page_label": "20"
+          },
+          {
+            "title": "参考文献",
+            "normalized_title": "参考文献",
+            "level": 1,
+            "page_number": 22,
+            "page_label": "22"
+          }
+        ],
+        "visible_entries": [
+          {
+            "title": "一、绪论",
+            "normalized_title": "绪论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（一）研究背景与意义",
+            "normalized_title": "研究背景与意义",
+            "level": 2,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "（二）国内外研究现状",
+            "normalized_title": "国内外研究现状",
+            "level": 2,
+            "page_number": 2,
+            "page_label": "2"
+          },
+          {
+            "title": "（三）研究内容与方法",
+            "normalized_title": "研究内容与方法",
+            "level": 2,
+            "page_number": 4,
+            "page_label": "4"
+          },
+          {
+            "title": "（四）论文结构安排",
+            "normalized_title": "论文结构安排",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "二、高标准农田建后管护的制度基础与协同责任边界",
+            "normalized_title": "高标准农田建后管护的制度基础与协同责任边界",
+            "level": 1,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（一）高标准农田建后管护的对象与责任链条",
+            "normalized_title": "高标准农田建后管护的对象与责任链条",
+            "level": 2,
+            "page_number": 5,
+            "page_label": "5"
+          },
+          {
+            "title": "（二）建设验收、资产移交与后续维护的衔接要求",
+            "normalized_title": "建设验收、资产移交与后续维护的衔接要求",
+            "level": 2,
+            "page_number": 6,
+            "page_label": "6"
+          },
+          {
+            "title": "（三）县、乡镇、村集体与经营主体的协同职责",
+            "normalized_title": "县、乡镇、村集体与经营主体的协同职责",
+            "level": 2,
+            "page_number": 8,
+            "page_label": "8"
+          },
+          {
+            "title": "三、隆安县高标准农田建后管护的运行现状与协同堵点",
+            "normalized_title": "隆安县高标准农田建后管护的运行现状与协同堵点",
+            "level": 1,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（一）项目建成后设施移交和台账管理的实际环节",
+            "normalized_title": "项目建成后设施移交和台账管理的实际环节",
+            "level": 2,
+            "page_number": 9,
+            "page_label": "9"
+          },
+          {
+            "title": "（二）灌排设施、田间道路等日常维护的责任落实",
+            "normalized_title": "灌排设施、田间道路等日常维护的责任落实",
+            "level": 2,
+            "page_number": 10,
+            "page_label": "10"
+          },
+          {
+            "title": "（三）管护资金、巡查报修和问题处置的运行情况",
+            "normalized_title": "管护资金、巡查报修和问题处置的运行情况",
+            "level": 2,
+            "page_number": 11,
+            "page_label": "11"
+          },
+          {
+            "title": "（四）部门协同与群众参与中的主要堵点",
+            "normalized_title": "部门协同与群众参与中的主要堵点",
+            "level": 2,
+            "page_number": 13,
+            "page_label": "13"
+          },
+          {
+            "title": "四、隆安县高标准农田建后管护协同机制的完善路径",
+            "normalized_title": "隆安县高标准农田建后管护协同机制的完善路径",
+            "level": 1,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "（一）建立建设移交与管护责任同步确认机制",
+            "normalized_title": "建立建设移交与管护责任同步确认机制",
+            "level": 2,
+            "page_number": 14,
+            "page_label": "14"
+          },
+          {
+            "title": "（二）完善县级统筹、乡镇协调、村级落实的联动流程",
+            "normalized_title": "完善县级统筹、乡镇协调、村级落实的联动流程",
+            "level": 2,
+            "page_number": 15,
+            "page_label": "15"
+          },
+          {
+            "title": "（三）健全管护资金保障、绩效评价与公开监督机制",
+            "normalized_title": "健全管护资金保障、绩效评价与公开监督机制",
+            "level": 2,
+            "page_number": 17,
+            "page_label": "17"
+          },
+          {
+            "title": "（四）引导受益农户和经营主体参与设施长效管护",
+            "normalized_title": "引导受益农户和经营主体参与设施长效管护",
+            "level": 2,
+            "page_number": 18,
+            "page_label": "18"
+          },
+          {
+            "title": "五、结论",
+            "normalized_title": "结论",
+            "level": 1,
+            "page_number": 20,
+            "page_label": "20"
+          },
+          {
+            "title": "参考文献",
+            "normalized_title": "参考文献",
+            "level": 1,
+            "page_number": 22,
+            "page_label": "22"
+          }
+        ]
+      }
+    },
+    {
+      "name": "toc_field_present",
+      "status": "PASS",
+      "details": "未检测到 TOC 域，当前按静态同步目录验收。",
+      "payload": {
+        "toc_field_count": 0,
+        "static_toc_mode": true
+      }
+    },
+    {
+      "name": "toc_result_error_absent",
+      "status": "PASS",
+      "details": "目录结果未检测到书签错误文本。",
+      "payload": {
+        "matched_lines": []
+      }
+    },
+    {
+      "name": "no_visible_generation_note",
+      "status": "PASS",
+      "details": "文档可见内容未检测到系统说明文本。",
+      "payload": {
+        "matched_markers": []
+      }
+    },
+    {
+      "name": "page_number_field_present",
+      "status": "PASS",
+      "details": "检测到页码域，数量 1。",
+      "payload": {
+        "page_number_field_count": 1,
+        "page_number_start_values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "page_number_formats",
+      "status": "PASS",
+      "details": "页码格式校验通过。",
+      "payload": {
+        "section_page_number_formats": [
+          "",
+          "upperRoman",
+          "decimal"
+        ],
+        "toc_format": "upperRoman",
+        "body_format": "decimal"
+      }
+    },
+    {
+      "name": "heading_has_body_content",
+      "status": "PASS",
+      "details": "所有标题后均有正文承接。",
+      "payload": {
+        "failure_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "citation_density_compliant",
+      "status": "PASS",
+      "details": "正文引用密度合规，未检测到单句多重引用堆叠。",
+      "payload": {
+        "issue_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "proposal_alignment_compliant",
+      "status": "PASS",
+      "details": "未检测到对应开题报告，跳过开题一致性硬校验。",
+      "payload": {
+        "available": false,
+        "passed": true,
+        "message": "未检测到对应开题报告，跳过开题一致性校验。"
+      }
+    },
+    {
+      "name": "section_structure_present",
+      "status": "PASS",
+      "details": "检测到分节结构，当前 3 个分节。",
+      "payload": {
+        "section_count": 3
+      }
+    },
+    {
+      "name": "reference_section_new_page",
+      "status": "PASS",
+      "details": "检测到参考文献标题前存在分页控制。",
+      "payload": {
+        "page_break_count": 3,
+        "has_reference_page_break_before_title": true,
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "blank_numbered_page_absent",
+      "status": "FAIL",
+      "details": "检测到疑似空白页且仍带页码，页码页：24"
+    },
+    {
+      "name": "header_image_present",
+      "status": "PASS",
+      "details": "页眉图片校验通过。",
+      "payload": {
+        "header_drawing_count": 0,
+        "required": false
+      }
+    },
+    {
+      "name": "appendix_new_page",
+      "status": "PASS",
+      "details": "未提供附录标题，跳过附录另起页校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "revision_verification_nonempty",
+      "status": "PASS",
+      "details": "验收检查项已实际执行。",
+      "payload": {
+        "check_count": 46
+      }
+    }
+  ],
+  "parsed_summary": {
+    "paragraph_count": 117,
+    "nonempty_paragraph_count": 113,
+    "heading_count": 22,
+    "table_count": 1,
+    "page_count": 5,
+    "page_break_count": 3,
+    "section_count": 3,
+    "toc_field_count": 0,
+    "static_toc_mode": true,
+    "static_toc_entry_count": 21,
+    "page_number_field_count": 1,
+    "page_number_start_values": [
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": true
+  }
+}

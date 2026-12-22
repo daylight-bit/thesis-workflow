@@ -1,0 +1,32 @@
+{
+  "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_终稿候选_目录大纲修正版.docx",
+  "output": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_终稿候选_引用残留修正版.docx",
+  "changed_count": 1,
+  "changed": [
+    {
+      "paragraph_index": 2947,
+      "old": "本建筑共选用两台风冷式冷水机组，每台机组对应一栋办公楼的供冷需求，并分别配置冷冻水泵。由于项目所在地属于夏热冬暖地区，水泵选型主要按夏季供冷流量确定{21}。考虑到实际运行中可能出现设备检修或故障，需要设置备用泵，因此最终选用四台水泵，两栋建筑均采用一用一备的运行方式。本文以二期建筑机房为例进行水泵选型，一期的计算方法与步骤相同。",
+      "new_marker": "[7]"
+    }
+  ],
+  "before_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "after_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "object_counts_preserved": true,
+  "remaining_brace_21": false
+}

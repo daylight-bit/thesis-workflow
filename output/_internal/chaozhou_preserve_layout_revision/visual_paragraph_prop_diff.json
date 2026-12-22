@@ -1,0 +1,4777 @@
+{
+  "original_visual_paragraphs": 168,
+  "current_visual_paragraphs": 168,
+  "diff_count": 88,
+  "diff_sample": [
+    {
+      "ordinal": 2,
+      "orig": {
+        "idx": 185,
+        "text": "本课题为潮州智联大厦空调工程设计，本项目的地点位于广东省潮州市，该建筑分为两期，一期建筑地上面积为，共四层，二期建筑地上面积为，共五层。一期建筑首层的房间类型有",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 159,
+        "text": "本课题为潮州智联大厦空调工程设计，本项目的地点位于广东省潮州市，该建筑分为两期，一期建筑地上面积为，共四层，二期建筑地上面积为，共五层。一期建筑首层的房间类型有",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 5,
+      "orig": {
+        "idx": 291,
+        "text": "此房间有朝南和朝西的外墙，南墙面积为43.16，西墙面积为21.6。在此处采用冷负荷系数。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "308",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "121",
+            "right": "109",
+            "firstLine": "476",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 265,
+        "text": "此房间有朝南和朝西的外墙，南墙面积为43.16，西墙面积为21.6。在此处采用冷负荷系数。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "109",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 6,
+      "orig": {
+        "idx": 292,
+        "text": "（2-1）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "308",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "121",
+            "right": "109",
+            "firstLine": "1477",
+            "firstLineChars": "626"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 266,
+        "text": "（2-1）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "109",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 7,
+      "orig": {
+        "idx": 294,
+        "text": "F——外墙计算面积，，南外墙的面积为，西外墙的面积为21.6；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 3,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "125",
+            "after": null,
+            "line": "218",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "493",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 268,
+        "text": "F——外墙计算面积，，南外墙的面积为，西外墙的面积为21.6；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 3,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "125",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 8,
+      "orig": {
+        "idx": 295,
+        "text": "——作用时刻下的冷负荷计算温度；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "111",
+            "after": null,
+            "line": "220",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "483",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 269,
+        "text": "——作用时刻下的冷负荷计算温度；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "111",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 9,
+      "orig": {
+        "idx": 299,
+        "text": "根据文献[7]，因为外墙的衰减系数β为0.68，所以可得，建筑外墙、架空楼板或屋面传热形成计算时刻冷负荷Qτ（W）按照公式（2-1）计算：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "2",
+            "after": null,
+            "line": "299",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "121",
+            "right": "125",
+            "firstLine": "475",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 273,
+        "text": "根据文献[7]，因为外墙的衰减系数β为0.68，所以可得，建筑外墙、架空楼板或屋面传热形成计算时刻冷负荷Qτ（W）按照公式（2-1）计算：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "2",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "125",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 11,
+      "orig": {
+        "idx": 437,
+        "text": "（2−8）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "151",
+            "after": null,
+            "line": "210",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "4232",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 411,
+        "text": "（2−8）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "151",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 12,
+      "orig": {
+        "idx": 439,
+        "text": "（2−9）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "150",
+            "after": null,
+            "line": "210",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "4042",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 413,
+        "text": "（2−9）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "150",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 13,
+      "orig": {
+        "idx": 440,
+        "text": "式中F——空调区域面积，，；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "73",
+            "after": null,
+            "line": "323",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": "493",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 414,
+        "text": "式中F——空调区域面积，，；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "73",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 14,
+      "orig": {
+        "idx": 441,
+        "text": "qf——电器设备功率密度，W/m2，根据文献[5]取；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "334",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": "971",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 415,
+        "text": "qf——电器设备功率密度，W/m2，根据文献[5]取；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 15,
+      "orig": {
+        "idx": 490,
+        "text": "该房间在南端有4个相同外窗，面积均为2.25，总面积9，为根据文献[7],经过外窗温差传热所形成的冷负荷可按照公式（2-2）计算：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "117",
+            "after": null,
+            "line": "210",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "596",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 464,
+        "text": "该房间在南端有4个相同外窗，面积均为2.25，总面积9，为根据文献[7],经过外窗温差传热所形成的冷负荷可按照公式（2-2）计算：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "117",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 16,
+      "orig": {
+        "idx": 491,
+        "text": "（2__2）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "4",
+          "jc": null,
+          "spacing": {},
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "2360",
+            "firstLineChars": "1000"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 465,
+        "text": "（2__2）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "4",
+          "jc": null,
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 17,
+      "orig": {
+        "idx": 493,
+        "text": "K——传热系数，,K=2.6;",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "68",
+            "after": null,
+            "line": "323",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": "483",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 467,
+        "text": "K——传热系数，,K=2.6;",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "68",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 18,
+      "orig": {
+        "idx": 494,
+        "text": "F——外窗计算面积，；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "121",
+            "after": null,
+            "line": "219",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "482",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 468,
+        "text": "F——外窗计算面积，；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "121",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 19,
+      "orig": {
+        "idx": 676,
+        "text": "（2-4）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "152",
+            "after": null,
+            "line": "204",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "3871",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 650,
+        "text": "（2-4）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "152",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 20,
+      "orig": {
+        "idx": 677,
+        "text": "式中,φ——群集系数，根据文献[7]表20.7-2查得群集系数；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "81",
+            "after": null,
+            "line": "323",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": "13",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 651,
+        "text": "式中,φ——群集系数，根据文献[7]表20.7-2查得群集系数；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "81",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 21,
+      "orig": {
+        "idx": 678,
+        "text": "——一名成年男子的显热散热量，根据文献[7]表20.7-3得。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "323",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": "491",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 652,
+        "text": "——一名成年男子的显热散热量，根据文献[7]表20.7-3得。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 22,
+      "orig": {
+        "idx": 679,
+        "text": "n——空调区域内总人数，根据文献[6]得，电化教研室人员密度为，故人；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "121",
+            "after": null,
+            "line": "306",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": "1",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 653,
+        "text": "n——空调区域内总人数，根据文献[6]得，电化教研室人员密度为，故人；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "121",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "1",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 23,
+      "orig": {
+        "idx": 682,
+        "text": "（2-5）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "218",
+            "after": null,
+            "line": "200",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "4063",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 656,
+        "text": "（2-5）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "218",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 24,
+      "orig": {
+        "idx": 688,
+        "text": "（2-6）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "149",
+            "after": null,
+            "line": "209",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "3812",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 662,
+        "text": "（2-6）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "149",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 26,
+      "orig": {
+        "idx": 763,
+        "text": "式中——同时使用系数，取；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "86",
+            "after": null,
+            "line": "323",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": "13",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 737,
+        "text": "式中——同时使用系数，取；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "86",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 27,
+      "orig": {
+        "idx": 815,
+        "text": "根据文献[6]，结合电化教研室的建筑类型，2001电化教研室取人均新风量为，该房间人数为17人，则。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "111",
+            "after": null,
+            "line": "299",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "118",
+            "right": "108",
+            "firstLine": "477",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 789,
+        "text": "根据文献[6]，结合电化教研室的建筑类型，2001电化教研室取人均新风量为，该房间人数为17人，则。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "111",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "108",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 28,
+      "orig": {
+        "idx": 818,
+        "text": "由于设计时一期建筑二层的2001电化教研室无局部排风系统，所以Lp1=0，根据文献[6]，由于，此时换气次数为0.7次/h，根据公式（2-10）计算：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "66",
+            "after": null,
+            "line": "317",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "118",
+            "right": "107",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 792,
+        "text": "由于设计时一期建筑二层的2001电化教研室无局部排风系统，所以Lp1=0，根据文献[6]，由于，此时换气次数为0.7次/h，根据公式（2-10）计算：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "66",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "107",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 29,
+      "orig": {
+        "idx": 819,
+        "text": "（2−10）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "45",
+            "after": null,
+            "line": "217",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "4256",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 793,
+        "text": "（2−10）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "45",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 30,
+      "orig": {
+        "idx": 820,
+        "text": "则；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "152",
+            "after": null,
+            "line": "211",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "603",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 794,
+        "text": "则；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "152",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 31,
+      "orig": {
+        "idx": 822,
+        "text": "确保新风量达到房间总风量10%的最小新风量热湿比，根据空气调节P56公式2-93求房间送风量，式5-2如下",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "108",
+            "after": null,
+            "line": "333",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "602",
+            "right": "3415",
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 796,
+        "text": "确保新风量达到房间总风量10%的最小新风量热湿比，根据空气调节P56公式2-93求房间送风量，式5-2如下",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "108",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "3415",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 33,
+      "orig": {
+        "idx": 825,
+        "text": "；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "91",
+            "after": null,
+            "line": null,
+            "lineRule": null
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "1056",
+            "firstLineChars": "600"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 799,
+        "text": "；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "91",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 35,
+      "orig": {
+        "idx": 828,
+        "text": "；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "204",
+            "after": null,
+            "line": "211",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "601",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 802,
+        "text": "；",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "204",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 36,
+      "orig": {
+        "idx": 830,
+        "text": "，鉴于此房间采用的系统为风机盘管加独立新风系统。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "122",
+            "after": null,
+            "line": "298",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "145",
+            "right": "47",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 804,
+        "text": "，鉴于此房间采用的系统为风机盘管加独立新风系统。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "122",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "47",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 37,
+      "orig": {
+        "idx": 831,
+        "text": "新风负荷：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "122",
+            "after": null,
+            "line": "298",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "145",
+            "right": "47",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 805,
+        "text": "新风负荷：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "122",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "47",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 39,
+      "orig": {
+        "idx": 960,
+        "text": "综上所述，建筑一期2001电化教研室的空调逐时冷负荷动态变化可通过折线图清晰展示。如图2-2所示，该办公环境在7:00时冷负荷最小，为；15:00时达到最大冷负",
+        "drawing": 0,
+        "object": 0,
+        "omath": 6,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "308",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "9",
+            "right": "18",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 934,
+        "text": "综上所述，建筑一期2001电化教研室的空调逐时冷负荷动态变化可通过折线图清晰展示。如图2-2所示，该办公环境在7:00时冷负荷最小，为；15:00时达到最大冷负",
+        "drawing": 0,
+        "object": 0,
+        "omath": 6,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "18",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 41,
+      "orig": {
+        "idx": 975,
+        "text": "下面以一期建筑二层2001电化教研室为例进行计算，该房间的制冷需求为5245W，室内人员、设备在工作及休息状态下产生的湿负荷为1.72kg/h；为满足工作人员及",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "79",
+            "after": null,
+            "line": "286",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "110",
+            "right": "297",
+            "firstLine": "492",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 949,
+        "text": "下面以一期建筑二层2001电化教研室为例进行计算，该房间的制冷需求为5245W，室内人员、设备在工作及休息状态下产生的湿负荷为1.72kg/h；为满足工作人员及",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "79",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "297",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 45,
+      "orig": {
+        "idx": 1022,
+        "text": "通过根据前文计算，2001电化教研室的新风量需值为，故风机盘管的风量：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "114",
+            "after": null,
+            "line": "301",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "120",
+            "right": "47",
+            "firstLine": "476",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 996,
+        "text": "通过根据前文计算，2001电化教研室的新风量需值为，故风机盘管的风量：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "114",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "47",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 59,
+      "orig": {
+        "idx": 1058,
+        "text": "根据上述结论可得，",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "117",
+            "after": null,
+            "line": "219",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "116",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1032,
+        "text": "根据上述结论可得，",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "117",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 60,
+      "orig": {
+        "idx": 1060,
+        "text": "hh'N，",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "88",
+            "after": null,
+            "line": null,
+            "lineRule": null
+          },
+          "indent": {
+            "left": "597",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1034,
+        "text": "hh'N，",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "88",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 61,
+      "orig": {
+        "idx": 1125,
+        "text": "以一期建筑一层1001营业大厅为例，对其一次回风空调系统进行了计算分析。该房间在下午15:00时制冷需求达到最大值，同时人体及设备产生的湿负荷、满足室内人员活动",
+        "drawing": 0,
+        "object": 0,
+        "omath": 4,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "79",
+            "after": null,
+            "line": "221",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "2",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1099,
+        "text": "以一期建筑一层1001营业大厅为例，对其一次回风空调系统进行了计算分析。该房间在下午15:00时制冷需求达到最大值，同时人体及设备产生的湿负荷、满足室内人员活动",
+        "drawing": 0,
+        "object": 0,
+        "omath": 4,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "120",
+            "after": "80",
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {},
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 62,
+      "orig": {
+        "idx": 1126,
+        "text": "图4-1     一期建筑1001营业大厅一次回风夏季处理焓湿图",
+        "drawing": 1,
+        "object": 0,
+        "omath": 0,
+        "props": {
+          "style": "2",
+          "jc": "center",
+          "spacing": {
+            "before": "188",
+            "after": null,
+            "line": "335",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": "2511",
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1100,
+        "text": "图4-1 一期建筑1001营业大厅一次回风夏季处理焓湿图",
+        "drawing": 1,
+        "object": 0,
+        "omath": 0,
+        "props": {
+          "style": "2",
+          "jc": "center",
+          "spacing": {
+            "before": "188",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "2511",
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 66,
+      "orig": {
+        "idx": 1166,
+        "text": "基于前述计算结果，一期办公楼一层1001营业大厅的所需制冷量及空调系统风量量已明确。据此，选用一台海尔品牌吊柜式空气处理机组以满足该区域空调需求，具体参数详见下",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "306",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "123",
+            "right": null,
+            "firstLine": "472",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1140,
+        "text": "基于前述计算结果，一期办公楼一层1001营业大厅的所需制冷量及空调系统风量量已明确。据此，选用一台海尔品牌吊柜式空气处理机组以满足该区域空调需求，具体参数详见下",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "78",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 68,
+      "orig": {
+        "idx": 1208,
+        "text": "以分区一为例，，因此，一期二层分区一的新风冷负荷计算结果为：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "79",
+            "after": null,
+            "line": "307",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "115",
+            "right": "47",
+            "firstLine": "482",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1182,
+        "text": "以分区一为例，，因此，一期二层分区一的新风冷负荷计算结果为：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "79",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "47",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 70,
+      "orig": {
+        "idx": 1287,
+        "text": "。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "484",
+            "firstLineChars": "200"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1261,
+        "text": "。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 71,
+      "orig": {
+        "idx": 1288,
+        "text": "该房间选用两台开利42CE004200A型号风机盘管，送风量为，其中档送风量需结合2001房间布局确定。根据布局，将房间划分为两个区域，每个区域配置一台风机盘管",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {},
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1262,
+        "text": "该房间选用两台开利42CE004200A型号风机盘管，送风量为，其中档送风量需结合2001房间布局确定。根据布局，将房间划分为两个区域，每个区域配置一台风机盘管",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 73,
+      "orig": {
+        "idx": 1291,
+        "text": "（6-1）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1265,
+        "text": "（6-1）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 74,
+      "orig": {
+        "idx": 1293,
+        "text": "（6-2）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "114",
+            "after": null,
+            "line": "294",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "116",
+            "right": "109",
+            "firstLine": "3122",
+            "firstLineChars": "1301"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1267,
+        "text": "（6-2）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "114",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "109",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 80,
+      "orig": {
+        "idx": 1306,
+        "text": "双层百叶风口为初步选择，尺寸为，查文献[12]P167表5-2特性系数，此时风口面积当量直径为",
+        "drawing": 0,
+        "object": 2,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {},
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1280,
+        "text": "双层百叶风口为初步选择，尺寸为，查文献[12]P167表5-2特性系数，此时风口面积当量直径为",
+        "drawing": 0,
+        "object": 2,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 82,
+      "orig": {
+        "idx": 1310,
+        "text": "选取的风机盘管中档风量为，送风口的的实际风速：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1284,
+        "text": "选取的风机盘管中档风量为，送风口的的实际风速：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 86,
+      "orig": {
+        "idx": 1319,
+        "text": "（6-3）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1293,
+        "text": "（6-3）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 88,
+      "orig": {
+        "idx": 1323,
+        "text": "由于之前所计算的实际送风速度v0为，小于最大送风速度9.22m/s，因此满足要求。",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1297,
+        "text": "由于之前所计算的实际送风速度v0为，小于最大送风速度9.22m/s，因此满足要求。",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 89,
+      "orig": {
+        "idx": 1326,
+        "text": "（6-4）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1300,
+        "text": "（6-4）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 93,
+      "orig": {
+        "idx": 1336,
+        "text": "（6-5）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1310,
+        "text": "（6-5）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 96,
+      "orig": {
+        "idx": 1341,
+        "text": "实际波动温差为，满足要求。",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {},
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1315,
+        "text": "实际波动温差为，满足要求。",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 98,
+      "orig": {
+        "idx": 1368,
+        "text": "房间层高设定为3.6m，经精确测量，楼板厚度为0.1m，梁体高度为0.5m，设定剩余吊顶安装空间为0.2m，基于此可确定散流器的标高。根据房间的尺寸参数，拟选用",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {},
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1342,
+        "text": "房间层高设定为3.6m，经精确测量，楼板厚度为0.1m，梁体高度为0.5m，设定剩余吊顶安装空间为0.2m，基于此可确定散流器的标高。根据房间的尺寸参数，拟选用",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 99,
+      "orig": {
+        "idx": 1369,
+        "text": "此时，送风面积的长宽比处于符合散流器布置要求的区间。针对每个散流器，其水平射程分别为2m和2m，取二者平均值为2m，工作区高度取值为2m，进而能够得出垂直射程。",
+        "drawing": 0,
+        "object": 2,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {},
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1343,
+        "text": "此时，送风面积的长宽比处于符合散流器布置要求的区间。针对每个散流器，其水平射程分别为2m和2m，取二者平均值为2m，工作区高度取值为2m，进而能够得出垂直射程。",
+        "drawing": 0,
+        "object": 2,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 100,
+      "orig": {
+        "idx": 1370,
+        "text": "。",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "2880",
+            "firstLineChars": "1200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1344,
+        "text": "。",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 101,
+      "orig": {
+        "idx": 1372,
+        "text": "结合营业大厅的结构特点，布置29个散流器，则每个散流器的送风量为",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "512",
+            "firstLineChars": "200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1346,
+        "text": "结合营业大厅的结构特点，布置29个散流器，则每个散流器的送风量为",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 102,
+      "orig": {
+        "idx": 1374,
+        "text": "依据《空气调节设计手册》（P406）中的建议，对散流器的喉部风速进行设定。初步将喉部风速设定为某一数值，此时喉部面积应",
+        "drawing": 0,
+        "object": 3,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1348,
+        "text": "依据《空气调节设计手册》（P406）中的建议，对散流器的喉部风速进行设定。初步将喉部风速设定为某一数值，此时喉部面积应",
+        "drawing": 0,
+        "object": 3,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 104,
+      "orig": {
+        "idx": 1379,
+        "text": "散流器的实际送风面积与颈部面积之比约为0.9，因此送风出口面积",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1353,
+        "text": "散流器的实际送风面积与颈部面积之比约为0.9，因此送风出口面积",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 106,
+      "orig": {
+        "idx": 1384,
+        "text": "对于散流器平送，公式取自空气调节设计手册P407页相关内容，射程末端，取式子如下：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1358,
+        "text": "对于散流器平送，公式取自空气调节设计手册P407页相关内容，射程末端，取式子如下：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 107,
+      "orig": {
+        "idx": 1385,
+        "text": "（7 - 9）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {},
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1359,
+        "text": "（7 - 9）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 108,
+      "orig": {
+        "idx": 1386,
+        "text": "经计算可得结果：，由此可知室内波动温差满足设计要求。",
+        "drawing": 0,
+        "object": 2,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {},
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1360,
+        "text": "经计算可得结果：，由此可知室内波动温差满足设计要求。",
+        "drawing": 0,
+        "object": 2,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 109,
+      "orig": {
+        "idx": 1389,
+        "text": "（7-10）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "360",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 1363,
+        "text": "（7-10）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 110,
+      "orig": {
+        "idx": 1390,
+        "text": "其中，对于多层锥面型散流器，送风口常数K取值为1.4，x0取值为0.07m，当射程末端vx=0.4m/s时，代入上式计算得散流器中心至送风速度为0.4m/s处的",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {},
+          "indent": {},
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1364,
+        "text": "其中，对于多层锥面型散流器，送风口常数K取值为1.4，x0取值为0.07m，当射程末端vx=0.4m/s时，代入上式计算得散流器中心至送风速度为0.4m/s处的",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 112,
+      "orig": {
+        "idx": 1428,
+        "text": "（5-4）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "521",
+            "lineRule": "exact"
+          },
+          "indent": {},
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1402,
+        "text": "（5-4）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": "center",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 113,
+      "orig": {
+        "idx": 1429,
+        "text": "（5-5）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "152",
+            "after": null,
+            "line": "572",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "2730",
+            "firstLineChars": "1300"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1403,
+        "text": "（5-5）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "152",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 114,
+      "orig": {
+        "idx": 1430,
+        "text": "（5-6）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "102",
+            "after": null,
+            "line": "523",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "2100",
+            "firstLineChars": "1000"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1404,
+        "text": "（5-6）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "102",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 115,
+      "orig": {
+        "idx": 1431,
+        "text": "式中：P为空气微元体的压强，Pa；U为速度矢量，m/s；μ为空气的动力粘度，为广义源项，，，；分别为三个方向的单位质量力，m/s2；由于假设房间内空气不可压缩且",
+        "drawing": 0,
+        "object": 0,
+        "omath": 6,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "171",
+            "after": null,
+            "line": "299",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "171",
+            "right": "75",
+            "firstLine": "490",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1405,
+        "text": "式中：P为空气微元体的压强，Pa；U为速度矢量，m/s；μ为空气的动力粘度，为广义源项，，，；分别为三个方向的单位质量力，m/s2；由于假设房间内空气不可压缩且",
+        "drawing": 0,
+        "object": 0,
+        "omath": 6,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "171",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "75",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 116,
+      "orig": {
+        "idx": 1433,
+        "text": "（5-7）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "85",
+            "after": null,
+            "line": "618",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "2940",
+            "firstLineChars": "1400"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1407,
+        "text": "（5-7）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "85",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 135,
+      "orig": {
+        "idx": 1824,
+        "text": "根据文献[16]查得，当，时；计算得到管段1得。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 4,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "249",
+            "after": null,
+            "line": "312",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "113",
+            "right": "181",
+            "firstLine": "482",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1798,
+        "text": "根据文献[16]查得，当，时；计算得到管段1得。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 4,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "249",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "181",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 137,
+      "orig": {
+        "idx": 1827,
+        "text": "由上述计算得设计管段1的总阻力为。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "139",
+            "after": null,
+            "line": "199",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "565",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 1801,
+        "text": "由上述计算得设计管段1的总阻力为。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "139",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 139,
+      "orig": {
+        "idx": 2246,
+        "text": "（7-1）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "95",
+            "after": null,
+            "line": "509",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "2520",
+            "firstLineChars": "1200"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2220,
+        "text": "（7-1）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "95",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 140,
+      "orig": {
+        "idx": 2248,
+        "text": "（7-2)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "506",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "210",
+            "firstLineChars": "100"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2222,
+        "text": "（7-2)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 142,
+      "orig": {
+        "idx": 2260,
+        "text": "（7-3）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": "72",
+            "after": null,
+            "line": null,
+            "lineRule": null
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "210",
+            "firstLineChars": "100"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2234,
+        "text": "（7-3）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": "72",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 143,
+      "orig": {
+        "idx": 2261,
+        "text": "以管道段FG2为例，该段需承载的制冷量为12210W，据此计算出水流量为；管道长度为1.6m，假设管内水流速为。将上述数据代入公式（7-1）计算，得所需管道内径",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "159",
+            "after": null,
+            "line": "307",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "8",
+            "right": "200",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2235,
+        "text": "以管道段FG2为例，该段需承载的制冷量为12210W，据此计算出水流量为；管道长度为1.6m，假设管内水流速为。将上述数据代入公式（7-1）计算，得所需管道内径",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "159",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "200",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 144,
+      "orig": {
+        "idx": 2264,
+        "text": "(7-3)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "116",
+            "after": null,
+            "line": "193",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "4106",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2238,
+        "text": "(7-3)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "116",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 145,
+      "orig": {
+        "idx": 2268,
+        "text": "(7-4)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "52",
+            "after": null,
+            "line": null,
+            "lineRule": null
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "3840",
+            "firstLineChars": "1600"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2242,
+        "text": "(7-4)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "52",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 146,
+      "orig": {
+        "idx": 2855,
+        "text": "由上表可计算得立管2最不利环路（FG1-4-E8-FH4-1）的总阻力为，最有利环路（FG1-2-E3-FH2-1）的总阻力为，这两个环路的不平衡率为",
+        "drawing": 0,
+        "object": 2,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      },
+      "cur": {
+        "idx": 2829,
+        "text": "由上表可计算得立管2最不利环路（FG1-4-E8-FH4-1）的总阻力为，最有利环路（FG1-2-E3-FH2-1）的总阻力为，这两个环路的不平衡率为",
+        "drawing": 0,
+        "object": 2,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "left",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": true,
+          "keepLines": true,
+          "pageBreakBefore": "0"
+        }
+      }
+    },
+    {
+      "ordinal": 148,
+      "orig": {
+        "idx": 2886,
+        "text": "(8−1)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "4",
+            "after": null,
+            "line": "187",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "4246",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2860,
+        "text": "(8−1)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "4",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 149,
+      "orig": {
+        "idx": 2887,
+        "text": "该区域的面积为，并且其净高度为3.9米，可得体积。在通风系统设计方面，为了确保空气流通，确定了洗手间排风量的需求，即",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "294",
+            "after": null,
+            "line": "308",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "8",
+            "right": "26",
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2861,
+        "text": "该区域的面积为，并且其净高度为3.9米，可得体积。在通风系统设计方面，为了确保空气流通，确定了洗手间排风量的需求，即",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "294",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "26",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 150,
+      "orig": {
+        "idx": 2888,
+        "text": "。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": "center",
+          "spacing": {
+            "before": "294",
+            "after": null,
+            "line": "308",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "8",
+            "right": "26",
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2862,
+        "text": "。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": "center",
+          "spacing": {
+            "before": "294",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "26",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 151,
+      "orig": {
+        "idx": 2889,
+        "text": "由此厨房设置6个排风口，每个排风口排风量设置为，以满足厨房的排风需求。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "294",
+            "after": null,
+            "line": "308",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "8",
+            "right": "26",
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2863,
+        "text": "由此厨房设置6个排风口，每个排风口排风量设置为，以满足厨房的排风需求。",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "294",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "26",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 153,
+      "orig": {
+        "idx": 2979,
+        "text": "G                      (9-1)",
+        "drawing": 0,
+        "object": 1,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {},
+          "indent": {
+            "left": "3802",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2953,
+        "text": "G                      (9-1)",
+        "drawing": 0,
+        "object": 1,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 154,
+      "orig": {
+        "idx": 2980,
+        "text": "本次设计的机组供回水温度取7℃/12℃,根据文献[22]查得，此时水的密度，水的比热容,二期建筑总冷负荷504.82kW。将数据带入公式（9-1）计算得出：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "134",
+            "after": null,
+            "line": "297",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "118",
+            "right": "109",
+            "firstLine": "478",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2954,
+        "text": "本次设计的机组供回水温度取7℃/12℃,根据文献[7]查得，此时水的密度，水的比热容,二期建筑总冷负荷504.82kW。将数据带入公式（9-1）计算得出：",
+        "drawing": 0,
+        "object": 0,
+        "omath": 2,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "134",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "109",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 155,
+      "orig": {
+        "idx": 2981,
+        "text": "（9-2）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "506",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": "2592",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2955,
+        "text": "（9-2）",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 156,
+      "orig": {
+        "idx": 2986,
+        "text": "(9-3)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "45",
+            "after": null,
+            "line": null,
+            "lineRule": null
+          },
+          "indent": {
+            "left": "4229",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2960,
+        "text": "(9-3)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": "45",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 157,
+      "orig": {
+        "idx": 2987,
+        "text": "根据前文数据，选择设备主机压降为，B座水系统最不利环路阻力为，根据文献[16]，计算保留1.2倍的安全富裕量，可以得到冷冻水系统总阻力，水的密度，,将数据带到公",
+        "drawing": 0,
+        "object": 0,
+        "omath": 5,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "131",
+            "after": null,
+            "line": "295",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "113",
+            "right": "108",
+            "firstLine": "483",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2961,
+        "text": "根据前文数据，选择设备主机压降为，B座水系统最不利环路阻力为，根据文献[16]，计算保留1.2倍的安全富裕量，可以得到冷冻水系统总阻力，水的密度，,将数据带到公",
+        "drawing": 0,
+        "object": 0,
+        "omath": 5,
+        "props": {
+          "style": "2",
+          "jc": "both",
+          "spacing": {
+            "before": "131",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "108",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 159,
+      "orig": {
+        "idx": 2989,
+        "text": "综上所述，单台水泵水量G=96.47m3/h，设计扬程为，选取上海凯泉公司100KQL95-20-7.5/2作为型号冷冻水泵，一期建筑冷冻水泵的选型步骤与二期一",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "92",
+            "after": null,
+            "line": "309",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "118",
+            "right": "109",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 2963,
+        "text": "综上所述，单台水泵水量G=96.47m3/h，设计扬程为，选取上海凯泉公司100KQL95-20-7.5/2作为型号冷冻水泵，一期建筑冷冻水泵的选型步骤与二期一",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "92",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "109",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 162,
+      "orig": {
+        "idx": 3040,
+        "text": "（9 - 5）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "right",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": "200"
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 3014,
+        "text": "（9 - 5）",
+        "drawing": 0,
+        "object": 1,
+        "omath": 0,
+        "props": {
+          "style": null,
+          "jc": "right",
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 164,
+      "orig": {
+        "idx": 3076,
+        "text": "依据相关文献[17 ]，空调设备、风管以及冷热水管的保冷与保温设计，旨在维持制冷、供热的生产能力以及输送能力，降低冷热能量损耗，实现能源节约。潮州智联大厦空调系",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "296",
+            "after": null,
+            "line": "307",
+            "lineRule": "auto"
+          },
+          "indent": {
+            "left": "12",
+            "right": "200",
+            "firstLine": "3",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 3050,
+        "text": "依据相关文献[17]，空调设备、风管以及冷热水管的保冷与保温设计，旨在维持制冷、供热的生产能力以及输送能力，降低冷热能量损耗，实现能源节约。潮州智联大厦空调系统",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": "2",
+          "jc": null,
+          "spacing": {
+            "before": "296",
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": "200",
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    },
+    {
+      "ordinal": 167,
+      "orig": {
+        "idx": 3194,
+        "text": "(12-1)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {},
+          "indent": {
+            "left": "4097",
+            "right": null,
+            "firstLine": null,
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      },
+      "cur": {
+        "idx": 3168,
+        "text": "(12-1)",
+        "drawing": 0,
+        "object": 0,
+        "omath": 1,
+        "props": {
+          "style": null,
+          "jc": null,
+          "spacing": {
+            "before": null,
+            "after": null,
+            "line": "400",
+            "lineRule": "exact"
+          },
+          "indent": {
+            "left": null,
+            "right": null,
+            "firstLine": "480",
+            "firstLineChars": null
+          },
+          "keepNext": false,
+          "keepLines": false,
+          "pageBreakBefore": null
+        }
+      }
+    }
+  ]
+}

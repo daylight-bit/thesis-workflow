@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "scope": "国家开放大学广西分部行政管理本科",
+  "source_of_truth": "用户于 2026-07 提供的四份官方文件",
+  "templates": [
+    {
+      "role": "writing_specification",
+      "path": "assets/official/国家开放大学非学位毕业论文（设计）写作规范.docx",
+      "sha256": "b949f378555c29e69ccdeee90965d95bbc7acec3c6d101c2cb474e27d84a632e",
+      "source_record": "用户于 2026-07 提供的官方写作规范"
+    },
+    {
+      "role": "format_sample",
+      "path": "assets/official/论文格式排版要求(样板).doc",
+      "sha256": "64adacdc3f290912c09fe9b57bca942e686c6c6d923606822891df3b3d4b5a64",
+      "source_record": "用户于 2026-07 提供的官方格式样板"
+    },
+    {
+      "role": "thesis_layout_baseline",
+      "path": "assets/official/（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+      "sha256": "695d4df61ec2e0bfc78ac0ffacf304ce0b4ae2bdece598d4acfe59e0c06ffe3a",
+      "source_record": "用户于 2026-07 提供的官方论文排版基线"
+    },
+    {
+      "role": "proposal_layout_baseline",
+      "path": "assets/official/广西开放大学毕业论文开题报告.docx",
+      "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+      "source_record": "用户于 2026-07 提供的官方开题报告基线"
+    }
+  ]
+}

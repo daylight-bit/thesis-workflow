@@ -1,0 +1,600 @@
+{
+  "schema_version": 1,
+  "delivery_status": "blocked",
+  "formal_requested": false,
+  "identity_complete": false,
+  "task_contract": {
+    "passed": false,
+    "failures": [
+      "task_contract_not_ready"
+    ],
+    "contract_hash": "9f4b940d1b1830eede8ce4a3379639e645fcbae262bfbdc29fa4df498e852cb8"
+  },
+  "task_package": {
+    "passed": true,
+    "failures": []
+  },
+  "structure_verification": {
+    "overall_result": "FAIL",
+    "proposal_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\覃泳铭\\2345001200539_覃泳铭_工商管理_广西柳州医药股份有限公司供应链管理优化研究（开题报告）_175901.docx",
+    "official_template_fingerprint": {
+      "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+      "table_shape": [
+        7,
+        4
+      ],
+      "grid_spans": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "row_heights": [
+        [
+          "435",
+          null
+        ],
+        [
+          "469",
+          null
+        ],
+        [
+          "438",
+          null
+        ],
+        [
+          "438",
+          null
+        ],
+        [
+          "482",
+          null
+        ],
+        [
+          "8270",
+          null
+        ],
+        [
+          "11869",
+          null
+        ]
+      ],
+      "labels": [
+        "学号",
+        "指导教师姓名",
+        "论文(设计)题目",
+        "题目来源",
+        "是否来自学生的岗位实践"
+      ],
+      "page": [
+        914400,
+        914400,
+        1143000,
+        1143000,
+        540385,
+        629920
+      ],
+      "note": true,
+      "title": true
+    },
+    "checks": [
+      {
+        "name": "proposal_document_exists",
+        "status": "PASS",
+        "message": "开题报告 Word 存在。"
+      },
+      {
+        "name": "official_template_integrity",
+        "status": "PASS",
+        "message": "官方基线模板指纹必须未发生变化；变更后须重新核对并更新回归样本。"
+      },
+      {
+        "name": "proposal_table_shape",
+        "status": "PASS",
+        "message": "主表必须保持官方 7×4 结构。"
+      },
+      {
+        "name": "proposal_table_merge_fingerprint",
+        "status": "PASS",
+        "message": "主表合并单元格必须与官方基线一致。"
+      },
+      {
+        "name": "proposal_info_row_height_fingerprint",
+        "status": "PASS",
+        "message": "顶部五行须保持官方高度并采用 WPS 兼容的最小高度规则。"
+      },
+      {
+        "name": "proposal_content_rows_auto_height",
+        "status": "PASS",
+        "message": "两块内容大行必须使用自动高度，避免内容截断。"
+      },
+      {
+        "name": "proposal_rows_allow_page_split",
+        "status": "PASS",
+        "message": "表格行必须允许跨页，避免 WPS 留出大块空白。"
+      },
+      {
+        "name": "proposal_content_cells_no_manual_page_break",
+        "status": "PASS",
+        "message": "两块内容区不得插入手工分页符，避免 WPS 将整行推到下一页。"
+      },
+      {
+        "name": "proposal_content_cells_no_page_break_before",
+        "status": "PASS",
+        "message": "两块内容区不得设置段前分页，避免 WPS 产生大面积空白。"
+      },
+      {
+        "name": "proposal_page_fingerprint",
+        "status": "PASS",
+        "message": "页边距、页眉和页脚距离必须与官方模板一致。"
+      },
+      {
+        "name": "proposal_reference_appendix_complete",
+        "status": "FAIL",
+        "message": "参考文献附页须与输入逐条一致并另起一页。"
+      },
+      {
+        "name": "proposal_reference_appendix_format",
+        "status": "FAIL",
+        "message": "参考文献须使用宋体小四、正常基线和统一悬挂缩进。"
+      },
+      {
+        "name": "proposal_no_top_spacer_paragraph",
+        "status": "PASS",
+        "message": "顶部机构栏与主表之间不得残留空白占位段落。"
+      },
+      {
+        "name": "proposal_approved_sample_top_layout",
+        "status": "PASS",
+        "message": "顶部标题、机构栏、主表和附页提示的衔接必须与两份手工修正版一致。"
+      },
+      {
+        "name": "proposal_required_labels",
+        "status": "PASS",
+        "message": "官方字段和勾选提示必须保留。"
+      },
+      {
+        "name": "proposal_note_retained",
+        "status": "PASS",
+        "message": "必须保留“注：不够可另加附页。”"
+      },
+      {
+        "name": "proposal_reference_citations",
+        "status": "FAIL",
+        "message": "正文引用编号须与参考文献逐条对应，不得缺引或越界。"
+      },
+      {
+        "name": "proposal_main_cell_one_complete",
+        "status": "PASS",
+        "message": "背景、目的、意义和研究内容必须完整写入主表第一内容区。"
+      },
+      {
+        "name": "proposal_main_cell_two_complete",
+        "status": "PASS",
+        "message": "基本思路、研究方法、进度和论文框架必须完整写入主表第二内容区。"
+      },
+      {
+        "name": "proposal_no_summary_only_delivery",
+        "status": "PASS",
+        "message": "主表不得只写摘要或“见续页”后留下大面积空白。"
+      },
+      {
+        "name": "proposal_title_matches_metadata",
+        "status": "PASS",
+        "message": "开题题目必须与元数据一致。"
+      },
+      {
+        "name": "proposal_student_id_matches_metadata",
+        "status": "PASS",
+        "message": "student_id 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_student_name_matches_metadata",
+        "status": "PASS",
+        "message": "student_name 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_major_matches_metadata",
+        "status": "PASS",
+        "message": "major 必须与真实学生信息一致。"
+      },
+      {
+        "name": "proposal_branch_school_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 branch_school，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_learning_center_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 learning_center，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_teacher_name_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 teacher_name，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_teacher_title_displayed",
+        "status": "PASS",
+        "message": "正式版必须显示已解析的 teacher_title，未知字段只能留在隐藏草稿。"
+      },
+      {
+        "name": "proposal_identity_header_exact",
+        "status": "PASS",
+        "message": "顶部机构、学习中心和专业栏必须与当前身份档案完全一致。"
+      },
+      {
+        "name": "proposal_identity_formal_eligible",
+        "status": "PASS",
+        "message": "正式版身份解析必须完整且无冲突。"
+      },
+      {
+        "name": "proposal_identity_values_left_aligned",
+        "status": "PASS",
+        "message": "学号、姓名、指导教师和职称值必须在各自单元格内无缩进左对齐。"
+      },
+      {
+        "name": "proposal_task_contract_valid",
+        "status": "PASS",
+        "message": "正式版必须存在未被篡改且与 Word 身份字段一致的任务合同。"
+      },
+      {
+        "name": "proposal_topic_source_checked",
+        "status": "PASS",
+        "message": "题目来源必须且只能勾选一项。"
+      },
+      {
+        "name": "proposal_practice_checked",
+        "status": "PASS",
+        "message": "岗位实践必须且只能勾选一项。"
+      },
+      {
+        "name": "proposal_required_content_sections",
+        "status": "FAIL",
+        "message": "续页必须包含全部规定栏目。"
+      },
+      {
+        "name": "proposal_nursing_plan_language",
+        "status": "PASS",
+        "message": "护理学开题只能使用计划性、中性表述，不得预设调查结论："
+      },
+      {
+        "name": "proposal_background_three_paragraphs",
+        "status": "FAIL",
+        "message": "选题背景至少应有三个实质段落。"
+      },
+      {
+        "name": "proposal_four_real_methods",
+        "status": "FAIL",
+        "message": "必须列明四种实际采用的方法，不得虚写访谈或问卷。"
+      },
+      {
+        "name": "proposal_school_schedule_lock_required",
+        "status": "PASS",
+        "message": "已有学校/导师进度证据时必须绑定锁定进度表，禁止回退为项目默认日期或重新推算日期。"
+      },
+      {
+        "name": "proposal_fixed_five_stage_schedule",
+        "status": "FAIL",
+        "message": "必须完整保留默认五阶段固定日期。"
+      },
+      {
+        "name": "proposal_outline_contains_headings_only",
+        "status": "PASS",
+        "message": "论文框架只能逐行列出与论文目录一致的一级、二级标题，不得加入章节说明或空泛套话。"
+      },
+      {
+        "name": "proposal_outline_matches_thesis",
+        "status": "PASS",
+        "message": "论文框架必须与对应论文目录逐章逐节一致。"
+      },
+      {
+        "name": "proposal_advisor_required_outline_headings",
+        "status": "PASS",
+        "message": "本次导师明确要求的章节必须完整进入论文框架。"
+      },
+      {
+        "name": "proposal_advisor_required_logic_chain",
+        "status": "PASS",
+        "message": "研究内容、基本思路和论文框架必须共同形成导师要求的完整逻辑链。"
+      },
+      {
+        "name": "proposal_no_example_location_leak",
+        "status": "PASS",
+        "message": "不得残留与当前学校档案不一致的历史机构值。"
+      },
+      {
+        "name": "proposal_no_placeholder",
+        "status": "FAIL",
+        "message": "不得残留占位符。"
+      },
+      {
+        "name": "proposal_render_validation",
+        "status": "PASS",
+        "message": "必须完成实际 PDF 渲染且无空白页、溢出或遮挡。"
+      },
+      {
+        "name": "proposal_no_sparse_content_pages",
+        "status": "PASS",
+        "message": "实际渲染的每一页必须至少有三行可见内容，禁止只剩一两行文字和大面积空白。"
+      },
+      {
+        "name": "proposal_no_note_only_page",
+        "status": "PASS",
+        "message": "附页提示不得单独占用一整页。"
+      },
+      {
+        "name": "proposal_rendered_outline_complete",
+        "status": "PASS",
+        "message": "实际 PDF 必须完整显示论文框架的每一章、每一节。"
+      },
+      {
+        "name": "proposal_rendered_note_visible",
+        "status": "PASS",
+        "message": "实际 PDF 必须显示官方附页提示。"
+      }
+    ],
+    "warnings": []
+  },
+  "dual_render": {
+    "schema_version": 1,
+    "passed": true,
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\覃泳铭\\2345001200539_覃泳铭_工商管理_广西柳州医药股份有限公司供应链管理优化研究（开题报告）_175901.docx",
+    "source_sha256": "47cdbfa0ec489b5d0eb904557f8dd8ac6043966aee548427dd35bb455766d15b",
+    "toc_visual_alignment": {
+      "available": false,
+      "passed": true,
+      "pages": []
+    },
+    "wps": {
+      "available": true,
+      "success": true,
+      "backend": "wps_com",
+      "pdf_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\覃泳铭\\_artifacts\\2345001200539_覃泳铭_工商管理_广西柳州医药股份有限公司供应链管理优化研究（开题报告）_175901\\wps_render.pdf",
+      "size_bytes": 127817,
+      "message": "WPS COM PDF export succeeded.",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 54,
+          "text_length": 1032,
+          "text": "广西开放大学\n本科毕业论文（设计）开题报告\n市开放大学、学习中心: 贵港开放大学桂平市学习中心专业：工商管理\n学\n号\n2345001200539\n姓\n名\n覃泳铭\n指导教师姓名\n待补\n职称\n论文(设计)题目\n广西柳州医药股份有限公司供应链管理优化研究\n题目来源\nA．教师出题□\nB.学生自拟☑\n请在□处打“√”\n是否来自学生的\n岗位实践\nA．是□\nB.否☑\n1.论文选题目的和意义，论文研究的主要内容、基本思路和方法；\n论文选题的目的和意义\n选题背景：\n医药流通企业连接生产企业、医疗机构和零售终端，供应链管理水平直接影响\n药品供应的及时性、质量安全和经营效率。近年来，广西持续推进医药卫生体制\n改革和药品流通体系建设，柳州及周边地区医疗需求不断变化，医药流通企业既\n要保障药品供应，又要控制库存、运输和仓储成本。广西柳州医药股份有限公司\n是广西具有代表性的医药流通企业，业务覆盖药品批发、零售及相关服务，具有\n较强的区域研究价值。以该企业为对象分析供应链管理问题，可以把供应链理论\n与广西医药流通实际结合起来。\n2.研究目的\n通过资料整理和案例分析，梳理广西柳州医药股份有限公司供应链管理的基本\n情况，识别采购计划、库存结构、仓储配送衔接和信息共享等环节的管理难点，\n分析问题原因并提出具有可操作性的优化措施。\n研究意义\n理论意义：本文将供应链协同、库存控制和物流管理等知识应用于广西医药流\n通企业案例，补充区域企业供应链管理研究资料，并从采购、库存、仓储配送和\n信息协同四个环节构建分析框架。\n实践意义：通过梳理企业公开披露资料和广西医药行业政策，提出供应商管理、\n库存分类、配送流程和信息协同方面的改进思路，为企业提高库存周转和配送响\n应能力提供参考，也为广西同类医药流通企业改进管理提供借鉴。\n论文研究的主要内容、基本思路和方法\n研究内容\n（1）介绍研究背景、意义、国内外研究现状、研究内容和方法；（2）界定供\n应链管理、医药供应链等概念，阐述供应链协同、库存控制和物流管理理论；（3）\n介绍广西柳州医药股份有限公司概况及采购、库存、仓储配送和信息协同现状；\n（4）\n分析采购计划与供应商协同、库存结构与需求预测、仓储配送衔接、信息共享和\n质量追溯等方面的问题及原因；（5）提出完善供应商分级与采购计划、加强库存\n动态预警、优化仓储配送流程、推进信息系统协同和质量追溯等措施。\n2.基本思路\n按照“提出问题—理论分析—案例梳理—问题归纳—原因分析—措施设计—",
+          "lines": [
+            "广西开放大学",
+            "本科毕业论文（设计）开题报告",
+            "市开放大学、学习中心: 贵港开放大学桂平市学习中心专业：工商管理",
+            "学",
+            "号",
+            "2345001200539",
+            "姓",
+            "名",
+            "覃泳铭",
+            "指导教师姓名",
+            "待补",
+            "职称"
+          ],
+          "image_count": 0
+        },
+        {
+          "page_number": 2,
+          "line_count": 40,
+          "text_length": 684,
+          "text": "总结提升”的路线展开。先确定分析框架，再整理企业公开资料和广西相关政策，\n最后将问题与措施逐项对应。\n3.研究方法\n文献研究法：查阅中国知网、政府网站、行业报告及中文专著。案例分析法：以\n广西柳州医药股份有限公司为案例，结合年报、官网公开信息及广西政策资料分\n析供应链环节。比较分析法：参考国内医药流通企业公开做法，比较库存、配送\n和信息协同思路。规范分析法：依据药品经营质量管理、冷链运输和质量追溯规\n范提出建议。\n三、论文工作进度安排\n（1）收集中文文献、广西医药行业政策和柳州医药公开资料，完成选题及开题报\n告。\n（2）完成文献综述、理论基础和案例资料整理，形成论文初稿。\n（3）根据指导教师意见修改论文，补充引用和论证，统一格式并完成定稿。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n二、相关概念与理论基础\n（一）供应链管理概念\n（二）医药供应链特点\n（三）供应链协同、库存控制和物流管理理论\n三、广西柳州医药股份有限公司供应链管理现状\n（一）企业及业务概况\n（二）采购管理\n（三）库存与仓储管理\n（四）配送管理\n（五）信息协同现状\n四、广西柳州医药股份有限公司供应链管理存在的问题\n（一）采购计划与供应商协同不足\n（二）库存结构和需求预测有待优化\n（三）仓储配送衔接不够顺畅\n（四）信息共享和追溯协同不足\n五、广西柳州医药股份有限公司供应链管理优化措施\n（一）完善供应商分级与采购计划\n（二）加强库存分类和动态预警\n（三）优化仓储配送流程\n（四）推进信息系统协同和质量追溯\n六、结论与展望\n注：不够可另加附页。",
+          "lines": [
+            "总结提升”的路线展开。先确定分析框架，再整理企业公开资料和广西相关政策，",
+            "最后将问题与措施逐项对应。",
+            "3.研究方法",
+            "文献研究法：查阅中国知网、政府网站、行业报告及中文专著。案例分析法：以",
+            "广西柳州医药股份有限公司为案例，结合年报、官网公开信息及广西政策资料分",
+            "析供应链环节。比较分析法：参考国内医药流通企业公开做法，比较库存、配送",
+            "和信息协同思路。规范分析法：依据药品经营质量管理、冷链运输和质量追溯规",
+            "范提出建议。",
+            "三、论文工作进度安排",
+            "（1）收集中文文献、广西医药行业政策和柳州医药公开资料，完成选题及开题报",
+            "告。",
+            "（2）完成文献综述、理论基础和案例资料整理，形成论文初稿。"
+          ],
+          "image_count": 0
+        },
+        {
+          "page_number": 3,
+          "line_count": 16,
+          "text_length": 526,
+          "text": "参考文献\n[1] 马士华, 林勇. 供应链管理[M]. 北京: 高等教育出版社, 2020.\n[2] 赵林度. 供应链与物流管理[M]. 北京: 科学出版社, 2019.\n[3] 国务院办公厅. “十四五”全民医疗保障规划[Z]. 2021.\n[4] 国家药品监督管理局. 药品经营质量管理规范[Z]. 2023.\n[5] 广西壮族自治区人民政府. 广西壮族自治区“十四五”医药工业发展规划\n[Z]. 2022.\n[6] 广西壮族自治区商务厅. 广西药品流通行业发展相关资料[R]. 2023.\n[7] 柳州市人民政府. 柳州市卫生健康事业发展相关规划[Z]. 2022.\n[8] 柳州医药股份有限公司. 2023 年年度报告[R]. 2024.\n[9] 柳州医药股份有限公司. 企业社会责任报告[R]. 2023.\n[10] 刘宝红. 供应链库存管理优化研究[J]. 物流技术, 2021(8): 135-139.\n[11] 王晓东, 李娜. 医药流通企业供应链协同管理研究[J]. 商业经济研究,\n2022(12): 113-116.\n[12] 陈立, 黄敏. 医药物流配送质量风险控制研究[J]. 中国市场, 2021(30):\n106-108.",
+          "lines": [
+            "参考文献",
+            "[1] 马士华, 林勇. 供应链管理[M]. 北京: 高等教育出版社, 2020.",
+            "[2] 赵林度. 供应链与物流管理[M]. 北京: 科学出版社, 2019.",
+            "[3] 国务院办公厅. “十四五”全民医疗保障规划[Z]. 2021.",
+            "[4] 国家药品监督管理局. 药品经营质量管理规范[Z]. 2023.",
+            "[5] 广西壮族自治区人民政府. 广西壮族自治区“十四五”医药工业发展规划",
+            "[Z]. 2022.",
+            "[6] 广西壮族自治区商务厅. 广西药品流通行业发展相关资料[R]. 2023.",
+            "[7] 柳州市人民政府. 柳州市卫生健康事业发展相关规划[Z]. 2022.",
+            "[8] 柳州医药股份有限公司. 2023 年年度报告[R]. 2024.",
+            "[9] 柳州医药股份有限公司. 企业社会责任报告[R]. 2023.",
+            "[10] 刘宝红. 供应链库存管理优化研究[J]. 物流技术, 2021(8): 135-139."
+          ],
+          "image_count": 0
+        }
+      ]
+    },
+    "libreoffice": {
+      "available": true,
+      "passed": false,
+      "message": "检测到标题或图表题注孤立的页面版式风险：第2页:3.研究方法",
+      "page_metrics": [
+        {
+          "page_number": 1,
+          "line_count": 31,
+          "text_length": 558,
+          "lines": [
+            "广 西 开 放 大 学",
+            "本科毕业论文（设计）开题报告",
+            "市开放大学、学习中心: 贵港开放大学桂平市学习中心 专业：工商管理",
+            "学　　号",
+            "2345001200539",
+            "姓   名",
+            "覃泳铭",
+            "指导教师姓名",
+            "待补",
+            "职称"
+          ],
+          "text": "广 西 开 放 大 学\n本科毕业论文（设计）开题报告\n市开放大学、学习中心: 贵港开放大学桂平市学习中心 专业：工商管理\n学　　号\n2345001200539\n姓   名\n覃泳铭\n指导教师姓名\n待补\n职称\n论文(设计)题目\n广西柳州医药股份有限公司供应链管理优化研究\n题目来源\nA．教师出题 □     B.学生自拟 ☑\n请在□处打“√”\n是否来自学生的\n岗位实践\nA．是 □           B.否 ☑\n1.论文选题目的和意义，论文研究的主要内容、基本思路和方法；\n论文选题的目的和意义\n选题背景：\n医药流通企业连接生产企业、医疗机构和零售终端，供应链管理水平直接影\n响药品供应的及时性、质量安全和经营效率。近年来，广西持续推进医药卫生体\n制改革和药品流通体系建设，柳州及周边地区医疗需求不断变化，医药流通企业\n既要保障药品供应，又要控制库存、运输和仓储成本。广西柳州医药股份有限公\n司是广西具有代表性的医药流通企业，业务覆盖药品批发、零售及相关服务，具\n有较强的区域研究价值。以该企业为对象分析供应链管理问题，可以把供应链理\n论与广西医药流通实际结合起来。\n2.研究目的\n通过资料整理和案例分析，梳理广西柳州医药股份有限公司供应链管理的基\n本情况，识别采购计划、库存结构、仓储配送衔接和信息共享等环节的管理难",
+          "image_count": 0
+        },
+        {
+          "page_number": 2,
+          "line_count": 22,
+          "text_length": 558,
+          "lines": [
+            "点，分析问题原因并提出具有可操作性的优化措施。",
+            "研究意义",
+            "理论意义：本文将供应链协同、库存控制和物流管理等知识应用于广西医药",
+            "流通企业案例，补充区域企业供应链管理研究资料，并从采购、库存、仓储配送",
+            "和信息协同四个环节构建分析框架。",
+            "实践意义：通过梳理企业公开披露资料和广西医药行业政策，提出供应商管",
+            "理、库存分类、配送流程和信息协同方面的改进思路，为企业提高库存周转和配",
+            "送响应能力提供参考，也为广西同类医药流通企业改进管理提供借鉴。",
+            "论文研究的主要内容、基本思路和方法",
+            "研究内容"
+          ],
+          "text": "点，分析问题原因并提出具有可操作性的优化措施。\n研究意义\n理论意义：本文将供应链协同、库存控制和物流管理等知识应用于广西医药\n流通企业案例，补充区域企业供应链管理研究资料，并从采购、库存、仓储配送\n和信息协同四个环节构建分析框架。\n实践意义：通过梳理企业公开披露资料和广西医药行业政策，提出供应商管\n理、库存分类、配送流程和信息协同方面的改进思路，为企业提高库存周转和配\n送响应能力提供参考，也为广西同类医药流通企业改进管理提供借鉴。\n论文研究的主要内容、基本思路和方法\n研究内容\n（1）介绍研究背景、意义、国内外研究现状、研究内容和方法；（2）界定\n供应链管理、医药供应链等概念，阐述供应链协同、库存控制和物流管理理论；\n（3）介绍广西柳州医药股份有限公司概况及采购、库存、仓储配送和信息协同\n现状；（4）分析采购计划与供应商协同、库存结构与需求预测、仓储配送衔\n接、信息共享和质量追溯等方面的问题及原因；（5）提出完善供应商分级与采\n购计划、加强库存动态预警、优化仓储配送流程、推进信息系统协同和质量追溯\n等措施。\n2.基本思路\n按照“提出问题—理论分析—案例梳理—问题归纳—原因分析—措施设计—\n总结提升”的路线展开。先确定分析框架，再整理企业公开资料和广西相关政\n策，最后将问题与措施逐项对应。\n3.研究方法",
+          "image_count": 0
+        },
+        {
+          "page_number": 3,
+          "line_count": 22,
+          "text_length": 407,
+          "lines": [
+            "文献研究法：查阅中国知网、政府网站、行业报告及中文专著。案例分析法：以",
+            "广西柳州医药股份有限公司为案例，结合年报、官网公开信息及广西政策资料分",
+            "析供应链环节。比较分析法：参考国内医药流通企业公开做法，比较库存、配送",
+            "和信息协同思路。规范分析法：依据药品经营质量管理、冷链运输和质量追溯规",
+            "范提出建议。",
+            "三、论文工作进度安排",
+            "（1）收集中文文献、广西医药行业政策和柳州医药公开资料，完成选题及开题",
+            "报告。",
+            "（2）完成文献综述、理论基础和案例资料整理，形成论文初稿。",
+            "（3）根据指导教师意见修改论文，补充引用和论证，统一格式并完成定稿。"
+          ],
+          "text": "文献研究法：查阅中国知网、政府网站、行业报告及中文专著。案例分析法：以\n广西柳州医药股份有限公司为案例，结合年报、官网公开信息及广西政策资料分\n析供应链环节。比较分析法：参考国内医药流通企业公开做法，比较库存、配送\n和信息协同思路。规范分析法：依据药品经营质量管理、冷链运输和质量追溯规\n范提出建议。\n三、论文工作进度安排\n（1）收集中文文献、广西医药行业政策和柳州医药公开资料，完成选题及开题\n报告。\n（2）完成文献综述、理论基础和案例资料整理，形成论文初稿。\n（3）根据指导教师意见修改论文，补充引用和论证，统一格式并完成定稿。\n四、论文框架\n一、绪论\n（一）研究背景与意义\n（二）国内外研究现状\n（三）研究内容与方法\n二、相关概念与理论基础\n（一）供应链管理概念\n（二）医药供应链特点\n（三）供应链协同、库存控制和物流管理理论\n三、广西柳州医药股份有限公司供应链管理现状\n（一）企业及业务概况\n（二）采购管理",
+          "image_count": 0
+        },
+        {
+          "page_number": 4,
+          "line_count": 15,
+          "text_length": 218,
+          "lines": [
+            "（三）库存与仓储管理",
+            "（四）配送管理",
+            "（五）信息协同现状",
+            "四、广西柳州医药股份有限公司供应链管理存在的问题",
+            "（一）采购计划与供应商协同不足",
+            "（二）库存结构和需求预测有待优化",
+            "（三）仓储配送衔接不够顺畅",
+            "（四）信息共享和追溯协同不足",
+            "五、广西柳州医药股份有限公司供应链管理优化措施",
+            "（一）完善供应商分级与采购计划"
+          ],
+          "text": "（三）库存与仓储管理\n（四）配送管理\n（五）信息协同现状\n四、广西柳州医药股份有限公司供应链管理存在的问题\n（一）采购计划与供应商协同不足\n（二）库存结构和需求预测有待优化\n（三）仓储配送衔接不够顺畅\n（四）信息共享和追溯协同不足\n五、广西柳州医药股份有限公司供应链管理优化措施\n（一）完善供应商分级与采购计划\n（二）加强库存分类和动态预警\n（三）优化仓储配送流程\n（四）推进信息系统协同和质量追溯\n六、结论与展望\n注：不够可另加附页。",
+          "image_count": 0
+        },
+        {
+          "page_number": 5,
+          "line_count": 16,
+          "text_length": 528,
+          "lines": [
+            "参考文献",
+            "[1] 马士华, 林勇. 供应链管理[M]. 北京: 高等教育出版社, 2020.",
+            "[2] 赵林度. 供应链与物流管理[M]. 北京: 科学出版社, 2019.",
+            "[3] 国务院办公厅. “十四五”全民医疗保障规划[Z]. 2021.",
+            "[4] 国家药品监督管理局. 药品经营质量管理规范[Z]. 2023.",
+            "[5] 广西壮族自治区人民政府. 广西壮族自治区“十四五”医药工业发展规划",
+            "[Z]. 2022.",
+            "[6] 广西壮族自治区商务厅. 广西药品流通行业发展相关资料[R]. 2023.",
+            "[7] 柳州市人民政府. 柳州市卫生健康事业发展相关规划[Z]. 2022.",
+            "[8] 柳州医药股份有限公司. 2023 年年度报告[R]. 2024."
+          ],
+          "text": "参考文献\n[1] 马士华, 林勇. 供应链管理[M]. 北京: 高等教育出版社, 2020.\n[2] 赵林度. 供应链与物流管理[M]. 北京: 科学出版社, 2019.\n[3] 国务院办公厅. “十四五”全民医疗保障规划[Z]. 2021.\n[4] 国家药品监督管理局. 药品经营质量管理规范[Z]. 2023.\n[5] 广西壮族自治区人民政府. 广西壮族自治区“十四五”医药工业发展规划\n[Z]. 2022.\n[6] 广西壮族自治区商务厅. 广西药品流通行业发展相关资料[R]. 2023.\n[7] 柳州市人民政府. 柳州市卫生健康事业发展相关规划[Z]. 2022.\n[8] 柳州医药股份有限公司. 2023 年年度报告[R]. 2024.\n[9] 柳州医药股份有限公司. 企业社会责任报告[R]. 2023.\n[10] 刘宝红. 供应链库存管理优化研究[J]. 物流技术, 2021(8): 135-139.\n[11] 王晓东, 李娜. 医药流通企业供应链协同管理研究[J]. 商业经济研究, \n2022(12): 113-116.\n[12] 陈立, 黄敏. 医药物流配送质量风险控制研究[J]. 中国市场, 2021(30): \n106-108.",
+          "image_count": 0
+        }
+      ],
+      "render_backend": "libreoffice",
+      "timed_out_stage": "",
+      "phase_timings": {
+        "soffice_convert_sec": 7.713,
+        "render_validation_sec": 8.46
+      },
+      "pdf_export_succeeded": true,
+      "cleanup": {
+        "before_count": 0,
+        "after_count": 0,
+        "new_process_count": 0,
+        "new_processes": [],
+        "terminated_pids": [],
+        "failed_pids": [],
+        "clean": true
+      },
+      "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\Ӿ\\_artifacts\\2345001200539_Ӿ_̹_ҽҩɷ޹˾ӦŻоⱨ棩_175901\\libreoffice_source.docx as a Writer document -> E:\\Codex\\Generated\\Temp\\render_validate_mj6rmyj0\\libreoffice_source.pdf using filter : writer_pdf_Export\n",
+      "export_stderr": "Could not find platform independent libraries <prefix>\n",
+      "output_pdf_path": "E:\\Codex\\Generated\\Temp\\render_validate_mj6rmyj0\\libreoffice_source.pdf",
+      "full_render_regression_confirmed": false
+    },
+    "wps_page_count": 3,
+    "libreoffice_page_count": 5,
+    "pagination_difference_mode": {
+      "allow_known_table_pagination_difference": true,
+      "allow_compatible_pagination_difference": false
+    },
+    "failures": [],
+    "warnings": [
+      "libreoffice_layout_warning:检测到标题或图表题注孤立的页面版式风险：第2页:3.研究方法",
+      "wps_libreoffice_page_count_difference_over_one_known_table_pagination"
+    ]
+  },
+  "teacher_requirements": {
+    "passed": true,
+    "teacher_name": "待补",
+    "applied_requirement_ids": [],
+    "deferred_requirements": []
+  }
+}

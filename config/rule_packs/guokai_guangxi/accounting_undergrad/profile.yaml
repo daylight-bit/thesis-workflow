@@ -1,0 +1,40 @@
+name: guokai_guangxi_accounting_undergrad
+display_name: 国家开放大学广西分部会计学本科论文（材料基线）
+school_name: 国家开放大学
+school_scope_key: guokai_guangxi
+school_scope_name: 国家开放大学广西分部
+school_scope_aliases:
+  - 国家开放大学广西学院
+  - 国家开放大学（广西）
+major_scope_key: accounting
+major_scope_name: 会计学
+major_scope_aliases:
+  - 会计
+  - 会计专业
+discipline_category: 经济管理类
+degree_level: 本科
+document_type: thesis
+strict_scope_match: true
+
+# 目前用户提供的是会计学合格样稿、修改意见和审批记录，尚未提供会计学专用官方模板。
+# 因此本规则包只用于材料分析、内容门禁和任务合同，不得据此发布正式 Word。
+build_status: material_baseline_pending_official_template
+formal_build_enabled: false
+proposal_template_docx: ""
+writing_spec_docx: ""
+# 仅满足规则包加载器的官方格式语义；文件路径仍为空，未登记会计专用模板。
+thesis_template_name: guokaida_template.docx
+thesis_template_docx: guokaida_template.docx
+official_baseline_docx: ""
+toc_delivery_mode: static_sync
+toc_depth_policy: 3
+toc_title: 目录
+toc_title_spaced: true
+abstract_title: 摘要
+abstract_title_spaced: true
+keywords_label: 关键词：
+references_title: 参考文献
+references_new_page: true
+thesis_required_sections:
+  - 绪论
+  - 结论

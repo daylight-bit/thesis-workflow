@@ -1,0 +1,22 @@
+﻿{
+  "references": [
+    "[1] GB 50189-2015, 公共建筑节能设计标准[S].",
+    "[2] GB 50736-2012, 民用建筑供暖通风与空气调节设计规范[S].",
+    "[3] GB 55015-2021, 建筑节能与可再生能源利用通用规范[S].",
+    "[4] GB 50016-2014, 建筑设计防火规范: 2018年版[S].",
+    "[5] GB 50243-2016, 通风与空调工程施工质量验收规范[S].",
+    "[6] GB/T 18883-2022, 室内空气质量标准[S].",
+    "[7] 汪淑雅. 建筑暖通设计中的噪声与振动控制[J]. 设备管理与维修, 2025(24): 165-167.",
+    "[8] 张曌. 暖通系统中风量调节装置的气流组织与优化设计[J]. 安装, 2026(02): 87-89.",
+    "[9] 黎藤诚, 罗仁杰, 汪彬. 大空间建筑空调气流组织及数值模拟分析[J]. 城市建设理论研究(电子版), 2025(31): 78-80.",
+    "[10] GB 55037-2022, 建筑防火通用规范[S].",
+    "[11] GB 55036-2022, 消防设施通用规范[S].",
+    "[12] GB 55016-2021, 建筑环境通用规范[S].",
+    "[13] ANSI/ASHRAE/IES Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings[S]. Atlanta: ASHRAE, 2022.",
+    "[14] ANSI/ASHRAE Standard 15-2022, Safety Standard for Refrigeration Systems[S]. Atlanta: ASHRAE, 2022.",
+    "[15] ASHRAE. 2023 ASHRAE Handbook-HVAC Applications[M]. Atlanta: ASHRAE, 2023.",
+    "[16] ASHRAE. 2021 ASHRAE Handbook-Fundamentals[M]. Atlanta: ASHRAE, 2021.",
+    "[17] ANSI/ASHRAE Standard 62.1-2022, Ventilation and Acceptable Indoor Air Quality[S]. Atlanta: ASHRAE, 2022.",
+    "[18] ANSI/ASHRAE Standard 55-2023, Thermal Environmental Conditions for Human Occupancy[S]. Atlanta: ASHRAE, 2023."
+  ]
+}

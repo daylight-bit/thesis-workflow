@@ -1,0 +1,41 @@
+{
+  "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成.docx",
+  "before_counts": {
+    "paragraphs_xml": 8873,
+    "tables_xml": 43,
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "after_counts": {
+    "paragraphs_xml": 8873,
+    "tables_xml": 43,
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "core_counts_preserved": {
+    "tables_xml": true,
+    "media": true,
+    "embeddings": true,
+    "objects": true,
+    "drawings": true,
+    "omml": true,
+    "error_refs": true
+  },
+  "format_counts": {
+    "abstract_cn": 3,
+    "abstract_en": 2,
+    "body": 370,
+    "headings": 84,
+    "captions": 56,
+    "references": 19,
+    "citation_superscripts": 64
+  }
+}

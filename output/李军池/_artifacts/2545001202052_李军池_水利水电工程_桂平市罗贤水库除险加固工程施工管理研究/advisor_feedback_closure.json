@@ -1,0 +1,129 @@
+{
+  "available": true,
+  "passed": true,
+  "item_count": 6,
+  "resolved_count": 6,
+  "unresolved_count": 0,
+  "items": [
+    {
+      "id": "cover_format_and_advisor",
+      "instruction": "首页标题页字体大小不对，补充指导老师姓名。",
+      "category": "format",
+      "target": "封面",
+      "expected_evidence": [
+        "卢先程",
+        "桂平市罗贤水库除险加固工程施工管理研究"
+      ],
+      "required_document_checks": [
+        "cover_fields",
+        "render_validation"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [],
+      "status": "resolved",
+      "prevention": {}
+    },
+    {
+      "id": "toc_alignment",
+      "instruction": "目录页页码没对齐。",
+      "category": "format",
+      "target": "目录",
+      "expected_evidence": [
+        "目 录",
+        "参考文献"
+      ],
+      "required_document_checks": [
+        "toc_entries",
+        "render_validation"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [],
+      "status": "resolved",
+      "prevention": {}
+    },
+    {
+      "id": "paragraph_spacing",
+      "instruction": "行间距段前段后不一致。",
+      "category": "format",
+      "target": "正文",
+      "expected_evidence": [
+        "一、绪论",
+        "七、结论"
+      ],
+      "required_document_checks": [
+        "style_lint",
+        "render_validation"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [],
+      "status": "resolved",
+      "prevention": {}
+    },
+    {
+      "id": "abstract_keywords",
+      "instruction": "摘要关键词没加粗。",
+      "category": "format",
+      "target": "摘要",
+      "expected_evidence": [
+        "关键词："
+      ],
+      "required_document_checks": [
+        "style_lint",
+        "render_validation"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [],
+      "status": "resolved",
+      "prevention": {}
+    },
+    {
+      "id": "citation_position",
+      "instruction": "正文参考文献角标在句号前面。",
+      "category": "citation",
+      "target": "正文引用",
+      "expected_evidence": [
+        "[1]",
+        "[15]"
+      ],
+      "required_document_checks": [
+        "citation_alignment",
+        "render_validation"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [],
+      "status": "resolved",
+      "prevention": {}
+    },
+    {
+      "id": "heading_sizes",
+      "instruction": "正文一二三级标题的字体大小不对。",
+      "category": "format",
+      "target": "正文标题",
+      "expected_evidence": [
+        "一、绪论",
+        "（一）研究背景与意义"
+      ],
+      "required_document_checks": [
+        "heading_levels",
+        "style_lint",
+        "render_validation"
+      ],
+      "source_feedback_ids": [],
+      "missing_evidence": [],
+      "citation_evidence_missing": [],
+      "failed_document_checks": [],
+      "status": "resolved",
+      "prevention": {}
+    }
+  ]
+}

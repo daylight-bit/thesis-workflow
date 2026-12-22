@@ -1,0 +1,74 @@
+{
+  "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成_视觉对象段落按原稿恢复.docx",
+  "output": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_修复版_连续分节保留对象.docx",
+  "gap_changes": [
+    {
+      "idx": 122,
+      "had_sect": true
+    },
+    {
+      "idx": 123,
+      "had_sect": true
+    },
+    {
+      "idx": 124,
+      "had_sect": true
+    },
+    {
+      "idx": 125,
+      "had_sect": false
+    },
+    {
+      "idx": 126,
+      "had_sect": true
+    },
+    {
+      "idx": 127,
+      "had_sect": false
+    },
+    {
+      "idx": 128,
+      "had_sect": false
+    }
+  ],
+  "section_updates": [
+    {
+      "idx": 157,
+      "start": 1
+    },
+    {
+      "idx": 173,
+      "start": null
+    },
+    {
+      "idx": 271,
+      "start": null
+    },
+    {
+      "idx": 326,
+      "start": null
+    },
+    {
+      "idx": 632,
+      "start": null
+    },
+    {
+      "idx": 649,
+      "start": null
+    },
+    {
+      "idx": 958,
+      "start": null
+    }
+  ],
+  "headers": [
+    "word/header10.xml",
+    "word/header11.xml",
+    "word/header4.xml",
+    "word/header5.xml",
+    "word/header6.xml",
+    "word/header7.xml",
+    "word/header8.xml",
+    "word/header9.xml"
+  ]
+}

@@ -1,0 +1,28 @@
+﻿{
+  "student": {
+    "school_name": "桂林电子科技大学",
+    "college": "建筑与交通工程学院",
+    "name": "李明轩",
+    "student_id": "2024001001",
+    "major": "建筑环境与能源应用工程",
+    "supervisor": "张建华",
+    "advisor_title": "教授",
+    "level": "本科"
+  },
+  "thesis": {
+    "title": "校园综合楼暖通空调系统设计与节能优化研究",
+    "keywords": [
+      "建筑环境",
+      "暖通空调",
+      "节能优化"
+    ],
+    "keywords_en": [
+      "Building Environment",
+      "HVAC",
+      "Energy Optimization"
+    ],
+    "abstract": "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参数优化措施。",
+    "abstract_en": "This thesis studies the design and operation of a campus building environment system for a\nteaching complex in Guilin. The topic is framed around practical undergraduate engineering\nwork rather than a purely theoretical description.\n\nThe opening analysis clarifies local climate features, occupancy patterns, room functions,\nand the environmental targets that influence cooling, heating, ventilation, and indoor air\nquality in university buildings.\n\nSeveral HVAC schemes are then compared from the angles of load response, equipment layout,\ncontrol flexibility, maintenance effort, and yearly energy performance. The comparison keeps\nengineering feasibility in view at each step.\n\nParticular attention is given to whether a chosen scheme can support later adjustment,\nstaged renewal, and routine management on a real campus. This makes the discussion closer to\npractical thesis design conditions.\n\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal\narrangement, water-side organization, air-side coordination, and supervisory control logic.\nEach design layer is connected to a clear operational consequence.\n\nRather than listing calculations in isolation, the thesis explains how separate decisions\ninfluence comfort, system stability, construction coordination, and the balance between\ninitial investment and long-term operating efficiency.\n\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and\npartial-load weather conditions are introduced to test the robustness of the proposed\nsystem. These scenarios provide a realistic basis for later optimization.\n\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from\ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable\nenergy use in educational buildings.\n\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal\nparameter resetting, and routine performance monitoring. Each measure is described with a\nclear implementation path instead of a vague recommendation.\n\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation\nreliability, and daily management workload. This helps the abstract maintain a direct link\nbetween design decisions and engineering outcomes.\n\nResults indicate that a coordinated building environment scheme can improve indoor thermal\nconditions while reducing unnecessary energy waste. The proposed route is suitable for\ncampus projects that need both technical reliability and manageable operating cost.\n\nThe study concludes that demand-based scheduling and continuous commissioning should be\ncombined with design-stage equipment selection. This conclusion gives the campus project a\nclearer path for maintaining comfort while controlling operating cost after completion.",
+    "acknowledgement": "感谢指导教师张建华教授在课题确定、系统方案分析、论文修改和工程表达规范方面给予的帮助。感谢建筑与交通工程学院老师的专业指导。"
+  }
+}

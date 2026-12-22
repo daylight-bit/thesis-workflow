@@ -1,0 +1,165 @@
+{
+  "stage": "proposal",
+  "major": "行政管理",
+  "direction": "",
+  "selected_topic": "新型城镇化背景下特色食品产业社区协同治理机制研究——以玉林市玉州区柳州螺蛳粉餐饮集聚区为例",
+  "chapter_plan": "",
+  "chapters": [],
+  "completed_chapters": [],
+  "references": [],
+  "reference_details": [],
+  "outline": "",
+  "abstract": "",
+  "keywords": [],
+  "retrieval_keywords": [
+    "玉林",
+    "社区",
+    "柳州",
+    "玉林市玉州区柳州螺蛳粉餐饮集聚区",
+    "新型城镇化特色食品产业社",
+    "协同",
+    "公共服务",
+    "基层治理"
+  ],
+  "retrieval_query_plan": {
+    "original_topic": "新型城镇化背景下特色食品产业社区协同治理机制研究——以玉林市玉州区柳州螺蛳粉餐饮集聚区为例",
+    "clean_topic": "新型城镇化特色食品产业社",
+    "entities": {
+      "region": "柳州",
+      "object": "玉林",
+      "domain": "社区",
+      "method": "机制",
+      "constraint": "玉林市玉州区柳州螺蛳粉餐饮集聚区"
+    },
+    "core_keywords": [
+      "玉林",
+      "社区",
+      "柳州",
+      "玉林市玉州区柳州螺蛳粉餐饮集聚区",
+      "新型城镇化特色食品产业社",
+      "协同",
+      "公共服务",
+      "基层治理"
+    ],
+    "expanded_keywords": [
+      "柳州 社区 协同",
+      "柳州 社区",
+      "玉林 社区",
+      "社区 协同",
+      "新型城镇化特色食品产业社",
+      "社区 发展",
+      "社区 创新",
+      "公共服务",
+      "基层治理",
+      "政策执行",
+      "数字政府",
+      "治理能力",
+      "访谈法",
+      "政策"
+    ],
+    "query_groups": [
+      {
+        "stage": "precision",
+        "label": "精准检索",
+        "queries": [
+          "柳州 玉林 社区",
+          "柳州 玉林 玉林市玉州区柳州螺蛳粉餐饮集聚区",
+          "玉林 社区 玉林市玉州区柳州螺蛳粉餐饮集聚区",
+          "柳州 社区"
+        ],
+        "reason": "优先保留地域、研究对象和领域词，提高前排结果相关性。"
+      },
+      {
+        "stage": "balanced",
+        "label": "扩展检索",
+        "queries": [
+          "玉林 社区",
+          "柳州 玉林",
+          "柳州 社区",
+          "玉林",
+          "社区",
+          "柳州",
+          "玉林市玉州区柳州螺蛳粉餐饮集聚区",
+          "新型城镇化特色食品产业社",
+          "柳州 社区 协同",
+          "社区 协同"
+        ],
+        "reason": "在保证研究对象稳定的前提下放宽部分约束，提高召回率。"
+      },
+      {
+        "stage": "fallback",
+        "label": "兜底检索",
+        "queries": [
+          "社区 发展",
+          "社区 创新",
+          "公共服务",
+          "基层治理",
+          "协同",
+          "玉林",
+          "社区",
+          "新型城镇化特色食品产业社"
+        ],
+        "reason": "当精确查询结果不足时，用短语和上位词兜底。"
+      }
+    ],
+    "negative_keywords": [
+      "为例",
+      "以",
+      "关于",
+      "分析",
+      "发展",
+      "启示",
+      "基于",
+      "实践",
+      "对策",
+      "建议",
+      "影响",
+      "探究",
+      "探讨",
+      "机制",
+      "现状",
+      "研究",
+      "策略",
+      "背景下",
+      "视域下",
+      "视角",
+      "路径",
+      "问题"
+    ],
+    "search_mode": "precision",
+    "planner_source": "rule",
+    "debug_notes": [
+      "major=行政管理",
+      "major_terms=公共服务,基层治理,政策执行,数字政府,治理能力,访谈法",
+      "planner=rule"
+    ]
+  },
+  "sections": {},
+  "student_name": "封浩",
+  "student_id": "2445001250606",
+  "supervisor": "",
+  "school": "国家开放大学",
+  "branch_school": "贵港开放大学",
+  "learning_center": "桂平市学习中心",
+  "education_level": "本科",
+  "is_degree": "非学位",
+  "generate_mode": "both",
+  "proposal_content": "",
+  "proposal_path": "",
+  "thesis_path": "",
+  "research_background": "",
+  "research_purpose": "",
+  "research_methods": [],
+  "use_opendraft": false,
+  "opendraft_cache_dir": "",
+  "opendraft_chapters": {},
+  "generated_topics_history": [
+    "新型城镇化背景下特色食品产业社区协同治理机制研究——以玉林市玉州区柳州螺蛳粉餐饮集聚区为例",
+    "放管服改革视角下跨区域商贸流通服务优化机制研究——以钦州市钦南区东兴边贸商品集散经营主体为例",
+    "生态文明建设导向下非物质文化遗产公共服务供给机制研究——以梧州市龙圩区壮族铜鼓文化展示活动为例",
+    "双碳目标落实背景下政府购买服务促进特色食品行业绿色治理机制研究——以梧州市长洲区柳州螺蛳粉门店垃圾分类服务为例",
+    "新型城镇化与口岸经济联动背景下基层政府协同监管机制研究——以玉林市福绵区东兴边贸商品物流节点治理为例"
+  ],
+  "generated_figures": [],
+  "ai_engine": "codex"
+}

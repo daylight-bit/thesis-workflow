@@ -1,0 +1,16 @@
+本次使用用户提供文献与参考内容生成。
+生成时间：2026-04-08T15:03:39
+论文题目：新型城镇化推进中公共文化服务绩效考核改革研究——以宜州区铜鼓传承保护中心为例
+学生姓名：封浩
+学号：2445001250606
+当前运行模式：semi_auto
+user_input_used=True
+use_topic_lit_finder=False
+文献来源说明：用户提供材料
+用户文献路径：F:\论文监控\thesis-workflow-new-2026-3-9\thesis-workflow-new-2026-1-29\user_supplied_references\feng_hao_direct_import_refs_20260408.txt
+用户参考内容路径：未提供
+qualified_count=13
+reference_threshold=12
+allow_partial_thesis=True
+开题报告：未生成
+论文正文：F:\论文监控\thesis-workflow-new-2026-3-9\thesis-workflow-new-2026-1-29\output\封浩\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.docx

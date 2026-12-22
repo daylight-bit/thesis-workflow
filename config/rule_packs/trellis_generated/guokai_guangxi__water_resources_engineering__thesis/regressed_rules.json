@@ -1,0 +1,37 @@
+[
+  {
+    "rule_id": "rule_76a4f6ff0e3f",
+    "task_id": "20260904_005458_thesis_桂平市罗贤水库除险加固工程施工管理研究",
+    "school_scope_key": "guokai_guangxi",
+    "major_scope_key": "water_resources_engineering",
+    "document_type": "thesis",
+    "error_type": "style_empty_claim",
+    "mentor_instruction": "",
+    "detection_signal": "preloaded_verified_rule_failed",
+    "fix_strategy": "将该风格问题转换为下次生成前置约束，并在 style lint 中继续阻断。",
+    "artifact_refs": {
+      "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\run_summary.json",
+      "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\reference_pool.json",
+      "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\style_lint_report.json",
+      "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\docx_verification.json",
+      "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\render_validation.json",
+      "citation_alignment_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\citation_alignment_report.json",
+      "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\semantic_model.json",
+      "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\revision_report.json",
+      "memory_ingest_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\memory_ingest_report.json",
+      "spec_promotion_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\spec_promotion_report.json",
+      "trellis_task_snapshot_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\trellis_task_snapshot.json",
+      "task_package_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\task_package.json",
+      "material_manifest_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\material_manifest.json",
+      "document_spec_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\document_spec.json",
+      "visual_requirement_plan_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\_artifacts\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版\\visual_requirement_plan.json"
+    },
+    "status": "regressed",
+    "success_count": 5,
+    "failure_count": 1,
+    "constraint_summary": "必须规避正文风格问题：empty_claim。",
+    "source": "trellis_runtime",
+    "first_seen_at": "2026-09-03T23:44:37",
+    "last_seen_at": "2026-09-04T00:54:58"
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "available": true,
+  "request": {
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_modified_v4.docx",
+    "school_profile": "guokai_default",
+    "instruction_text": "1. 注意论文格式，正文首行缩进规范；\n2. 正文引用内容在具体引用处使用右上角上标；\n3. 将参考文献更新为近五年文献，并拆分过长段落。",
+    "revision_type": "content_and_format",
+    "metadata": {
+      "school_name": "广西开放大学",
+      "branch_school": "贵港开放大学",
+      "college": "贵港开放大学",
+      "learning_center": "桂平市学习中心",
+      "student_name": "王书航",
+      "student_id": "2445001250550",
+      "major": "小学教育",
+      "thesis_title": "家校社协同视角下小学生心理危机干预的实践逻辑研究——基于桂林市七星区的个案考察",
+      "advisor": "王伟",
+      "heading_intro_overrides": {
+        "一、绪论": "围绕桂林市七星区小学生心理危机干预这一现实议题，本文先交代研究背景、研究意义、已有研究和研究方法，再为后文展开个案分析做好铺垫。",
+        "二、相关概念与理论基础": "为避免后文讨论失焦，本章先对小学生心理危机、家校社协同等概念作出界定，并说明本文分析所依据的理论基础和研究框架。",
+        "三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题": "结合桂林市七星区学校、家庭与社区的实际做法，本章重点梳理心理危机干预的运行现状，并据此归纳协同过程中的现实堵点。",
+        "四、对策建议": "前文已经呈现七星区家校社协同干预中的主要短板，本章据此从职责划分、队伍建设、跟踪评估和制度保障四个方面提出改进思路。",
+        "五、结论与展望": "在前述分析基础上，本文对研究结论进行归纳，并对样本范围、资料获取和后续研究方向作出说明。"
+      }
+    },
+    "generated_replacements": {},
+    "revision_instructions": [
+      "1. 注意论文格式，正文首行缩进规范；",
+      "2. 正文引用内容在具体引用处使用右上角上标；",
+      "3. 将参考文献更新为近五年文献，并拆分过长段落。"
+    ]
+  },
+  "applied_steps": [
+    {
+      "instruction": "全文按国家开放大学非学位论文格式统一排版",
+      "target_section": "",
+      "replace_mode": false,
+      "generated_text_supplied": false,
+      "plan": {
+        "apply_content": false,
+        "replace_mode": false,
+        "normalize_body": true,
+        "normalize_references": false,
+        "ensure_reference_new_page": false,
+        "cleanup_blank_paragraphs": false,
+        "normalize_headings": false,
+        "update_fields": true,
+        "global_scope": true
+      }
+    },
+    {
+      "instruction": "正文引用保持右上角上标格式",
+      "target_section": "",
+      "replace_mode": false,
+      "generated_text_supplied": false,
+      "plan": {
+        "apply_content": false,
+        "replace_mode": false,
+        "normalize_body": true,
+        "normalize_references": false,
+        "ensure_reference_new_page": false,
+        "cleanup_blank_paragraphs": false,
+        "normalize_headings": false,
+        "update_fields": true,
+        "global_scope": true
+      }
+    },
+    {
+      "instruction": "参考文献另起一页并规范排版",
+      "target_section": "",
+      "replace_mode": false,
+      "generated_text_supplied": false,
+      "plan": {
+        "apply_content": false,
+        "replace_mode": false,
+        "normalize_body": true,
+        "normalize_references": true,
+        "ensure_reference_new_page": true,
+        "cleanup_blank_paragraphs": false,
+        "normalize_headings": false,
+        "update_fields": true,
+        "global_scope": true
+      }
+    }
+  ],
+  "instruction_count": 3,
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_modified_v4_modified_v10.docx",
+  "style_lint_passed": true,
+  "verification_overall_result": "PASS"
+}

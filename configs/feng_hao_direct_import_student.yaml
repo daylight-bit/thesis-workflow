@@ -1,0 +1,30 @@
+student:
+  name: 封浩
+  student_id: "2445001250606"
+  password: "Ouchn@19930920"
+  major: 行政管理
+  level: 本科
+  is_degree: false
+  school: 国家开放大学
+  branch: 贵港开放大学
+  center: 桂平市学习中心
+  supervisor: ""
+
+thesis:
+  topic: 新型城镇化推进中公共文化服务绩效考核改革研究——以宜州区铜鼓传承保护中心为例
+  keywords: 新型城镇化, 公共文化服务, 绩效考核, 铜鼓文化, 宜州区
+
+task:
+  topic: 新型城镇化推进中公共文化服务绩效考核改革研究——以宜州区铜鼓传承保护中心为例
+  mode: thesis
+  strict_references: false
+  reference_threshold: 12
+  offline_mode: false
+
+generation:
+  mode: semi_auto
+  use_topic_lit_finder: false
+  offline_proposal_fallback: true
+  allow_partial_thesis: true
+  reference_threshold: 12
+  ai_engine: codex

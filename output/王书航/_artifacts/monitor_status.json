@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "student_name": "王书航",
+  "student_id": "2445001250550",
+  "major": "小学教育",
+  "thesis_title": "家校社协同视角下小学生心理危机干预研究",
+  "local_stage": "正在修订",
+  "local_status": "正在进行论文修订",
+  "last_local_update_at": "2026-09-28T00:09:01+08:00",
+  "submission_path": "",
+  "blocking_reasons": [],
+  "platform_status": "抓取失败",
+  "last_platform_refresh_at": "2026-08-11T02:14:39.114Z",
+  "platform_feedback": [],
+  "platform_feedback_source": "",
+  "rejection_count": 0,
+  "revision_round": 0,
+  "proposal_approval_status": "待提交",
+  "thesis_release_status": "未放行",
+  "created_at": "2026-08-01T17:36:35+08:00"
+}

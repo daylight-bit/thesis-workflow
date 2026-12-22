@@ -1,0 +1,242 @@
+{
+  "overall_result": "PASS",
+  "proposal_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\开题报告正式版.docx",
+  "official_template_fingerprint": {
+    "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+    "table_shape": [
+      7,
+      4
+    ],
+    "grid_spans": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        4
+      ]
+    ],
+    "row_heights": [
+      [
+        "435",
+        null
+      ],
+      [
+        "469",
+        null
+      ],
+      [
+        "438",
+        null
+      ],
+      [
+        "438",
+        null
+      ],
+      [
+        "482",
+        null
+      ],
+      [
+        "8270",
+        null
+      ],
+      [
+        "11869",
+        null
+      ]
+    ],
+    "labels": [
+      "学号",
+      "指导教师姓名",
+      "论文(设计)题目",
+      "题目来源",
+      "是否来自学生的岗位实践"
+    ],
+    "page": [
+      914400,
+      914400,
+      1143000,
+      1143000,
+      540385,
+      629920
+    ],
+    "note": true,
+    "title": true
+  },
+  "checks": [
+    {
+      "name": "proposal_document_exists",
+      "status": "PASS",
+      "message": "开题报告 Word 存在。"
+    },
+    {
+      "name": "official_template_integrity",
+      "status": "PASS",
+      "message": "官方基线模板指纹必须未发生变化；变更后须重新核对并更新回归样本。"
+    },
+    {
+      "name": "proposal_table_shape",
+      "status": "PASS",
+      "message": "主表必须保持官方 7×4 结构。"
+    },
+    {
+      "name": "proposal_table_merge_fingerprint",
+      "status": "PASS",
+      "message": "主表合并单元格必须与官方基线一致。"
+    },
+    {
+      "name": "proposal_row_height_fingerprint",
+      "status": "PASS",
+      "message": "主表各行固定高度不得改动。"
+    },
+    {
+      "name": "proposal_page_fingerprint",
+      "status": "PASS",
+      "message": "页边距、页眉和页脚距离必须与官方模板一致。"
+    },
+    {
+      "name": "proposal_required_labels",
+      "status": "PASS",
+      "message": "官方字段和勾选提示必须保留。"
+    },
+    {
+      "name": "proposal_note_retained",
+      "status": "PASS",
+      "message": "必须保留“注：不够可另加附页。”"
+    },
+    {
+      "name": "proposal_continuation_present",
+      "status": "PASS",
+      "message": "完整内容必须使用开题报告续页承载。"
+    },
+    {
+      "name": "proposal_title_matches_metadata",
+      "status": "PASS",
+      "message": "开题题目必须与元数据一致。"
+    },
+    {
+      "name": "proposal_student_id_matches_metadata",
+      "status": "PASS",
+      "message": "student_id 必须与真实学生信息一致。"
+    },
+    {
+      "name": "proposal_student_name_matches_metadata",
+      "status": "PASS",
+      "message": "student_name 必须与真实学生信息一致。"
+    },
+    {
+      "name": "proposal_major_matches_metadata",
+      "status": "PASS",
+      "message": "major 必须与真实学生信息一致。"
+    },
+    {
+      "name": "proposal_branch_school_blank_allowed",
+      "status": "PASS",
+      "message": "未提供的 branch_school 已按规则允许留空。"
+    },
+    {
+      "name": "proposal_learning_center_blank_allowed",
+      "status": "PASS",
+      "message": "未提供的 learning_center 已按规则允许留空。"
+    },
+    {
+      "name": "proposal_teacher_name_blank_allowed",
+      "status": "PASS",
+      "message": "未提供的 teacher_name 已按规则允许留空。"
+    },
+    {
+      "name": "proposal_teacher_title_blank_allowed",
+      "status": "PASS",
+      "message": "未提供的 teacher_title 已按规则允许留空。"
+    },
+    {
+      "name": "proposal_topic_source_checked",
+      "status": "PASS",
+      "message": "题目来源必须且只能勾选一项。"
+    },
+    {
+      "name": "proposal_practice_checked",
+      "status": "PASS",
+      "message": "岗位实践必须且只能勾选一项。"
+    },
+    {
+      "name": "proposal_required_content_sections",
+      "status": "PASS",
+      "message": "续页必须包含全部规定栏目。"
+    },
+    {
+      "name": "proposal_background_three_paragraphs",
+      "status": "PASS",
+      "message": "选题背景至少应有三个实质段落。"
+    },
+    {
+      "name": "proposal_four_real_methods",
+      "status": "PASS",
+      "message": "必须列明四种实际采用的方法，不得虚写访谈或问卷。"
+    },
+    {
+      "name": "proposal_fixed_five_stage_schedule",
+      "status": "PASS",
+      "message": "必须完整保留五阶段固定日期。"
+    },
+    {
+      "name": "proposal_outline_matches_thesis",
+      "status": "PASS",
+      "message": "论文框架必须与对应论文目录逐章逐节一致。"
+    },
+    {
+      "name": "proposal_no_example_location_leak",
+      "status": "PASS",
+      "message": "不得残留桂平、贵港等历史示例地名。"
+    },
+    {
+      "name": "proposal_no_placeholder",
+      "status": "PASS",
+      "message": "不得残留占位符。"
+    },
+    {
+      "name": "proposal_render_validation",
+      "status": "PASS",
+      "message": "必须完成实际 PDF 渲染且无空白页、溢出或遮挡。"
+    }
+  ],
+  "warnings": [
+    "已确认题目超长，待老师确认"
+  ]
+}

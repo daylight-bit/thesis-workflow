@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "project_root": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29",
+  "scope": "src、scripts、tests、docs、config（排除 output/release/archive）",
+  "reports": [
+    {
+      "path": "src/tools/export_governance_patch.py",
+      "exists": true,
+      "sha256": "a523230ae423985ccb198714dd1e184b5731ee4ad23f8bf810613d77c7248069",
+      "size_bytes": 1490,
+      "static_text_hits": [],
+      "ast_import_hits": [],
+      "release_manifest_hits": [],
+      "test_hits": [],
+      "dynamic_reference_signals": [],
+      "classification": "candidate_for_deletion"
+    },
+    {
+      "path": "src/tools/fix_thesis_state.py",
+      "exists": true,
+      "sha256": "21bad4421392696195df35c1c0d4d4d8dddaaf1e813936d51d921605738ace44",
+      "size_bytes": 2101,
+      "static_text_hits": [],
+      "ast_import_hits": [],
+      "release_manifest_hits": [],
+      "test_hits": [],
+      "dynamic_reference_signals": [],
+      "classification": "candidate_for_deletion"
+    },
+    {
+      "path": "src/tools/rebuild_existing_thesis_docx.py",
+      "exists": true,
+      "sha256": "31ce6dc24aefeb30ea4a829fc090c3bd5b49987fb9fcd3aebc7b066f6d43ed09",
+      "size_bytes": 46456,
+      "static_text_hits": [
+        {
+          "path": "src/tools/fix_priority_theses.py",
+          "kind": "text"
+        },
+        {
+          "path": "tests/root_regression/test_rebuild_artifacts.py",
+          "kind": "text"
+        },
+        {
+          "path": "tests/root_regression/test_rebuild_cover_metadata.py",
+          "kind": "text"
+        },
+        {
+          "path": "verify_real_thesis_samples.py",
+          "kind": "text"
+        }
+      ],
+      "ast_import_hits": [
+        {
+          "path": "src/tools/fix_priority_theses.py",
+          "kind": "ast",
+          "detail": "line:31:src.tools.rebuild_existing_thesis_docx.build_config_from_existing_docx"
+        },
+        {
+          "path": "verify_real_thesis_samples.py",
+          "kind": "ast",
+          "detail": "line:19:src.tools.rebuild_existing_thesis_docx.rebuild_existing_docx"
+        }
+      ],
+      "release_manifest_hits": [],
+      "test_hits": [
+        {
+          "path": "tests/root_regression/test_rebuild_artifacts.py",
+          "kind": "text"
+        },
+        {
+          "path": "tests/root_regression/test_rebuild_cover_metadata.py",
+          "kind": "text"
+        }
+      ],
+      "dynamic_reference_signals": [],
+      "classification": "retain_or_migrate"
+    },
+    {
+      "path": "src/tools/review_cross_major_samples.py",
+      "exists": true,
+      "sha256": "f84c67a3ff29358444300307ab3ec45a1c7c6c984a0216a0e16aa48119387132",
+      "size_bytes": 5676,
+      "static_text_hits": [
+        {
+          "path": "private_state/continuity_state.json",
+          "kind": "text"
+        },
+        {
+          "path": "private_state/quality_issues/quality_0bf6072c9b93ff.json",
+          "kind": "text"
+        },
+        {
+          "path": "tests/root_regression/test_cross_major_sample_registry.py",
+          "kind": "text"
+        },
+        {
+          "path": "tests/root_regression/test_sample_lesson_registry.py",
+          "kind": "text"
+        }
+      ],
+      "ast_import_hits": [
+        {
+          "path": "tests/root_regression/test_cross_major_sample_registry.py",
+          "kind": "ast",
+          "detail": "line:14:src.tools.review_cross_major_samples.build_cross_major_sample_manifest"
+        },
+        {
+          "path": "tests/root_regression/test_sample_lesson_registry.py",
+          "kind": "ast",
+          "detail": "line:81:src.tools.review_cross_major_samples.build_cross_major_sample_manifest|src.tools.review_cross_major_samples._is_revision_version"
+        }
+      ],
+      "release_manifest_hits": [],
+      "test_hits": [
+        {
+          "path": "tests/root_regression/test_cross_major_sample_registry.py",
+          "kind": "text"
+        },
+        {
+          "path": "tests/root_regression/test_sample_lesson_registry.py",
+          "kind": "text"
+        }
+      ],
+      "dynamic_reference_signals": [],
+      "classification": "retain_or_migrate"
+    },
+    {
+      "path": "src/tools/run_long_render_regressions.py",
+      "exists": true,
+      "sha256": "c66fcb2fa1d06ae38e7cd1ce050410f2c569213c5cdd061dea0c34225d415b04",
+      "size_bytes": 11237,
+      "static_text_hits": [
+        {
+          "path": "tests/root_regression/test_long_regression_runtime.py",
+          "kind": "text"
+        }
+      ],
+      "ast_import_hits": [],
+      "release_manifest_hits": [],
+      "test_hits": [
+        {
+          "path": "tests/root_regression/test_long_regression_runtime.py",
+          "kind": "text"
+        }
+      ],
+      "dynamic_reference_signals": [],
+      "classification": "retain_or_migrate"
+    },
+    {
+      "path": "src/tools/run_offline_quality_regressions.py",
+      "exists": true,
+      "sha256": "78ee50657e02ed73607eb5d85cbbf2f468f0f027a8892605236325d4f8fa9127",
+      "size_bytes": 4186,
+      "static_text_hits": [],
+      "ast_import_hits": [],
+      "release_manifest_hits": [],
+      "test_hits": [],
+      "dynamic_reference_signals": [],
+      "classification": "candidate_for_deletion"
+    },
+    {
+      "path": "src/tools/apply_wang_shuhang_feedback.py",
+      "exists": true,
+      "sha256": "b95adceadd4715eb3fb8d382e636dbea90bd8fe7898dba50d99e2e2b1a30c5c8",
+      "size_bytes": 10136,
+      "static_text_hits": [
+        {
+          "path": "docs/PROJECT_FUNCTION_AUDIT_20260913.md",
+          "kind": "text"
+        },
+        {
+          "path": "src/tools/build_portable_package.py",
+          "kind": "text"
+        }
+      ],
+      "ast_import_hits": [],
+      "release_manifest_hits": [],
+      "test_hits": [],
+      "dynamic_reference_signals": [],
+      "classification": "archive_then_review"
+    },
+    {
+      "path": "scripts/chaozhou_preserve_layout_final.py",
+      "exists": false,
+      "classification": "missing"
+    },
+    {
+      "path": "scripts/final_chaozhou_safe_revision.py",
+      "exists": false,
+      "classification": "missing"
+    },
+    {
+      "path": "scripts/natural_similarity_reduction_pass.py",
+      "exists": false,
+      "classification": "missing"
+    },
+    {
+      "path": "scripts/revise_nursing_proposals_from_advisor_20260818.py",
+      "exists": false,
+      "classification": "missing"
+    },
+    {
+      "path": "scripts/revise_nursing_proposals_from_advisor_20260822.py",
+      "exists": false,
+      "classification": "missing"
+    }
+  ],
+  "deletion_policy": "仅当静态、AST、动态信号、测试、发布清单和历史复现需求全部确认无引用后，才允许人工确认删除。"
+}

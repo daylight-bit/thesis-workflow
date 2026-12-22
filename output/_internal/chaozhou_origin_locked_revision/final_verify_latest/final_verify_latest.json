@@ -1,0 +1,120 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_origin_locked_revision\\潮州智联大厦空调工程设计_原稿冻结式修订_最终核验版.docx",
+  "orig_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 393,
+    "等线": 5395,
+    "Calibri": 0,
+    "bad_terms": {
+      "上海达顺": 3,
+      "达顺办公楼": 5,
+      "测送": 8,
+      "图13 -": 0,
+      "[27]": 0,
+      "[28]": 0,
+      "[29]": 0,
+      "[30]": 0
+    }
+  },
+  "counts": {
+    "media": 77,
+    "embeddings": 55,
+    "drawings": 23,
+    "objects": 54,
+    "omml": 170,
+    "tables_xml": 1250,
+    "error_refs": 0,
+    "Arial": 0,
+    "等线": 0,
+    "Calibri": 0,
+    "bad_terms": {
+      "上海达顺": 0,
+      "达顺办公楼": 0,
+      "测送": 0,
+      "图13 -": 0,
+      "[27]": 0,
+      "[28]": 0,
+      "[29]": 0,
+      "[30]": 0
+    }
+  },
+  "object_counts_match_original": {
+    "media": true,
+    "embeddings": true,
+    "drawings": true,
+    "objects": true,
+    "omml": true
+  },
+  "paragraphs": 921,
+  "tables": 43,
+  "sections": 10,
+  "citation": {
+    "cited_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_reference_numbers": [],
+    "uncited_reference_numbers": [],
+    "bad_superscript_count": 0
+  },
+  "render_toc": {
+    "pages": 66,
+    "word_pages": 66,
+    "blank_pages": [],
+    "toc_entries": 74,
+    "toc_mismatch_count": 0,
+    "toc_mismatch_sample": [],
+    "contains": {
+      "图4-1": true,
+      "图2-1": true,
+      "参考文献": true,
+      "摘要": true,
+      "Abstract": true,
+      "目录": true,
+      "引言": true,
+      "结论": true
+    }
+  }
+}

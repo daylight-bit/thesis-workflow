@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "task_id": "",
+  "mode": "thesis",
+  "user_request": "",
+  "scope": {
+    "school": "国家开放大学广西分部",
+    "major": "土木工程",
+    "document_type": "thesis"
+  },
+  "student": {
+    "school_name": "国家开放大学广西分部",
+    "branch_school": "贵港开放大学",
+    "college": "桂平开放大学",
+    "learning_center": "桂平市学习中心",
+    "student_name": "薛海华",
+    "student_id": "2545001202050",
+    "major": "土木工程",
+    "advisor": "卢先程",
+    "education_level": "本科",
+    "degree_type": "",
+    "is_degree": null,
+    "thesis_title": "桂平市农村公路提升改造工程施工质量管理研究",
+    "keywords": [
+      "农村公路",
+      "提升改造",
+      "施工质量",
+      "过程控制",
+      "桂平市"
+    ],
+    "keywords_en": [],
+    "abstract_cn": "农村公路提升改造工程具有线路分散、施工条件差异明显、工序衔接复杂等特点。本文以广西贵港市桂平市农村公路提升改造工程为研究对象，依据公开政策、技术规范和同类工程资料，分析施工准备、材料进场、路基路面、排水设施、现场检查、资料归档和质量整改等环节，提出责任清单、样板引路、分段验收和整改销号等措施。",
+    "abstract_en": "",
+    "acknowledgement_text": "",
+    "advisor_title": "讲师",
+    "require_proposal_teacher_approval": null,
+    "quality_profile": "demo",
+    "approval": {
+      "approved": true,
+      "approved_title": "桂平市农村公路提升改造工程施工质量管理研究",
+      "confirmed_at": "2026-09-23T10:00:00+08:00",
+      "confirmation_note": "平台审批日志显示：评审通过；通过，可上传论文初稿。",
+      "approved_outline": [
+        "1:一绪论",
+        "2:一研究背景与意义",
+        "2:二国内外研究现状",
+        "2:三研究内容与方法",
+        "2:四论文结构安排",
+        "1:二相关概念理论基础与质量管理依据",
+        "2:一农村公路提升改造与施工质量管理概念",
+        "2:二施工质量管理的理论基础",
+        "2:三农村公路施工质量控制依据",
+        "1:三桂平市农村公路提升改造工程施工管理场景分析",
+        "2:一工程建设场景与施工特点",
+        "2:二施工组织与参建主体职责",
+        "2:三质量进度安全与资料管理要求",
+        "1:四施工质量管理的主要问题",
+        "2:一施工准备与组织衔接不够细化",
+        "2:二材料与关键工序控制存在波动",
+        "2:三排水和隐蔽工程验收容易被弱化",
+        "2:四整改闭环与资料同步不足",
+        "1:五问题成因分析",
+        "2:一路段多与责任界面复杂",
+        "2:二过程检查标准传递不够具体",
+        "2:三雨季和交通条件增加施工组织难度",
+        "2:四资料管理没有与实体进度同步",
+        "1:六施工质量管理优化措施",
+        "2:一建立分路段责任清单",
+        "2:二强化材料和关键工序控制",
+        "2:三落实样板引路和分段验收",
+        "2:四建立雨季风险与整改销号机制",
+        "2:五推动资料与实体同步归档",
+        "1:七结论"
+      ]
+    },
+    "research_scope": {
+      "entity_name": "桂平市农村公路提升改造工程",
+      "entity_type": "农村公路提升改造工程",
+      "location": "广西壮族自治区贵港市桂平市",
+      "timeframe": "2023-2024",
+      "scope_source_urls": [
+        "https://www.gov.cn/",
+        "https://jtt.gxzf.gov.cn/"
+      ]
+    },
+    "source_evidence": [],
+    "software_project_evidence": {},
+    "proposal_docx_path": "",
+    "similarity_audit": {
+      "schema_version": 1,
+      "scope": "internal_project_similarity_only",
+      "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+      "engine": "rapidfuzz",
+      "thresholds": {
+        "fuzzy_ratio": 92.0,
+        "shingle_overlap": 0.58
+      },
+      "audited_paragraph_count": 7,
+      "skipped_protected_or_short_count": 0,
+      "high_risk_count": 0,
+      "requires_rewrite_confirmation": false,
+      "passed": true,
+      "matches": []
+    },
+    "similarity_rewrite_confirmed": false
+  },
+  "material_manifest": {
+    "schema_version": 1,
+    "task_id": "",
+    "materials": [],
+    "conflicts": [],
+    "unclassified_paths": [],
+    "ready_for_final_build": false
+  },
+  "document_spec": {
+    "schema_version": 2,
+    "resolved": {
+      "page": {
+        "margins_cm": {
+          "top": 2.6,
+          "bottom": 2.6,
+          "left": 3.0,
+          "right": 3.0,
+          "header": 1.8,
+          "footer": 1.8
+        }
+      },
+      "body": {
+        "first_line_indent_cm": 0.74,
+        "line_spacing": 1.5,
+        "line_spacing_mode": "multiple"
+      },
+      "headings": {
+        "level_1": {
+          "font_size_pt": 18.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_2": {
+          "font_size_pt": 15.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_3": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": "黑体"
+        },
+        "level_4": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": "楷体"
+        }
+      },
+      "page_number": {
+        "front_matter_enabled": true,
+        "body_enabled": true,
+        "body_start": 1
+      },
+      "toc": {
+        "require_auto_field": true,
+        "page_break_after": true
+      },
+      "document_type": "thesis"
+    },
+    "provenance": {
+      "page.margins_cm.top": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.bottom": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.left": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.right": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.header": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.footer": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.first_line_indent_cm": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing_mode": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.front_matter_enabled": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_enabled": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_start": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.require_auto_field": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.page_break_after": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "document_type": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      }
+    },
+    "reference_hints": {},
+    "conflicts": [],
+    "requires_confirmation": false,
+    "ready_for_final_build": true,
+    "profile_name": "guokai_guangxi_civil_engineering_undergrad",
+    "document_type": "thesis",
+    "layer_count": 1
+  },
+  "approvals": {},
+  "delivery_requirements": {},
+  "confirmation_policy": {
+    "formal_requested": false
+  },
+  "unresolved": {
+    "material_paths": [],
+    "rule_conflicts": [],
+    "confirmations_required": []
+  },
+  "formal_ready": false,
+  "ready_for_execution": true,
+  "compatibility_draft": true,
+  "task_package_hash": "19273987395fa9384abadcbd10f35ad9126ec971b74fe20668b74e419ff0e0cd"
+}

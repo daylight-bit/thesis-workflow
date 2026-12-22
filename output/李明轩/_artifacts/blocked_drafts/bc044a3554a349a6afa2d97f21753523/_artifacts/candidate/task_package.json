@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "task_id": "",
+  "mode": "thesis",
+  "user_request": "",
+  "scope": {
+    "school": "桂林电子科技大学",
+    "major": "建筑环境与能源应用工程",
+    "document_type": "thesis"
+  },
+  "student": {
+    "school_name": "桂林电子科技大学",
+    "branch_school": "",
+    "college": "建筑与交通工程学院",
+    "learning_center": "",
+    "student_name": "李明轩",
+    "student_id": "2024001001",
+    "major": "建筑环境与能源应用工程",
+    "advisor": "张建华",
+    "education_level": "本科",
+    "degree_type": "",
+    "is_degree": null,
+    "thesis_title": "校园综合楼暖通空调系统设计与节能优化研究",
+    "keywords": [
+      "建筑环境",
+      "暖通空调",
+      "节能优化"
+    ],
+    "keywords_en": [
+      "Building Environment",
+      "HVAC",
+      "Energy Optimization"
+    ],
+    "abstract_cn": "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中文摘要内容。研究结合桂林夏热冬暖地区的气候条件和高校建筑使用规律，比较多种系统方案在舒适性、能耗和后期管理中的差异，并提出分区控制、按需新风和运行参数优化措施。",
+    "abstract_en": "This thesis studies the design and operation of a campus building environment system for a\nteaching complex in Guilin. The topic is framed around practical undergraduate engineering\nwork rather than a purely theoretical description.\n\nThe opening analysis clarifies local climate features, occupancy patterns, room functions,\nand the environmental targets that influence cooling, heating, ventilation, and indoor air\nquality in university buildings.\n\nSeveral HVAC schemes are then compared from the angles of load response, equipment layout,\ncontrol flexibility, maintenance effort, and yearly energy performance. The comparison keeps\nengineering feasibility in view at each step.\n\nParticular attention is given to whether a chosen scheme can support later adjustment,\nstaged renewal, and routine management on a real campus. This makes the discussion closer to\npractical thesis design conditions.\n\nAfter scheme selection, the study links envelope assumptions, fresh-air demand, terminal\narrangement, water-side organization, air-side coordination, and supervisory control logic.\nEach design layer is connected to a clear operational consequence.\n\nRather than listing calculations in isolation, the thesis explains how separate decisions\ninfluence comfort, system stability, construction coordination, and the balance between\ninitial investment and long-term operating efficiency.\n\nTypical scenarios such as lecture peaks, evening self-study, vacation transition, and\npartial-load weather conditions are introduced to test the robustness of the proposed\nsystem. These scenarios provide a realistic basis for later optimization.\n\nScenario comparison reveals where pumps, fans, and fresh-air settings may drift away from\ndemand in ordinary operation. It also shows how occupancy fluctuation can amplify avoidable\nenergy use in educational buildings.\n\nThe optimization part combines demand-oriented scheduling, zone-based control, seasonal\nparameter resetting, and routine performance monitoring. Each measure is described with a\nclear implementation path instead of a vague recommendation.\n\nExpected effects are discussed in terms of thermal comfort, energy consumption, operation\nreliability, and daily management workload. This helps the abstract maintain a direct link\nbetween design decisions and engineering outcomes.\n\nResults indicate that a coordinated building environment scheme can improve indoor thermal\nconditions while reducing unnecessary energy waste. The proposed route is suitable for\ncampus projects that need both technical reliability and manageable operating cost.\n\nThe study concludes that demand-based scheduling and continuous commissioning should be\ncombined with design-stage equipment selection. This conclusion gives the campus project a\nclearer path for maintaining comfort while controlling operating cost after completion.",
+    "acknowledgement_text": "感谢指导教师张建华教授在课题确定、系统方案分析、论文修改和工程表达规范方面给予的帮助。感谢建筑与交通工程学院老师的专业指导。",
+    "advisor_title": "教授",
+    "require_proposal_teacher_approval": null,
+    "quality_profile": "demo",
+    "approval": {},
+    "research_scope": {},
+    "source_evidence": [],
+    "software_project_evidence": {},
+    "proposal_docx_path": "",
+    "similarity_audit": {
+      "schema_version": 1,
+      "scope": "internal_project_similarity_only",
+      "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+      "engine": "rapidfuzz",
+      "thresholds": {
+        "fuzzy_ratio": 92.0,
+        "shingle_overlap": 0.58
+      },
+      "audited_paragraph_count": 1,
+      "skipped_protected_or_short_count": 3,
+      "high_risk_count": 0,
+      "requires_rewrite_confirmation": false,
+      "passed": true,
+      "matches": []
+    },
+    "similarity_rewrite_confirmed": false
+  },
+  "material_manifest": {
+    "schema_version": 1,
+    "task_id": "",
+    "materials": [],
+    "conflicts": [],
+    "unclassified_paths": [],
+    "ready_for_final_build": false
+  },
+  "document_spec": {
+    "schema_version": 2,
+    "resolved": {
+      "page": {
+        "margins_cm": {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.5,
+          "header": 1.5,
+          "footer": 1.5
+        }
+      },
+      "body": {
+        "first_line_indent_cm": 0.74,
+        "line_spacing": 1.5,
+        "line_spacing_mode": "exact"
+      },
+      "headings": {
+        "level_1": {
+          "font_size_pt": 14.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_2": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_3": {
+          "font_size_pt": 12.0,
+          "bold": false,
+          "alignment": "left",
+          "font_east_asia": "楷体"
+        },
+        "level_4": {
+          "font_size_pt": 12.0,
+          "bold": false,
+          "alignment": "left",
+          "font_east_asia": "宋体"
+        }
+      },
+      "page_number": {
+        "front_matter_enabled": true,
+        "body_enabled": true,
+        "body_start": 1
+      },
+      "toc": {
+        "require_auto_field": true,
+        "page_break_after": true
+      },
+      "document_type": "thesis"
+    },
+    "provenance": {
+      "page.margins_cm.top": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.bottom": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.left": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.right": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.header": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.footer": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.first_line_indent_cm": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing_mode": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.bold": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.alignment": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.bold": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.alignment": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.bold": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.alignment": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.bold": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.alignment": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.front_matter_enabled": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_enabled": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_start": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.require_auto_field": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.page_break_after": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "document_type": {
+        "scope": "school",
+        "source_id": "profile:guet_building_environment_2024_undergrad",
+        "official": false,
+        "priority": 20
+      }
+    },
+    "reference_hints": {},
+    "conflicts": [],
+    "requires_confirmation": false,
+    "ready_for_final_build": true,
+    "profile_name": "guet_building_environment_2024_undergrad",
+    "document_type": "thesis",
+    "layer_count": 1
+  },
+  "approvals": {},
+  "delivery_requirements": {},
+  "confirmation_policy": {
+    "formal_requested": false
+  },
+  "unresolved": {
+    "material_paths": [],
+    "rule_conflicts": [],
+    "confirmations_required": []
+  },
+  "formal_ready": false,
+  "ready_for_execution": true,
+  "compatibility_draft": true,
+  "task_package_hash": "4a2f486faed38ee36e447d6d7e5199bcfdaf23f1ae84a6f0ea8fff2b2ba6ee5d"
+}

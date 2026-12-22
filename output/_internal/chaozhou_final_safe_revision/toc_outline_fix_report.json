@@ -1,0 +1,30 @@
+{
+  "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_引用自然化修正版.docx",
+  "output": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_终稿候选_目录大纲修正版.docx",
+  "method": "仅清理目录区域的大纲级别/标题样式，不改正文标题、图表、公式和页眉页脚",
+  "before_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "after_counts": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0
+  },
+  "object_counts_preserved": true,
+  "toc_start_paragraph": 46,
+  "body_intro_paragraph": 124,
+  "changed_count": 0,
+  "changed_sample": [],
+  "remaining_toc_outline_or_style": [],
+  "remaining_count": 0
+}

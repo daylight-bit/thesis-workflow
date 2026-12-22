@@ -1,0 +1,459 @@
+{
+  "passed": false,
+  "issue_count": 2,
+  "issues": [
+    {
+      "issue_type": "overlong_paragraph",
+      "severity": "error",
+      "message": "存在过长段落，超过锚点建议上限 260 字。",
+      "evidence": "随着基础教育向学生全面发展转型，小学生心理健康问题的识别与干预日益成为教育治理的核心议题。单一的学校心理辅导模式已难以应对当前复杂的未成年人心理风险挑战，构建家庭、学校、社区多方联动的综合治理体系成为",
+      "chapter": "五、结论与展望 1"
+    },
+    {
+      "issue_type": "repetition",
+      "severity": "error",
+      "message": "检测到重复短语，说明叙述存在模板化倾向。",
+      "evidence": "社协同参与小:4; 协同参与小学:4; 同参与小学生:4; 参与小学生心:4",
+      "chapter": "二、相关概念与理论基础"
+    }
+  ],
+  "chapter_count": 10,
+  "chapters": {
+    "一、绪论 1": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 5,
+        "average_paragraph_length": 11,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "二、相关概念与理论基础 1": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 4,
+        "average_paragraph_length": 27.25,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "小学生心理危",
+            "count": 3
+          },
+          {
+            "phrase": "学生心理危机",
+            "count": 3
+          },
+          {
+            "phrase": "生心理危机干",
+            "count": 3
+          },
+          {
+            "phrase": "心理危机干预",
+            "count": 3
+          },
+          {
+            "phrase": "理危机干预的",
+            "count": 3
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题 1": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 5,
+        "average_paragraph_length": 20.2,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "四、对策建议 1": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 5,
+        "average_paragraph_length": 16.8,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "五、结论与展望 1": {
+      "passed": false,
+      "issue_count": 1,
+      "issues": [
+        {
+          "issue_type": "overlong_paragraph",
+          "severity": "error",
+          "message": "存在过长段落，超过锚点建议上限 260 字。",
+          "evidence": "随着基础教育向学生全面发展转型，小学生心理健康问题的识别与干预日益成为教育治理的核心议题。单一的学校心理辅导模式已难以应对当前复杂的未成年人心理风险挑战，构建家庭、学校、社区多方联动的综合治理体系成为"
+        }
+      ],
+      "metrics": {
+        "paragraph_count": 11,
+        "average_paragraph_length": 83.45,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "心理危机干预",
+            "count": 5
+          },
+          {
+            "phrase": "未成年人心理",
+            "count": 4
+          },
+          {
+            "phrase": "桂林市七星区",
+            "count": 3
+          },
+          {
+            "phrase": "小学生心理危",
+            "count": 3
+          },
+          {
+            "phrase": "学生心理危机",
+            "count": 3
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "一、绪论": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 15,
+        "average_paragraph_length": 101.8,
+        "transition_counts": {
+          "首先": 1,
+          "其次": 1,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 1,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "心理危机干预",
+            "count": 8
+          },
+          {
+            "phrase": "学生心理危机",
+            "count": 7
+          },
+          {
+            "phrase": "小学生心理危",
+            "count": 6
+          },
+          {
+            "phrase": "生心理危机干",
+            "count": 4
+          },
+          {
+            "phrase": "理危机干预的",
+            "count": 4
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "二、相关概念与理论基础": {
+      "passed": false,
+      "issue_count": 1,
+      "issues": [
+        {
+          "issue_type": "repetition",
+          "severity": "error",
+          "message": "检测到重复短语，说明叙述存在模板化倾向。",
+          "evidence": "社协同参与小:4; 协同参与小学:4; 同参与小学生:4; 参与小学生心:4"
+        }
+      ],
+      "metrics": {
+        "paragraph_count": 11,
+        "average_paragraph_length": 118.09,
+        "transition_counts": {
+          "首先": 1,
+          "其次": 0,
+          "再次": 0,
+          "最后": 1,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 1
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "小学生心理危",
+            "count": 7
+          },
+          {
+            "phrase": "学生心理危机",
+            "count": 7
+          },
+          {
+            "phrase": "心理危机干预",
+            "count": 7
+          },
+          {
+            "phrase": "桂林市七星区",
+            "count": 7
+          },
+          {
+            "phrase": "生心理危机干",
+            "count": 6
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "三、桂林市七星区家校社协同参与小学生心理危机干预的现状与存在的问题": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 14,
+        "average_paragraph_length": 110.93,
+        "transition_counts": {
+          "首先": 1,
+          "其次": 1,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 1,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "心理危机干预",
+            "count": 4
+          },
+          {
+            "phrase": "协同主体职责",
+            "count": 3
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "四、对策建议": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 14,
+        "average_paragraph_length": 97.86,
+        "transition_counts": {
+          "首先": 0,
+          "其次": 0,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [
+          {
+            "phrase": "未成年人心理",
+            "count": 3
+          },
+          {
+            "phrase": "心理危机干预",
+            "count": 3
+          },
+          {
+            "phrase": "小学生心理危",
+            "count": 3
+          },
+          {
+            "phrase": "学生心理危机",
+            "count": 3
+          }
+        ],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    },
+    "五、结论与展望": {
+      "passed": true,
+      "issue_count": 0,
+      "issues": [],
+      "metrics": {
+        "paragraph_count": 3,
+        "average_paragraph_length": 103,
+        "transition_counts": {
+          "首先": 1,
+          "其次": 1,
+          "再次": 0,
+          "最后": 0,
+          "综上所述": 0,
+          "值得注意的是": 0,
+          "需要指出的是": 0,
+          "另外": 0,
+          "此外": 0,
+          "与此同时": 0,
+          "总体而言": 0,
+          "总体来看": 0
+        },
+        "anchor_source": "",
+        "anchor_average_paragraph_length": 0.0,
+        "protected_phrases": [],
+        "ignored_term_like_repetitions": [],
+        "external_linters": {
+          "zhlint": false,
+          "language_tool_python": true
+        }
+      }
+    }
+  },
+  "source": "word_modifier",
+  "gating_enabled": true
+}

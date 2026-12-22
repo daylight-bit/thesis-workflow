@@ -1,0 +1,1173 @@
+{
+  "docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成.docx",
+  "header_texts": [
+    {
+      "file": "word/header1.xml",
+      "text": "第I页共VI页",
+      "field_count": 0
+    },
+    {
+      "file": "word/header10.xml",
+      "text": "第 1 页 共 46 页第 1 页 共 46 页",
+      "field_count": 8
+    },
+    {
+      "file": "word/header11.xml",
+      "text": "第26页共50页",
+      "field_count": 0
+    },
+    {
+      "file": "word/header2.xml",
+      "text": "第I页共VI页",
+      "field_count": 0
+    },
+    {
+      "file": "word/header3.xml",
+      "text": "第I页共VI页",
+      "field_count": 0
+    },
+    {
+      "file": "word/header4.xml",
+      "text": "第2页共50页",
+      "field_count": 0
+    },
+    {
+      "file": "word/header5.xml",
+      "text": "第3页共50页",
+      "field_count": 0
+    },
+    {
+      "file": "word/header6.xml",
+      "text": "第6页共50页",
+      "field_count": 0
+    },
+    {
+      "file": "word/header7.xml",
+      "text": "第12页共50页",
+      "field_count": 0
+    },
+    {
+      "file": "word/header8.xml",
+      "text": "第18页共50页",
+      "field_count": 0
+    },
+    {
+      "file": "word/header9.xml",
+      "text": "第25页共50页",
+      "field_count": 0
+    }
+  ],
+  "rid_target": {
+    "rId99": "embeddings/oleObject38.bin",
+    "rId98": "media/image44.wmf",
+    "rId97": "embeddings/oleObject37.bin",
+    "rId96": "media/image43.wmf",
+    "rId95": "embeddings/oleObject36.bin",
+    "rId94": "media/image42.wmf",
+    "rId93": "embeddings/oleObject35.bin",
+    "rId92": "media/image41.wmf",
+    "rId91": "embeddings/oleObject34.bin",
+    "rId90": "media/image40.png",
+    "rId9": "header5.xml",
+    "rId89": "media/image39.wmf",
+    "rId88": "embeddings/oleObject33.bin",
+    "rId87": "media/image38.wmf",
+    "rId86": "embeddings/oleObject32.bin",
+    "rId85": "media/image37.wmf",
+    "rId84": "embeddings/oleObject31.bin",
+    "rId83": "media/image36.wmf",
+    "rId82": "embeddings/oleObject30.bin",
+    "rId81": "media/image35.wmf",
+    "rId80": "embeddings/oleObject29.bin",
+    "rId8": "header4.xml",
+    "rId79": "media/image34.wmf",
+    "rId78": "embeddings/oleObject28.bin",
+    "rId77": "media/image33.wmf",
+    "rId76": "embeddings/oleObject27.bin",
+    "rId75": "media/image32.wmf",
+    "rId74": "embeddings/oleObject26.bin",
+    "rId73": "media/image31.wmf",
+    "rId72": "embeddings/oleObject25.bin",
+    "rId71": "media/image30.wmf",
+    "rId70": "embeddings/oleObject24.bin",
+    "rId7": "header3.xml",
+    "rId69": "media/image29.wmf",
+    "rId68": "embeddings/oleObject23.bin",
+    "rId67": "media/image28.wmf",
+    "rId66": "embeddings/oleObject22.bin",
+    "rId65": "media/image27.wmf",
+    "rId64": "embeddings/oleObject21.bin",
+    "rId63": "media/image26.wmf",
+    "rId62": "embeddings/oleObject20.bin",
+    "rId61": "media/image25.wmf",
+    "rId60": "embeddings/oleObject19.bin",
+    "rId6": "header2.xml",
+    "rId59": "media/image24.wmf",
+    "rId58": "embeddings/oleObject18.bin",
+    "rId57": "media/image23.wmf",
+    "rId56": "embeddings/oleObject17.bin",
+    "rId55": "media/image22.wmf",
+    "rId54": "embeddings/oleObject16.bin",
+    "rId53": "media/image21.wmf",
+    "rId52": "embeddings/oleObject15.bin",
+    "rId51": "media/image20.wmf",
+    "rId50": "embeddings/oleObject14.bin",
+    "rId5": "header1.xml",
+    "rId49": "media/image19.wmf",
+    "rId48": "embeddings/oleObject13.bin",
+    "rId47": "media/image18.wmf",
+    "rId46": "embeddings/oleObject12.bin",
+    "rId45": "media/image17.wmf",
+    "rId44": "embeddings/oleObject11.bin",
+    "rId43": "media/image16.wmf",
+    "rId42": "embeddings/oleObject10.bin",
+    "rId41": "media/image15.png",
+    "rId40": "media/image14.wmf",
+    "rId4": "endnotes.xml",
+    "rId39": "embeddings/oleObject9.bin",
+    "rId38": "media/image13.png",
+    "rId37": "media/image12.wmf",
+    "rId36": "embeddings/oleObject8.bin",
+    "rId35": "media/image11.wmf",
+    "rId34": "embeddings/oleObject7.bin",
+    "rId33": "media/image10.wmf",
+    "rId32": "embeddings/oleObject6.bin",
+    "rId31": "media/image9.wmf",
+    "rId30": "embeddings/oleObject5.bin",
+    "rId3": "footnotes.xml",
+    "rId29": "media/image8.wmf",
+    "rId28": "embeddings/oleObject4.bin",
+    "rId27": "media/image7.wmf",
+    "rId26": "embeddings/oleObject3.bin",
+    "rId25": "media/image6.wmf",
+    "rId24": "embeddings/oleObject2.bin",
+    "rId23": "media/image5.wmf",
+    "rId22": "embeddings/oleObject1.bin",
+    "rId21": "media/image4.png",
+    "rId20": "media/image3.png",
+    "rId2": "settings.xml",
+    "rId19": "media/image2.png",
+    "rId18": "media/image1.jpeg",
+    "rId17": "theme/theme1.xml",
+    "rId16": "header11.xml",
+    "rId150": "fontTable.xml",
+    "rId15": "footer1.xml",
+    "rId149": "numbering.xml",
+    "rId148": "../customXml/item1.xml",
+    "rId147": "media/image76.png",
+    "rId146": "media/image75.png",
+    "rId145": "media/image74.wmf",
+    "rId144": "embeddings/oleObject54.bin",
+    "rId143": "media/image73.wmf",
+    "rId142": "embeddings/oleObject53.bin",
+    "rId141": "media/image72.png",
+    "rId140": "embeddings/oleObject52.bin",
+    "rId14": "header10.xml",
+    "rId139": "media/image71.png",
+    "rId138": "media/image70.wmf",
+    "rId137": "embeddings/oleObject51.bin",
+    "rId136": "media/image69.wmf",
+    "rId135": "embeddings/oleObject50.bin",
+    "rId134": "media/image68.wmf",
+    "rId133": "embeddings/oleObject49.bin",
+    "rId132": "media/image67.png",
+    "rId131": "media/image66.png",
+    "rId130": "media/image65.png",
+    "rId13": "header9.xml",
+    "rId129": "media/image64.png",
+    "rId128": "media/image63.png",
+    "rId127": "media/image62.png",
+    "rId126": "media/image61.png",
+    "rId125": "media/image60.png",
+    "rId124": "media/image59.png",
+    "rId123": "media/image58.png",
+    "rId122": "media/image57.png",
+    "rId121": "media/image56.png",
+    "rId120": "media/image55.wmf",
+    "rId12": "header8.xml",
+    "rId119": "embeddings/oleObject48.bin",
+    "rId118": "media/image54.wmf",
+    "rId117": "embeddings/oleObject47.bin",
+    "rId116": "media/image53.wmf",
+    "rId115": "embeddings/oleObject46.bin",
+    "rId114": "media/image52.wmf",
+    "rId113": "embeddings/oleObject45.bin",
+    "rId112": "media/image51.wmf",
+    "rId111": "embeddings/oleObject44.bin",
+    "rId110": "media/image50.wmf",
+    "rId11": "header7.xml",
+    "rId109": "embeddings/oleObject43.bin",
+    "rId108": "media/image49.wmf",
+    "rId107": "embeddings/oleObject42.bin",
+    "rId106": "media/image48.wmf",
+    "rId105": "embeddings/oleObject41.bin",
+    "rId104": "media/image47.wmf",
+    "rId103": "embeddings/oleObject40.bin",
+    "rId102": "media/image46.wmf",
+    "rId101": "embeddings/oleObject39.bin",
+    "rId100": "media/image45.wmf",
+    "rId10": "header6.xml",
+    "rId1": "styles.xml"
+  },
+  "interesting_paragraphs": [
+    {
+      "idx": 27,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": []
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 35,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": []
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 37,
+      "text": "The Chaozhou Zhilian Building features a variety of functional rooms. Floors 1 to 3 of Phase I house the business lobby, negotiation rooms, audio-visual teachin",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 38,
+      "text": "In this design, a primary return air system is adopted for the business lobby, software production rooms, staff cafeteria, and computer room in both phases. All",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 39,
+      "text": "Keywords: Office building; Air conditioning system; Numerical simulation; Heating and cooling source design",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 40,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 41,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 42,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 43,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 44,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 45,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": []
+      },
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 46,
+      "text": "目录",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 117,
+      "text": "12.5 综合经济性对比60",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 118,
+      "text": "12.6总结60",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 121,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": [
+          {
+            "type": "default",
+            "rid": "rId5"
+          }
+        ]
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 122,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": [
+          {
+            "type": "default",
+            "rid": "rId6"
+          }
+        ]
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 123,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": []
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 125,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": [
+          {
+            "type": "default",
+            "rid": "rId7"
+          }
+        ]
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 128,
+      "text": "引言",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 130,
+      "text": "在具体设计过程中，我们充分考虑了潮州地区的气候特点和建筑的使用功能。潮州属于亚热带季风气候区，夏季炎热潮湿，冬季温和干燥，这种气候条件对空调系统的设计提出了特殊要求。经详细计算，一期冷负荷为307.87kW（冷指标114.57W/m²），二期冷负荷为504.82kW（冷指标122.93W/m²），总冷负荷需求较大，对冷",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 131,
+      "text": "本设计旨在针对潮州地区的气候特点及大厦的具体使用功能，构建一套安全可靠、经济节能且环境舒适的空调系统解决方案。设计遵循\"分区施策、按需供给\"的原则，针对大空间如营业大厅、食堂等区域与高热密度区域如计算机房采用一次回风全空气系统，以保证空气品质与大风量调节；针对办公室、休息室等独立小空间则采用风机盘管加独立新风系统，以实",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 132,
+      "text": "为确保室内环境品质，本设计特别利用Fluent软件对关键区域的气流组织进行了数值模拟，优化送回风方式。在冷热源选择上，通过对比风冷热泵、水冷冷水机组及风冷冷水机组的能效与运行效益，最终选定螺杆式风冷冷水机组方案，具体采用特灵公司两台RTAG系列螺杆式风冷冷水机组，力求在满足使用需求的同时，实现建筑能耗的最优化。这一方案",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 133,
+      "text": "此外，本设计对办公楼的风管与水管进行了合理规划，结合潮州的气候特点及特定环境因素，风管与水管均采取了保温、保冷及防潮措施，确保系统运行的稳定性和耐久性。通过这一系列综合性的设计措施，本项目不仅能够满足当前的使用需求，还为未来的维护管理和能效提升奠定了良好基础，为同类气候区办公建筑的空调设计提供了有价值的参考范例。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 134,
+      "text": "在具体实施过程中，注重每一个细节的优化，从系统形式的选择到设备的配置，从气流组织的模拟到管道的布置，都经过了反复的选择和优化。确保了整个空调系统的高效运行和长期稳定性，为潮州智联大厦的舒适环境和节能环保目标的实现提供了有力保障。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 135,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 137,
+      "text": "1工程简介",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 154,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": [
+          {
+            "type": "default",
+            "rid": "rId8"
+          }
+        ]
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 169,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": [
+          {
+            "type": "default",
+            "rid": "rId9"
+          }
+        ]
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 261,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": [
+          {
+            "type": "default",
+            "rid": "rId10"
+          }
+        ]
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 277,
+      "text": "",
+      "sectPr": null,
+      "breaks": [
+        "textWrapping"
+      ],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 314,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": [
+          {
+            "type": "default",
+            "rid": "rId11"
+          }
+        ]
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 379,
+      "text": "表5-5 二层新风汇总表",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 422,
+      "text": "（2）风口的直径",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 424,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 426,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 428,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 430,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 433,
+      "text": "选取的风机盘管中档风量为，送风口的的实际风速：",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 434,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 440,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 442,
+      "text": "（6-3）",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 445,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 449,
+      "text": "（6-4）",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 451,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 453,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 455,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 459,
+      "text": "（6-5）",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 461,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 463,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 475,
+      "text": "房间层高设定为3.6m，经精确测量，楼板厚度为0.1m，梁体高度为0.5m，设定剩余吊顶安装空间为0.2m，基于此可确定散流器的标高。根据房间的尺寸参数，拟选用方形散流器对该房间实施送风操作。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 476,
+      "text": "此时，送风面积的长宽比处于符合散流器布置要求的区间。针对每个散流器，其水平射程分别为2m和2m，取二者平均值为2m，工作区高度取值为2m，进而能够得出垂直射程。通过查阅《空调工程》P306可知散流器所需满足的最小射程",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 477,
+      "text": "。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 478,
+      "text": "（2）散流器的送风量",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 479,
+      "text": "结合营业大厅的结构特点，布置29个散流器，则每个散流器的送风量为",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 480,
+      "text": "（3散流器的喉部风速",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 481,
+      "text": "依据《空气调节设计手册》（P406）中的建议，对散流器的喉部风速进行设定。初步将喉部风速设定为某一数值，此时喉部面积应",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 482,
+      "text": "达到相应计算值。查阅实用（P1954表25.8 - 3），选取尺寸为200mm×200mm的散流器。根据所选散流器的尺寸重新计算喉部风速，",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 483,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 484,
+      "text": "计算结果表明，该风速依旧满足相关要求.",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 485,
+      "text": "（4）校核出口风速",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 486,
+      "text": "散流器的实际送风面积与颈部面积之比约为0.9，因此送风出口面积",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 487,
+      "text": "对应的出口风速",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 488,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 489,
+      "text": "满足上表7.2-1中2-5m/s的送风速度要求。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 490,
+      "text": "（5）轴心温度衰减校核",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 491,
+      "text": "对于散流器平送，公式取自空气调节设计手册P407页相关内容，射程末端，取式子如下：",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 492,
+      "text": "（7 - 9）",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 493,
+      "text": "经计算可得结果：，由此可知室内波动温差满足设计要求。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 494,
+      "text": "（7）校核贴附射流长度",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 495,
+      "text": "公式取自实用P1912式24.4-1，如下：",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 496,
+      "text": "（7-10）",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 608,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": [
+          {
+            "type": "default",
+            "rid": "rId12"
+          }
+        ]
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 625,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": null,
+        "pgNumType_fmt": null,
+        "headers": [
+          {
+            "type": "default",
+            "rid": "rId13"
+          }
+        ]
+      },
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 707,
+      "text": "由上表可计算得立管2最不利环路（FG1-4-E8-FH4-1）的总阻力为，最有利环路（FG1-2-E3-FH2-1）的总阻力为，这两个环路的不平衡率为",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 708,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 709,
+      "text": "同理可得，立管1的不平衡率为64%。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 748,
+      "text": "基于潮州智联大厦一期307.87kW、二期504.82kW的冷负荷需求，本项目选用特灵公司螺杆式风冷冷水机组作为核心冷热源。一期工程配置TAG-H100型号机组，该机组制冷量为341kW，能够充分满足一期建筑114.57W/m²的冷指标要求；二期工程配置TAG-H155型号机组，制冷量达到534kW，完全覆盖二期122",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 749,
+      "text": "选用特灵厂家的设备，具体型号参数列在下表9-1、9-2中：",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 797,
+      "text": "表9-3 膨胀水箱参数",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 829,
+      "text": "受室外气象条件变化以及室内人员数量波动的影响，建筑围护结构热工性能与室内热负荷均会产生相应改变。因此，空调系统需进行动态调节，这可借助空调系统自动化控制技术来实现。此外，自动化控制还具有保障系统运行安全的作用。以风冷机组为例，当冷媒流速较低时，会引发换热效率下降，压缩机过热或磨损，进而引发安全事故。此时，可通过设置“流",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 830,
+      "text": "（1）风冷热泵机组控制",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 831,
+      "text": "当前技术的发展，许多品牌的机组已自带BAS接口，可采用DDC监测风冷热泵机组的流量、温度等参数对其进行控制。风冷热泵机组控制原理图如下图13-1：",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 832,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 833,
+      "text": "图13 -1 风冷冷水机组控制原理图",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 834,
+      "text": "系统监控参数如下：",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 835,
+      "text": "①冷冻水阀控制(1DO):冷冻水阀由DDC输出控制信号进行启闭。当风冷热泵机组启动前，先开启冷冻水阀，使蒸发器侧形成正常水流;机组停止运行后，关闭冷冻水阀，避免水系统无效循环，减少不必要的能耗。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 836,
+      "text": "②风冷热泵机组启停控制(1DO) : DDC通过机组配电箱向风冷热泵机组发送启停指令，实现设备的远程自动控制。管理人员可在上位机中设定机组运行时间，本建筑空调运行时间为8:00-23:00，系统可按照设定时段自动启停，从而减少人工操作。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 837,
+      "text": "③风冷热泵机组运行状态监测(1DI):通过采集配电箱内接触器辅助触点信号，判断风冷热泵机组是否处于运行状态，并将设备运行信息反馈至监控界面，便于值班人员实时掌握机组工作情况。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 838,
+      "text": "④风冷热泵机组故障报警监测(1DI):当机组运行过程中出现故障时，配电箱内故障触点动作，DDC接收报警信号后上传至上位机。管理人员可根据报警信息及时检查设备，防止故障扩大，保证空调系统安全运行。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 839,
+      "text": "⑤系统联锁控制:风冷热泵机组、冷冻水阀及冷冻水泵之间应设置联锁关系。机组启动时应先保证水阀开启、水泵运行，再启动主机;停机时则按相反顺序进行控制，以避免机组在缺水或水流不足的情况下运行。",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 840,
+      "text": "冷冻水泵控制",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 841,
+      "text": "当室内负荷变化时，蒸发器侧的供回水温差和压差会发生相应变化，因此可检测温度和压力来改变水泵的频率。本次设计对冷冻水泵控制原理图如图13-2：",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 842,
+      "text": "",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 843,
+      "text": "图13 -2 冷冻水泵一用一备控制原理图",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 844,
+      "text": "系统监控参数如下：",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 893,
+      "text": "12.5 综合经济性对比",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 901,
+      "text": "12.6总结",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 913,
+      "text": "结论",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 915,
+      "text": "",
+      "sectPr": {
+        "type": null,
+        "pgNumType_start": "1",
+        "pgNumType_fmt": "decimal",
+        "headers": [
+          {
+            "type": "default",
+            "rid": "rId14"
+          }
+        ]
+      },
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 916,
+      "text": "参考文献",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": false
+    },
+    {
+      "idx": 917,
+      "text": "[1] GB 50189-2015, 公共建筑节能设计标准[S].",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 918,
+      "text": "[2] GB 50736-2012, 民用建筑供暖通风与空气调节设计规范[S].",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 919,
+      "text": "[3] GB 55015-2021, 建筑节能与可再生能源利用通用规范[S].",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 920,
+      "text": "[4] GB 50016-2014, 建筑设计防火规范: 2018年版[S].",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 921,
+      "text": "[5] GB 50243-2016, 通风与空调工程施工质量验收规范[S].",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 922,
+      "text": "[6] GB/T 18883-2022, 室内空气质量标准[S].",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 923,
+      "text": "[7] 陆耀庆. 实用供热空调设计手册: 第三版[M]. 北京: 中国建筑工业出版社, 2018.",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 924,
+      "text": "[8] 路延魁. 空气调节设计手册: 第三版[M]. 北京: 中国建筑工业出版社, 2017.",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 925,
+      "text": "[9] 汪淑雅. 建筑暖通设计中的噪声与振动控制[J]. 设备管理与维修, 2025(24): 165-167.",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 926,
+      "text": "[10] 张曌. 暖通系统中风量调节装置的气流组织与优化设计[J]. 安装, 2026(02): 87-89.",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 927,
+      "text": "[11] 黎藤诚, 罗仁杰, 汪彬. 大空间建筑空调气流组织及数值模拟分析[J]. 城市建设理论研究(电子版), 2025(31): 78-80.",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 928,
+      "text": "[12] GB 55037-2022, 建筑防火通用规范[S].",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 929,
+      "text": "[13] GB 55036-2022, 消防设施通用规范[S].",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 930,
+      "text": "[14] GB 55016-2021, 建筑环境通用规范[S].",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 931,
+      "text": "[15] ASHRAE. 2023 ASHRAE Handbook-HVAC Applications[M]. Atlanta: ASHRAE, 2023.",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 932,
+      "text": "[16] ASHRAE. 2021 ASHRAE Handbook-Fundamentals[M]. Atlanta: ASHRAE, 2021.",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 933,
+      "text": "[17] ANSI/ASHRAE Standard 62.1-2022, Ventilation and Acceptable Indoor Air Quality[S]. Atlanta: ASHRAE, 2022.",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    },
+    {
+      "idx": 934,
+      "text": "[18] Shi S, Miyata S, Akashi Y. Event-driven model-based optimal demand-controlled ventilation for multizone VAV systems: Enhancing energy efficiency and indoor",
+      "sectPr": null,
+      "breaks": [],
+      "pageBreakBefore": true
+    }
+  ],
+  "body_sectPr": {
+    "type": null,
+    "pgNumType_start": null,
+    "pgNumType_fmt": null,
+    "headers": [
+      {
+        "type": "default",
+        "rid": "rId16"
+      }
+    ]
+  }
+}

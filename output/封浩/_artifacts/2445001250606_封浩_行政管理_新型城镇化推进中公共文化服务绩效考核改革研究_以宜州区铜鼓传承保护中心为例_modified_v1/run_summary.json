@@ -1,0 +1,88 @@
+{
+  "generation_mode": "",
+  "mode": "revision",
+  "use_topic_lit_finder": false,
+  "school_profile": "guokai_default",
+  "request_summary": {
+    "mode": "revision",
+    "school_profile": "guokai_default",
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例.docx",
+    "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_modified_v1.docx",
+    "metadata": {
+      "school_name": "国家开放大学",
+      "branch_school": "贵港开放大学",
+      "college": "贵港开放大学",
+      "learning_center": "桂平市学习中心",
+      "student_name": "封浩",
+      "student_id": "2445001250606",
+      "major": "行政管理",
+      "thesis_title": "新型城镇化推进中公共文化服务绩效考核改革研究——以宜州区铜鼓传承保护中心为例",
+      "advisor": "王浩"
+    },
+    "content": {
+      "title": "新型城镇化推进中公共文化服务绩效考核改革研究——以宜州区铜鼓传承保护中心为例",
+      "instruction_count": 1,
+      "target_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_modified_v1.docx"
+    },
+    "references": [
+      "[1] 陈振明. 公共管理学（第二版）[M]. 北京: 中国人民大学出版社, 2017.",
+      "[2] 吴建南. 公共部门绩效管理：前沿与探索[M]. 北京: 科学出版社, 2015.",
+      "[3] 李国新. 新型城镇化进程中的公共文化服务体系建设[J]. 国家行政学院学报, 2016(01): 28-32.",
+      "[4] 胡惠林. 中国文化财政政策绩效评价研究[M]. 上海: 上海交通大学出版社, 2018.",
+      "[5] 刘文杰. 基层公共文化服务效能提升的困境与路径选择[J]. 行政管理改革, 2020(08): 68-74.",
+      "[6] 王全发. 非物质文化遗产保护机构公共服务职能及其实现途径研究[D]. 武汉大学, 2019.",
+      "[7] 张弛. 县级公共文化服务绩效评价指标体系构建及实证研究[J]. 图书馆学研究, 2021(15): 82-89.",
+      "[8] 赵静. 民族地区非物质文化遗产保护与新型城镇化协同发展研究[J]. 贵州民族研究, 2019, 40(06): 131-135.",
+      "[9] 杨洋. 基于平衡计分卡的公共文化服务绩效评估框架设计[J]. 现代管理科学, 2022(02): 101-105.",
+      "[10] 孙建军, 林燕. 地方非遗保护中心的运行机制及发展对策研究——以广西壮族自治区为例[J]. 广西社会科学, 2021(04): 176-181.",
+      "[11] 郑长忠. 从“覆盖”走向“效能”：新时代公共文化服务高质量发展的治理逻辑[J]. 探索与争鸣, 2021(07): 55-61.",
+      "[12] 李少惠, 张琳. 引入第三方评价：公共服务绩效评估机制创新[J]. 中国行政管理, 2017(05): 39-43.",
+      "[13] 黄晶. 数字化转型背景下基层政府绩效管理变革研究[D]. 四川大学, 2022."
+    ],
+    "revision_instructions": [
+      "按国家开放大学非学位论文格式统一目录、页码、三级标题、正文首行缩进和参考文献另起一页，只做排版和结构修订，不改正文事实内容。"
+    ]
+  },
+  "stage_summary": {
+    "revision_plan": {
+      "status": "success",
+      "instruction_count": 1
+    },
+    "document": {
+      "status": "success",
+      "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_modified_v1.docx"
+    },
+    "verification": {
+      "status": "failed",
+      "overall_result": "FAIL"
+    }
+  },
+  "reference_summary": {},
+  "style_lint": {},
+  "optional_features": {
+    "docxtpl": true,
+    "docxcompose": true,
+    "docx2python": false,
+    "citeproc": true,
+    "language_tool_python": false,
+    "pandoc": true,
+    "zhlint": false,
+    "libreoffice": false,
+    "win32com": true
+  },
+  "render_validation": {},
+  "verification": {
+    "overall_result": "",
+    "check_count": 0
+  },
+  "semantic_model_overview": {
+    "body_section_count": 5,
+    "reference_count": 13,
+    "revision_mark_count": 1
+  },
+  "warnings": [],
+  "output": {
+    "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\封浩\\2445001250606_封浩_行政管理_新型城镇化推进中公共文化服务绩效考核改革研究_以宜州区铜鼓传承保护中心为例_modified_v1.docx",
+    "thesis_size_bytes": 60843
+  }
+}

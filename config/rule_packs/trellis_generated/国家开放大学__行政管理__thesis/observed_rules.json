@@ -1,0 +1,62 @@
+[
+  {
+    "rule_id": "rule_95aafa731478",
+    "task_id": "20260424_153458_revision_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例",
+    "school_scope_key": "国家开放大学",
+    "major_scope_key": "行政管理",
+    "document_type": "thesis",
+    "error_type": "format_layout",
+    "mentor_instruction": "按国家开放大学非学位论文格式统一封面、目录、摘要、关键词、页码、正文首行缩进和参考文献页排版。",
+    "detection_signal": "mentor_instruction",
+    "fix_strategy": "优先按导师意见自动修订，失败则阻断终稿。",
+    "artifact_refs": {
+      "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v9_artifacts\\run_summary.json",
+      "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v9_artifacts\\reference_pool.json",
+      "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v9_artifacts\\style_lint_report.json",
+      "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v9_artifacts\\docx_verification.json",
+      "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v9_artifacts\\render_validation.json",
+      "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v9_artifacts\\semantic_model.json",
+      "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v9_artifacts\\revision_report.json",
+      "memory_ingest_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v9_artifacts\\memory_ingest_report.json",
+      "spec_promotion_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v9_artifacts\\spec_promotion_report.json",
+      "trellis_task_snapshot_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v9_artifacts\\trellis_task_snapshot.json"
+    },
+    "status": "observed",
+    "success_count": 0,
+    "failure_count": 0,
+    "constraint_summary": "按国家开放大学非学位论文格式统一封面、目录、摘要、关键词、页码、正文首行缩进和参考文献页排版。",
+    "source": "trellis_runtime",
+    "first_seen_at": "2026-04-24T15:33:21",
+    "last_seen_at": "2026-04-24T15:35:54"
+  },
+  {
+    "rule_id": "rule_6d55d80f2cdb",
+    "task_id": "20260424_153225_revision_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例",
+    "school_scope_key": "国家开放大学",
+    "major_scope_key": "行政管理",
+    "document_type": "thesis",
+    "error_type": "verification_proposal_alignment_compliant",
+    "mentor_instruction": "",
+    "detection_signal": "verification:proposal_alignment_compliant",
+    "fix_strategy": "命中同类终稿校验失败时，优先复用已验证修复规则并继续硬拦截。",
+    "artifact_refs": {
+      "run_summary_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8_artifacts\\run_summary.json",
+      "reference_pool_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8_artifacts\\reference_pool.json",
+      "style_lint_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8_artifacts\\style_lint_report.json",
+      "docx_verification_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8_artifacts\\docx_verification.json",
+      "render_validation_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8_artifacts\\render_validation.json",
+      "semantic_model_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8_artifacts\\semantic_model.json",
+      "revision_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8_artifacts\\revision_report.json",
+      "memory_ingest_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8_artifacts\\memory_ingest_report.json",
+      "spec_promotion_report_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8_artifacts\\spec_promotion_report.json",
+      "trellis_task_snapshot_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8_artifacts\\trellis_task_snapshot.json"
+    },
+    "status": "observed",
+    "success_count": 0,
+    "failure_count": 0,
+    "constraint_summary": "论文题目、研究对象和章节链条必须与开题报告保持一致。",
+    "source": "trellis_runtime",
+    "first_seen_at": "2026-04-24T15:33:21",
+    "last_seen_at": "2026-04-24T15:33:21"
+  }
+]

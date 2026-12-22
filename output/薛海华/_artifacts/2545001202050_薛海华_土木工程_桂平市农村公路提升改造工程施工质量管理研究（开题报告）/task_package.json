@@ -1,0 +1,5044 @@
+{
+  "schema_version": 1,
+  "task_id": "2545001202050",
+  "mode": "proposal",
+  "user_request": "根据平台截图完成土木工程专业选题和开题报告，使用项目固定模板。",
+  "scope": {
+    "school": "广西开放大学",
+    "major": "土木工程",
+    "document_type": "proposal"
+  },
+  "student": {
+    "student_id": "2545001202050",
+    "student_name": "薛海华",
+    "teacher_name": "卢先程",
+    "teacher_title": "讲师"
+  },
+  "material_manifest": {
+    "schema_version": 2,
+    "task_id": "2545001202050",
+    "materials": [
+      {
+        "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guangxi_open_university_proposal_official_baseline.docx",
+        "role": "official_template",
+        "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+        "size_bytes": 15745,
+        "authority": "official",
+        "allowed_uses": [
+          "word_layout",
+          "styles",
+          "sections",
+          "headers_footers"
+        ],
+        "forbidden_uses": [
+          "content_copy"
+        ],
+        "school": "广西开放大学",
+        "major": "土木工程",
+        "document_type": "proposal",
+        "source_label": "",
+        "parsing_status": "classified",
+        "notes": [
+          "classification=declared"
+        ],
+        "allowed_dimensions": [],
+        "classification_method": "declared",
+        "document_models": {
+          "schema_version": 1,
+          "source_sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+          "content_model": {
+            "paragraph_count": 78,
+            "nonempty_paragraph_count": 17,
+            "average_paragraph_chars": 9.18,
+            "paragraph_chars_p90": 14,
+            "heading_count_by_level": {},
+            "paragraph_style_usage": {
+              "Plain Text": 2
+            },
+            "table_count": 1,
+            "image_count": 0,
+            "formula_count": 0,
+            "citation_marker_count": 0,
+            "caption_count": 0,
+            "comment_anchor_count": 0,
+            "insert_revision_count": 0,
+            "delete_revision_count": 0,
+            "argumentation_markers": {
+              "首先": 0,
+              "其次": 0,
+              "再次": 0,
+              "因此": 0,
+              "然而": 0,
+              "一方面": 0,
+              "另一方面": 0,
+              "综上": 0
+            }
+          },
+          "layout_model": {
+            "sections": [
+              {
+                "index": 1,
+                "section_start": "continuous",
+                "orientation": "portrait",
+                "page_width_cm": 20.998,
+                "page_height_cm": 29.697,
+                "margins_cm": {
+                  "top": 2.54,
+                  "bottom": 2.54,
+                  "left": 3.175,
+                  "right": 3.175,
+                  "header": 1.501,
+                  "footer": 1.75,
+                  "gutter": 0.0
+                },
+                "page_number": {
+                  "format": "",
+                  "start": null
+                },
+                "column_count": 1,
+                "different_first_page": false,
+                "header_refs": [],
+                "footer_refs": []
+              }
+            ],
+            "styles": {
+              "a": {
+                "name": "Normal",
+                "type": "paragraph",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 10.5,
+                "bold": null,
+                "italic": null,
+                "alignment": "both",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a0": {
+                "name": "Default Paragraph Font",
+                "type": "character",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a1": {
+                "name": "Normal Table",
+                "type": "table",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a2": {
+                "name": "No List",
+                "type": "numbering",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a3": {
+                "name": "Plain Text",
+                "type": "paragraph",
+                "based_on": "a",
+                "font_ascii": "宋体",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a4": {
+                "name": "footer",
+                "type": "paragraph",
+                "based_on": "a",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "left",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a6": {
+                "name": "header",
+                "type": "paragraph",
+                "based_on": "a",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "center",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a5": {
+                "name": "页脚 字符",
+                "type": "character",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a7": {
+                "name": "页眉 字符",
+                "type": "character",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              }
+            },
+            "tables": [
+              {
+                "index": 1,
+                "row_count": 7,
+                "max_column_count": 4,
+                "grid_widths_cm": [
+                  3.362,
+                  5.079,
+                  3.176,
+                  3.734
+                ],
+                "table_width": {
+                  "type": "dxa",
+                  "value": "8704"
+                },
+                "layout": "fixed",
+                "merged_cell_count": 7,
+                "cant_split_row_count": 7,
+                "fixed_height_row_count": 0
+              }
+            ],
+            "numbering": {
+              "abstract_numbering_count": 0,
+              "numbering_instance_count": 0,
+              "levels": []
+            },
+            "headers": [],
+            "footers": [],
+            "pagination": {
+              "page_break_count": 0,
+              "keep_next_count": 0,
+              "keep_lines_count": 0,
+              "page_break_before_count": 0,
+              "widow_control_count": 27
+            }
+          },
+          "enforceable_spec": {
+            "page": {
+              "orientation": "portrait",
+              "width_cm": 20.998,
+              "height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.54,
+                "bottom": 2.54,
+                "left": 3.175,
+                "right": 3.175,
+                "header": 1.501,
+                "footer": 1.75,
+                "gutter": 0.0
+              }
+            },
+            "sections": [
+              {
+                "index": 1,
+                "section_start": "continuous",
+                "orientation": "portrait",
+                "page_width_cm": 20.998,
+                "page_height_cm": 29.697,
+                "margins_cm": {
+                  "top": 2.54,
+                  "bottom": 2.54,
+                  "left": 3.175,
+                  "right": 3.175,
+                  "header": 1.501,
+                  "footer": 1.75,
+                  "gutter": 0.0
+                },
+                "column_count": 1,
+                "different_first_page": false
+              }
+            ],
+            "styles": {
+              "a": {
+                "name": "Normal",
+                "type": "paragraph",
+                "font_size_pt": 10.5,
+                "alignment": "both"
+              },
+              "a0": {
+                "name": "Default Paragraph Font",
+                "type": "character"
+              },
+              "a1": {
+                "name": "Normal Table",
+                "type": "table"
+              },
+              "a2": {
+                "name": "No List",
+                "type": "numbering"
+              },
+              "a3": {
+                "name": "Plain Text",
+                "type": "paragraph",
+                "based_on": "a",
+                "font_ascii": "宋体"
+              },
+              "a4": {
+                "name": "footer",
+                "type": "paragraph",
+                "based_on": "a",
+                "font_size_pt": 9.0,
+                "alignment": "left"
+              },
+              "a6": {
+                "name": "header",
+                "type": "paragraph",
+                "based_on": "a",
+                "font_size_pt": 9.0,
+                "alignment": "center"
+              },
+              "a5": {
+                "name": "页脚 字符",
+                "type": "character",
+                "font_size_pt": 9.0
+              },
+              "a7": {
+                "name": "页眉 字符",
+                "type": "character",
+                "font_size_pt": 9.0
+              }
+            },
+            "numbering": {
+              "abstract_numbering_count": 0,
+              "numbering_instance_count": 0
+            },
+            "table_layouts": [
+              {
+                "index": 1,
+                "row_count": 7,
+                "max_column_count": 4,
+                "grid_widths_cm": [
+                  3.362,
+                  5.079,
+                  3.176,
+                  3.734
+                ],
+                "table_width": {
+                  "type": "dxa",
+                  "value": "8704"
+                },
+                "layout": "fixed",
+                "merged_cell_count": 7,
+                "cant_split_row_count": 7,
+                "fixed_height_row_count": 0
+              }
+            ],
+            "pagination": {
+              "page_break_count": 0,
+              "keep_next_count": 0,
+              "keep_lines_count": 0,
+              "page_break_before_count": 0,
+              "widow_control_count": 27
+            }
+          },
+          "reference_hints": {
+            "allowed_dimensions": []
+          },
+          "format_fingerprint": {
+            "schema_version": 1,
+            "source_sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08",
+            "privacy": {
+              "stores_body_text": false,
+              "stores_personal_information": false
+            },
+            "paragraph_count": 17,
+            "sections": [
+              {
+                "orientation": "portrait",
+                "width_cm": 20.998,
+                "height_cm": 29.697,
+                "margins_cm": {
+                  "top": 2.54,
+                  "bottom": 2.54,
+                  "left": 3.175,
+                  "right": 3.175,
+                  "header": 1.501,
+                  "footer": 1.75,
+                  "gutter": 0.0
+                },
+                "different_first_page": false
+              }
+            ],
+            "role_baseline": {
+              "body": {
+                "style_name": "Plain Text",
+                "alignment": "center",
+                "line": null,
+                "line_rule": null,
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "east_asia": null,
+                "ascii": "宋体",
+                "size_pt": 12.0,
+                "bold": true
+              }
+            },
+            "tables": [
+              {
+                "rows": 7,
+                "max_columns": 4,
+                "grid_widths_cm": [
+                  3.362,
+                  5.079,
+                  3.176,
+                  3.734
+                ],
+                "width_cm": 15.351,
+                "layout": "fixed",
+                "row_heights": [
+                  {
+                    "value_cm": 0.767,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 0.827,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 0.772,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 0.772,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 0.85,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 14.586,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 20.933,
+                    "rule": ""
+                  }
+                ],
+                "cells": [
+                  {
+                    "width_cm": 3.362,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 5.079,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.176,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 3.734,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.362,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 5.079,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.176,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 3.734,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.362,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 11.989,
+                    "grid_span": "3",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 3.362,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 8.256,
+                    "grid_span": "2",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.734,
+                    "grid_span": "",
+                    "vertical_merge": "restart",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.362,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 8.256,
+                    "grid_span": "2",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.734,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 15.351,
+                    "grid_span": "4",
+                    "vertical_merge": "",
+                    "paragraph_count": 14,
+                    "paragraph_alignments": [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 15.351,
+                    "grid_span": "4",
+                    "vertical_merge": "",
+                    "paragraph_count": 43,
+                    "paragraph_alignments": [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  }
+                ]
+              }
+            ],
+            "cover": {
+              "table_count": 1,
+              "first_table": {
+                "rows": 7,
+                "max_columns": 4,
+                "grid_widths_cm": [
+                  3.362,
+                  5.079,
+                  3.176,
+                  3.734
+                ],
+                "width_cm": 15.351,
+                "layout": "fixed",
+                "row_heights": [
+                  {
+                    "value_cm": 0.767,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 0.827,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 0.772,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 0.772,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 0.85,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 14.586,
+                    "rule": ""
+                  },
+                  {
+                    "value_cm": 20.933,
+                    "rule": ""
+                  }
+                ],
+                "cells": [
+                  {
+                    "width_cm": 3.362,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 5.079,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.176,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 3.734,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.362,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 5.079,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.176,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 3.734,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.362,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 11.989,
+                    "grid_span": "3",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 3.362,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 8.256,
+                    "grid_span": "2",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.734,
+                    "grid_span": "",
+                    "vertical_merge": "restart",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.362,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      "center"
+                    ]
+                  },
+                  {
+                    "width_cm": 8.256,
+                    "grid_span": "2",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 3.734,
+                    "grid_span": "",
+                    "vertical_merge": "",
+                    "paragraph_count": 1,
+                    "paragraph_alignments": [
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 15.351,
+                    "grid_span": "4",
+                    "vertical_merge": "",
+                    "paragraph_count": 14,
+                    "paragraph_alignments": [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  },
+                  {
+                    "width_cm": 15.351,
+                    "grid_span": "4",
+                    "vertical_merge": "",
+                    "paragraph_count": 43,
+                    "paragraph_alignments": [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  }
+                ]
+              }
+            },
+            "toc": {
+              "entry_count": 0,
+              "tab_stop_modes": [],
+              "leader_modes": []
+            },
+            "references": {
+              "entry_count": 0,
+              "baseline": {},
+              "superscript_entry_count": 0
+            }
+          },
+          "privacy": {
+            "stores_body_text": false,
+            "stores_personal_information": false,
+            "text_values_represented_as_counts_or_hashes": true
+          }
+        }
+      },
+      {
+        "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\2545001202073_腾德飞_行政管理_乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例（开题报告).docx",
+        "role": "exemplar",
+        "sha256": "43409d5b84ccff92d584603f1ab0288e71aadd9fc76647da84ffc0f296c5e214",
+        "size_bytes": 16565,
+        "authority": "reference_only",
+        "allowed_uses": [
+          "format_reference",
+          "structure_reference",
+          "content_density",
+          "argumentation_method"
+        ],
+        "forbidden_uses": [
+          "sentence_copy",
+          "data_copy",
+          "case_conclusion_copy",
+          "reference_copy",
+          "override_official_rules"
+        ],
+        "school": "广西开放大学",
+        "major": "土木工程",
+        "document_type": "proposal",
+        "source_label": "",
+        "parsing_status": "classified",
+        "notes": [
+          "classification=declared"
+        ],
+        "allowed_dimensions": [
+          "top_heading_positioning",
+          "identity_text_arrangement",
+          "identity_table_structure",
+          "table_widths",
+          "page_margins",
+          "fonts",
+          "font_sizes",
+          "alignment",
+          "content_table_transition"
+        ],
+        "classification_method": "declared",
+        "document_models": {
+          "schema_version": 1,
+          "source_sha256": "43409d5b84ccff92d584603f1ab0288e71aadd9fc76647da84ffc0f296c5e214",
+          "content_model": {
+            "paragraph_count": 85,
+            "nonempty_paragraph_count": 84,
+            "average_paragraph_chars": 34.52,
+            "paragraph_chars_p90": 101,
+            "heading_count_by_level": {},
+            "paragraph_style_usage": {
+              "Plain Text": 2
+            },
+            "table_count": 1,
+            "image_count": 0,
+            "formula_count": 0,
+            "citation_marker_count": 0,
+            "caption_count": 0,
+            "comment_anchor_count": 0,
+            "insert_revision_count": 0,
+            "delete_revision_count": 0,
+            "argumentation_markers": {
+              "首先": 2,
+              "其次": 2,
+              "再次": 2,
+              "因此": 1,
+              "然而": 0,
+              "一方面": 0,
+              "另一方面": 0,
+              "综上": 0
+            }
+          },
+          "layout_model": {
+            "sections": [
+              {
+                "index": 1,
+                "section_start": "continuous",
+                "orientation": "portrait",
+                "page_width_cm": 20.998,
+                "page_height_cm": 29.697,
+                "margins_cm": {
+                  "top": 2.54,
+                  "bottom": 2.54,
+                  "left": 3.175,
+                  "right": 3.175,
+                  "header": 1.501,
+                  "footer": 1.75,
+                  "gutter": 0.0
+                },
+                "page_number": {
+                  "format": "",
+                  "start": null
+                },
+                "column_count": 1,
+                "different_first_page": false,
+                "header_refs": [],
+                "footer_refs": []
+              }
+            ],
+            "styles": {
+              "a": {
+                "name": "Normal",
+                "type": "paragraph",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 10.5,
+                "bold": null,
+                "italic": null,
+                "alignment": "both",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a0": {
+                "name": "Default Paragraph Font",
+                "type": "character",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a1": {
+                "name": "Normal Table",
+                "type": "table",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a2": {
+                "name": "No List",
+                "type": "numbering",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a3": {
+                "name": "Plain Text",
+                "type": "paragraph",
+                "based_on": "a",
+                "font_ascii": "宋体",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a4": {
+                "name": "footer",
+                "type": "paragraph",
+                "based_on": "a",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "left",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a6": {
+                "name": "header",
+                "type": "paragraph",
+                "based_on": "a",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "center",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a5": {
+                "name": "页脚 字符",
+                "type": "character",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "a7": {
+                "name": "页眉 字符",
+                "type": "character",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              }
+            },
+            "tables": [
+              {
+                "index": 1,
+                "row_count": 7,
+                "max_column_count": 4,
+                "grid_widths_cm": [
+                  3.362,
+                  5.079,
+                  3.176,
+                  3.734
+                ],
+                "table_width": {
+                  "type": "dxa",
+                  "value": "8704"
+                },
+                "layout": "fixed",
+                "merged_cell_count": 7,
+                "cant_split_row_count": 0,
+                "fixed_height_row_count": 0
+              }
+            ],
+            "numbering": {
+              "abstract_numbering_count": 0,
+              "numbering_instance_count": 0,
+              "levels": []
+            },
+            "headers": [],
+            "footers": [],
+            "pagination": {
+              "page_break_count": 0,
+              "keep_next_count": 0,
+              "keep_lines_count": 0,
+              "page_break_before_count": 0,
+              "widow_control_count": 0
+            }
+          },
+          "reference_hints": {
+            "allowed_dimensions": [
+              "alignment",
+              "content_table_transition",
+              "font_sizes",
+              "fonts",
+              "identity_table_structure",
+              "identity_text_arrangement",
+              "page_margins",
+              "table_widths",
+              "top_heading_positioning"
+            ],
+            "format": {
+              "sections": [
+                {
+                  "index": 1,
+                  "section_start": "continuous",
+                  "orientation": "portrait",
+                  "page_width_cm": 20.998,
+                  "page_height_cm": 29.697,
+                  "margins_cm": {
+                    "top": 2.54,
+                    "bottom": 2.54,
+                    "left": 3.175,
+                    "right": 3.175,
+                    "header": 1.501,
+                    "footer": 1.75,
+                    "gutter": 0.0
+                  },
+                  "page_number": {
+                    "format": "",
+                    "start": null
+                  },
+                  "column_count": 1,
+                  "different_first_page": false,
+                  "header_refs": [],
+                  "footer_refs": []
+                }
+              ],
+              "styles": {
+                "a": {
+                  "name": "Normal",
+                  "type": "paragraph",
+                  "based_on": "",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": 10.5,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "both",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "a0": {
+                  "name": "Default Paragraph Font",
+                  "type": "character",
+                  "based_on": "",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "a1": {
+                  "name": "Normal Table",
+                  "type": "table",
+                  "based_on": "",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "a2": {
+                  "name": "No List",
+                  "type": "numbering",
+                  "based_on": "",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "a3": {
+                  "name": "Plain Text",
+                  "type": "paragraph",
+                  "based_on": "a",
+                  "font_ascii": "宋体",
+                  "font_east_asia": "",
+                  "font_size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "a4": {
+                  "name": "footer",
+                  "type": "paragraph",
+                  "based_on": "a",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "left",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "a6": {
+                  "name": "header",
+                  "type": "paragraph",
+                  "based_on": "a",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "center",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "a5": {
+                  "name": "页脚 字符",
+                  "type": "character",
+                  "based_on": "",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "a7": {
+                  "name": "页眉 字符",
+                  "type": "character",
+                  "based_on": "",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                }
+              },
+              "tables": [
+                {
+                  "index": 1,
+                  "row_count": 7,
+                  "max_column_count": 4,
+                  "grid_widths_cm": [
+                    3.362,
+                    5.079,
+                    3.176,
+                    3.734
+                  ],
+                  "table_width": {
+                    "type": "dxa",
+                    "value": "8704"
+                  },
+                  "layout": "fixed",
+                  "merged_cell_count": 7,
+                  "cant_split_row_count": 0,
+                  "fixed_height_row_count": 0
+                }
+              ]
+            },
+            "structure": {
+              "heading_count_by_level": {},
+              "table_count": 1,
+              "caption_count": 0
+            }
+          },
+          "privacy": {
+            "stores_body_text": false,
+            "stores_personal_information": false,
+            "text_values_represented_as_counts_or_hashes": true
+          }
+        }
+      },
+      {
+        "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\2545001202074_岳河川_行政管理_乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例（开题报告).docx",
+        "role": "exemplar",
+        "sha256": "8fd870df3a768d882847d6ed7a5c68cfc1b1067c772a5b6e3e578885456675c2",
+        "size_bytes": 16407,
+        "authority": "reference_only",
+        "allowed_uses": [
+          "format_reference",
+          "structure_reference",
+          "content_density",
+          "argumentation_method"
+        ],
+        "forbidden_uses": [
+          "sentence_copy",
+          "data_copy",
+          "case_conclusion_copy",
+          "reference_copy",
+          "override_official_rules"
+        ],
+        "school": "广西开放大学",
+        "major": "土木工程",
+        "document_type": "proposal",
+        "source_label": "",
+        "parsing_status": "classified",
+        "notes": [
+          "classification=declared"
+        ],
+        "allowed_dimensions": [
+          "top_heading_positioning",
+          "identity_text_arrangement",
+          "identity_table_structure",
+          "table_widths",
+          "page_margins",
+          "fonts",
+          "font_sizes",
+          "alignment",
+          "content_table_transition"
+        ],
+        "classification_method": "declared",
+        "document_models": {
+          "schema_version": 1,
+          "source_sha256": "8fd870df3a768d882847d6ed7a5c68cfc1b1067c772a5b6e3e578885456675c2",
+          "content_model": {
+            "paragraph_count": 79,
+            "nonempty_paragraph_count": 78,
+            "average_paragraph_chars": 35.9,
+            "paragraph_chars_p90": 107,
+            "heading_count_by_level": {},
+            "paragraph_style_usage": {
+              "Plain Text": 2
+            },
+            "table_count": 1,
+            "image_count": 0,
+            "formula_count": 0,
+            "citation_marker_count": 0,
+            "caption_count": 0,
+            "comment_anchor_count": 0,
+            "insert_revision_count": 0,
+            "delete_revision_count": 0,
+            "argumentation_markers": {
+              "首先": 2,
+              "其次": 2,
+              "再次": 2,
+              "因此": 1,
+              "然而": 0,
+              "一方面": 0,
+              "另一方面": 0,
+              "综上": 0
+            }
+          },
+          "layout_model": {
+            "sections": [
+              {
+                "index": 1,
+                "section_start": "continuous",
+                "orientation": "portrait",
+                "page_width_cm": 20.998,
+                "page_height_cm": 29.697,
+                "margins_cm": {
+                  "top": 2.54,
+                  "bottom": 2.54,
+                  "left": 3.175,
+                  "right": 3.175,
+                  "header": 1.501,
+                  "footer": 1.75,
+                  "gutter": 0.0
+                },
+                "page_number": {
+                  "format": "",
+                  "start": null
+                },
+                "column_count": 1,
+                "different_first_page": false,
+                "header_refs": [],
+                "footer_refs": []
+              }
+            ],
+            "styles": {
+              "1": {
+                "name": "Normal",
+                "type": "paragraph",
+                "based_on": "",
+                "font_ascii": "Times New Roman",
+                "font_east_asia": "宋体",
+                "font_size_pt": 10.5,
+                "bold": null,
+                "italic": null,
+                "alignment": "both",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "6": {
+                "name": "Default Paragraph Font",
+                "type": "character",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "5": {
+                "name": "Normal Table",
+                "type": "table",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "2": {
+                "name": "Plain Text",
+                "type": "paragraph",
+                "based_on": "1",
+                "font_ascii": "宋体",
+                "font_east_asia": "",
+                "font_size_pt": null,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "3": {
+                "name": "footer",
+                "type": "paragraph",
+                "based_on": "1",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "left",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "4": {
+                "name": "header",
+                "type": "paragraph",
+                "based_on": "1",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "center",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "7": {
+                "name": "页脚 字符",
+                "type": "character",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              },
+              "8": {
+                "name": "页眉 字符",
+                "type": "character",
+                "based_on": "",
+                "font_ascii": "",
+                "font_east_asia": "",
+                "font_size_pt": 9.0,
+                "bold": null,
+                "italic": null,
+                "alignment": "",
+                "line": "",
+                "line_rule": "",
+                "space_before_pt": null,
+                "space_after_pt": null,
+                "left_indent_cm": null,
+                "first_line_indent_cm": null,
+                "hanging_indent_cm": null,
+                "keep_next": null,
+                "keep_lines": null,
+                "page_break_before": null
+              }
+            },
+            "tables": [
+              {
+                "index": 1,
+                "row_count": 7,
+                "max_column_count": 4,
+                "grid_widths_cm": [
+                  3.362,
+                  5.079,
+                  3.176,
+                  3.734
+                ],
+                "table_width": {
+                  "type": "dxa",
+                  "value": "8704"
+                },
+                "layout": "fixed",
+                "merged_cell_count": 7,
+                "cant_split_row_count": 0,
+                "fixed_height_row_count": 0
+              }
+            ],
+            "numbering": {
+              "abstract_numbering_count": 0,
+              "numbering_instance_count": 0,
+              "levels": []
+            },
+            "headers": [],
+            "footers": [],
+            "pagination": {
+              "page_break_count": 0,
+              "keep_next_count": 0,
+              "keep_lines_count": 0,
+              "page_break_before_count": 0,
+              "widow_control_count": 0
+            }
+          },
+          "reference_hints": {
+            "allowed_dimensions": [
+              "alignment",
+              "content_table_transition",
+              "font_sizes",
+              "fonts",
+              "identity_table_structure",
+              "identity_text_arrangement",
+              "page_margins",
+              "table_widths",
+              "top_heading_positioning"
+            ],
+            "format": {
+              "sections": [
+                {
+                  "index": 1,
+                  "section_start": "continuous",
+                  "orientation": "portrait",
+                  "page_width_cm": 20.998,
+                  "page_height_cm": 29.697,
+                  "margins_cm": {
+                    "top": 2.54,
+                    "bottom": 2.54,
+                    "left": 3.175,
+                    "right": 3.175,
+                    "header": 1.501,
+                    "footer": 1.75,
+                    "gutter": 0.0
+                  },
+                  "page_number": {
+                    "format": "",
+                    "start": null
+                  },
+                  "column_count": 1,
+                  "different_first_page": false,
+                  "header_refs": [],
+                  "footer_refs": []
+                }
+              ],
+              "styles": {
+                "1": {
+                  "name": "Normal",
+                  "type": "paragraph",
+                  "based_on": "",
+                  "font_ascii": "Times New Roman",
+                  "font_east_asia": "宋体",
+                  "font_size_pt": 10.5,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "both",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "6": {
+                  "name": "Default Paragraph Font",
+                  "type": "character",
+                  "based_on": "",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "5": {
+                  "name": "Normal Table",
+                  "type": "table",
+                  "based_on": "",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "2": {
+                  "name": "Plain Text",
+                  "type": "paragraph",
+                  "based_on": "1",
+                  "font_ascii": "宋体",
+                  "font_east_asia": "",
+                  "font_size_pt": null,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "3": {
+                  "name": "footer",
+                  "type": "paragraph",
+                  "based_on": "1",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "left",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "4": {
+                  "name": "header",
+                  "type": "paragraph",
+                  "based_on": "1",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "center",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "7": {
+                  "name": "页脚 字符",
+                  "type": "character",
+                  "based_on": "",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                },
+                "8": {
+                  "name": "页眉 字符",
+                  "type": "character",
+                  "based_on": "",
+                  "font_ascii": "",
+                  "font_east_asia": "",
+                  "font_size_pt": 9.0,
+                  "bold": null,
+                  "italic": null,
+                  "alignment": "",
+                  "line": "",
+                  "line_rule": "",
+                  "space_before_pt": null,
+                  "space_after_pt": null,
+                  "left_indent_cm": null,
+                  "first_line_indent_cm": null,
+                  "hanging_indent_cm": null,
+                  "keep_next": null,
+                  "keep_lines": null,
+                  "page_break_before": null
+                }
+              },
+              "tables": [
+                {
+                  "index": 1,
+                  "row_count": 7,
+                  "max_column_count": 4,
+                  "grid_widths_cm": [
+                    3.362,
+                    5.079,
+                    3.176,
+                    3.734
+                  ],
+                  "table_width": {
+                    "type": "dxa",
+                    "value": "8704"
+                  },
+                  "layout": "fixed",
+                  "merged_cell_count": 7,
+                  "cant_split_row_count": 0,
+                  "fixed_height_row_count": 0
+                }
+              ]
+            },
+            "structure": {
+              "heading_count_by_level": {},
+              "table_count": 1,
+              "caption_count": 0
+            }
+          },
+          "privacy": {
+            "stores_body_text": false,
+            "stores_personal_information": false,
+            "text_values_represented_as_counts_or_hashes": true
+          }
+        }
+      }
+    ],
+    "conflicts": [],
+    "unclassified_paths": [],
+    "ready_for_final_build": true
+  },
+  "document_spec": {
+    "schema_version": 2,
+    "resolved": {
+      "page": {
+        "margins_cm": {
+          "top": 2.54,
+          "bottom": 2.54,
+          "left": 3.175,
+          "right": 3.175,
+          "header": 1.501,
+          "footer": 1.75,
+          "gutter": 0.0
+        },
+        "orientation": "portrait",
+        "width_cm": 20.998,
+        "height_cm": 29.697
+      },
+      "body": {
+        "first_line_indent_cm": 0.74,
+        "line_spacing": 1.5,
+        "line_spacing_mode": "multiple"
+      },
+      "headings": {
+        "level_1": {
+          "font_size_pt": 18.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_2": {
+          "font_size_pt": 15.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_3": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": "黑体"
+        },
+        "level_4": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": "楷体"
+        }
+      },
+      "page_number": {
+        "front_matter_enabled": true,
+        "body_enabled": true,
+        "body_start": 1
+      },
+      "toc": {
+        "require_auto_field": true,
+        "page_break_after": true
+      },
+      "document_type": "proposal",
+      "sections": [
+        {
+          "index": 1,
+          "section_start": "continuous",
+          "orientation": "portrait",
+          "page_width_cm": 20.998,
+          "page_height_cm": 29.697,
+          "margins_cm": {
+            "top": 2.54,
+            "bottom": 2.54,
+            "left": 3.175,
+            "right": 3.175,
+            "header": 1.501,
+            "footer": 1.75,
+            "gutter": 0.0
+          },
+          "column_count": 1,
+          "different_first_page": false
+        }
+      ],
+      "styles": {
+        "a": {
+          "name": "Normal",
+          "type": "paragraph",
+          "font_size_pt": 10.5,
+          "alignment": "both"
+        },
+        "a0": {
+          "name": "Default Paragraph Font",
+          "type": "character"
+        },
+        "a1": {
+          "name": "Normal Table",
+          "type": "table"
+        },
+        "a2": {
+          "name": "No List",
+          "type": "numbering"
+        },
+        "a3": {
+          "name": "Plain Text",
+          "type": "paragraph",
+          "based_on": "a",
+          "font_ascii": "宋体"
+        },
+        "a4": {
+          "name": "footer",
+          "type": "paragraph",
+          "based_on": "a",
+          "font_size_pt": 9.0,
+          "alignment": "left"
+        },
+        "a6": {
+          "name": "header",
+          "type": "paragraph",
+          "based_on": "a",
+          "font_size_pt": 9.0,
+          "alignment": "center"
+        },
+        "a5": {
+          "name": "页脚 字符",
+          "type": "character",
+          "font_size_pt": 9.0
+        },
+        "a7": {
+          "name": "页眉 字符",
+          "type": "character",
+          "font_size_pt": 9.0
+        }
+      },
+      "numbering": {
+        "abstract_numbering_count": 0,
+        "numbering_instance_count": 0
+      },
+      "table_layouts": [
+        {
+          "index": 1,
+          "row_count": 7,
+          "max_column_count": 4,
+          "grid_widths_cm": [
+            3.362,
+            5.079,
+            3.176,
+            3.734
+          ],
+          "table_width": {
+            "type": "dxa",
+            "value": "8704"
+          },
+          "layout": "fixed",
+          "merged_cell_count": 7,
+          "cant_split_row_count": 7,
+          "fixed_height_row_count": 0
+        }
+      ],
+      "pagination": {
+        "page_break_count": 0,
+        "keep_next_count": 0,
+        "keep_lines_count": 0,
+        "page_break_before_count": 0,
+        "widow_control_count": 27
+      }
+    },
+    "provenance": {
+      "page.margins_cm.top": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "page.margins_cm.bottom": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "page.margins_cm.left": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "page.margins_cm.right": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "page.margins_cm.header": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "page.margins_cm.footer": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "body.first_line_indent_cm": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing_mode": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.front_matter_enabled": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_enabled": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_start": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.require_auto_field": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.page_break_after": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "document_type": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.orientation": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "page.width_cm": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "page.height_cm": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "page.margins_cm.gutter": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "sections": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a.name": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a.type": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a.font_size_pt": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a.alignment": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a0.name": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a0.type": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a1.name": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a1.type": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a2.name": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a2.type": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a3.name": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a3.type": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a3.based_on": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a3.font_ascii": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a4.name": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a4.type": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a4.based_on": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a4.font_size_pt": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a4.alignment": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a6.name": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a6.type": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a6.based_on": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a6.font_size_pt": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a6.alignment": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a5.name": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a5.type": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a5.font_size_pt": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a7.name": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a7.type": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "styles.a7.font_size_pt": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "numbering.abstract_numbering_count": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "numbering.numbering_instance_count": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "table_layouts": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "pagination.page_break_count": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "pagination.keep_next_count": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "pagination.keep_lines_count": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "pagination.page_break_before_count": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      },
+      "pagination.widow_control_count": {
+        "scope": "document_type",
+        "source_id": "material:742486e23066d777",
+        "official": true,
+        "priority": 40
+      }
+    },
+    "reference_hints": {
+      "allowed_dimensions": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": [
+            "alignment",
+            "content_table_transition",
+            "font_sizes",
+            "fonts",
+            "identity_table_structure",
+            "identity_text_arrangement",
+            "page_margins",
+            "table_widths",
+            "top_heading_positioning"
+          ]
+        },
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": [
+            "alignment",
+            "content_table_transition",
+            "font_sizes",
+            "fonts",
+            "identity_table_structure",
+            "identity_text_arrangement",
+            "page_margins",
+            "table_widths",
+            "top_heading_positioning"
+          ]
+        }
+      ],
+      "format.sections": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": [
+            {
+              "index": 1,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.54,
+                "bottom": 2.54,
+                "left": 3.175,
+                "right": 3.175,
+                "header": 1.501,
+                "footer": 1.75,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [],
+              "footer_refs": []
+            }
+          ]
+        },
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": [
+            {
+              "index": 1,
+              "section_start": "continuous",
+              "orientation": "portrait",
+              "page_width_cm": 20.998,
+              "page_height_cm": 29.697,
+              "margins_cm": {
+                "top": 2.54,
+                "bottom": 2.54,
+                "left": 3.175,
+                "right": 3.175,
+                "header": 1.501,
+                "footer": 1.75,
+                "gutter": 0.0
+              },
+              "page_number": {
+                "format": "",
+                "start": null
+              },
+              "column_count": 1,
+              "different_first_page": false,
+              "header_refs": [],
+              "footer_refs": []
+            }
+          ]
+        }
+      ],
+      "format.styles.a.name": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "Normal"
+        }
+      ],
+      "format.styles.a.type": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "paragraph"
+        }
+      ],
+      "format.styles.a.based_on": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a.font_ascii": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a.font_east_asia": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a.font_size_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": 10.5
+        }
+      ],
+      "format.styles.a.bold": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a.italic": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a.alignment": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "both"
+        }
+      ],
+      "format.styles.a.line": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a.line_rule": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a.space_before_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a.space_after_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a.left_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a.first_line_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a.hanging_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a.keep_next": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a.keep_lines": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a.page_break_before": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.name": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "Default Paragraph Font"
+        }
+      ],
+      "format.styles.a0.type": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "character"
+        }
+      ],
+      "format.styles.a0.based_on": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a0.font_ascii": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a0.font_east_asia": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a0.font_size_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.bold": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.italic": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.alignment": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a0.line": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a0.line_rule": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a0.space_before_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.space_after_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.left_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.first_line_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.hanging_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.keep_next": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.keep_lines": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a0.page_break_before": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.name": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "Normal Table"
+        }
+      ],
+      "format.styles.a1.type": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "table"
+        }
+      ],
+      "format.styles.a1.based_on": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a1.font_ascii": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a1.font_east_asia": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a1.font_size_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.bold": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.italic": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.alignment": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a1.line": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a1.line_rule": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a1.space_before_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.space_after_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.left_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.first_line_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.hanging_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.keep_next": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.keep_lines": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a1.page_break_before": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.name": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "No List"
+        }
+      ],
+      "format.styles.a2.type": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "numbering"
+        }
+      ],
+      "format.styles.a2.based_on": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a2.font_ascii": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a2.font_east_asia": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a2.font_size_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.bold": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.italic": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.alignment": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a2.line": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a2.line_rule": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a2.space_before_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.space_after_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.left_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.first_line_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.hanging_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.keep_next": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.keep_lines": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a2.page_break_before": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.name": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "Plain Text"
+        }
+      ],
+      "format.styles.a3.type": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "paragraph"
+        }
+      ],
+      "format.styles.a3.based_on": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "a"
+        }
+      ],
+      "format.styles.a3.font_ascii": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "宋体"
+        }
+      ],
+      "format.styles.a3.font_east_asia": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a3.font_size_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.bold": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.italic": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.alignment": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a3.line": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a3.line_rule": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a3.space_before_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.space_after_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.left_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.first_line_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.hanging_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.keep_next": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.keep_lines": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a3.page_break_before": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a4.name": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "footer"
+        }
+      ],
+      "format.styles.a4.type": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "paragraph"
+        }
+      ],
+      "format.styles.a4.based_on": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "a"
+        }
+      ],
+      "format.styles.a4.font_ascii": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a4.font_east_asia": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a4.font_size_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": 9.0
+        }
+      ],
+      "format.styles.a4.bold": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a4.italic": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a4.alignment": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "left"
+        }
+      ],
+      "format.styles.a4.line": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a4.line_rule": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a4.space_before_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a4.space_after_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a4.left_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a4.first_line_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a4.hanging_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a4.keep_next": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a4.keep_lines": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a4.page_break_before": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a6.name": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "header"
+        }
+      ],
+      "format.styles.a6.type": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "paragraph"
+        }
+      ],
+      "format.styles.a6.based_on": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "a"
+        }
+      ],
+      "format.styles.a6.font_ascii": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a6.font_east_asia": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a6.font_size_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": 9.0
+        }
+      ],
+      "format.styles.a6.bold": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a6.italic": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a6.alignment": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "center"
+        }
+      ],
+      "format.styles.a6.line": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a6.line_rule": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a6.space_before_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a6.space_after_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a6.left_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a6.first_line_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a6.hanging_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a6.keep_next": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a6.keep_lines": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a6.page_break_before": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a5.name": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "页脚 字符"
+        }
+      ],
+      "format.styles.a5.type": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "character"
+        }
+      ],
+      "format.styles.a5.based_on": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a5.font_ascii": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a5.font_east_asia": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a5.font_size_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": 9.0
+        }
+      ],
+      "format.styles.a5.bold": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a5.italic": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a5.alignment": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a5.line": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a5.line_rule": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a5.space_before_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a5.space_after_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a5.left_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a5.first_line_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a5.hanging_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a5.keep_next": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a5.keep_lines": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a5.page_break_before": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a7.name": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "页眉 字符"
+        }
+      ],
+      "format.styles.a7.type": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": "character"
+        }
+      ],
+      "format.styles.a7.based_on": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a7.font_ascii": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a7.font_east_asia": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a7.font_size_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": 9.0
+        }
+      ],
+      "format.styles.a7.bold": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a7.italic": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a7.alignment": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a7.line": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a7.line_rule": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": ""
+        }
+      ],
+      "format.styles.a7.space_before_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a7.space_after_pt": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a7.left_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a7.first_line_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a7.hanging_indent_cm": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a7.keep_next": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a7.keep_lines": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.styles.a7.page_break_before": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": null
+        }
+      ],
+      "format.tables": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": [
+            {
+              "index": 1,
+              "row_count": 7,
+              "max_column_count": 4,
+              "grid_widths_cm": [
+                3.362,
+                5.079,
+                3.176,
+                3.734
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8704"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 7,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            }
+          ]
+        },
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": [
+            {
+              "index": 1,
+              "row_count": 7,
+              "max_column_count": 4,
+              "grid_widths_cm": [
+                3.362,
+                5.079,
+                3.176,
+                3.734
+              ],
+              "table_width": {
+                "type": "dxa",
+                "value": "8704"
+              },
+              "layout": "fixed",
+              "merged_cell_count": 7,
+              "cant_split_row_count": 0,
+              "fixed_height_row_count": 0
+            }
+          ]
+        }
+      ],
+      "structure.table_count": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": 1
+        },
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": 1
+        }
+      ],
+      "structure.caption_count": [
+        {
+          "source_id": "material:43409d5b84ccff92",
+          "value": 0
+        },
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": 0
+        }
+      ],
+      "format.styles.1.name": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "Normal"
+        }
+      ],
+      "format.styles.1.type": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "paragraph"
+        }
+      ],
+      "format.styles.1.based_on": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.1.font_ascii": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "Times New Roman"
+        }
+      ],
+      "format.styles.1.font_east_asia": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "宋体"
+        }
+      ],
+      "format.styles.1.font_size_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": 10.5
+        }
+      ],
+      "format.styles.1.bold": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.1.italic": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.1.alignment": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "both"
+        }
+      ],
+      "format.styles.1.line": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.1.line_rule": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.1.space_before_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.1.space_after_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.1.left_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.1.first_line_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.1.hanging_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.1.keep_next": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.1.keep_lines": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.1.page_break_before": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.name": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "Default Paragraph Font"
+        }
+      ],
+      "format.styles.6.type": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "character"
+        }
+      ],
+      "format.styles.6.based_on": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.6.font_ascii": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.6.font_east_asia": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.6.font_size_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.bold": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.italic": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.alignment": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.6.line": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.6.line_rule": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.6.space_before_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.space_after_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.left_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.first_line_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.hanging_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.keep_next": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.keep_lines": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.6.page_break_before": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.name": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "Normal Table"
+        }
+      ],
+      "format.styles.5.type": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "table"
+        }
+      ],
+      "format.styles.5.based_on": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.5.font_ascii": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.5.font_east_asia": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.5.font_size_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.bold": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.italic": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.alignment": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.5.line": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.5.line_rule": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.5.space_before_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.space_after_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.left_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.first_line_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.hanging_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.keep_next": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.keep_lines": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.5.page_break_before": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.name": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "Plain Text"
+        }
+      ],
+      "format.styles.2.type": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "paragraph"
+        }
+      ],
+      "format.styles.2.based_on": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "1"
+        }
+      ],
+      "format.styles.2.font_ascii": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "宋体"
+        }
+      ],
+      "format.styles.2.font_east_asia": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.2.font_size_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.bold": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.italic": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.alignment": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.2.line": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.2.line_rule": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.2.space_before_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.space_after_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.left_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.first_line_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.hanging_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.keep_next": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.keep_lines": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.2.page_break_before": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.3.name": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "footer"
+        }
+      ],
+      "format.styles.3.type": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "paragraph"
+        }
+      ],
+      "format.styles.3.based_on": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "1"
+        }
+      ],
+      "format.styles.3.font_ascii": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.3.font_east_asia": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.3.font_size_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": 9.0
+        }
+      ],
+      "format.styles.3.bold": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.3.italic": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.3.alignment": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "left"
+        }
+      ],
+      "format.styles.3.line": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.3.line_rule": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.3.space_before_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.3.space_after_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.3.left_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.3.first_line_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.3.hanging_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.3.keep_next": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.3.keep_lines": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.3.page_break_before": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.4.name": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "header"
+        }
+      ],
+      "format.styles.4.type": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "paragraph"
+        }
+      ],
+      "format.styles.4.based_on": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "1"
+        }
+      ],
+      "format.styles.4.font_ascii": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.4.font_east_asia": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.4.font_size_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": 9.0
+        }
+      ],
+      "format.styles.4.bold": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.4.italic": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.4.alignment": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "center"
+        }
+      ],
+      "format.styles.4.line": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.4.line_rule": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.4.space_before_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.4.space_after_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.4.left_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.4.first_line_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.4.hanging_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.4.keep_next": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.4.keep_lines": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.4.page_break_before": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.7.name": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "页脚 字符"
+        }
+      ],
+      "format.styles.7.type": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "character"
+        }
+      ],
+      "format.styles.7.based_on": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.7.font_ascii": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.7.font_east_asia": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.7.font_size_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": 9.0
+        }
+      ],
+      "format.styles.7.bold": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.7.italic": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.7.alignment": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.7.line": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.7.line_rule": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.7.space_before_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.7.space_after_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.7.left_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.7.first_line_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.7.hanging_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.7.keep_next": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.7.keep_lines": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.7.page_break_before": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.8.name": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "页眉 字符"
+        }
+      ],
+      "format.styles.8.type": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": "character"
+        }
+      ],
+      "format.styles.8.based_on": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.8.font_ascii": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.8.font_east_asia": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.8.font_size_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": 9.0
+        }
+      ],
+      "format.styles.8.bold": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.8.italic": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.8.alignment": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.8.line": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.8.line_rule": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": ""
+        }
+      ],
+      "format.styles.8.space_before_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.8.space_after_pt": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.8.left_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.8.first_line_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.8.hanging_indent_cm": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.8.keep_next": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.8.keep_lines": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ],
+      "format.styles.8.page_break_before": [
+        {
+          "source_id": "material:8fd870df3a768d88",
+          "value": null
+        }
+      ]
+    },
+    "conflicts": [
+      {
+        "conflict_id": "spec_43d35a184a3c36",
+        "field": "page.margins_cm.top",
+        "existing_value": 2.6,
+        "existing_source": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "incoming_value": 2.54,
+        "incoming_source": {
+          "scope": "document_type",
+          "source_id": "material:742486e23066d777",
+          "official": true,
+          "priority": 40
+        },
+        "requires_confirmation": false,
+        "resolution": "incoming_official",
+        "confirmed": false
+      },
+      {
+        "conflict_id": "spec_e40c5f8389c52c",
+        "field": "page.margins_cm.bottom",
+        "existing_value": 2.6,
+        "existing_source": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "incoming_value": 2.54,
+        "incoming_source": {
+          "scope": "document_type",
+          "source_id": "material:742486e23066d777",
+          "official": true,
+          "priority": 40
+        },
+        "requires_confirmation": false,
+        "resolution": "incoming_official",
+        "confirmed": false
+      },
+      {
+        "conflict_id": "spec_fef4450c434b3f",
+        "field": "page.margins_cm.left",
+        "existing_value": 3.0,
+        "existing_source": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "incoming_value": 3.175,
+        "incoming_source": {
+          "scope": "document_type",
+          "source_id": "material:742486e23066d777",
+          "official": true,
+          "priority": 40
+        },
+        "requires_confirmation": false,
+        "resolution": "incoming_official",
+        "confirmed": false
+      },
+      {
+        "conflict_id": "spec_b437dacf627b21",
+        "field": "page.margins_cm.right",
+        "existing_value": 3.0,
+        "existing_source": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "incoming_value": 3.175,
+        "incoming_source": {
+          "scope": "document_type",
+          "source_id": "material:742486e23066d777",
+          "official": true,
+          "priority": 40
+        },
+        "requires_confirmation": false,
+        "resolution": "incoming_official",
+        "confirmed": false
+      },
+      {
+        "conflict_id": "spec_dc9bbfae3d49d3",
+        "field": "page.margins_cm.header",
+        "existing_value": 1.8,
+        "existing_source": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "incoming_value": 1.501,
+        "incoming_source": {
+          "scope": "document_type",
+          "source_id": "material:742486e23066d777",
+          "official": true,
+          "priority": 40
+        },
+        "requires_confirmation": false,
+        "resolution": "incoming_official",
+        "confirmed": false
+      },
+      {
+        "conflict_id": "spec_a3d47acdf9ef35",
+        "field": "page.margins_cm.footer",
+        "existing_value": 1.8,
+        "existing_source": {
+          "scope": "school",
+          "source_id": "profile:guokai_guangxi_civil_engineering_undergrad",
+          "official": false,
+          "priority": 20
+        },
+        "incoming_value": 1.75,
+        "incoming_source": {
+          "scope": "document_type",
+          "source_id": "material:742486e23066d777",
+          "official": true,
+          "priority": 40
+        },
+        "requires_confirmation": false,
+        "resolution": "incoming_official",
+        "confirmed": false
+      }
+    ],
+    "requires_confirmation": false,
+    "ready_for_final_build": true,
+    "profile_name": "guokai_guangxi_civil_engineering_undergrad",
+    "document_type": "proposal",
+    "layer_count": 4
+  },
+  "approvals": {
+    "topic_confirmed": true,
+    "outline_confirmed": true
+  },
+  "delivery_requirements": {
+    "dual_render": true,
+    "structure_verification": true
+  },
+  "quality_issues": [],
+  "confirmation_policy": {
+    "formal_requested": true,
+    "modifies_existing_formal_doc": false,
+    "user_confirmed_formal_revision": false,
+    "promotion_scope": "task",
+    "user_confirmed_promotion": false
+  },
+  "unresolved": {
+    "material_paths": [],
+    "rule_conflicts": [],
+    "confirmations_required": []
+  },
+  "formal_ready": true,
+  "ready_for_execution": true,
+  "task_package_hash": "8b47864922493edd3852dc3b5d8c1b828c4a5bfd910d8ec03a640d817bec219f"
+}

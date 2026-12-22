@@ -1,0 +1,88 @@
+{
+  "generation_mode": "",
+  "mode": "revision",
+  "use_topic_lit_finder": false,
+  "school_profile": "guokai_default",
+  "request_summary": {
+    "mode": "revision",
+    "school_profile": "guokai_default",
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察.docx",
+    "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_modified_v2.docx",
+    "metadata": {
+      "school_name": "广西开放大学",
+      "branch_school": "贵港开放大学",
+      "college": "",
+      "learning_center": "桂平市学习中心",
+      "student_name": "王书航",
+      "student_id": "2445001250550",
+      "major": "小学教育",
+      "thesis_title": "家校社协同视角下小学生心理危机干预的实践逻辑研究——基于桂林市七星区的个案考察",
+      "advisor": "王伟"
+    },
+    "content": {
+      "title": "家校社协同视角下小学生心理危机干预的实践逻辑研究——基于桂林市七星区的个案考察",
+      "instruction_count": 2,
+      "target_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_modified_v2.docx"
+    },
+    "references": [
+      "[1] 俞国良. 新时代中小学心理健康教育的定位与思考[J]. 教育研究, 2019, 40(11): 123-131.",
+      "[2] 姚建龙. 协同共治：未成年人心理健康问题治理的路径依赖[J]. 中国青年社会科学, 2021, 40(03): 33-40.",
+      "[3] 刘玉娟, 张秀红. 生态系统理论视角下儿童心理危机干预研究[J]. 中小学心理健康教育, 2022(05): 4-8.",
+      "[4] 边玉芳, 田一, 王锃. 家校社协同视域下中小学生心理危机预防的系统构建[J]. 中国特殊教育, 2023(02): 76-82.",
+      "[5] 李晓敏, 王晓华. 学校与社区协同开展青少年心理服务：问题、机制与路径[J]. 教育理论与实践, 2021, 41(26): 29-33.",
+      "[6] 陈晶, 赵冰洁. 突发事件下中小学生心理危机的家校合作干预策略[J]. 教学与管理, 2020(18): 25-27.",
+      "[7] 张玲. 基层社区参与未成年人心理健康服务的现实困境与优化路径[J]. 社区治理研究, 2022, 6(01): 45-51.",
+      "[8] 林崇德. 发展心理学[M]. 北京: 人民教育出版社, 2018.",
+      "[9] 杨桂红. 县域基础教育家校社协同育人的挑战与对策研究[J]. 基础教育论坛, 2023(15): 9-11.",
+      "[10] 郭思源, 马建强. “医教结合”模式下学生心理危机预防和干预机制研究[J]. 学校党建与思想教育, 2021(16): 78-80.",
+      "[11] 赵洁. 小学生心理危机的外化特征与班主任识别应对策略[J]. 现代基础教育研究, 2022(03): 112-117.",
+      "[12] 王丽萍. 社会支持系统对儿童心理弹性的影响机制研究[D]. 上海: 华东师范大学, 2019."
+    ],
+    "revision_instructions": [
+      "1. 注意论文的格式，首行要缩进。",
+      "2. 论文正文引用了参考文献的内容，要在具体引用的地方标注出来。"
+    ]
+  },
+  "stage_summary": {
+    "revision_plan": {
+      "status": "success",
+      "instruction_count": 2
+    },
+    "document": {
+      "status": "success",
+      "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_modified_v2.docx"
+    },
+    "verification": {
+      "status": "failed",
+      "overall_result": "FAIL"
+    }
+  },
+  "reference_summary": {},
+  "style_lint": {},
+  "optional_features": {
+    "docxtpl": true,
+    "docxcompose": true,
+    "docx2python": false,
+    "citeproc": true,
+    "language_tool_python": false,
+    "pandoc": true,
+    "zhlint": false,
+    "libreoffice": false,
+    "win32com": true
+  },
+  "render_validation": {},
+  "verification": {
+    "overall_result": "",
+    "check_count": 0
+  },
+  "semantic_model_overview": {
+    "body_section_count": 5,
+    "reference_count": 12,
+    "revision_mark_count": 1
+  },
+  "warnings": [],
+  "output": {
+    "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_modified_v2.docx",
+    "thesis_size_bytes": 59203
+  }
+}

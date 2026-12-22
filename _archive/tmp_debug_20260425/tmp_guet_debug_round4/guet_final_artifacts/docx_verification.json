@@ -1,0 +1,571 @@
+{
+  "overall_result": "PASS",
+  "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\tmp_guet_debug_round4\\guet_final.docx",
+  "include_summary_consistency": false,
+  "school_profile": "guet_building_environment_2024_undergrad",
+  "checks": [
+    {
+      "name": "document_exists",
+      "status": "PASS",
+      "details": "文档存在，大小 59279 字节。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\tmp_guet_debug_round4\\guet_final.docx",
+        "file_size_bytes": 59279,
+        "school_profile": "guet_building_environment_2024_undergrad"
+      }
+    },
+    {
+      "name": "cover_fields",
+      "status": "PASS",
+      "details": "封面核心字段存在。",
+      "payload": {
+        "student_name": "李明轩",
+        "thesis_title": "校园综合楼暖通空调系统设计与节能优化研究"
+      }
+    },
+    {
+      "name": "cover_metadata_complete",
+      "status": "PASS",
+      "details": "封面元数据完整，所有必填字段均已落盘。",
+      "payload": {
+        "required_fields": {
+          "college": "学院",
+          "major": "专业",
+          "student_name": "姓名",
+          "student_id": "学号",
+          "thesis_title": "题目",
+          "advisor": "指导教师",
+          "advisor_title": "指导教师职称"
+        },
+        "provided_fields": {
+          "school_name": "桂林电子科技大学",
+          "branch_school": "建筑与交通工程学院",
+          "college": "建筑与交通工程学院",
+          "learning_center": "",
+          "student_name": "李明轩",
+          "student_id": "2024001001",
+          "major": "建筑环境与能源应用工程",
+          "thesis_title": "校园综合楼暖通空调系统设计与节能优化研究",
+          "advisor": "张建华",
+          "advisor_title": "教授"
+        },
+        "missing_labels": [],
+        "absent_in_document": []
+      }
+    },
+    {
+      "name": "page_margins_compliant",
+      "status": "PASS",
+      "details": "页边距校验通过。",
+      "payload": {
+        "target_cm": {
+          "top": 2.5,
+          "bottom": 2.5,
+          "left": 2.5,
+          "right": 2.5
+        },
+        "sections": [
+          {
+            "section_index": 1,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            }
+          },
+          {
+            "section_index": 2,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            }
+          },
+          {
+            "section_index": 3,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            }
+          },
+          {
+            "section_index": 4,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            }
+          },
+          {
+            "section_index": 5,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "abstract_quality",
+      "status": "PASS",
+      "details": "摘要长度满足要求，当前 136 字。",
+      "payload": {
+        "abstract_length": 136,
+        "abstract_source": "md"
+      }
+    },
+    {
+      "name": "english_abstract_compliant",
+      "status": "PASS",
+      "details": "英文摘要校验通过。",
+      "payload": {
+        "word_count": 373,
+        "required": true,
+        "min_words": 300
+      }
+    },
+    {
+      "name": "acknowledgement_compliant",
+      "status": "PASS",
+      "details": "谢辞校验通过。",
+      "payload": {
+        "has_acknowledgement": true,
+        "advisor_name": "张建华"
+      }
+    },
+    {
+      "name": "chapter_presence",
+      "status": "PASS",
+      "details": "一级章节命中 4 个。",
+      "payload": {
+        "chapter_count": 4,
+        "present_chapters": [
+          "引言",
+          "建筑环境方案设计",
+          "运行优化与节能分析",
+          "结论"
+        ]
+      }
+    },
+    {
+      "name": "reference_count",
+      "status": "PASS",
+      "details": "参考文献数量满足要求，当前 15 条。",
+      "payload": {
+        "reference_count": 15,
+        "qualified_reference_count": 15
+      }
+    },
+    {
+      "name": "english_reference_count",
+      "status": "PASS",
+      "details": "英文参考文献数量校验通过。",
+      "payload": {
+        "english_reference_count": 3,
+        "min_count": 2
+      }
+    },
+    {
+      "name": "reference_heading_unique",
+      "status": "PASS",
+      "details": "参考文献标题数量唯一。",
+      "payload": {
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "reference_page_no_source_note",
+      "status": "PASS",
+      "details": "参考文献标题后首条内容为正式编号文献条目。",
+      "payload": {
+        "first_reference_line": "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16."
+      }
+    },
+    {
+      "name": "body_paragraph_indent_compliant",
+      "status": "PASS",
+      "details": "正文首行缩进合规，目标 0.74 cm，当前合规率 100.0%。",
+      "payload": {
+        "body_paragraph_count": 5,
+        "compliant_paragraph_count": 5,
+        "compliant_ratio": 1.0,
+        "target_indent_cm": 0.74,
+        "tolerance_cm": 0.15,
+        "required_ratio": 0.85,
+        "missing_indent_count": 0,
+        "noncompliant_examples": []
+      }
+    },
+    {
+      "name": "body_line_spacing_compliant",
+      "status": "PASS",
+      "details": "正文行距校验通过。",
+      "payload": {
+        "target_mode": "exact",
+        "target_exact_pt": 20.0,
+        "inspected": 5,
+        "matched": 5,
+        "samples": []
+      }
+    },
+    {
+      "name": "body_citation_superscript_compliant",
+      "status": "PASS",
+      "details": "正文未检测到引用序号 run，跳过上标校验。",
+      "payload": {
+        "citation_run_count": 0,
+        "bad_examples": []
+      }
+    },
+    {
+      "name": "reference_recency_compliant",
+      "status": "PASS",
+      "details": "近 5 年参考文献占比合规，当前 100.0%。",
+      "payload": {
+        "reference_count": 15,
+        "recent_reference_count": 15,
+        "recent_ratio": 1.0,
+        "recent_year_window": 5,
+        "recent_year_start": 2022,
+        "recent_year_end": 2026,
+        "required_recent_ratio": 0.6,
+        "unparsed_year_count": 0,
+        "stale_examples": []
+      }
+    },
+    {
+      "name": "reference_no_duplicates",
+      "status": "PASS",
+      "details": "参考文献去重校验通过。",
+      "payload": {
+        "reference_count": 15,
+        "normalized_count": 15,
+        "duplicate_count": 0
+      }
+    },
+    {
+      "name": "reference_only_cited_items",
+      "status": "PASS",
+      "details": "当前未启用‘仅保留正文已引用文献’硬校验。",
+      "payload": {
+        "enforced": false
+      }
+    },
+    {
+      "name": "style_lint_passed",
+      "status": "PASS",
+      "details": "style lint 校验通过。",
+      "payload": {
+        "passed": true,
+        "issue_count": 0,
+        "issues": [],
+        "metrics": {
+          "paragraph_count": 24,
+          "average_paragraph_length": 121.42,
+          "transition_counts": {
+            "首先": 0,
+            "其次": 0,
+            "再次": 0,
+            "最后": 0,
+            "综上所述": 0,
+            "值得注意的是": 0,
+            "需要指出的是": 0,
+            "另外": 0,
+            "此外": 0,
+            "与此同时": 0,
+            "总体而言": 0,
+            "总体来看": 0
+          },
+          "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+          "anchor_average_paragraph_length": 149.33,
+          "protected_phrases": [
+            "建筑环境",
+            "暖通空调",
+            "节能优化"
+          ],
+          "ignored_term_like_repetitions": [
+            {
+              "phrase": "operat",
+              "count": 6
+            },
+            {
+              "phrase": "perati",
+              "count": 6
+            },
+            {
+              "phrase": "buildi",
+              "count": 5
+            },
+            {
+              "phrase": "uildin",
+              "count": 5
+            },
+            {
+              "phrase": "ilding",
+              "count": 5
+            }
+          ],
+          "external_linters": {
+            "zhlint": false,
+            "language_tool_python": false
+          }
+        }
+      }
+    },
+    {
+      "name": "toc_field_present",
+      "status": "PASS",
+      "details": "检测到目录域，数量 8。",
+      "payload": {
+        "toc_field_count": 8
+      }
+    },
+    {
+      "name": "toc_result_error_absent",
+      "status": "PASS",
+      "details": "目录结果未检测到书签错误文本。",
+      "payload": {
+        "matched_lines": []
+      }
+    },
+    {
+      "name": "no_visible_generation_note",
+      "status": "PASS",
+      "details": "文档可见内容未检测到系统说明文本。",
+      "payload": {
+        "matched_markers": []
+      }
+    },
+    {
+      "name": "page_number_field_present",
+      "status": "PASS",
+      "details": "检测到页码域，数量 9。",
+      "payload": {
+        "page_number_field_count": 9,
+        "page_number_start_values": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "page_number_formats",
+      "status": "PASS",
+      "details": "页码格式校验通过。",
+      "payload": {
+        "section_page_number_formats": [
+          "",
+          "",
+          "upperRoman",
+          "decimal",
+          "decimal"
+        ],
+        "toc_format": "upperRoman",
+        "body_format": "decimal"
+      }
+    },
+    {
+      "name": "section_structure_present",
+      "status": "PASS",
+      "details": "检测到分节结构，当前 5 个分节。",
+      "payload": {
+        "section_count": 5
+      }
+    },
+    {
+      "name": "reference_section_new_page",
+      "status": "PASS",
+      "details": "检测到参考文献标题前存在分页控制。",
+      "payload": {
+        "page_break_count": 3,
+        "has_reference_page_break_before_title": true,
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "blank_numbered_page_absent",
+      "status": "PASS",
+      "details": "未检测到空白编号页。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 9,
+            "text_length": 133,
+            "lines": [
+              "本科毕业设计（论文）",
+              "题目：校园综合楼暖通空调系统设计与节能优化研究",
+              "学号： 2024001001",
+              "姓名： 李明轩",
+              "学院： 建筑与交通工程学院",
+              "专业： 建筑环境与能源应用工程",
+              "指导教师： 张建华",
+              "指导教师职称： 教授",
+              "2026 年 04 月 20 日"
+            ]
+          },
+          {
+            "page_number": 2,
+            "line_count": 6,
+            "text_length": 173,
+            "lines": [
+              "摘  要",
+              "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、",
+              "系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中",
+              "文摘要内容。摘要文本专门用于验证桂林电子科技大学建环专业 2024 版规则包在排版、",
+              "分节、摘要、目录、页眉和参考文献等环节的最终构建能力。",
+              "关键词：建筑环境；暖通空调；节能优化"
+            ]
+          },
+          {
+            "page_number": 3,
+            "line_count": 31,
+            "text_length": 2351,
+            "lines": [
+              "Abstract",
+              "This thesis studies the design and operation of a campus building environment system for a",
+              "teaching complex in Guilin. The topic is framed around practical undergraduate engineering",
+              "work rather than a purely theoretical description.",
+              "The opening analysis clarifies local climate features, occupancy patterns, room functions, and",
+              "the environmental targets that influence cooling, heating, ventilation, and indoor air quality in",
+              "university buildings.",
+              "Several HVAC schemes are then compared from the angles of load response, equipment",
+              "layout, control flexibility, maintenance effort, and yearly energy performance. The",
+              "comparison keeps engineering feasibility in view at each step."
+            ]
+          },
+          {
+            "page_number": 4,
+            "line_count": 7,
+            "text_length": 569,
+            "lines": [
+              "Results indicate that a coordinated building environment scheme can improve indoor thermal",
+              "conditions while reducing unnecessary energy waste. The proposed route is suitable for",
+              "campus projects that need both technical reliability and manageable operating cost.",
+              "The study therefore offers a structured English abstract sample for building environment and",
+              "energy application engineering. It is also written to support final document verification under",
+              "the GUET 2024 undergraduate formatting requirements.",
+              "Keywords: Building Environment; HVAC; Energy Optimization"
+            ]
+          },
+          {
+            "page_number": 5,
+            "line_count": 9,
+            "text_length": 539,
+            "lines": [
+              "I",
+              "目    录",
+              "摘  要 ..................................................................... 2",
+              "目    录 .................................................................... I",
+              "引言 ...................................................................... 1",
+              "1  建筑环境方案设计 ........................................................ 1",
+              "2  运行优化与节能分析 ...................................................... 1",
+              "3  结论 .................................................................... 1",
+              "参考文献 .................................................................. 3"
+            ]
+          },
+          {
+            "page_number": 6,
+            "line_count": 13,
+            "text_length": 263,
+            "lines": [
+              "1",
+              "引言",
+              "建筑环境与能源应用工程毕业论文正文引言部分，说明研究背景、工程意义、国内",
+              "外发展现状以及论文研究路线。为了满足文档校验，正文段落采用完整叙述，并保持",
+              "规范的章节结构。",
+              "1  建筑环境方案设计",
+              "本章围绕冷热源方案、空调系统组织、风系统配置、控制策略和节能目标展开论述，",
+              "补充设计边界条件、负荷分析和系统协同原则。",
+              "2  运行优化与节能分析",
+              "本章说明运行工况、能耗对比、节能收益测算与系统优化方案，用于支撑建环专业"
+            ]
+          },
+          {
+            "page_number": 7,
+            "line_count": 4,
+            "text_length": 77,
+            "lines": [
+              "2",
+              "谢  辞",
+              "感谢指导教师张建华老师在选题、方案推敲、论文结构梳理和工程细节审阅中的持",
+              "续指导，也感谢学院教师团队和同学提供的数据支持与讨论建议。"
+            ]
+          },
+          {
+            "page_number": 8,
+            "line_count": 19,
+            "text_length": 879,
+            "lines": [
+              "3",
+              "参考文献",
+              "[1] 王强. 建筑节能设计研究[J]. 暖通空调, 2025(2): 10-16.",
+              "[2] 李峰. 校园建筑冷热源优化方法[J]. 建筑科学, 2024(6): 22-28.",
+              "[3] 张涛. 公共建筑能耗分析与控制[J]. 建筑技术, 2024(4): 31-37.",
+              "[4] 陈凯. 空调系统节能运行策略[J]. 流体机械, 2023(8): 18-24.",
+              "[5] 周宁. 室内热舒适评价模型研究[J]. 建筑热能通风空调, 2023(7): 40-46.",
+              "[6] 刘洋. 新风系统设计及优化[J]. 制冷与空调, 2023(5): 12-18.",
+              "[7] 赵俊. 建筑负荷计算方法改进[J]. 工程建设, 2022(9): 55-60.",
+              "[8] 黄晨. HVAC 控制系统节能分析[J]. 自动化应用, 2022(11): 70-76."
+            ]
+          },
+          {
+            "page_number": 9,
+            "line_count": 2,
+            "text_length": 39,
+            "lines": [
+              "附录",
+              "附录内容包括主要设备参数表、负荷计算补充说明以及相关工程约束条件。"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "header_image_present",
+      "status": "PASS",
+      "details": "页眉图片校验通过。",
+      "payload": {
+        "header_drawing_count": 3,
+        "required": true
+      }
+    },
+    {
+      "name": "appendix_new_page",
+      "status": "PASS",
+      "details": "附录另起页校验通过。",
+      "payload": {
+        "section_count": 5,
+        "page_break_count": 3
+      }
+    }
+  ],
+  "parsed_summary": {
+    "paragraph_count": 61,
+    "nonempty_paragraph_count": 49,
+    "heading_count": 7,
+    "table_count": 1,
+    "page_count": 9,
+    "page_break_count": 3,
+    "section_count": 5,
+    "toc_field_count": 8,
+    "page_number_field_count": 9,
+    "page_number_start_values": [
+      1,
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": true
+  }
+}

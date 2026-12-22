@@ -1,0 +1,632 @@
+{
+  "overall_result": "PASS",
+  "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_按导师意见重建版.docx",
+  "include_summary_consistency": false,
+  "school_profile": "guokai_default",
+  "checks": [
+    {
+      "name": "document_exists",
+      "status": "PASS",
+      "details": "文档存在，大小 55187 字节。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\原达鹏\\2445001250583_原达鹏_水利水电工程_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究_按导师意见重建版.docx",
+        "file_size_bytes": 55187,
+        "school_profile": "guokai_default"
+      }
+    },
+    {
+      "name": "cover_fields",
+      "status": "PASS",
+      "details": "封面核心字段存在。",
+      "payload": {
+        "student_name": "原达鹏",
+        "thesis_title": "广西平陆运河沿线水土保持措施在水利工程建设中的应用研究"
+      }
+    },
+    {
+      "name": "cover_metadata_complete",
+      "status": "PASS",
+      "details": "封面元数据完整，所有必填字段均已落盘。",
+      "payload": {
+        "required_fields": {
+          "school_name": "学校",
+          "branch_school": "分校",
+          "college": "分部/学院（分校）",
+          "learning_center": "学习中心",
+          "student_name": "姓名",
+          "student_id": "学号",
+          "major": "专业",
+          "thesis_title": "题目",
+          "advisor": "指导老师"
+        },
+        "provided_fields": {
+          "school_name": "国家开放大学",
+          "branch_school": "贵港开放大学",
+          "college": "贵港开放大学",
+          "learning_center": "桂平市学习中心",
+          "student_name": "原达鹏",
+          "student_id": "2445001250583",
+          "major": "水利水电工程",
+          "thesis_title": "广西平陆运河沿线水土保持措施在水利工程建设中的应用研究",
+          "advisor": "卢先程",
+          "advisor_title": ""
+        },
+        "missing_labels": [],
+        "absent_in_document": []
+      }
+    },
+    {
+      "name": "page_margins_compliant",
+      "status": "PASS",
+      "details": "页边距校验通过。",
+      "payload": {
+        "target_cm": {
+          "top": 2.6,
+          "bottom": 2.6,
+          "left": 3.0,
+          "right": 3.0
+        },
+        "sections": [
+          {
+            "section_index": 1,
+            "actual": {
+              "top": 2.6,
+              "bottom": 2.6,
+              "left": 3.0,
+              "right": 3.0
+            }
+          },
+          {
+            "section_index": 2,
+            "actual": {
+              "top": 2.6,
+              "bottom": 2.6,
+              "left": 3.0,
+              "right": 3.0
+            }
+          },
+          {
+            "section_index": 3,
+            "actual": {
+              "top": 2.6,
+              "bottom": 2.6,
+              "left": 3.0,
+              "right": 3.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "abstract_quality",
+      "status": "PASS",
+      "details": "摘要长度满足要求，当前 393 字。",
+      "payload": {
+        "abstract_length": 393,
+        "abstract_source": "manual_rebuild"
+      }
+    },
+    {
+      "name": "english_abstract_compliant",
+      "status": "PASS",
+      "details": "英文摘要校验通过。",
+      "payload": {
+        "word_count": 0,
+        "required": false,
+        "min_words": 0
+      }
+    },
+    {
+      "name": "acknowledgement_compliant",
+      "status": "PASS",
+      "details": "谢辞校验通过。",
+      "payload": {
+        "has_acknowledgement": false,
+        "advisor_name": ""
+      }
+    },
+    {
+      "name": "chapter_presence",
+      "status": "PASS",
+      "details": "一级章节命中 6 个。",
+      "payload": {
+        "chapter_count": 6,
+        "present_chapters": [
+          "绪论：广西平陆运河沿线水土保持研究的背景、意义与研究设计",
+          "平陆运河工程概况与沿线生态环境特征",
+          "平陆运河沿线水土保持的理论基础与研究评述",
+          "平陆运河沿线水土保持现状、问题及成因分析",
+          "平陆运河沿线水土保持优化对策与实施保障",
+          "研究结论、存在局限与后续展望"
+        ]
+      }
+    },
+    {
+      "name": "reference_count",
+      "status": "PASS",
+      "details": "参考文献数量满足要求，当前 12 条。",
+      "payload": {
+        "reference_count": 12,
+        "qualified_reference_count": 12
+      }
+    },
+    {
+      "name": "english_reference_count",
+      "status": "PASS",
+      "details": "英文参考文献数量校验通过。",
+      "payload": {
+        "english_reference_count": 1,
+        "min_count": 0
+      }
+    },
+    {
+      "name": "reference_heading_unique",
+      "status": "PASS",
+      "details": "参考文献标题数量唯一。",
+      "payload": {
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "reference_page_no_source_note",
+      "status": "PASS",
+      "details": "参考文献标题后首条内容为正式编号文献条目。",
+      "payload": {
+        "first_reference_line": "[1] 史立人. 大型水利水电工程水土流失特点及防治对策[J]. 水土保持通报, 2021, 41(2): 308-313."
+      }
+    },
+    {
+      "name": "body_paragraph_indent_compliant",
+      "status": "PASS",
+      "details": "正文首行缩进合规，目标 0.74 cm，当前合规率 100.0%。",
+      "payload": {
+        "body_paragraph_count": 61,
+        "compliant_paragraph_count": 61,
+        "compliant_ratio": 1.0,
+        "target_indent_cm": 0.74,
+        "tolerance_cm": 0.15,
+        "required_ratio": 0.85,
+        "missing_indent_count": 0,
+        "noncompliant_examples": []
+      }
+    },
+    {
+      "name": "body_line_spacing_compliant",
+      "status": "PASS",
+      "details": "正文行距校验通过。",
+      "payload": {
+        "target_mode": "multiple",
+        "target_exact_pt": 20.0,
+        "inspected": 0,
+        "matched": 0,
+        "samples": []
+      }
+    },
+    {
+      "name": "body_citation_superscript_compliant",
+      "status": "PASS",
+      "details": "正文未检测到引用序号 run，跳过上标校验。",
+      "payload": {
+        "citation_run_count": 0,
+        "bad_examples": []
+      }
+    },
+    {
+      "name": "reference_recency_compliant",
+      "status": "PASS",
+      "details": "近 5 年参考文献占比合规，当前 83.3%。",
+      "payload": {
+        "reference_count": 12,
+        "recent_reference_count": 10,
+        "recent_ratio": 0.8333,
+        "recent_year_window": 5,
+        "recent_year_start": 2022,
+        "recent_year_end": 2026,
+        "required_recent_ratio": 0.6,
+        "unparsed_year_count": 0,
+        "stale_examples": [
+          {
+            "text": "[1] 史立人. 大型水利水电工程水土流失特点及防治对策[J]. 水土保持通报, 2021, 41(2): 308-313.",
+            "year": 2021
+          },
+          {
+            "text": "[7] 刘德, 孙宇. 钦州湾红树林分布区水利工程施工生态保护约束及对策研究[J]. 湿地科学与管理, 2021, 17(3): 60-64.",
+            "year": 2021
+          }
+        ]
+      }
+    },
+    {
+      "name": "reference_no_duplicates",
+      "status": "PASS",
+      "details": "参考文献去重校验通过。",
+      "payload": {
+        "reference_count": 12,
+        "normalized_count": 12,
+        "duplicate_count": 0
+      }
+    },
+    {
+      "name": "reference_only_cited_items",
+      "status": "PASS",
+      "details": "当前未启用‘仅保留正文已引用文献’硬校验。",
+      "payload": {
+        "enforced": false
+      }
+    },
+    {
+      "name": "style_lint_passed",
+      "status": "PASS",
+      "details": "style lint 校验通过。",
+      "payload": {
+        "passed": true,
+        "issue_count": 0,
+        "issues": [],
+        "chapter_count": 6,
+        "chapters": {
+          "绪论：广西平陆运河沿线水土保持研究的背景、意义与研究设计": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 13,
+              "average_paragraph_length": 125.54,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 1,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+              "anchor_average_paragraph_length": 149.33,
+              "protected_phrases": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "平陆运河沿线",
+                  "count": 5
+                },
+                {
+                  "phrase": "大型水利工程",
+                  "count": 4
+                },
+                {
+                  "phrase": "沿线水土保持",
+                  "count": 4
+                },
+                {
+                  "phrase": "陆运河沿线水",
+                  "count": 3
+                },
+                {
+                  "phrase": "运河沿线水土",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          },
+          "平陆运河工程概况与沿线生态环境特征": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 10,
+              "average_paragraph_length": 161.4,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 1,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+              "anchor_average_paragraph_length": 149.33,
+              "protected_phrases": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "水土保持措施",
+                  "count": 5
+                },
+                {
+                  "phrase": "沿线水土保持",
+                  "count": 4
+                },
+                {
+                  "phrase": "平陆运河沿线",
+                  "count": 4
+                },
+                {
+                  "phrase": "陆运河沿线水",
+                  "count": 3
+                },
+                {
+                  "phrase": "运河沿线水土",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          },
+          "平陆运河沿线水土保持的理论基础与研究评述": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 13,
+              "average_paragraph_length": 152,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+              "anchor_average_paragraph_length": 149.33,
+              "protected_phrases": [],
+              "ignored_term_like_repetitions": [
+                {
+                  "phrase": "水土保持措施",
+                  "count": 4
+                },
+                {
+                  "phrase": "可持续发展理",
+                  "count": 3
+                },
+                {
+                  "phrase": "持续发展理论",
+                  "count": 3
+                },
+                {
+                  "phrase": "生态产品价值",
+                  "count": 3
+                },
+                {
+                  "phrase": "态产品价值转",
+                  "count": 3
+                }
+              ],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          },
+          "平陆运河沿线水土保持现状、问题及成因分析": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 13,
+              "average_paragraph_length": 135.92,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 1,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+              "anchor_average_paragraph_length": 149.33,
+              "protected_phrases": [],
+              "ignored_term_like_repetitions": [],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          },
+          "平陆运河沿线水土保持优化对策与实施保障": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 13,
+              "average_paragraph_length": 139.85,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+              "anchor_average_paragraph_length": 149.33,
+              "protected_phrases": [],
+              "ignored_term_like_repetitions": [],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          },
+          "研究结论、存在局限与后续展望": {
+            "passed": true,
+            "issue_count": 0,
+            "issues": [],
+            "metrics": {
+              "paragraph_count": 5,
+              "average_paragraph_length": 132.2,
+              "transition_counts": {
+                "首先": 0,
+                "其次": 0,
+                "再次": 0,
+                "最后": 0,
+                "综上所述": 0,
+                "值得注意的是": 0,
+                "需要指出的是": 0,
+                "另外": 0,
+                "此外": 0,
+                "与此同时": 0,
+                "总体而言": 0,
+                "总体来看": 0
+              },
+              "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+              "anchor_average_paragraph_length": 149.33,
+              "protected_phrases": [],
+              "ignored_term_like_repetitions": [],
+              "external_linters": {
+                "zhlint": false,
+                "language_tool_python": true
+              }
+            }
+          }
+        },
+        "source": "manual_rebuild"
+      }
+    },
+    {
+      "name": "toc_field_present",
+      "status": "PASS",
+      "details": "检测到目录域，数量 57。",
+      "payload": {
+        "toc_field_count": 57
+      }
+    },
+    {
+      "name": "toc_result_error_absent",
+      "status": "PASS",
+      "details": "目录结果未检测到书签错误文本。",
+      "payload": {
+        "matched_lines": []
+      }
+    },
+    {
+      "name": "no_visible_generation_note",
+      "status": "PASS",
+      "details": "文档可见内容未检测到系统说明文本。",
+      "payload": {
+        "matched_markers": []
+      }
+    },
+    {
+      "name": "page_number_field_present",
+      "status": "PASS",
+      "details": "检测到页码域，数量 32。",
+      "payload": {
+        "page_number_field_count": 32,
+        "page_number_start_values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "page_number_formats",
+      "status": "PASS",
+      "details": "页码格式校验通过。",
+      "payload": {
+        "section_page_number_formats": [
+          "",
+          "upperRoman",
+          "decimal"
+        ],
+        "toc_format": "upperRoman",
+        "body_format": "decimal"
+      }
+    },
+    {
+      "name": "section_structure_present",
+      "status": "PASS",
+      "details": "检测到分节结构，当前 3 个分节。",
+      "payload": {
+        "section_count": 3
+      }
+    },
+    {
+      "name": "reference_section_new_page",
+      "status": "PASS",
+      "details": "检测到参考文献标题前存在分页控制。",
+      "payload": {
+        "page_break_count": 2,
+        "has_reference_page_break_before_title": true,
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "blank_numbered_page_absent",
+      "status": "PASS",
+      "details": "未检测到 Word/LibreOffice 渲染器，跳过空白页渲染校验。",
+      "payload": {
+        "available": false,
+        "passed": true,
+        "page_metrics": []
+      }
+    },
+    {
+      "name": "header_image_present",
+      "status": "PASS",
+      "details": "页眉图片校验通过。",
+      "payload": {
+        "header_drawing_count": 0,
+        "required": false
+      }
+    },
+    {
+      "name": "appendix_new_page",
+      "status": "PASS",
+      "details": "未提供附录标题，跳过附录另起页校验。",
+      "payload": {
+        "available": false
+      }
+    }
+  ],
+  "parsed_summary": {
+    "paragraph_count": 135,
+    "nonempty_paragraph_count": 128,
+    "heading_count": 53,
+    "table_count": 1,
+    "page_count": 16,
+    "page_break_count": 2,
+    "section_count": 3,
+    "toc_field_count": 57,
+    "page_number_field_count": 32,
+    "page_number_start_values": [
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": true
+  }
+}

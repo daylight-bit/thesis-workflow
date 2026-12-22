@@ -1,0 +1,23 @@
+{
+  "task_id": "20260424_155523_revision_广西平陆运河沿线水土保持措施在水利工程建设中的应用研究",
+  "memory_bucket": "国家开放大学__水利水电工程__thesis",
+  "memory_hits": [],
+  "observed_count": 2,
+  "observed_rule_ids": [
+    "rule_e3f8b3e66bbe",
+    "rule_0ba50366f28a"
+  ],
+  "verification_gate_summary": {
+    "passed": true,
+    "overall_result": "PASS",
+    "check_count": 37,
+    "failed_checks": [],
+    "render_validation_required": true,
+    "render_validation_passed": true,
+    "style_lint_passed": true,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "full_render_regression_confirmed": false
+  },
+  "updated_at": "2026-04-24T15:56:20"
+}

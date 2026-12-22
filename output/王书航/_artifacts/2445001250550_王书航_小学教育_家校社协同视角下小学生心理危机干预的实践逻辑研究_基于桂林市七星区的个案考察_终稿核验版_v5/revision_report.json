@@ -1,0 +1,70 @@
+{
+  "available": true,
+  "request": {
+    "source_docx": "F:\\Data Set\\2445001250550论文修改稿.docx",
+    "school_profile": "guokai_default",
+    "instruction_text": "",
+    "revision_type": "advisor_feedback",
+    "metadata": {
+      "school_name": "国家开放大学",
+      "branch_school": "贵港开放大学",
+      "college": "广西开放大学",
+      "learning_center": "桂平市学习中心",
+      "student_name": "王书航",
+      "student_id": "2445001250550",
+      "major": "小学教育",
+      "thesis_title": "家校社协同视角下小学生心理危机干预的实践逻辑研究——基于桂林市七星区的个案考察",
+      "advisor": "王伟",
+      "education_level": "本科",
+      "degree_type": "非学位",
+      "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察（开题报告）.docx",
+      "output_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航",
+      "output_stem": "2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版"
+    },
+    "generated_replacements": {},
+    "revision_instructions": [
+      "按国家开放大学非学位论文格式统一封面、目录、页码、正文首行缩进、标题和参考文献页排版。",
+      "正文引用统一为具体位置单次右上角上标，参考文献页另起一页。"
+    ]
+  },
+  "applied_steps": [
+    {
+      "instruction": "按国家开放大学非学位论文格式统一封面、目录、页码、正文首行缩进、标题和参考文献页排版。",
+      "target_section": "",
+      "replace_mode": false,
+      "generated_text_supplied": false,
+      "plan": {
+        "apply_content": false,
+        "replace_mode": false,
+        "normalize_body": true,
+        "normalize_references": true,
+        "ensure_reference_new_page": false,
+        "cleanup_blank_paragraphs": false,
+        "normalize_headings": false,
+        "update_fields": true,
+        "global_scope": true
+      }
+    },
+    {
+      "instruction": "正文引用统一为具体位置单次右上角上标，参考文献页另起一页。",
+      "target_section": "",
+      "replace_mode": false,
+      "generated_text_supplied": false,
+      "plan": {
+        "apply_content": false,
+        "replace_mode": false,
+        "normalize_body": false,
+        "normalize_references": true,
+        "ensure_reference_new_page": true,
+        "cleanup_blank_paragraphs": false,
+        "normalize_headings": false,
+        "update_fields": true,
+        "global_scope": true
+      }
+    }
+  ],
+  "instruction_count": 2,
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\王书航\\2445001250550_王书航_小学教育_家校社协同视角下小学生心理危机干预的实践逻辑研究_基于桂林市七星区的个案考察_终稿核验版_v5.docx",
+  "style_lint_passed": true,
+  "verification_overall_result": "FAIL"
+}

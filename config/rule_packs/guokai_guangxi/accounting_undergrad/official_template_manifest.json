@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "material_baseline_pending_official_template",
+  "scope": "国家开放大学广西分部会计学本科",
+  "source_of_truth": "用户提供的会计学论文样稿、导师修改意见和审批记录",
+  "official_materials": [],
+  "reference_materials": [
+    {
+      "role": "qualified_thesis_exemplar",
+      "subject": "贝瑞和康借壳上市财务绩效分析研究",
+      "allowed_dimensions": ["章节组织", "财务指标呈现", "数据分析密度", "表题和来源写法"],
+      "forbidden_dimensions": ["原句", "数据", "案例结论", "参考文献", "学生身份"]
+    },
+    {
+      "role": "qualified_thesis_exemplar",
+      "subject": "中兴通讯营运资金管理研究",
+      "allowed_dimensions": ["近五年数据更新", "营运资金指标结构", "表格组织", "非学位论文流程"],
+      "forbidden_dimensions": ["原句", "数据", "案例结论", "参考文献", "学生身份"]
+    },
+    {
+      "role": "advisor_feedback",
+      "requirements": ["财务数据更新到近五年", "修正引文格式", "使用非学位论文模板", "记录每轮审批和退回意见"]
+    }
+  ]
+}

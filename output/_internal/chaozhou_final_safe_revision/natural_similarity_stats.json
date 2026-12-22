@@ -1,0 +1,13 @@
+{
+  "original_paragraphs": 534,
+  "previous_paragraphs": 615,
+  "final_paragraphs": 615,
+  "prev_whole_similarity_to_original": 0.814,
+  "new_whole_similarity_to_original": 0.7465,
+  "prev_body_similarity_to_original": 0.82,
+  "new_body_similarity_to_original": 0.7504,
+  "prev_to_new_similarity": 0.9158,
+  "changed_like_paragraphs": 58,
+  "changed_avg_similarity": 0.4068,
+  "changed_min_similarity": 0.1469
+}

@@ -1,0 +1,1541 @@
+{
+  "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成.docx",
+  "output": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_preserve_layout_revision\\潮州智联大厦空调工程设计_按原稿版式修订完成_对象显示修复.docx",
+  "changed_paragraphs": 153,
+  "removed_empty_paragraphs": [
+    {
+      "idx": 441,
+      "reason": "empty exact-line paragraph adjacent to object/formula"
+    },
+    {
+      "idx": 464,
+      "reason": "empty exact-line paragraph adjacent to object/formula"
+    },
+    {
+      "idx": 485,
+      "reason": "empty exact-line paragraph adjacent to object/formula"
+    }
+  ],
+  "changed_sample": [
+    {
+      "idx": 0,
+      "text": "",
+      "drawing": 1,
+      "object": 0,
+      "omath": 0,
+      "before": {
+        "before": "107",
+        "after": null,
+        "line": "1308",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "107",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 159,
+      "text": "本课题为潮州智联大厦空调工程设计，本项目的地点位于广东省潮州市，该建筑分为两期，一期建筑地上面积为，共四层，二期建筑地上面积为，共五层。一期建筑首层的房间类型有",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 258,
+      "text": "图2-1是2001电化教研室。此房间位于建筑（一期）左半部分的东南位置，主要功能室是给教师和工作人员提供教学支持和资源建设。假设教研室一天的工作时间为7：00-",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 260,
+      "text": "",
+      "drawing": 1,
+      "object": 0,
+      "omath": 0,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "4733",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 265,
+      "text": "此房间有朝南和朝西的外墙，南墙面积为43.16，西墙面积为21.6。在此处采用冷负荷系数。",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "78",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "78",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 266,
+      "text": "（2-1）",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "78",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "78",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 268,
+      "text": "F——外墙计算面积，，南外墙的面积为，西外墙的面积为21.6；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 3,
+      "before": {
+        "before": "125",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "125",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 269,
+      "text": "——作用时刻下的冷负荷计算温度；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "111",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "111",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 273,
+      "text": "根据文献[7]，因为外墙的衰减系数β为0.68，所以可得，建筑外墙、架空楼板或屋面传热形成计算时刻冷负荷Qτ（W）按照公式（2-1）计算：",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "2",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "2",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 394,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "101",
+        "after": null,
+        "line": "228",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "101",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 411,
+      "text": "（2−8）",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "151",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "151",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 413,
+      "text": "（2−9）",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "150",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "150",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 414,
+      "text": "式中F——空调区域面积，，；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "73",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "73",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 415,
+      "text": "qf——电器设备功率密度，W/m2，根据文献[5]取；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "78",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "78",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 464,
+      "text": "该房间在南端有4个相同外窗，面积均为2.25，总面积9，为根据文献[7],经过外窗温差传热所形成的冷负荷可按照公式（2-2）计算：",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "117",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "117",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 465,
+      "text": "（2__2）",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 467,
+      "text": "K——传热系数，,K=2.6;",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "68",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "68",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 468,
+      "text": "F——外窗计算面积，；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "121",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "121",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 650,
+      "text": "（2-4）",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "152",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "152",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 651,
+      "text": "式中,φ——群集系数，根据文献[7]表20.7-2查得群集系数；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "81",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "81",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 652,
+      "text": "——一名成年男子的显热散热量，根据文献[7]表20.7-3得。",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "78",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "78",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 653,
+      "text": "n——空调区域内总人数，根据文献[6]得，电化教研室人员密度为，故人；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "121",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "121",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 656,
+      "text": "（2-5）",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "218",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "218",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 662,
+      "text": "（2-6）",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "149",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "149",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 679,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "97",
+        "after": null,
+        "line": "194",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "97",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 737,
+      "text": "式中——同时使用系数，取；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "86",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "86",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 789,
+      "text": "根据文献[6]，结合电化教研室的建筑类型，2001电化教研室取人均新风量为，该房间人数为17人，则。",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "111",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "111",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 792,
+      "text": "由于设计时一期建筑二层的2001电化教研室无局部排风系统，所以Lp1=0，根据文献[6]，由于，此时换气次数为0.7次/h，根据公式（2-10）计算：",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "66",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "66",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 793,
+      "text": "（2−10）",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "45",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "45",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 794,
+      "text": "则；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "152",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "152",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 796,
+      "text": "确保新风量达到房间总风量10%的最小新风量热湿比，根据空气调节P56公式2-93求房间送风量，式5-2如下",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "108",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "108",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 797,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "108",
+        "after": null,
+        "line": "333",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "108",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 799,
+      "text": "；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "91",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "91",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 801,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "108",
+        "after": null,
+        "line": "333",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "108",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 802,
+      "text": "；",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "204",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "204",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 804,
+      "text": "，鉴于此房间采用的系统为风机盘管加独立新风系统。",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "122",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "122",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 805,
+      "text": "新风负荷：",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "122",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "122",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 932,
+      "text": "",
+      "drawing": 1,
+      "object": 0,
+      "omath": 0,
+      "before": {
+        "before": "130",
+        "after": null,
+        "line": "228",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "130",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 934,
+      "text": "综上所述，建筑一期2001电化教研室的空调逐时冷负荷动态变化可通过折线图清晰展示。如图2-2所示，该办公环境在7:00时冷负荷最小，为；15:00时达到最大冷负",
+      "drawing": 0,
+      "object": 0,
+      "omath": 6,
+      "before": {
+        "before": "78",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "78",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 935,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "78",
+        "after": null,
+        "line": "308",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "78",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 949,
+      "text": "下面以一期建筑二层2001电化教研室为例进行计算，该房间的制冷需求为5245W，室内人员、设备在工作及休息状态下产生的湿负荷为1.72kg/h；为满足工作人员及",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "79",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "79",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 950,
+      "text": "",
+      "drawing": 1,
+      "object": 0,
+      "omath": 0,
+      "before": {
+        "before": "79",
+        "after": null,
+        "line": "286",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "79",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 990,
+      "text": "",
+      "drawing": 0,
+      "object": 1,
+      "omath": 2,
+      "before": {
+        "before": "71",
+        "after": null,
+        "line": "509",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "71",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 994,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "47",
+        "after": null,
+        "line": "556",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "47",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 996,
+      "text": "通过根据前文计算，2001电化教研室的新风量需值为，故风机盘管的风量：",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "114",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "114",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 997,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "47",
+        "after": null,
+        "line": "190",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "47",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 999,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "44",
+        "after": null,
+        "line": "558",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "44",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1002,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "114",
+        "after": null,
+        "line": "205",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "114",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1004,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "115",
+        "after": null,
+        "line": "204",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "115",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1012,
+      "text": "高速风量",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": "0",
+        "after": "0",
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "0",
+        "after": "0",
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1013,
+      "text": "制冷量高速",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": "0",
+        "after": "0",
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "0",
+        "after": "0",
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1014,
+      "text": "风管接口宽度",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": "0",
+        "after": "0",
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "0",
+        "after": "0",
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1019,
+      "text": "水流量",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": "0",
+        "after": "0",
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "0",
+        "after": "0",
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1020,
+      "text": "中速风量",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": "0",
+        "after": "0",
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "0",
+        "after": "0",
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1021,
+      "text": "制冷量中速",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": "0",
+        "after": "0",
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "0",
+        "after": "0",
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1022,
+      "text": "风管接口高度",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": "0",
+        "after": "0",
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "0",
+        "after": "0",
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1030,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "1",
+        "after": null,
+        "line": "584",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "1",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1031,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "52",
+        "after": null,
+        "line": "562",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "52",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1032,
+      "text": "根据上述结论可得，",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "117",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "117",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1034,
+      "text": "hh'N，",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "88",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "88",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1099,
+      "text": "以一期建筑一层1001营业大厅为例，对其一次回风空调系统进行了计算分析。该房间在下午15:00时制冷需求达到最大值，同时人体及设备产生的湿负荷、满足室内人员活动",
+      "drawing": 0,
+      "object": 0,
+      "omath": 4,
+      "before": {
+        "before": "120",
+        "after": "80",
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "120",
+        "after": "80",
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1100,
+      "text": "图4-1 一期建筑1001营业大厅一次回风夏季处理焓湿图",
+      "drawing": 1,
+      "object": 0,
+      "omath": 0,
+      "before": {
+        "before": "188",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "188",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1130,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "72",
+        "after": null,
+        "line": "509",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "72",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1134,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "47",
+        "after": null,
+        "line": "556",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "47",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1138,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "282",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1140,
+      "text": "基于前述计算结果，一期办公楼一层1001营业大厅的所需制冷量及空调系统风量量已明确。据此，选用一台海尔品牌吊柜式空气处理机组以满足该区域空调需求，具体参数详见下",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "78",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "78",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1164,
+      "text": "新风量Gw",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": "0",
+        "after": "0",
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "0",
+        "after": "0",
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1182,
+      "text": "以分区一为例，，因此，一期二层分区一的新风冷负荷计算结果为：",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": "79",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "79",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1183,
+      "text": "",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": "33",
+        "after": null,
+        "line": "192",
+        "lineRule": "auto"
+      },
+      "after": {
+        "before": "33",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1261,
+      "text": "。",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1262,
+      "text": "该房间选用两台开利42CE004200A型号风机盘管，送风量为，其中档送风量需结合2001房间布局确定。根据布局，将房间划分为两个区域，每个区域配置一台风机盘管",
+      "drawing": 0,
+      "object": 0,
+      "omath": 2,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1263,
+      "text": "",
+      "drawing": 1,
+      "object": 0,
+      "omath": 0,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1265,
+      "text": "（6-1）",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1267,
+      "text": "（6-2）",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": "114",
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": "114",
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1269,
+      "text": "",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1271,
+      "text": "",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1280,
+      "text": "双层百叶风口为初步选择，尺寸为，查文献[12]P167表5-2特性系数，此时风口面积当量直径为",
+      "drawing": 0,
+      "object": 2,
+      "omath": 0,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1284,
+      "text": "选取的风机盘管中档风量为，送风口的的实际风速：",
+      "drawing": 0,
+      "object": 0,
+      "omath": 1,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1289,
+      "text": "",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    },
+    {
+      "idx": 1293,
+      "text": "（6-3）",
+      "drawing": 0,
+      "object": 1,
+      "omath": 0,
+      "before": {
+        "before": null,
+        "after": null,
+        "line": "400",
+        "lineRule": "exact"
+      },
+      "after": {
+        "before": null,
+        "after": null,
+        "line": "360",
+        "lineRule": "auto"
+      }
+    }
+  ]
+}

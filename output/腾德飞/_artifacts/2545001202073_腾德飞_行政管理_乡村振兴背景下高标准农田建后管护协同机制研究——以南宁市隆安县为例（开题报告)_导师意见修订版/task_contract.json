@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "document_type": "proposal",
+  "created_at": "2026-08-06T22:47:23+08:00",
+  "identity": {
+    "student_id": "2545001202073",
+    "student_name": "腾德飞",
+    "major": "行政管理",
+    "branch_school": "贵港开放大学",
+    "learning_center": "桂平市学习中心",
+    "teacher_name": "李岸",
+    "teacher_title": "讲师",
+    "thesis_title": "乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例"
+  },
+  "identity_sources": {
+    "student_id": "chat_or_task_input",
+    "student_name": "chat_or_task_input",
+    "major": "chat_or_task_input",
+    "thesis_title": "chat_or_task_input",
+    "branch_school": "school_major_profile",
+    "learning_center": "school_major_profile",
+    "teacher_name": "chat_or_task_input",
+    "teacher_title": "chat_or_task_input",
+    "proposal_header_prefix": "school_major_profile"
+  },
+  "approvals": {
+    "topic_confirmed": true,
+    "outline_confirmed": true,
+    "approval_note": "用户依据平台开题指导意见明确要求修改现有正式开题报告，并确认增加独立成因分析章节。"
+  },
+  "official_baseline": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guangxi_open_university_proposal_official_baseline.docx",
+    "sha256": "742486e23066d777b20e606458943b5f4a2ce902b98f26b773182c8df5a5cc08"
+  },
+  "school_profile": "guokai_default",
+  "rule_priority": [
+    "official_materials",
+    "school_major_document_rule_pack",
+    "current_user_requirements",
+    "approved_exemplar_hints",
+    "project_defaults"
+  ],
+  "approved_exemplars": [
+    {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\腾德飞\\2545001202073_腾德飞_行政管理_乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例（开题报告).docx",
+      "sha256": "d8b9bbbc542f6ad2df1b85a9ab9e4dac040ffc57b26eae952ef56791331ec300",
+      "allowed_dimensions": [
+        "top_heading_positioning",
+        "identity_text_arrangement",
+        "identity_table_structure",
+        "table_widths",
+        "page_margins",
+        "fonts",
+        "font_sizes",
+        "alignment",
+        "content_table_transition"
+      ]
+    },
+    {
+      "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\2545001202074_岳河川_行政管理_乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例（开题报告).docx",
+      "sha256": "8fd870df3a768d882847d6ed7a5c68cfc1b1067c772a5b6e3e578885456675c2",
+      "allowed_dimensions": [
+        "top_heading_positioning",
+        "identity_text_arrangement",
+        "identity_table_structure",
+        "table_widths",
+        "page_margins",
+        "fonts",
+        "font_sizes",
+        "alignment",
+        "content_table_transition"
+      ]
+    }
+  ],
+  "teacher_requirements": [
+    {
+      "id": "teacher_d239eba07902c6",
+      "instruction": "建议调整框架结构，增加“隆安县高标准管护协同堵点成因分析”，形成“现状—问题—成因—对策”完整逻辑链。",
+      "category": "structure",
+      "prevention": {
+        "type": "required_body_terms",
+        "values": [
+          "现状",
+          "问题",
+          "成因",
+          "对策"
+        ]
+      },
+      "source_feedback_ids": [
+        "advisor_screenshot_20260806_01"
+      ],
+      "resolved_revision_ids": [
+        "proposal_2545001202073_20260806_01"
+      ],
+      "status": "active",
+      "updated_at": "2026-08-06T22:44:16+08:00"
+    }
+  ],
+  "material_manifest_digest": "58e5b24d6bcd29a9e11c4311e42abc406515dffccbed70da6350be29acd3ed88",
+  "document_spec_digest": "0ae76d921de93d5f1593889ec3d5e02dbad13557006a66f2039b6c97219989b4",
+  "task_package_digest": "0907795ed01e0a381c342ecc2b08344b71411446976fc2198726f96fefbeec25",
+  "quality_gates": {
+    "identity_complete": true,
+    "task_contract_required": true,
+    "wps_render_required": true,
+    "libreoffice_cross_check_required": true,
+    "user_issues_must_be_closed": true,
+    "reference_facts_must_be_verifiable": true
+  },
+  "release_state": {
+    "proposal": "待老师确认",
+    "thesis": "未放行"
+  },
+  "ready_for_formal_build": true,
+  "contract_hash": "4e0b4d244bd2a1370cc1d492284355a1810f9013747676e5d18144efb76de692"
+}

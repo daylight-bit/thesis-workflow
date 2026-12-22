@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "student_key": "2345001200539",
+  "resolved_identity": {
+    "student_id": "2345001200539",
+    "student_name": "覃泳铭",
+    "major": "工商管理",
+    "branch_school": "贵港开放大学",
+    "learning_center": "桂平市学习中心",
+    "teacher_name": "待补",
+    "teacher_title": "",
+    "thesis_title": "广西柳州医药股份有限公司供应链管理优化研究",
+    "proposal_header_prefix": "市开放大学、学习中心",
+    "proposal_header": "市开放大学、学习中心: 贵港开放大学桂平市学习中心 专业：工商管理"
+  },
+  "field_sources": {
+    "student_id": "chat_or_task_input",
+    "student_name": "chat_or_task_input",
+    "major": "chat_or_task_input",
+    "thesis_title": "chat_or_task_input",
+    "branch_school": "school_major_profile",
+    "learning_center": "school_major_profile",
+    "teacher_name": "chat_or_task_input",
+    "teacher_title": "unresolved",
+    "proposal_header_prefix": "chat_or_task_input"
+  },
+  "missing_fields": [
+    "teacher_title"
+  ],
+  "conflicts": [],
+  "formal_eligible": false
+}

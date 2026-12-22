@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "status": "验收中",
+  "school": "国家开放大学广西分部",
+  "major": "工商管理",
+  "student_id": "2345001200539",
+  "student_name": "覃泳铭",
+  "advisor": "陈艺琛",
+  "title": "广西柳州医药股份有限公司供应链管理优化研究",
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\覃泳铭\\_artifacts\\blocked_drafts\\78d5844f4c07469b8824b78df5dadd97\\candidate.docx",
+  "quality_gate_passed": true,
+  "quality_failures": []
+}

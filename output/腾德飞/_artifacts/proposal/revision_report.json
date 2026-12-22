@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "revision_id": "proposal_2545001202073_20260806_01",
+  "document_type": "proposal",
+  "student_id": "2545001202073",
+  "teacher_name": "李岸",
+  "source": "平台开题指导意见截图",
+  "feedback_items": [
+    {
+      "id": "advisor_feedback_2545001202073_20260806_01",
+      "instruction": "建议调整框架结构，增加“隆安县高标准管护协同堵点成因分析”，形成“现状—问题—成因—对策”完整逻辑链。",
+      "category": "structure",
+      "target_locations": [
+        "研究目的",
+        "研究内容",
+        "基本思路",
+        "论文框架"
+      ],
+      "source_feedback_ids": [
+        "advisor_screenshot_20260806_01"
+      ],
+      "expected_evidence": [
+        "五、隆安县高标准管护协同堵点成因分析",
+        "现状—问题—成因—对策"
+      ],
+      "required_document_checks": [
+        "proposal_advisor_required_outline_headings",
+        "proposal_advisor_required_logic_chain",
+        "proposal_render_validation",
+        "proposal_rendered_outline_complete"
+      ],
+      "verification_results": {
+        "proposal_advisor_required_outline_headings": "PASS",
+        "proposal_advisor_required_logic_chain": "PASS",
+        "proposal_render_validation": "PASS",
+        "proposal_rendered_outline_complete": "PASS"
+      },
+      "status": "resolved",
+      "prevention": {
+        "type": "required_body_terms",
+        "values": [
+          "现状",
+          "问题",
+          "成因",
+          "对策"
+        ]
+      }
+    }
+  ],
+  "material_roles": [
+    "advisor_feedback",
+    "exemplar",
+    "official_template",
+    "user_draft"
+  ],
+  "structure_verification": "PASS",
+  "dual_render_passed": true,
+  "all_feedback_closed": true,
+  "generated_at": "2026-08-06T22:49:04+08:00"
+}

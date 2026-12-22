@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "document_type": "thesis",
+  "created_at": "2026-08-06T00:54:17+08:00",
+  "identity": {
+    "student_id": "2545001202074",
+    "student_name": "岳河川",
+    "major": "行政管理",
+    "branch_school": "贵港开放大学",
+    "learning_center": "桂平市学习中心",
+    "teacher_name": "李岸",
+    "teacher_title": "讲师",
+    "thesis_title": "乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例"
+  },
+  "identity_sources": {
+    "student_id": "chat_or_task_input",
+    "student_name": "chat_or_task_input",
+    "major": "chat_or_task_input",
+    "thesis_title": "chat_or_task_input",
+    "branch_school": "chat_or_task_input",
+    "learning_center": "chat_or_task_input",
+    "teacher_name": "chat_or_task_input",
+    "teacher_title": "chat_or_task_input",
+    "proposal_header_prefix": "school_major_profile"
+  },
+  "approvals": {
+    "topic_confirmed": true,
+    "outline_confirmed": true,
+    "approval_note": "用户确认该开题报告已提交并由老师顺利通过；论文题目、研究对象和逐级框架以该开题报告为唯一真值。"
+  },
+  "official_baseline": {
+    "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad\\assets\\official\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+    "sha256": "695d4df61ec2e0bfc78ac0ffacf304ce0b4ae2bdece598d4acfe59e0c06ffe3a"
+  },
+  "school_profile": "guokai_guangxi_administration_undergrad",
+  "rule_priority": [
+    "official_materials",
+    "school_major_document_rule_pack",
+    "current_user_requirements",
+    "approved_exemplar_hints",
+    "project_defaults"
+  ],
+  "approved_exemplars": [],
+  "teacher_requirements": [],
+  "material_manifest_digest": "8aaf2b1a0f622422ff1dbf0fb7e3333c44fbab6aa7a273e235d17646bde2567c",
+  "document_spec_digest": "881ed9935ad05ea9fab1e3b0c27a703064475e3a55ad6223bb2b387224f47957",
+  "task_package_digest": "42c1f4fb5f2eb21240a90c52b5e8cc646c088c9e8730d2df722e040e8264fcb4",
+  "quality_gates": {
+    "identity_complete": true,
+    "task_contract_required": true,
+    "wps_render_required": true,
+    "libreoffice_cross_check_required": true,
+    "user_issues_must_be_closed": true,
+    "reference_facts_must_be_verifiable": true
+  },
+  "release_state": {
+    "proposal": "老师确认通过",
+    "thesis": "已放行"
+  },
+  "ready_for_formal_build": true,
+  "contract_hash": "044929957c7e1b329e4d65cf8ec5c7291469f7b82a48cdbbe2f3c644bca6591c"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "status": "验收中",
+  "school": "桂林电子科技大学",
+  "major": "建筑环境与能源应用工程",
+  "student_id": "2024001001",
+  "student_name": "李明轩",
+  "advisor": "张建华",
+  "title": "校园综合楼暖通空调系统设计与节能优化研究",
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李明轩\\_artifacts\\blocked_drafts\\bc044a3554a349a6afa2d97f21753523\\candidate.docx",
+  "quality_gate_passed": false,
+  "quality_failures": [
+    "目录条目含疑似手动空格，不能用空格代替统一制表位"
+  ]
+}

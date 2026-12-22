@@ -1,0 +1,3090 @@
+{
+  "overall_result": "PASS",
+  "check_count": 47,
+  "pass_count": 47,
+  "fail_count": 0,
+  "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\（重要）潮州智联大厦空调工程设计说明书第一版\\（重要）潮州智联大厦空调工程设计说明书第一版_桂电建环2024排版终稿.docx",
+  "include_summary_consistency": false,
+  "school_profile": "guet_building_environment_2024_undergrad",
+  "layout_template": {
+    "layout_template_source": "thesis_template_standard.docx",
+    "layout_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\thesis_template_standard.docx",
+    "layout_template_sha256": "c6e89a17020b5b9955bd9de93ff8fa86356247fbe6d0f7be09e6f8e539894b11",
+    "layout_template_mode": "official_builder",
+    "runtime_template_name": "thesis_template_standard.docx",
+    "runtime_template_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\thesis_template_standard.docx",
+    "legacy_reference_sample_used": false,
+    "toc_delivery_mode": "auto_field",
+    "template_version": ""
+  },
+  "checks": [
+    {
+      "name": "document_exists",
+      "status": "PASS",
+      "details": "文档存在，大小 114913 字节。",
+      "payload": {
+        "thesis_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\（重要）潮州智联大厦空调工程设计说明书第一版\\（重要）潮州智联大厦空调工程设计说明书第一版_桂电建环2024排版终稿.docx",
+        "file_size_bytes": 114913,
+        "school_profile": "guet_building_environment_2024_undergrad"
+      }
+    },
+    {
+      "name": "cover_fields",
+      "status": "PASS",
+      "details": "封面核心字段存在。",
+      "payload": {
+        "student_name": "金寿朋",
+        "thesis_title": "潮州智联大厦空调工程设计"
+      }
+    },
+    {
+      "name": "cover_metadata_complete",
+      "status": "PASS",
+      "details": "封面元数据完整，所有必填字段均已落盘。",
+      "payload": {
+        "required_fields": {
+          "college": "学院",
+          "major": "专业",
+          "student_name": "姓名",
+          "student_id": "学号",
+          "thesis_title": "题目",
+          "advisor": "指导教师",
+          "advisor_title": "指导教师职称"
+        },
+        "provided_fields": {
+          "school_name": "桂林电子科技大学",
+          "branch_school": "建筑与交通工程学院",
+          "college": "建筑与交通工程学院",
+          "learning_center": "",
+          "student_name": "金寿朋",
+          "student_id": "2201520114",
+          "major": "建筑环境与能源应用工程",
+          "thesis_title": "潮州智联大厦空调工程设计",
+          "advisor": "张学静",
+          "advisor_title": "副教授"
+        },
+        "missing_labels": [],
+        "absent_in_document": []
+      }
+    },
+    {
+      "name": "layout_template_source_locked",
+      "status": "PASS",
+      "details": "非国开档案，跳过官方模板来源锁定校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "official_template_baseline_locked",
+      "status": "PASS",
+      "details": "非国开档案，跳过官方样式基线校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "guet_format_baseline_locked",
+      "status": "PASS",
+      "details": "桂电建环官方格式基线已锁定。",
+      "payload": {
+        "available": true,
+        "required": true,
+        "passed": true,
+        "format_baseline_check": "PASS",
+        "official_format_doc": "F:\\Downloads\\Browser\\毕业设计（论文）撰写格式要求(建环2024年版）.doc",
+        "official_format_mirror_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad\\templates\\official_format_mirror.docx",
+        "official_format_sha256": "ec619503ecefee726750f1ea1e0527bd44317c924ee9ab57469e88c7ae65a12f",
+        "official_format_mirror_sha256": "a9b5a93366b6c22beda4b6c6083d98e0b17406b84780c36a8a048ecb2a2a7596",
+        "official_format_signature": {
+          "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad\\templates\\official_format_mirror.docx",
+          "table_count": 2,
+          "section_count": 5,
+          "paragraph_count": 139,
+          "toc_field_count": 0,
+          "page_number_field_count": 2,
+          "first_table_shape": [
+            2
+          ],
+          "first_table_texts": [
+            "题目：",
+            "三号宋体居中"
+          ],
+          "section_page_number_formats": [
+            "decimal",
+            "decimal",
+            "upperRoman",
+            "decimal",
+            "decimal"
+          ],
+          "section_layouts": [
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.5,
+              "left_margin_cm": 2.5,
+              "right_margin_cm": 2.5,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 0.0
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.5,
+              "left_margin_cm": 2.5,
+              "right_margin_cm": 2.5,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 0.0
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.5,
+              "left_margin_cm": 2.5,
+              "right_margin_cm": 2.5,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 0.0
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.5,
+              "left_margin_cm": 2.5,
+              "right_margin_cm": 2.5,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 0.0
+            },
+            {
+              "top_margin_cm": 2.5,
+              "bottom_margin_cm": 2.5,
+              "left_margin_cm": 2.5,
+              "right_margin_cm": 2.5,
+              "header_distance_cm": 1.5,
+              "footer_distance_cm": 0.0
+            }
+          ],
+          "required_text_checks": {
+            "cover": true,
+            "abstract_cn": true,
+            "abstract_en": true,
+            "toc": true,
+            "body": true,
+            "header_image": true,
+            "tables_figures": true,
+            "acknowledgement": true,
+            "references": true,
+            "reference_count": true,
+            "appendix": true,
+            "binding_order": true
+          }
+        },
+        "mismatched_fields": [],
+        "conversion": {
+          "converted": false,
+          "reason": "mirror_up_to_date"
+        }
+      }
+    },
+    {
+      "name": "guet_cover_compliant",
+      "status": "PASS",
+      "details": "桂电封面关键字段完整。",
+      "payload": {
+        "required_values": {
+          "document_title": "本科毕业设计（论文）",
+          "title": "潮州智联大厦空调工程设计",
+          "student_id": "2201520114",
+          "student_name": "金寿朋",
+          "college": "建筑与交通工程学院",
+          "major": "建筑环境与能源应用工程",
+          "advisor": "张学静"
+        },
+        "missing": []
+      }
+    },
+    {
+      "name": "guet_cover_table_shape_compliant",
+      "status": "PASS",
+      "details": "桂电封面结构、表格列宽、字段标签均与官方镜像骨架一致。",
+      "payload": {
+        "official_mirror": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad\\templates\\official_format_mirror.docx",
+        "generated_tables": [
+          {
+            "tag": "tbl",
+            "text": "题目：潮州智联大厦空调工程设计",
+            "shape": [
+              2,
+              2
+            ],
+            "widths": [
+              [
+                1066,
+                6824
+              ],
+              [
+                1066,
+                6824
+              ]
+            ],
+            "texts": [
+              [
+                "题目：",
+                "潮州智联大厦空调工程设计"
+              ],
+              [
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "tag": "tbl",
+            "text": "学号：2201520114姓名：金寿朋学院：建筑与交通工程学院专业：建筑环境与能源应用工程指导教师：张学静指导教师职称：副教授",
+            "shape": [
+              6,
+              3
+            ],
+            "widths": [
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ]
+            ],
+            "texts": [
+              [
+                "学号",
+                "：",
+                "2201520114"
+              ],
+              [
+                "姓名",
+                "：",
+                "金寿朋"
+              ],
+              [
+                "学院",
+                "：",
+                "建筑与交通工程学院"
+              ],
+              [
+                "专业",
+                "：",
+                "建筑环境与能源应用工程"
+              ],
+              [
+                "指导教师",
+                "：",
+                "张学静"
+              ],
+              [
+                "指导教师职称",
+                "：",
+                "副教授"
+              ]
+            ]
+          }
+        ],
+        "official_tables": [
+          {
+            "tag": "tbl",
+            "text": "题目：三号宋体居中",
+            "shape": [
+              2,
+              2
+            ],
+            "widths": [
+              [
+                1066,
+                6824
+              ],
+              [
+                1066,
+                6824
+              ]
+            ],
+            "texts": [
+              [
+                "题目：",
+                "三号宋体居中"
+              ],
+              [
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "tag": "tbl",
+            "text": "学号：小三宋体居中姓名：小三宋体居中学院：建筑与交通工程学院专业：建筑环境与能源应用工程指导教师：小三宋体居中指导教师职称：小三宋体居中",
+            "shape": [
+              6,
+              3
+            ],
+            "widths": [
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ]
+            ],
+            "texts": [
+              [
+                "学号",
+                "：",
+                "小三宋体居中"
+              ],
+              [
+                "姓名",
+                "：",
+                "小三宋体居中"
+              ],
+              [
+                "学院",
+                "：",
+                "建筑与交通工程学院"
+              ],
+              [
+                "专业",
+                "：",
+                "建筑环境与能源应用工程"
+              ],
+              [
+                "指导教师",
+                "：",
+                "小三宋体居中"
+              ],
+              [
+                "指导教师职称",
+                "：",
+                "小三宋体居中"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "guet_cover_skeleton_compliant",
+      "status": "PASS",
+      "details": "桂电封面结构、表格列宽、字段标签均与官方镜像骨架一致。",
+      "payload": {
+        "official_mirror": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guet\\building_environment_2024_undergrad\\templates\\official_format_mirror.docx",
+        "generated_tables": [
+          {
+            "tag": "tbl",
+            "text": "题目：潮州智联大厦空调工程设计",
+            "shape": [
+              2,
+              2
+            ],
+            "widths": [
+              [
+                1066,
+                6824
+              ],
+              [
+                1066,
+                6824
+              ]
+            ],
+            "texts": [
+              [
+                "题目：",
+                "潮州智联大厦空调工程设计"
+              ],
+              [
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "tag": "tbl",
+            "text": "学号：2201520114姓名：金寿朋学院：建筑与交通工程学院专业：建筑环境与能源应用工程指导教师：张学静指导教师职称：副教授",
+            "shape": [
+              6,
+              3
+            ],
+            "widths": [
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ]
+            ],
+            "texts": [
+              [
+                "学号",
+                "：",
+                "2201520114"
+              ],
+              [
+                "姓名",
+                "：",
+                "金寿朋"
+              ],
+              [
+                "学院",
+                "：",
+                "建筑与交通工程学院"
+              ],
+              [
+                "专业",
+                "：",
+                "建筑环境与能源应用工程"
+              ],
+              [
+                "指导教师",
+                "：",
+                "张学静"
+              ],
+              [
+                "指导教师职称",
+                "：",
+                "副教授"
+              ]
+            ]
+          }
+        ],
+        "official_tables": [
+          {
+            "tag": "tbl",
+            "text": "题目：三号宋体居中",
+            "shape": [
+              2,
+              2
+            ],
+            "widths": [
+              [
+                1066,
+                6824
+              ],
+              [
+                1066,
+                6824
+              ]
+            ],
+            "texts": [
+              [
+                "题目：",
+                "三号宋体居中"
+              ],
+              [
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "tag": "tbl",
+            "text": "学号：小三宋体居中姓名：小三宋体居中学院：建筑与交通工程学院专业：建筑环境与能源应用工程指导教师：小三宋体居中指导教师职称：小三宋体居中",
+            "shape": [
+              6,
+              3
+            ],
+            "widths": [
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ],
+              [
+                2232,
+                239,
+                5674
+              ]
+            ],
+            "texts": [
+              [
+                "学号",
+                "：",
+                "小三宋体居中"
+              ],
+              [
+                "姓名",
+                "：",
+                "小三宋体居中"
+              ],
+              [
+                "学院",
+                "：",
+                "建筑与交通工程学院"
+              ],
+              [
+                "专业",
+                "：",
+                "建筑环境与能源应用工程"
+              ],
+              [
+                "指导教师",
+                "：",
+                "小三宋体居中"
+              ],
+              [
+                "指导教师职称",
+                "：",
+                "小三宋体居中"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "guet_no_extra_cover_lines_before_abstract",
+      "status": "PASS",
+      "details": "摘要页前未发现国开式分部/分校/学习中心冗余字段。",
+      "payload": {
+        "front_texts": [
+          "本科毕业设计（论文）",
+          "2026 年 05 月 18 日"
+        ]
+      }
+    },
+    {
+      "name": "guet_front_matter_order_compliant",
+      "status": "PASS",
+      "details": "桂电前置页顺序为中文摘要、英文摘要、目录。",
+      "payload": {
+        "abstract_cn": 2,
+        "abstract_en": 8,
+        "toc": 23
+      }
+    },
+    {
+      "name": "guet_abstract_pages_compliant",
+      "status": "PASS",
+      "details": "桂电中英文摘要页关键内容完整。",
+      "payload": {
+        "abstract_title": true,
+        "keywords": true,
+        "english_abstract": true,
+        "english_keywords": true
+      }
+    },
+    {
+      "name": "guet_toc_separate_from_body",
+      "status": "PASS",
+      "details": "目录页与正文页在渲染结果中已分离。",
+      "payload": {
+        "checked_page_count": 51
+      }
+    },
+    {
+      "name": "guet_reference_font_size_compliant",
+      "status": "PASS",
+      "details": "桂电参考文献正文为五号字体。",
+      "payload": {
+        "target_size": 10.5,
+        "samples": [
+          {
+            "text": "[1] GB 50243-2016, 通风与空调工程施工质量验收规范[S].",
+            "size": 10.5
+          },
+          {
+            "text": "[2] 汪淑雅. 建筑暖通设计中的噪声与振动控制[J]. 设备管理与维修, 2025(24): 165-167.",
+            "size": 10.5
+          },
+          {
+            "text": "[3] 张曌. 暖通系统中风量调节装置的气流组织与优化设计[J]. 安装, 2026(02): 87-89.",
+            "size": 10.5
+          },
+          {
+            "text": "[4] GB/T 18883-2022, 室内空气质量标准[S].",
+            "size": 10.5
+          },
+          {
+            "text": "[5] ANSI/ASHRAE/IES Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise Resi",
+            "size": 10.5
+          },
+          {
+            "text": "[6] GB 55037-2022, 建筑防火通用规范[S].",
+            "size": 10.5
+          },
+          {
+            "text": "[7] 黎藤诚, 罗仁杰, 汪彬. 大空间建筑空调气流组织及数值模拟分析[J]. 城市建设理论研究(电子版), 2025(31): 78-80.",
+            "size": 10.5
+          },
+          {
+            "text": "[8] GB 55016-2021, 建筑环境通用规范[S].",
+            "size": 10.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "page_margins_compliant",
+      "status": "PASS",
+      "details": "页边距校验通过。",
+      "payload": {
+        "target_cm": [
+          {
+            "top": 2.5,
+            "bottom": 2.5,
+            "left": 2.5,
+            "right": 2.5
+          },
+          {
+            "top": 2.5,
+            "bottom": 2.5,
+            "left": 2.5,
+            "right": 2.5
+          },
+          {
+            "top": 2.5,
+            "bottom": 2.5,
+            "left": 2.5,
+            "right": 2.5
+          }
+        ],
+        "sections": [
+          {
+            "section_index": 1,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            }
+          },
+          {
+            "section_index": 2,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            }
+          },
+          {
+            "section_index": 3,
+            "actual": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            },
+            "target": {
+              "top": 2.5,
+              "bottom": 2.5,
+              "left": 2.5,
+              "right": 2.5
+            }
+          }
+        ],
+        "source": "profile"
+      }
+    },
+    {
+      "name": "abstract_quality",
+      "status": "PASS",
+      "details": "摘要长度满足要求，当前 794 字。",
+      "payload": {
+        "abstract_length": 794,
+        "abstract_source": "md"
+      }
+    },
+    {
+      "name": "english_abstract_compliant",
+      "status": "PASS",
+      "details": "英文摘要校验通过。",
+      "payload": {
+        "word_count": 333,
+        "required": true,
+        "min_words": 300
+      }
+    },
+    {
+      "name": "acknowledgement_compliant",
+      "status": "PASS",
+      "details": "谢辞校验通过。",
+      "payload": {
+        "has_acknowledgement": true,
+        "advisor_name": "张学静"
+      }
+    },
+    {
+      "name": "chapter_presence",
+      "status": "PASS",
+      "details": "一级章节命中 8 个。",
+      "payload": {
+        "chapter_count": 8,
+        "present_chapters": [
+          "引言",
+          "空调系统方案",
+          "气流组织设计计算及校核",
+          "结论",
+          "空调系统的消音设计",
+          "空调系统自动化设计",
+          "空调冷热源的经济性分析",
+          "结论"
+        ]
+      }
+    },
+    {
+      "name": "reference_count",
+      "status": "PASS",
+      "details": "参考文献数量满足要求，当前 18 条。",
+      "payload": {
+        "reference_count": 18,
+        "qualified_reference_count": 18
+      }
+    },
+    {
+      "name": "english_reference_count",
+      "status": "PASS",
+      "details": "英文参考文献数量校验通过。",
+      "payload": {
+        "english_reference_count": 6,
+        "min_count": 2
+      }
+    },
+    {
+      "name": "guet_reference_count_compliant",
+      "status": "PASS",
+      "details": "桂电参考文献数量与英文文献数量达标。",
+      "payload": {
+        "reference_count": 18,
+        "min_reference_count": 15,
+        "english_reference_count": 6,
+        "min_english_reference_count": 2
+      }
+    },
+    {
+      "name": "reference_heading_unique",
+      "status": "PASS",
+      "details": "参考文献标题数量唯一。",
+      "payload": {
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "reference_page_no_source_note",
+      "status": "PASS",
+      "details": "参考文献标题后首条内容为正式编号文献条目。",
+      "payload": {
+        "first_reference_line": "[1] GB 50243-2016, 通风与空调工程施工质量验收规范[S]."
+      }
+    },
+    {
+      "name": "body_paragraph_indent_compliant",
+      "status": "PASS",
+      "details": "正文首行缩进合规，目标 0.74 cm，当前合规率 100.0%。",
+      "payload": {
+        "body_paragraph_count": 774,
+        "compliant_paragraph_count": 774,
+        "compliant_ratio": 1.0,
+        "target_indent_cm": 0.74,
+        "tolerance_cm": 0.15,
+        "required_ratio": 0.85,
+        "missing_indent_count": 0,
+        "noncompliant_examples": []
+      }
+    },
+    {
+      "name": "body_line_spacing_compliant",
+      "status": "PASS",
+      "details": "正文行距校验通过。",
+      "payload": {
+        "target_mode": "exact",
+        "target_exact_pt": 20.0,
+        "inspected": 774,
+        "matched": 774,
+        "samples": []
+      }
+    },
+    {
+      "name": "body_citation_superscript_compliant",
+      "status": "PASS",
+      "details": "正文引用序号均为右上角上标。",
+      "payload": {
+        "citation_run_count": 114,
+        "bad_examples": []
+      }
+    },
+    {
+      "name": "reference_recency_compliant",
+      "status": "PASS",
+      "details": "近 5 年参考文献占比合规，当前 61.1%。",
+      "payload": {
+        "reference_count": 18,
+        "recent_reference_count": 11,
+        "recent_ratio": 0.6111,
+        "recent_year_window": 5,
+        "recent_year_start": 2022,
+        "recent_year_end": 2026,
+        "required_recent_ratio": 0.6,
+        "unparsed_year_count": 0,
+        "stale_examples": [
+          {
+            "text": "[1] GB 50243-2016, 通风与空调工程施工质量验收规范[S].",
+            "year": 2016
+          },
+          {
+            "text": "[8] GB 55016-2021, 建筑环境通用规范[S].",
+            "year": 2021
+          },
+          {
+            "text": "[10] ASHRAE. 2021 ASHRAE Handbook-Fundamentals[M]. Atlanta: ASHRAE, 2021.",
+            "year": 2021
+          },
+          {
+            "text": "[13] GB 50189-2015, 公共建筑节能设计标准[S].",
+            "year": 2015
+          },
+          {
+            "text": "[14] GB 50736-2012, 民用建筑供暖通风与空气调节设计规范[S].",
+            "year": 2012
+          }
+        ]
+      }
+    },
+    {
+      "name": "reference_no_duplicates",
+      "status": "PASS",
+      "details": "参考文献去重校验通过。",
+      "payload": {
+        "reference_count": 18,
+        "normalized_count": 18,
+        "duplicate_count": 0
+      }
+    },
+    {
+      "name": "reference_only_cited_items",
+      "status": "PASS",
+      "details": "当前未启用‘仅保留正文已引用文献’硬校验。",
+      "payload": {
+        "enforced": false
+      }
+    },
+    {
+      "name": "style_lint_passed",
+      "status": "PASS",
+      "details": "style lint 校验通过。",
+      "payload": {
+        "passed": true,
+        "issue_count": 0,
+        "issues": [],
+        "metrics": {
+          "paragraph_count": 636,
+          "average_paragraph_length": 46.07,
+          "transition_counts": {
+            "首先": 0,
+            "其次": 0,
+            "再次": 0,
+            "最后": 0,
+            "综上所述": 0,
+            "值得注意的是": 0,
+            "需要指出的是": 0,
+            "另外": 0,
+            "此外": 0,
+            "与此同时": 0,
+            "总体而言": 0,
+            "总体来看": 0
+          },
+          "anchor_source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokai_reference_sample.docx",
+          "anchor_average_paragraph_length": 149.33,
+          "protected_phrases": [
+            "冷热源设计",
+            "数值模拟",
+            "空调系统"
+          ],
+          "required_context_terms": [],
+          "redline_hits": [],
+          "ignored_term_like_repetitions": [
+            {
+              "phrase": "潮州智联大厦",
+              "count": 25
+            },
+            {
+              "phrase": "2001电化",
+              "count": 20
+            },
+            {
+              "phrase": "001电化教",
+              "count": 20
+            },
+            {
+              "phrase": "01电化教研",
+              "count": 20
+            },
+            {
+              "phrase": "1电化教研室",
+              "count": 20
+            }
+          ],
+          "external_linters": {
+            "zhlint": false,
+            "language_tool_python": true
+          }
+        }
+      }
+    },
+    {
+      "name": "render_validation_required",
+      "status": "PASS",
+      "details": "render_validation 已生成且可用。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "message": "未检测到空白编号页。",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 24,
+            "text_length": 127,
+            "lines": [
+              "本科毕业设计（论文）",
+              "题",
+              "目：",
+              "潮州智联大厦空调工程设计",
+              "学",
+              "号：",
+              "2201520114",
+              "姓",
+              "名：",
+              "金寿朋"
+            ]
+          },
+          {
+            "page_number": 2,
+            "line_count": 24,
+            "text_length": 847,
+            "lines": [
+              "摘  要",
+              "本次研究设计项目为潮州智联大厦工程设计，建筑为广东潮州的办公楼，建筑分为",
+              "一期和二期，一期建筑有四层，首层层高为4.2m，二到四层层高为3.6m，总高度为",
+              "15m，二期建筑建筑有五层，首层层高为3.9m，二到五层为3.6m，总高度为18.3m，",
+              "一期建筑面积为4172m2；二期建筑面积5347m2，其中一期建筑空调区域面积为",
+              "2687.26m2，二期建筑空调区域面积为4106.49m2。",
+              "经计算一期冷负荷307.87kW，二期冷负荷504.82kW。工程总冷负荷一期为",
+              "114.57W/m2，二期工程冷指标122.93W/m2。潮州智联大厦，拥有多种不同的功能房",
+              "间。一期建筑一层至三层为营业大厅，业务洽谈室，电化教研室，办公室，总经理",
+              "室，四层为会议室，二期建筑首层的房间类型有会客室，办公室，休息室，餐厅食"
+            ]
+          },
+          {
+            "page_number": 3,
+            "line_count": 31,
+            "text_length": 2257,
+            "lines": [
+              "Abstract",
+              "This thesis focuses on the air-conditioning engineering design of Chaozhou Zhilian Building",
+              "and organizes the work around practical building-environment design requirements.",
+              "The study starts from the architectural function, outdoor design parameters, indoor thermal",
+              "and humidity targets, envelope characteristics and operating conditions of different rooms.",
+              "On this basis, the cooling load, moisture load and fresh-air load are calculated, and the design",
+              "boundary of the air-conditioning system is clarified before equipment selection and hydraulic",
+              "calculation.",
+              "The design compares the applicability of air-side and water-side system schemes for office,",
+              "teaching and public service spaces in the building."
+            ]
+          },
+          {
+            "page_number": 4,
+            "line_count": 5,
+            "text_length": 337,
+            "lines": [
+              "The thesis provides a complete undergraduate engineering design document covering load",
+              "calculation, system selection, equipment selection, air distribution, air and water hydraulic",
+              "calculation, cold and heat source analysis, noise control, automatic control and economic",
+              "evaluation.",
+              "Keywords: 办公楼; Air Conditioning System; 数值模拟; 冷热源设计"
+            ]
+          },
+          {
+            "page_number": 5,
+            "line_count": 11,
+            "text_length": 1192,
+            "lines": [
+              "1",
+              "目    录",
+              "引言.............................................................................................................................................1",
+              "1  空调系统方案.........................................................................................................................1",
+              "2  气流组织设计计算及校核.....................................................................................................1",
+              "3  结论.........................................................................................................................................1",
+              "4  空调系统的消音设计.............................................................................................................1",
+              "5  空调系统自动化设计.............................................................................................................1",
+              "6  空调冷热源的经济性分析.....................................................................................................1",
+              "7  结论.........................................................................................................................................1"
+            ]
+          },
+          {
+            "page_number": 6,
+            "line_count": 34,
+            "text_length": 973,
+            "lines": [
+              "2",
+              "引言",
+              "在具体设计过程中，我们充分考虑了项目所在地气象条件和建筑的使用功能。",
+              "潮州属于亚热带季风气候区，夏季炎热潮湿，冬季温和干燥，这种气候条件对暖通",
+              "系统的设计提出了特殊要求[1-3,7-9,17]。",
+              "经详细计算，一期冷负荷为307.87kW（冷指标114.57W/m²），二期冷负荷为",
+              "504.82kW（冷指标122.93W/m²），总冷负荷需求较大，对冷热源选型与系统配置提出",
+              "了较高要求。",
+              "建筑功能分区明确，一期建筑一层至三层为营业大厅、业务洽谈室、电化教研室、",
+              "办公室及总经理室，四层为会议室；"
+            ]
+          },
+          {
+            "page_number": 7,
+            "line_count": 33,
+            "text_length": 865,
+            "lines": [
+              "3",
+              "在具体实施过程中，注重每一个细节的优化，从系统形式的选择到设备的配置，从",
+              "气流组织的模拟到管道的布置，都经过了反复的选择和优化[2-3,7-9,16]。",
+              "确保了整个暖通系统的高效运行和长期稳定性，为潮州智联大厦的舒适环境和节能",
+              "环保目标的实现提供了有力保障[1-3,7-9,17]。",
+              "1.1 建筑概况",
+              "本课题为潮州智联大厦空调工程设计，本项目的地点位于广东省潮州市，该建筑分",
+              "为两期，一期建筑地上面积为1345m2，共四层，二期建筑地上面积为1288m2，共五",
+              "层。",
+              "一期建筑首层主要空间有营业大厅，业务洽谈室，接待室，总经理室以及秘书室，"
+            ]
+          },
+          {
+            "page_number": 8,
+            "line_count": 34,
+            "text_length": 879,
+            "lines": [
+              "4",
+              "依据文献[3]，房间上层和下层均为空调房间，因此计算时不考虑楼板的传热负荷。",
+              "依据文献[4]，房间工作时间为每日的7：00-18：00。",
+              "图2-1 一期建筑2001 电化教研室结构图",
+              "1.6 外墙瞬变传热造成的逐时冷量",
+              "此房间有朝南和朝西的外墙，南墙面积为43.16m2，西墙面积为21.6m2。",
+              "在此处采用冷负荷系数。",
+              "Qτ = KF(tτ__ξ + Δ −tn)（2-1）",
+              "式中,K——外墙传热系数，W/(m2.℃)，K=0.86W/(m2.℃)",
+              "F——外墙计算面积，m2，南外墙的面积为43.16m2，西外墙的面积为21.6m2；"
+            ]
+          },
+          {
+            "page_number": 9,
+            "line_count": 34,
+            "text_length": 907,
+            "lines": [
+              "5",
+              "a——窗框修正系数，依据文献[2]取a=1.24；",
+              "δ——地点修正系数，依据文献[2]取δ=0。",
+              "表2-3 南外窗的逐时冷负荷（W）",
+              "(2)外窗太阳辐射造成的逐时冷量",
+              "在本设计中，依据文献[2]，外窗内侧配备了内置遮阳设施，具体为浅灰色的活动百",
+              "叶，其遮阳系数为0.75；",
+              "外窗选用了普通中空玻璃，其间隔层厚度为6 毫米；",
+              "窗框则采用了普通铝合金材料，窗框比为20％。",
+              "针对通过外窗进入室内的太阳辐射热负荷，采用了公式（2-3）来完成计算；"
+            ]
+          },
+          {
+            "page_number": 10,
+            "line_count": 33,
+            "text_length": 891,
+            "lines": [
+              "6",
+              "将附录1 中的相关数据带入上述（2-4）（2-5）（2-6）三个公式可计算出2001 电",
+              "化教研室工作人员的负荷，把结果列在表2-10 中：",
+              "表2-5 人体逐时负荷计算汇总",
+              "1.10 照明冷负荷",
+              "参考文献[2]，房间灯具散热形成的冷负荷可按照公式（2-7）计算：",
+              "Qzm=n1NXτ__T（2__7）",
+              "式中 n1——同时使用系数，取 n1=0.8；",
+              "N——灯具安装功率，依据文献[2]表20.8-1 得N=18×67.49=1214.82W；",
+              "τ——计算时刻，h；"
+            ]
+          },
+          {
+            "page_number": 11,
+            "line_count": 34,
+            "text_length": 979,
+            "lines": [
+              "7",
+              "L=Max{Lw1，Lw2，Lw3}=425m3/h=0.118kg/s，鉴于此房间采用的系统为风机盘",
+              "管加独立新风系统。",
+              "新风负荷：Qw=Gwhw−hN=0.118×88.2−58.7=3.481kw",
+              "1.12 期2001 电化教研室冷负荷汇总",
+              "表2-13 一期2001 电化教研室逐时冷湿负荷汇总表（W）",
+              "图2-2 一期建筑2001 电化教研室逐时冷负荷数据图",
+              "建筑一期2001 电化教研室的空调逐时冷负荷动态变化可通过折线图清晰展示。",
+              "如图2-2 所示，该办公环境在7:00 时冷负荷最小，为3446W；",
+              "15:00 时达到最大冷负荷，为5245W。"
+            ]
+          },
+          {
+            "page_number": 12,
+            "line_count": 35,
+            "text_length": 916,
+            "lines": [
+              "8",
+              "为确保系统运行的精准性与室内热室内热舒适，本设计特别引入了现代数值模拟技",
+              "术[1-3,7-9,17]。",
+              "利用Fluent 流体动力学模拟软件，重点对一期建筑2001 电化教研室的散流器侧送",
+              "风气流组织进行了精细化模拟分析[2,7-9,15-16]。",
+              "通过模拟不同工况下的室内风速场与温度场分布，优化了送风参数与风口布局，从",
+              "而在设计阶段有效规避了吹风感过强或局部气流死角等潜在问题[1-3,7-9,17]。",
+              "1.1 夏季处理过程",
+              "下面以一期建筑二层2001 电化教研室67.49m2 为例完成计算，该房间的制冷需求",
+              "为5245W，室内人员、设备在工作及休息状态下产生的湿负荷为1.72kg/h；"
+            ]
+          },
+          {
+            "page_number": 13,
+            "line_count": 33,
+            "text_length": 834,
+            "lines": [
+              "9",
+              "(6)风机盘管选型",
+              "QF,s=1.5×Qs=1.5×3.62=5.43kW",
+              "QF,h=1.5×Q=1.5×5.22=7.83kW",
+              "综上计算，一期2001 电化教研室风机盘管的风量需求为1158m³/h，总制冷量需求",
+              "为5.22kW（其中显冷量需求为3.62kW）。",
+              "建议选用开利公司生产的卧式暗装风机盘管，其具体型号及参数详见表4-4。",
+              "。",
+              "表4-4 2001 电化教研室的风机盘管机选择的参数",
+              "1.2 风机盘管供冷量校核"
+            ]
+          },
+          {
+            "page_number": 14,
+            "line_count": 33,
+            "text_length": 936,
+            "lines": [
+              "10",
+              "(3)房间送风量的计算",
+              "G=QhN−h0=65.89558.7−41.7=3.88kg/s",
+              "(4)混合点状态点的绘制",
+              "通过天正暖通软件计算确定新风与回风比例，其中新风量占总风量的28.29%；",
+              "根据该比例，可在焓湿图上确定送风混合点C 的位置。",
+              "(5)房间需冷量计算",
+              "G = G((hC−hO) = 3.88×((67.7−41.7) =100.88kW",
+              "1.3.1 营业大厅空气处理机组选择",
+              "基于前述计算结果，一期办公楼一层1001 营业大厅的所需制冷量100.88kw 及暖通"
+            ]
+          },
+          {
+            "page_number": 15,
+            "line_count": 35,
+            "text_length": 986,
+            "lines": [
+              "11",
+              "2  气流组织设计计算及校核",
+              "依据文献[5]，办公建筑若采用合理的气流组织设计，不仅能有效改善室内热环境，",
+              "满足人员的热舒适需求，还能在当前能源消耗高企的背景下，显著降低建筑能耗、提",
+              "升能源利用效率。",
+              "室内气流组织设计在办公建筑中具有至关重要的作用。",
+              "潮州智联大厦的建筑一期一层层高分为4.2m，二到三层均为3.6m，建筑二期一层",
+              "为3.9m，二到四层均3.6m，层高均不高于5m，依据文献[2]得，将此时空调气流组织分",
+              "布要求展示在表5-1 中：",
+              "表5-1 夏季室内环境对气流分布的规范要求[6]"
+            ]
+          },
+          {
+            "page_number": 16,
+            "line_count": 34,
+            "text_length": 676,
+            "lines": [
+              "12",
+              "由于不能让测送风直接进入工作区，需要一定的高度使气射流混合，此区域为射流",
+              "混合区，查阅手册[4]P395 式5-3-7，本房间需保证的最小高度如下式",
+              "（6-1）",
+              "查手册[7]P1890 式25.2-12，有",
+              "（6-2）",
+              "安装和维修风机盘管需要预留出一定的空间，风机盘管距离墙设置为1m，不保证",
+              "区距离墙设置为0.5m，工作区选取2m，以上数据取自手册[7]P1890，则射流总长度：",
+              "风口下缘至顶棚的距离为S，这里设置为0.4m，则最小高度为：",
+              "(1)风口的直径"
+            ]
+          },
+          {
+            "page_number": 17,
+            "line_count": 34,
+            "text_length": 795,
+            "lines": [
+              "13",
+              "则此时的设计贴附射程为：",
+              "由于前面计算所得的需满足的贴附长度为6m，因此满足要求。",
+              "(5)对轴心温度衰减的校核",
+              "查文献[8]P172 式5-23，有下式",
+              "（6-5）",
+              "对于贴附射流，",
+              "查文献[8]P171 图5-13 曲线1，K1=1；",
+              "由于只有一股射流，因此射流不会重合，所以K2=1；",
+              "又因为本房间射流不属于垂直射流，因此不考虑K3。"
+            ]
+          },
+          {
+            "page_number": 18,
+            "line_count": 34,
+            "text_length": 778,
+            "lines": [
+              "14",
+              "计算结果表明，该风速依旧满足相关要求.",
+              "(2)校核出口风速",
+              "散流器的实际送风面积与颈部面积之比约为0.9，因此送风出口面积",
+              "对应的出口风速",
+              "满足上表7.2-1 中2-5m/s 的送风速度要求。",
+              "(3)轴心温度衰减校核",
+              "对于散流器平送，公式取自空气调节设计手册P407 页相关内容，射程末端",
+              "vx=0.2~0.4m/s，取vx=0.4m/s 式子如下：",
+              "（7 - 9）"
+            ]
+          },
+          {
+            "page_number": 19,
+            "line_count": 35,
+            "text_length": 857,
+            "lines": [
+              "15",
+              "房间西和南侧为加气混凝土外墙（无玻璃幕墙），壁面温度取潮州市市夏季室外空",
+              "气温度32.8℃。",
+              "其余内墙及上下楼板因邻接空调房间，按绝热处理（温度通量为零）。",
+              "室内初始温度28℃，相对湿度60%。",
+              "2.5 网格划分与计算方法",
+              "采用Fluent 软件进行稳态模拟，选用RNGk-ε 湍流模型，求解连续性方程、动量方",
+              "程及能量方程。",
+              "计算方法与网格划分",
+              "依据文献[9]，对于fluent 模拟的房间内部空气流动符合连续性方程、动量守恒方程"
+            ]
+          },
+          {
+            "page_number": 20,
+            "line_count": 34,
+            "text_length": 801,
+            "lines": [
+              "16",
+              "T 为温度，K；",
+              "k 为空气传热系数，W/（m2K）；",
+              "ST 为粘性耗散项。",
+              "划分的网格如下图所示",
+              "方案一（侧送下回）：网格数量463,796，最大偏度0.86（<0.9），局部加密送、",
+              "回风口区域[12-13,15]。",
+              "方案二（上送上回）：网格数量327,927，最大偏度0.88（<0.9）[12-13,15]。",
+              "两种方案网格质量均满足计算要求，近壁面采用标准壁面函数，Y+控制在30～200",
+              "之间[12-13,15]。"
+            ]
+          },
+          {
+            "page_number": 21,
+            "line_count": 34,
+            "text_length": 970,
+            "lines": [
+              "17",
+              "速度云图5-7：工作区平均风速为0.25～0.45m/s，最大局部风速（距送风口1.5m",
+              "处）约0.8m/s，满足舒适性空调风速≤0.5m/s（坐姿）的要求，且无明显吹风感[12-",
+              "13,15]。",
+              "图5-7 测送下回速度云图",
+              "速度矢量图5-8：射流从侧送口以10°向下倾斜送出，贴附于地面向前延伸，射程",
+              "覆盖房间长度的85%以上（约10.5m）[12-13,15]。",
+              "气流在到达对面墙壁后向上折返，由顶棚回流至回风口，形成完整的“贴附射流",
+              "+置换通风”复合循环，整个房间无明显涡流死角[2-3,6,17-18]。",
+              "图5-8 测送下回速度矢量图"
+            ]
+          },
+          {
+            "page_number": 22,
+            "line_count": 31,
+            "text_length": 826,
+            "lines": [
+              "18",
+              "散流器上送上回时，由于顶棚空间受限，4.5m/s 风速下散流器易产生40～45dB(A)",
+              "的附加噪声，且多个风口叠加效应可能超标[12-13,15]。",
+              "安装与维护：侧送下回风口位于侧墙，便于检修、清洗及调节角度；",
+              "上送上回散流器安装于顶棚，需增加吊顶及风管隐蔽工程，后期维护需拆顶，成本",
+              "较高[12-13,15]。",
+              "3  结论",
+              "综合温度均匀性、风速舒适性、气流组织有效性、能量利用效率及安装维护成本五",
+              "个维度，方案一（侧送下回）显著优于方案二（散流器上送上回）[12-13,15]。",
+              "侧送下回方式通过贴附射流和置换通风的协同作用，实现了“冷空气先服务人员、"
+            ]
+          },
+          {
+            "page_number": 23,
+            "line_count": 32,
+            "text_length": 922,
+            "lines": [
+              "19",
+              "(1)按照前文2003 营业大厅的设备选型，计算的风量为12523m3/h，采用假定流速法，",
+              "设定风管1 内新风流速为6m/s，可以计算出风管断面规格：",
+              "F=L3600V=125233600×6=0.58m2",
+              "初步选取尺寸为1000mm×500mm 的矩形送风管管，则管内风速为：",
+              "v1=125233600×1×0.5=6.96m/s",
+              "计算结果v1=6.96m/s 符合文献[2]要求的风管主管的风速设计要求，即符合规范规",
+              "定。",
+              "(2)计算送风管段的当量直径：",
+              "DV=2aba+b=2×1×0.51+0.5=0.667m=667mm"
+            ]
+          },
+          {
+            "page_number": 24,
+            "line_count": 34,
+            "text_length": 887,
+            "lines": [
+              "20",
+              "3.3 送风管道的校核计算",
+              "根据前文的选择，现以管段1 为例，对新风系统管道的管径进行校核，以使其平衡",
+              "率满足规范要求[2-3,6,17-18]。",
+              "将管段1 规格调整为1250mm×500mm 后，可计算管内实际风速：",
+              "v1=125233600×1.25×0.5=5.57m/s",
+              "由此可见，该风速符合规范要求。",
+              "此时矩形风管的当量直径为：",
+              "DV=2aba+b=2×1.25×0.51.25+0.5=714m",
+              "依据文献[10]查得，当v1=5.57m/s，Dv=714mm 时Rm=0.44Pa/m；"
+            ]
+          },
+          {
+            "page_number": 25,
+            "line_count": 34,
+            "text_length": 1005,
+            "lines": [
+              "21",
+              "风机盘管产生的冷凝水经冷凝水管道分别排至各层卫生间。",
+              "由于建筑左右跨度较大，左右区域房间被划分为独立分区，分别由两套立管负责供",
+              "回水。",
+              "管道设计遵循压力损失最小化与水流均匀分布原则[2]，主回路管道直径为50-100 毫",
+              "米，分支回路为20-50 毫米，并做保温处理以减少热量损失。",
+              "结合建筑功能需求与运行特点，本空调水系统采用一次泵变流量两管制系统，夏季",
+              "供冷水，通过改变水泵运行频率适配不同负荷下的流量需求，相较于定流量系统可降",
+              "低水泵运行能耗，兼顾运行效率与调节灵活性[2,7-10,15-16]",
+              "总体而言，水管设计需依据潮州智联大厦各楼层暖通系统方案及需水量进行针对性"
+            ]
+          },
+          {
+            "page_number": 26,
+            "line_count": 33,
+            "text_length": 865,
+            "lines": [
+              "22",
+              "参考标准管道尺寸，选取最接近且适用的公称直径，最终确定采用32mm 直径的管",
+              "道。",
+              "(2)计算水管摩擦损失",
+              "依据文献[10]可得，水管摩擦损失按照公式（7-3）计算：",
+              "Δpm=Rl (7-3)",
+              "依据文献[10]查得，当v1=0.61m/s，DV=32mm 时，比摩阻Rm=134.37Pa/m。",
+              "得管道段FG2 的沿程阻力为Pm=303Pa。",
+              "(3)计算水管局部损失",
+              "依据文献[10]可得，管段局部损失按照公式（7-4）计算："
+            ]
+          },
+          {
+            "page_number": 27,
+            "line_count": 35,
+            "text_length": 1058,
+            "lines": [
+              "23",
+              "铜管则具有优越的导热性能和良好的抗腐蚀能力，而且加工与安装都比较方便，不",
+              "过它的市场价格会偏高一些。",
+              "镀锌管的耐腐蚀性和加工便利性也得到不少认可，虽然其导热能力略逊于铜管，但",
+              "对于小型风机盘管系统来说，这个导热水平已经能够满足基本需求了[2,7-9,15-16]。",
+              "综合比较了实际使用需求和成本效益之后，我们最终选择了镀锌钢管作为本次工程",
+              "的材料。",
+              "在系统布局方面，风机盘管加新风系统的设计涉及几个关键部件，主要包括风机盘",
+              "管、送风口、回风口、新风送风口以及排风口[2-3,6,17-18]。",
+              "为了保证冷凝水能够顺畅排放，冷凝水管的布置需要与上述部件做到相互协调。"
+            ]
+          },
+          {
+            "page_number": 28,
+            "line_count": 35,
+            "text_length": 943,
+            "lines": [
+              "24",
+              "风机盘管加新风系统的空调房间1002、1004、1006、1009、1011、1012 选用DN20",
+              "规格的冷凝水管[2-3,6,17-18]。",
+              "其他建筑楼层的设计流程与此相同。",
+              "针对上海达顺办公楼各层洗手间的通风规划[12]，每层洗手间都配备了专用的通风",
+              "井。",
+              "这些通风井用于洗手间的排气，目的是维持洗手间内部的负压环境。",
+              "这样的设计可以有效地避免洗手间的异味扩散到建筑的其他部分，从而确保整个建",
+              "筑的室内空气维持良好的品质[1-3,7-9,17]。",
+              "3.10 洗手间排风量计算"
+            ]
+          },
+          {
+            "page_number": 29,
+            "line_count": 35,
+            "text_length": 1084,
+            "lines": [
+              "25",
+              "本空调冷源系统主要由风冷式冷水机组、冷冻水循环泵、定压补水装置、膨胀水箱",
+              "以及各楼层的风机盘管或组合式空调箱等末端设备组成[2-3,7-9,16]。",
+              "在系统运行过程中，风冷式冷水机组作为核心制冷设备，通过压缩机做功，利用风",
+              "机强制空气流过冷凝器带走热量，从而制取低温冷冻水（出水温度为7℃）。",
+              "低温冷冻水经冷冻水泵输送至两期建筑各楼层的空调末端设备，在末端设备中与室",
+              "内空气进行热交换，吸收室内热量以达到降温除湿的目的[1-3,7-9,17]。",
+              "吸热后的回水（回水温度为12℃）再流回冷水机组重新被冷却，如此循环往复，",
+              "实现全楼的夏季供冷。",
+              "该方案不仅系统结构简单、维护方便，且符合国家节能减排与绿色建筑的政策要"
+            ]
+          },
+          {
+            "page_number": 30,
+            "line_count": 33,
+            "text_length": 893,
+            "lines": [
+              "26",
+              "续将分别对水泵的设计流量和扬程完成计算，以此确定最终的水泵型号参数[2,7-10,15-",
+              "16]。",
+              "3.14 水泵流量计算",
+              "依据文献[2]，水泵的流量选择具有安全富裕量10-20%，本次设计取10%；",
+              "水泵流量G（m3/h）按照下式（9-1）计算：",
+              "G=1.1QΔt c ρ (9-1)",
+              "⋅⋅",
+              "本次设计的机组供回水温度取7℃/12℃,依据文献[13]查得，此时水的密度",
+              "ρ=999.7kg/m3，水的比热容c=4200J/kg℃,二期建筑总冷负荷504.82kW。"
+            ]
+          },
+          {
+            "page_number": 31,
+            "line_count": 33,
+            "text_length": 961,
+            "lines": [
+              "27",
+              "3.17 膨胀水箱的设计",
+              "依据文献[10]第26 页关于膨胀水箱的相关阐述，膨胀水箱的主要作用如下：①容纳",
+              "膨胀水，因水温差异易致使管道内液体体积产生变化。",
+              "②定压，维持水系统压力的稳定。",
+              "本次设计的为机械循环系统，膨胀水箱应置于循环水泵吸入口之前，其连接点亦称",
+              "作定压点，以二期建筑为例。",
+              "膨胀水箱的有效容积可依据文献[10]第27 页的式2 - 4 - 1 计算得出，如下：",
+              "（9 - 5）",
+              "α 取值0.0006L/℃，此为水的膨胀体积系数；"
+            ]
+          },
+          {
+            "page_number": 32,
+            "line_count": 33,
+            "text_length": 989,
+            "lines": [
+              "28",
+              "为了进一步提升设计的科学性与精准度，我们利用Fluent 软件对关键区域的气流组",
+              "织进行了模拟优化，通过对送风口位置、形式及送风参数的调整，有效避免了气流死",
+              "角和温度分层现象，确保了室内室内热舒适与空气质量[1-3,7-9,17]。",
+              "结合潮州地区高湿热的气候条件，对风管与水管系统进行了合理的绝热和防潮设",
+              "计，选用了性能优良的橡塑保温材料，有效降低了系统运行过程中的冷量损失与能",
+              "耗，然而，回顾整个设计过程，仍存在一定的局限与不足之处[1-3,7-9,17]。",
+              "例如部分系数的选取及气流组织设计可能不够合理，设备校核精度有待提升，可能",
+              "导致负荷偏大、设计初期投资较高等问题，这些均需进一步优化完善[2-3,7-9,16]。",
+              "4  空调系统的消音设计"
+            ]
+          },
+          {
+            "page_number": 33,
+            "line_count": 35,
+            "text_length": 1003,
+            "lines": [
+              "29",
+              "潮州智联大厦暖通系统实施保温的主要目的在于提升能效、节约能源，同时减少",
+              "CO2 排放，改善室内环境质量[1-3,7-9,17]。",
+              "保温在暖通系统中具有关键作用，其有助于减少热量经建筑物外墙、屋顶和地面的",
+              "传递，进而降低冷却需求，减少能源消耗[2-3,7-9,16]。",
+              "保温材料的选取以及厚度计算对于保障系统高效运行至关重要。",
+              "合理的保温厚度能够防止结露现象的发生，避免因过度保温造成的投资浪费。",
+              "在本次设计中，主要针对空调冷冻系统和冷却系统的水管开展保温处理。",
+              "潮州智联大厦暖通系统保温的目的是通过减少热量传递、优化系统设计，达成节能",
+              "减排与提升室内环境质量的双重成效[1-3,7-9,17]。"
+            ]
+          },
+          {
+            "page_number": 34,
+            "line_count": 34,
+            "text_length": 1002,
+            "lines": [
+              "30",
+              "常用的隔振材料有软木、毛毡、酚醛树脂玻璃纤维板、橡胶、矿棉毡和玻璃棉板",
+              "等，这些材料在密度、阻尼系数和耐候性方面各有特点[5,11,16]。",
+              "针对潮州智联大厦这一高层办公建筑的特殊需求，考虑到软木具有优异的耐久性和",
+              "化学稳定性，经过碳化处理后，软木形变小、自振频率高，且耐潮湿，所以在设计中",
+              "优先选用天然软木作为机电设备机房的基础隔振垫层材料，以应对潮州地区湿热的气",
+              "候环境[1-3,7-9,17]。",
+              "4.4 设备和管道减振的设计",
+              "在潮州智联大厦工程项目的深化设计阶段17，严格依照相关设计标准，对中央暖",
+              "通系统的水管、风管以及末端设备均开展了缜密的减振与缓振设计。"
+            ]
+          },
+          {
+            "page_number": 35,
+            "line_count": 35,
+            "text_length": 1034,
+            "lines": [
+              "31",
+              "风冷热泵机组控制原理图如下图13-1：",
+              "图13-1 风冷冷水机组控制原理图",
+              "系统监控参数如下：",
+              "①冷冻水阀控制(1DO):冷冻水阀由DDC 输出控制信号进行启闭。",
+              "当风冷热泵机组启动前，先开启冷冻水阀，使蒸发器侧形成正常水流;机组停止运",
+              "行后，关闭冷冻水阀，避免水系统无效循环，减少不必要的能耗[2,7-10,15-16]。",
+              "②风冷热泵机组启停控制(1DO) : DDC 通过机组配电箱向风冷热泵机组发送启停指",
+              "令，实现设备的远程自动控制[2-3,7-9,16]。",
+              "管理人员可在上位机中设定机组运行时间，本建筑空调运行时间为8:00-23:00，系"
+            ]
+          },
+          {
+            "page_number": 36,
+            "line_count": 35,
+            "text_length": 1034,
+            "lines": [
+              "32",
+              "③冷冻水阀控制(1DI+1AO):冷冻水阀通过AO 信号调节开度，并通过D 信号反馈阀",
+              "门状态[2,7-10,15-16]。",
+              "系统运行时，DDC 根据供叵回水温度及设备启停要求调节冷冻水阀，使冷冻水流",
+              "量能够满足空调负荷需要[2-3,7-9,16]。",
+              "④旁通阀控制(1Dl+1AO):旁通阀主要根据供回水压差信号进行调节[1,12,15,18]。",
+              "当系统压差高于设定值时，旁通阀适当开启，以降低管网压力;当压差低于设定值",
+              "时，旁通阀开度减小，从而保证冷冻水系统压力处于合理范围[2,7-10,15-16]。",
+              "⑤冷冻水泵运行状态监测(6DI) :本系统设置两台冷冻水泵，采用一用一备的运行方",
+              "式[2,7-10,15-16]。"
+            ]
+          },
+          {
+            "page_number": 37,
+            "line_count": 38,
+            "text_length": 763,
+            "lines": [
+              "33",
+              "6.1 系统方案对比选择",
+              "表12-1 方案情况",
+              "(1)方案一机组参数",
+              "以下内容围绕方案一机组参数展开。",
+              "表12-2 方案一",
+              "(2)方案二机组参数",
+              "以下内容围绕方案二机组参数展开。",
+              "表12-3 方案二",
+              "(3)方案三机组参数"
+            ]
+          },
+          {
+            "page_number": 38,
+            "line_count": 33,
+            "text_length": 909,
+            "lines": [
+              "34",
+              "6.4 运行效益分析",
+              "针对本建筑的实际状况，机房设备只需计算夏季运行情况。",
+              "只需对夏季三种方案的机房设备运行情况进行详尽的耗电费用计算分析。",
+              "依据文献，得到潮州的电费标准为0.75 元/kWh，本设计预计每天设备运行时间为",
+              "7：00-18：00，总共11 个小时供冷天数为180 天。",
+              "运行费用按满负荷工况估算，实际部分负荷下能效更高，运行费用可能略低[1-2,7-",
+              "10,15-16]。",
+              "水冷机组因COP 高达6.05，年电费最低。",
+              "6.5 综合经济性对比"
+            ]
+          },
+          {
+            "page_number": 39,
+            "line_count": 33,
+            "text_length": 878,
+            "lines": [
+              "35",
+              "水冷冷水机组在制冷过程中无直接排放制冷剂，减少了对大气臭氧层的破坏[1-2,7-",
+              "10,15-16]。",
+              "风冷冷热水系统利用空气进行热交换，无需额外的水资源，符合可持续发展的理念",
+              "[2,7-10,15-16]。",
+              "上海达顺办公楼冷热源系统方案采用水冷冷水机组加风冷冷热水具有较高的能源效",
+              "益、运营成本降低、可持续发展、系统稳定性和可靠性、适应性和扩展性等经济性优",
+              "点[2,7-9,15-16]。",
+              "该方案能够为办公楼提供高效、可靠的供冷供热服务，并在长期运营中带来可观的",
+              "经济收益[1-2,7-10,15-16]。"
+            ]
+          },
+          {
+            "page_number": 40,
+            "line_count": 34,
+            "text_length": 967,
+            "lines": [
+              "36",
+              "依据文献[10]查得，其管段不平衡率一般应低于15%，下面以管段1 为例进行水力计",
+              "算。",
+              "(1)按照前文2003 营业大厅的设备选型，计算的风量为12523m3/h，采用假定流速法，",
+              "设定风管1 内新风流速为6m/s，可以计算出风管断面规格：",
+              "F=L3600V=125233600×6=0.58m2",
+              "初步选取尺寸为1000mm×500mm 的矩形送风管管，则管内风速为：",
+              "v1=125233600×1×0.5=6.96m/s",
+              "计算结果v1=6.96m/s 符合文献[2]要求的风管主管的风速设计要求，即符合规范规",
+              "定。"
+            ]
+          },
+          {
+            "page_number": 41,
+            "line_count": 34,
+            "text_length": 887,
+            "lines": [
+              "37",
+              "7.3 送风管道的校核计算",
+              "根据前文的选择，现以管段1 为例，对新风系统管道的管径进行校核，以使其平衡",
+              "率满足规范要求[2-3,6,17-18]。",
+              "将管段1 规格调整为1250mm×500mm 后，可计算管内实际风速：",
+              "v1=125233600×1.25×0.5=5.57m/s",
+              "由此可见，该风速符合规范要求。",
+              "此时矩形风管的当量直径为：",
+              "DV=2aba+b=2×1.25×0.51.25+0.5=714m",
+              "依据文献[10]查得，当v1=5.57m/s，Dv=714mm 时Rm=0.44Pa/m；"
+            ]
+          },
+          {
+            "page_number": 42,
+            "line_count": 34,
+            "text_length": 1005,
+            "lines": [
+              "38",
+              "风机盘管产生的冷凝水经冷凝水管道分别排至各层卫生间。",
+              "由于建筑左右跨度较大，左右区域房间被划分为独立分区，分别由两套立管负责供",
+              "回水。",
+              "管道设计遵循压力损失最小化与水流均匀分布原则[2]，主回路管道直径为50-100 毫",
+              "米，分支回路为20-50 毫米，并做保温处理以减少热量损失。",
+              "结合建筑功能需求与运行特点，本空调水系统采用一次泵变流量两管制系统，夏季",
+              "供冷水，通过改变水泵运行频率适配不同负荷下的流量需求，相较于定流量系统可降",
+              "低水泵运行能耗，兼顾运行效率与调节灵活性[2,7-10,15-16]",
+              "总体而言，水管设计需依据潮州智联大厦各楼层暖通系统方案及需水量进行针对性"
+            ]
+          },
+          {
+            "page_number": 43,
+            "line_count": 33,
+            "text_length": 865,
+            "lines": [
+              "39",
+              "参考标准管道尺寸，选取最接近且适用的公称直径，最终确定采用32mm 直径的管",
+              "道。",
+              "(2)计算水管摩擦损失",
+              "依据文献[10]可得，水管摩擦损失按照公式（7-3）计算：",
+              "Δpm=Rl (7-3)",
+              "依据文献[10]查得，当v1=0.61m/s，DV=32mm 时，比摩阻Rm=134.37Pa/m。",
+              "得管道段FG2 的沿程阻力为Pm=303Pa。",
+              "(3)计算水管局部损失",
+              "依据文献[10]可得，管段局部损失按照公式（7-4）计算："
+            ]
+          },
+          {
+            "page_number": 44,
+            "line_count": 35,
+            "text_length": 1058,
+            "lines": [
+              "40",
+              "铜管则具有优越的导热性能和良好的抗腐蚀能力，而且加工与安装都比较方便，不",
+              "过它的市场价格会偏高一些。",
+              "镀锌管的耐腐蚀性和加工便利性也得到不少认可，虽然其导热能力略逊于铜管，但",
+              "对于小型风机盘管系统来说，这个导热水平已经能够满足基本需求了[2,7-9,15-16]。",
+              "综合比较了实际使用需求和成本效益之后，我们最终选择了镀锌钢管作为本次工程",
+              "的材料。",
+              "在系统布局方面，风机盘管加新风系统的设计涉及几个关键部件，主要包括风机盘",
+              "管、送风口、回风口、新风送风口以及排风口[2-3,6,17-18]。",
+              "为了保证冷凝水能够顺畅排放，冷凝水管的布置需要与上述部件做到相互协调。"
+            ]
+          },
+          {
+            "page_number": 45,
+            "line_count": 35,
+            "text_length": 943,
+            "lines": [
+              "41",
+              "风机盘管加新风系统的空调房间1002、1004、1006、1009、1011、1012 选用DN20",
+              "规格的冷凝水管[2-3,6,17-18]。",
+              "其他建筑楼层的设计流程与此相同。",
+              "针对上海达顺办公楼各层洗手间的通风规划[12]，每层洗手间都配备了专用的通风",
+              "井。",
+              "这些通风井用于洗手间的排气，目的是维持洗手间内部的负压环境。",
+              "这样的设计可以有效地避免洗手间的异味扩散到建筑的其他部分，从而确保整个建",
+              "筑的室内空气维持良好的品质[1-3,7-9,17]。",
+              "7.10 洗手间排风量计算"
+            ]
+          },
+          {
+            "page_number": 46,
+            "line_count": 35,
+            "text_length": 1084,
+            "lines": [
+              "42",
+              "本空调冷源系统主要由风冷式冷水机组、冷冻水循环泵、定压补水装置、膨胀水箱",
+              "以及各楼层的风机盘管或组合式空调箱等末端设备组成[2-3,7-9,16]。",
+              "在系统运行过程中，风冷式冷水机组作为核心制冷设备，通过压缩机做功，利用风",
+              "机强制空气流过冷凝器带走热量，从而制取低温冷冻水（出水温度为7℃）。",
+              "低温冷冻水经冷冻水泵输送至两期建筑各楼层的空调末端设备，在末端设备中与室",
+              "内空气进行热交换，吸收室内热量以达到降温除湿的目的[1-3,7-9,17]。",
+              "吸热后的回水（回水温度为12℃）再流回冷水机组重新被冷却，如此循环往复，",
+              "实现全楼的夏季供冷。",
+              "该方案不仅系统结构简单、维护方便，且符合国家节能减排与绿色建筑的政策要"
+            ]
+          },
+          {
+            "page_number": 47,
+            "line_count": 33,
+            "text_length": 893,
+            "lines": [
+              "43",
+              "续将分别对水泵的设计流量和扬程完成计算，以此确定最终的水泵型号参数[2,7-10,15-",
+              "16]。",
+              "7.14 水泵流量计算",
+              "依据文献[2]，水泵的流量选择具有安全富裕量10-20%，本次设计取10%；",
+              "水泵流量G（m3/h）按照下式（9-1）计算：",
+              "G=1.1QΔt c ρ (9-1)",
+              "⋅⋅",
+              "本次设计的机组供回水温度取7℃/12℃,依据文献[13]查得，此时水的密度",
+              "ρ=999.7kg/m3，水的比热容c=4200J/kg℃,二期建筑总冷负荷504.82kW。"
+            ]
+          },
+          {
+            "page_number": 48,
+            "line_count": 33,
+            "text_length": 961,
+            "lines": [
+              "44",
+              "7.17 膨胀水箱的设计",
+              "依据文献[10]第26 页关于膨胀水箱的相关阐述，膨胀水箱的主要作用如下：①容纳",
+              "膨胀水，因水温差异易致使管道内液体体积产生变化。",
+              "②定压，维持水系统压力的稳定。",
+              "本次设计的为机械循环系统，膨胀水箱应置于循环水泵吸入口之前，其连接点亦称",
+              "作定压点，以二期建筑为例。",
+              "膨胀水箱的有效容积可依据文献[10]第27 页的式2 - 4 - 1 计算得出，如下：",
+              "（9 - 5）",
+              "α 取值0.0006L/℃，此为水的膨胀体积系数；"
+            ]
+          },
+          {
+            "page_number": 49,
+            "line_count": 9,
+            "text_length": 314,
+            "lines": [
+              "45",
+              "为了进一步提升设计的科学性与精准度，我们利用Fluent 软件对关键区域的气流组",
+              "织进行了模拟优化，通过对送风口位置、形式及送风参数的调整，有效避免了气流死",
+              "角和温度分层现象，确保了室内室内热舒适与空气质量[1-3,7-9,17]。",
+              "结合潮州地区高湿热的气候条件，对风管与水管系统进行了合理的绝热和防潮设",
+              "计，选用了性能优良的橡塑保温材料，有效降低了系统运行过程中的冷量损失与能",
+              "耗，然而，回顾整个设计过程，仍存在一定的局限与不足之处[1-3,7-9,17]。",
+              "例如部分系数的选取及气流组织设计可能不够合理，设备校核精度有待提升，可能",
+              "导致负荷偏大、设计初期投资较高等问题，这些均需进一步优化完善[2-3,7-9,16]。"
+            ]
+          },
+          {
+            "page_number": 50,
+            "line_count": 7,
+            "text_length": 175,
+            "lines": [
+              "46",
+              "谢  辞",
+              "在本次毕业设计和论文撰写过程中，张学静老师在课题理解、工程方案确定、计算",
+              "过程梳理、图表表达和论文格式规范等方面给予了耐心指导。同时感谢建筑与交通工",
+              "程学院相关课程教师在暖通空调系统设计、建筑设备运行和工程表达方面打下的专业",
+              "基础。感谢同学在资料核对、计算复查和文档整理过程中的帮助。本人将在后续学习",
+              "和工作中继续保持严谨的工程态度。"
+            ]
+          },
+          {
+            "page_number": 51,
+            "line_count": 25,
+            "text_length": 1153,
+            "lines": [
+              "47",
+              "参考文献",
+              "[1] GB 50243-2016, 通风与空调工程施工质量验收规范[S].",
+              "[2] 汪淑雅. 建筑暖通设计中的噪声与振动控制[J]. 设备管理与维修, 2025(24): 165-167.",
+              "[3] 张曌. 暖通系统中风量调节装置的气流组织与优化设计[J]. 安装, 2026(02): 87-89.",
+              "[4] GB/T 18883-2022, 室内空气质量标准[S].",
+              "[5] ANSI/ASHRAE/IES Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise",
+              "Residential Buildings[S]. Atlanta: ASHRAE, 2022.",
+              "[6] GB 55037-2022, 建筑防火通用规范[S].",
+              "[7] 黎藤诚, 罗仁杰, 汪彬. 大空间建筑空调气流组织及数值模拟分析[J]. 城市建设理论研究(电子版),"
+            ]
+          }
+        ],
+        "render_backend": "libreoffice",
+        "timed_out_stage": "",
+        "phase_timings": {
+          "soffice_convert_sec": 8.752,
+          "render_validation_sec": 10.479
+        },
+        "pdf_export_succeeded": true,
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\Ҫÿյ˵һ\\Ҫÿյ˵һ_罨2024Űո.docx as a Writer document -> E:\\Codex\\Generated\\Temp\\render_validate_vhrozlea\\Ҫÿյ˵һ_罨2024Űո.pdf using filter : writer_pdf_Export\n",
+        "export_stderr": "Could not find platform independent libraries <prefix>\n",
+        "output_pdf_path": "E:\\Codex\\Generated\\Temp\\render_validate_vhrozlea\\（重要）潮州智联大厦空调工程设计说明书第一版_桂电建环2024排版终稿.pdf",
+        "full_render_regression_confirmed": false
+      }
+    },
+    {
+      "name": "toc_visible_matches_body",
+      "status": "PASS",
+      "details": "目录可见内容与正文标题和页码一致。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "expected_entry_count": 9,
+        "visible_entry_count": 9,
+        "mismatches": [],
+        "expected_entries": [
+          {
+            "title": "引言",
+            "normalized_title": "引言",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "1  空调系统方案",
+            "normalized_title": "空调系统方案",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "2  气流组织设计计算及校核",
+            "normalized_title": "气流组织设计计算及校核",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "3  结论",
+            "normalized_title": "结论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "4  空调系统的消音设计",
+            "normalized_title": "空调系统的消音设计",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "5  空调系统自动化设计",
+            "normalized_title": "空调系统自动化设计",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "6  空调冷热源的经济性分析",
+            "normalized_title": "空调冷热源的经济性分析",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "7  结论",
+            "normalized_title": "结论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "参考文献",
+            "normalized_title": "参考文献",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          }
+        ],
+        "visible_entries": [
+          {
+            "title": "引言",
+            "normalized_title": "引言",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "1  空调系统方案",
+            "normalized_title": "空调系统方案",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "2  气流组织设计计算及校核",
+            "normalized_title": "气流组织设计计算及校核",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "3  结论",
+            "normalized_title": "结论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "4  空调系统的消音设计",
+            "normalized_title": "空调系统的消音设计",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "5  空调系统自动化设计",
+            "normalized_title": "空调系统自动化设计",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "6  空调冷热源的经济性分析",
+            "normalized_title": "空调冷热源的经济性分析",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "7  结论",
+            "normalized_title": "结论",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          },
+          {
+            "title": "参考文献",
+            "normalized_title": "参考文献",
+            "level": 1,
+            "page_number": 1,
+            "page_label": "1"
+          }
+        ]
+      }
+    },
+    {
+      "name": "toc_field_present",
+      "status": "PASS",
+      "details": "未检测到 TOC 域，当前按静态同步目录验收。",
+      "payload": {
+        "toc_field_count": 0,
+        "static_toc_mode": true
+      }
+    },
+    {
+      "name": "toc_result_error_absent",
+      "status": "PASS",
+      "details": "目录结果未检测到书签错误文本。",
+      "payload": {
+        "matched_lines": []
+      }
+    },
+    {
+      "name": "no_visible_generation_note",
+      "status": "PASS",
+      "details": "文档可见内容未检测到系统说明文本。",
+      "payload": {
+        "matched_markers": []
+      }
+    },
+    {
+      "name": "page_number_field_present",
+      "status": "PASS",
+      "details": "检测到页码域，数量 1。",
+      "payload": {
+        "page_number_field_count": 1,
+        "page_number_start_values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "page_number_formats",
+      "status": "PASS",
+      "details": "页码格式校验通过。",
+      "payload": {
+        "section_page_number_formats": [
+          "",
+          "upperRoman",
+          "decimal"
+        ],
+        "toc_format": "upperRoman",
+        "body_format": "decimal"
+      }
+    },
+    {
+      "name": "heading_has_body_content",
+      "status": "PASS",
+      "details": "所有标题后均有正文承接。",
+      "payload": {
+        "failure_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "citation_density_compliant",
+      "status": "PASS",
+      "details": "正文引用密度合规，未检测到单句多重引用堆叠。",
+      "payload": {
+        "issue_count": 0,
+        "examples": []
+      }
+    },
+    {
+      "name": "proposal_alignment_compliant",
+      "status": "PASS",
+      "details": "未检测到对应开题报告，跳过开题一致性硬校验。",
+      "payload": {
+        "available": false,
+        "passed": true,
+        "message": "未检测到对应开题报告，跳过开题一致性校验。"
+      }
+    },
+    {
+      "name": "section_structure_present",
+      "status": "PASS",
+      "details": "检测到分节结构，当前 3 个分节。",
+      "payload": {
+        "section_count": 3
+      }
+    },
+    {
+      "name": "reference_section_new_page",
+      "status": "PASS",
+      "details": "检测到参考文献标题前存在分页控制。",
+      "payload": {
+        "page_break_count": 4,
+        "has_reference_page_break_before_title": true,
+        "reference_heading_count": 1
+      }
+    },
+    {
+      "name": "blank_numbered_page_absent",
+      "status": "PASS",
+      "details": "未检测到空白编号页。",
+      "payload": {
+        "available": true,
+        "passed": true,
+        "message": "未检测到空白编号页。",
+        "page_metrics": [
+          {
+            "page_number": 1,
+            "line_count": 24,
+            "text_length": 127,
+            "lines": [
+              "本科毕业设计（论文）",
+              "题",
+              "目：",
+              "潮州智联大厦空调工程设计",
+              "学",
+              "号：",
+              "2201520114",
+              "姓",
+              "名：",
+              "金寿朋"
+            ]
+          },
+          {
+            "page_number": 2,
+            "line_count": 24,
+            "text_length": 847,
+            "lines": [
+              "摘  要",
+              "本次研究设计项目为潮州智联大厦工程设计，建筑为广东潮州的办公楼，建筑分为",
+              "一期和二期，一期建筑有四层，首层层高为4.2m，二到四层层高为3.6m，总高度为",
+              "15m，二期建筑建筑有五层，首层层高为3.9m，二到五层为3.6m，总高度为18.3m，",
+              "一期建筑面积为4172m2；二期建筑面积5347m2，其中一期建筑空调区域面积为",
+              "2687.26m2，二期建筑空调区域面积为4106.49m2。",
+              "经计算一期冷负荷307.87kW，二期冷负荷504.82kW。工程总冷负荷一期为",
+              "114.57W/m2，二期工程冷指标122.93W/m2。潮州智联大厦，拥有多种不同的功能房",
+              "间。一期建筑一层至三层为营业大厅，业务洽谈室，电化教研室，办公室，总经理",
+              "室，四层为会议室，二期建筑首层的房间类型有会客室，办公室，休息室，餐厅食"
+            ]
+          },
+          {
+            "page_number": 3,
+            "line_count": 31,
+            "text_length": 2257,
+            "lines": [
+              "Abstract",
+              "This thesis focuses on the air-conditioning engineering design of Chaozhou Zhilian Building",
+              "and organizes the work around practical building-environment design requirements.",
+              "The study starts from the architectural function, outdoor design parameters, indoor thermal",
+              "and humidity targets, envelope characteristics and operating conditions of different rooms.",
+              "On this basis, the cooling load, moisture load and fresh-air load are calculated, and the design",
+              "boundary of the air-conditioning system is clarified before equipment selection and hydraulic",
+              "calculation.",
+              "The design compares the applicability of air-side and water-side system schemes for office,",
+              "teaching and public service spaces in the building."
+            ]
+          },
+          {
+            "page_number": 4,
+            "line_count": 5,
+            "text_length": 337,
+            "lines": [
+              "The thesis provides a complete undergraduate engineering design document covering load",
+              "calculation, system selection, equipment selection, air distribution, air and water hydraulic",
+              "calculation, cold and heat source analysis, noise control, automatic control and economic",
+              "evaluation.",
+              "Keywords: 办公楼; Air Conditioning System; 数值模拟; 冷热源设计"
+            ]
+          },
+          {
+            "page_number": 5,
+            "line_count": 11,
+            "text_length": 1192,
+            "lines": [
+              "1",
+              "目    录",
+              "引言.............................................................................................................................................1",
+              "1  空调系统方案.........................................................................................................................1",
+              "2  气流组织设计计算及校核.....................................................................................................1",
+              "3  结论.........................................................................................................................................1",
+              "4  空调系统的消音设计.............................................................................................................1",
+              "5  空调系统自动化设计.............................................................................................................1",
+              "6  空调冷热源的经济性分析.....................................................................................................1",
+              "7  结论.........................................................................................................................................1"
+            ]
+          },
+          {
+            "page_number": 6,
+            "line_count": 34,
+            "text_length": 973,
+            "lines": [
+              "2",
+              "引言",
+              "在具体设计过程中，我们充分考虑了项目所在地气象条件和建筑的使用功能。",
+              "潮州属于亚热带季风气候区，夏季炎热潮湿，冬季温和干燥，这种气候条件对暖通",
+              "系统的设计提出了特殊要求[1-3,7-9,17]。",
+              "经详细计算，一期冷负荷为307.87kW（冷指标114.57W/m²），二期冷负荷为",
+              "504.82kW（冷指标122.93W/m²），总冷负荷需求较大，对冷热源选型与系统配置提出",
+              "了较高要求。",
+              "建筑功能分区明确，一期建筑一层至三层为营业大厅、业务洽谈室、电化教研室、",
+              "办公室及总经理室，四层为会议室；"
+            ]
+          },
+          {
+            "page_number": 7,
+            "line_count": 33,
+            "text_length": 865,
+            "lines": [
+              "3",
+              "在具体实施过程中，注重每一个细节的优化，从系统形式的选择到设备的配置，从",
+              "气流组织的模拟到管道的布置，都经过了反复的选择和优化[2-3,7-9,16]。",
+              "确保了整个暖通系统的高效运行和长期稳定性，为潮州智联大厦的舒适环境和节能",
+              "环保目标的实现提供了有力保障[1-3,7-9,17]。",
+              "1.1 建筑概况",
+              "本课题为潮州智联大厦空调工程设计，本项目的地点位于广东省潮州市，该建筑分",
+              "为两期，一期建筑地上面积为1345m2，共四层，二期建筑地上面积为1288m2，共五",
+              "层。",
+              "一期建筑首层主要空间有营业大厅，业务洽谈室，接待室，总经理室以及秘书室，"
+            ]
+          },
+          {
+            "page_number": 8,
+            "line_count": 34,
+            "text_length": 879,
+            "lines": [
+              "4",
+              "依据文献[3]，房间上层和下层均为空调房间，因此计算时不考虑楼板的传热负荷。",
+              "依据文献[4]，房间工作时间为每日的7：00-18：00。",
+              "图2-1 一期建筑2001 电化教研室结构图",
+              "1.6 外墙瞬变传热造成的逐时冷量",
+              "此房间有朝南和朝西的外墙，南墙面积为43.16m2，西墙面积为21.6m2。",
+              "在此处采用冷负荷系数。",
+              "Qτ = KF(tτ__ξ + Δ −tn)（2-1）",
+              "式中,K——外墙传热系数，W/(m2.℃)，K=0.86W/(m2.℃)",
+              "F——外墙计算面积，m2，南外墙的面积为43.16m2，西外墙的面积为21.6m2；"
+            ]
+          },
+          {
+            "page_number": 9,
+            "line_count": 34,
+            "text_length": 907,
+            "lines": [
+              "5",
+              "a——窗框修正系数，依据文献[2]取a=1.24；",
+              "δ——地点修正系数，依据文献[2]取δ=0。",
+              "表2-3 南外窗的逐时冷负荷（W）",
+              "(2)外窗太阳辐射造成的逐时冷量",
+              "在本设计中，依据文献[2]，外窗内侧配备了内置遮阳设施，具体为浅灰色的活动百",
+              "叶，其遮阳系数为0.75；",
+              "外窗选用了普通中空玻璃，其间隔层厚度为6 毫米；",
+              "窗框则采用了普通铝合金材料，窗框比为20％。",
+              "针对通过外窗进入室内的太阳辐射热负荷，采用了公式（2-3）来完成计算；"
+            ]
+          },
+          {
+            "page_number": 10,
+            "line_count": 33,
+            "text_length": 891,
+            "lines": [
+              "6",
+              "将附录1 中的相关数据带入上述（2-4）（2-5）（2-6）三个公式可计算出2001 电",
+              "化教研室工作人员的负荷，把结果列在表2-10 中：",
+              "表2-5 人体逐时负荷计算汇总",
+              "1.10 照明冷负荷",
+              "参考文献[2]，房间灯具散热形成的冷负荷可按照公式（2-7）计算：",
+              "Qzm=n1NXτ__T（2__7）",
+              "式中 n1——同时使用系数，取 n1=0.8；",
+              "N——灯具安装功率，依据文献[2]表20.8-1 得N=18×67.49=1214.82W；",
+              "τ——计算时刻，h；"
+            ]
+          },
+          {
+            "page_number": 11,
+            "line_count": 34,
+            "text_length": 979,
+            "lines": [
+              "7",
+              "L=Max{Lw1，Lw2，Lw3}=425m3/h=0.118kg/s，鉴于此房间采用的系统为风机盘",
+              "管加独立新风系统。",
+              "新风负荷：Qw=Gwhw−hN=0.118×88.2−58.7=3.481kw",
+              "1.12 期2001 电化教研室冷负荷汇总",
+              "表2-13 一期2001 电化教研室逐时冷湿负荷汇总表（W）",
+              "图2-2 一期建筑2001 电化教研室逐时冷负荷数据图",
+              "建筑一期2001 电化教研室的空调逐时冷负荷动态变化可通过折线图清晰展示。",
+              "如图2-2 所示，该办公环境在7:00 时冷负荷最小，为3446W；",
+              "15:00 时达到最大冷负荷，为5245W。"
+            ]
+          },
+          {
+            "page_number": 12,
+            "line_count": 35,
+            "text_length": 916,
+            "lines": [
+              "8",
+              "为确保系统运行的精准性与室内热室内热舒适，本设计特别引入了现代数值模拟技",
+              "术[1-3,7-9,17]。",
+              "利用Fluent 流体动力学模拟软件，重点对一期建筑2001 电化教研室的散流器侧送",
+              "风气流组织进行了精细化模拟分析[2,7-9,15-16]。",
+              "通过模拟不同工况下的室内风速场与温度场分布，优化了送风参数与风口布局，从",
+              "而在设计阶段有效规避了吹风感过强或局部气流死角等潜在问题[1-3,7-9,17]。",
+              "1.1 夏季处理过程",
+              "下面以一期建筑二层2001 电化教研室67.49m2 为例完成计算，该房间的制冷需求",
+              "为5245W，室内人员、设备在工作及休息状态下产生的湿负荷为1.72kg/h；"
+            ]
+          },
+          {
+            "page_number": 13,
+            "line_count": 33,
+            "text_length": 834,
+            "lines": [
+              "9",
+              "(6)风机盘管选型",
+              "QF,s=1.5×Qs=1.5×3.62=5.43kW",
+              "QF,h=1.5×Q=1.5×5.22=7.83kW",
+              "综上计算，一期2001 电化教研室风机盘管的风量需求为1158m³/h，总制冷量需求",
+              "为5.22kW（其中显冷量需求为3.62kW）。",
+              "建议选用开利公司生产的卧式暗装风机盘管，其具体型号及参数详见表4-4。",
+              "。",
+              "表4-4 2001 电化教研室的风机盘管机选择的参数",
+              "1.2 风机盘管供冷量校核"
+            ]
+          },
+          {
+            "page_number": 14,
+            "line_count": 33,
+            "text_length": 936,
+            "lines": [
+              "10",
+              "(3)房间送风量的计算",
+              "G=QhN−h0=65.89558.7−41.7=3.88kg/s",
+              "(4)混合点状态点的绘制",
+              "通过天正暖通软件计算确定新风与回风比例，其中新风量占总风量的28.29%；",
+              "根据该比例，可在焓湿图上确定送风混合点C 的位置。",
+              "(5)房间需冷量计算",
+              "G = G((hC−hO) = 3.88×((67.7−41.7) =100.88kW",
+              "1.3.1 营业大厅空气处理机组选择",
+              "基于前述计算结果，一期办公楼一层1001 营业大厅的所需制冷量100.88kw 及暖通"
+            ]
+          },
+          {
+            "page_number": 15,
+            "line_count": 35,
+            "text_length": 986,
+            "lines": [
+              "11",
+              "2  气流组织设计计算及校核",
+              "依据文献[5]，办公建筑若采用合理的气流组织设计，不仅能有效改善室内热环境，",
+              "满足人员的热舒适需求，还能在当前能源消耗高企的背景下，显著降低建筑能耗、提",
+              "升能源利用效率。",
+              "室内气流组织设计在办公建筑中具有至关重要的作用。",
+              "潮州智联大厦的建筑一期一层层高分为4.2m，二到三层均为3.6m，建筑二期一层",
+              "为3.9m，二到四层均3.6m，层高均不高于5m，依据文献[2]得，将此时空调气流组织分",
+              "布要求展示在表5-1 中：",
+              "表5-1 夏季室内环境对气流分布的规范要求[6]"
+            ]
+          },
+          {
+            "page_number": 16,
+            "line_count": 34,
+            "text_length": 676,
+            "lines": [
+              "12",
+              "由于不能让测送风直接进入工作区，需要一定的高度使气射流混合，此区域为射流",
+              "混合区，查阅手册[4]P395 式5-3-7，本房间需保证的最小高度如下式",
+              "（6-1）",
+              "查手册[7]P1890 式25.2-12，有",
+              "（6-2）",
+              "安装和维修风机盘管需要预留出一定的空间，风机盘管距离墙设置为1m，不保证",
+              "区距离墙设置为0.5m，工作区选取2m，以上数据取自手册[7]P1890，则射流总长度：",
+              "风口下缘至顶棚的距离为S，这里设置为0.4m，则最小高度为：",
+              "(1)风口的直径"
+            ]
+          },
+          {
+            "page_number": 17,
+            "line_count": 34,
+            "text_length": 795,
+            "lines": [
+              "13",
+              "则此时的设计贴附射程为：",
+              "由于前面计算所得的需满足的贴附长度为6m，因此满足要求。",
+              "(5)对轴心温度衰减的校核",
+              "查文献[8]P172 式5-23，有下式",
+              "（6-5）",
+              "对于贴附射流，",
+              "查文献[8]P171 图5-13 曲线1，K1=1；",
+              "由于只有一股射流，因此射流不会重合，所以K2=1；",
+              "又因为本房间射流不属于垂直射流，因此不考虑K3。"
+            ]
+          },
+          {
+            "page_number": 18,
+            "line_count": 34,
+            "text_length": 778,
+            "lines": [
+              "14",
+              "计算结果表明，该风速依旧满足相关要求.",
+              "(2)校核出口风速",
+              "散流器的实际送风面积与颈部面积之比约为0.9，因此送风出口面积",
+              "对应的出口风速",
+              "满足上表7.2-1 中2-5m/s 的送风速度要求。",
+              "(3)轴心温度衰减校核",
+              "对于散流器平送，公式取自空气调节设计手册P407 页相关内容，射程末端",
+              "vx=0.2~0.4m/s，取vx=0.4m/s 式子如下：",
+              "（7 - 9）"
+            ]
+          },
+          {
+            "page_number": 19,
+            "line_count": 35,
+            "text_length": 857,
+            "lines": [
+              "15",
+              "房间西和南侧为加气混凝土外墙（无玻璃幕墙），壁面温度取潮州市市夏季室外空",
+              "气温度32.8℃。",
+              "其余内墙及上下楼板因邻接空调房间，按绝热处理（温度通量为零）。",
+              "室内初始温度28℃，相对湿度60%。",
+              "2.5 网格划分与计算方法",
+              "采用Fluent 软件进行稳态模拟，选用RNGk-ε 湍流模型，求解连续性方程、动量方",
+              "程及能量方程。",
+              "计算方法与网格划分",
+              "依据文献[9]，对于fluent 模拟的房间内部空气流动符合连续性方程、动量守恒方程"
+            ]
+          },
+          {
+            "page_number": 20,
+            "line_count": 34,
+            "text_length": 801,
+            "lines": [
+              "16",
+              "T 为温度，K；",
+              "k 为空气传热系数，W/（m2K）；",
+              "ST 为粘性耗散项。",
+              "划分的网格如下图所示",
+              "方案一（侧送下回）：网格数量463,796，最大偏度0.86（<0.9），局部加密送、",
+              "回风口区域[12-13,15]。",
+              "方案二（上送上回）：网格数量327,927，最大偏度0.88（<0.9）[12-13,15]。",
+              "两种方案网格质量均满足计算要求，近壁面采用标准壁面函数，Y+控制在30～200",
+              "之间[12-13,15]。"
+            ]
+          },
+          {
+            "page_number": 21,
+            "line_count": 34,
+            "text_length": 970,
+            "lines": [
+              "17",
+              "速度云图5-7：工作区平均风速为0.25～0.45m/s，最大局部风速（距送风口1.5m",
+              "处）约0.8m/s，满足舒适性空调风速≤0.5m/s（坐姿）的要求，且无明显吹风感[12-",
+              "13,15]。",
+              "图5-7 测送下回速度云图",
+              "速度矢量图5-8：射流从侧送口以10°向下倾斜送出，贴附于地面向前延伸，射程",
+              "覆盖房间长度的85%以上（约10.5m）[12-13,15]。",
+              "气流在到达对面墙壁后向上折返，由顶棚回流至回风口，形成完整的“贴附射流",
+              "+置换通风”复合循环，整个房间无明显涡流死角[2-3,6,17-18]。",
+              "图5-8 测送下回速度矢量图"
+            ]
+          },
+          {
+            "page_number": 22,
+            "line_count": 31,
+            "text_length": 826,
+            "lines": [
+              "18",
+              "散流器上送上回时，由于顶棚空间受限，4.5m/s 风速下散流器易产生40～45dB(A)",
+              "的附加噪声，且多个风口叠加效应可能超标[12-13,15]。",
+              "安装与维护：侧送下回风口位于侧墙，便于检修、清洗及调节角度；",
+              "上送上回散流器安装于顶棚，需增加吊顶及风管隐蔽工程，后期维护需拆顶，成本",
+              "较高[12-13,15]。",
+              "3  结论",
+              "综合温度均匀性、风速舒适性、气流组织有效性、能量利用效率及安装维护成本五",
+              "个维度，方案一（侧送下回）显著优于方案二（散流器上送上回）[12-13,15]。",
+              "侧送下回方式通过贴附射流和置换通风的协同作用，实现了“冷空气先服务人员、"
+            ]
+          },
+          {
+            "page_number": 23,
+            "line_count": 32,
+            "text_length": 922,
+            "lines": [
+              "19",
+              "(1)按照前文2003 营业大厅的设备选型，计算的风量为12523m3/h，采用假定流速法，",
+              "设定风管1 内新风流速为6m/s，可以计算出风管断面规格：",
+              "F=L3600V=125233600×6=0.58m2",
+              "初步选取尺寸为1000mm×500mm 的矩形送风管管，则管内风速为：",
+              "v1=125233600×1×0.5=6.96m/s",
+              "计算结果v1=6.96m/s 符合文献[2]要求的风管主管的风速设计要求，即符合规范规",
+              "定。",
+              "(2)计算送风管段的当量直径：",
+              "DV=2aba+b=2×1×0.51+0.5=0.667m=667mm"
+            ]
+          },
+          {
+            "page_number": 24,
+            "line_count": 34,
+            "text_length": 887,
+            "lines": [
+              "20",
+              "3.3 送风管道的校核计算",
+              "根据前文的选择，现以管段1 为例，对新风系统管道的管径进行校核，以使其平衡",
+              "率满足规范要求[2-3,6,17-18]。",
+              "将管段1 规格调整为1250mm×500mm 后，可计算管内实际风速：",
+              "v1=125233600×1.25×0.5=5.57m/s",
+              "由此可见，该风速符合规范要求。",
+              "此时矩形风管的当量直径为：",
+              "DV=2aba+b=2×1.25×0.51.25+0.5=714m",
+              "依据文献[10]查得，当v1=5.57m/s，Dv=714mm 时Rm=0.44Pa/m；"
+            ]
+          },
+          {
+            "page_number": 25,
+            "line_count": 34,
+            "text_length": 1005,
+            "lines": [
+              "21",
+              "风机盘管产生的冷凝水经冷凝水管道分别排至各层卫生间。",
+              "由于建筑左右跨度较大，左右区域房间被划分为独立分区，分别由两套立管负责供",
+              "回水。",
+              "管道设计遵循压力损失最小化与水流均匀分布原则[2]，主回路管道直径为50-100 毫",
+              "米，分支回路为20-50 毫米，并做保温处理以减少热量损失。",
+              "结合建筑功能需求与运行特点，本空调水系统采用一次泵变流量两管制系统，夏季",
+              "供冷水，通过改变水泵运行频率适配不同负荷下的流量需求，相较于定流量系统可降",
+              "低水泵运行能耗，兼顾运行效率与调节灵活性[2,7-10,15-16]",
+              "总体而言，水管设计需依据潮州智联大厦各楼层暖通系统方案及需水量进行针对性"
+            ]
+          },
+          {
+            "page_number": 26,
+            "line_count": 33,
+            "text_length": 865,
+            "lines": [
+              "22",
+              "参考标准管道尺寸，选取最接近且适用的公称直径，最终确定采用32mm 直径的管",
+              "道。",
+              "(2)计算水管摩擦损失",
+              "依据文献[10]可得，水管摩擦损失按照公式（7-3）计算：",
+              "Δpm=Rl (7-3)",
+              "依据文献[10]查得，当v1=0.61m/s，DV=32mm 时，比摩阻Rm=134.37Pa/m。",
+              "得管道段FG2 的沿程阻力为Pm=303Pa。",
+              "(3)计算水管局部损失",
+              "依据文献[10]可得，管段局部损失按照公式（7-4）计算："
+            ]
+          },
+          {
+            "page_number": 27,
+            "line_count": 35,
+            "text_length": 1058,
+            "lines": [
+              "23",
+              "铜管则具有优越的导热性能和良好的抗腐蚀能力，而且加工与安装都比较方便，不",
+              "过它的市场价格会偏高一些。",
+              "镀锌管的耐腐蚀性和加工便利性也得到不少认可，虽然其导热能力略逊于铜管，但",
+              "对于小型风机盘管系统来说，这个导热水平已经能够满足基本需求了[2,7-9,15-16]。",
+              "综合比较了实际使用需求和成本效益之后，我们最终选择了镀锌钢管作为本次工程",
+              "的材料。",
+              "在系统布局方面，风机盘管加新风系统的设计涉及几个关键部件，主要包括风机盘",
+              "管、送风口、回风口、新风送风口以及排风口[2-3,6,17-18]。",
+              "为了保证冷凝水能够顺畅排放，冷凝水管的布置需要与上述部件做到相互协调。"
+            ]
+          },
+          {
+            "page_number": 28,
+            "line_count": 35,
+            "text_length": 943,
+            "lines": [
+              "24",
+              "风机盘管加新风系统的空调房间1002、1004、1006、1009、1011、1012 选用DN20",
+              "规格的冷凝水管[2-3,6,17-18]。",
+              "其他建筑楼层的设计流程与此相同。",
+              "针对上海达顺办公楼各层洗手间的通风规划[12]，每层洗手间都配备了专用的通风",
+              "井。",
+              "这些通风井用于洗手间的排气，目的是维持洗手间内部的负压环境。",
+              "这样的设计可以有效地避免洗手间的异味扩散到建筑的其他部分，从而确保整个建",
+              "筑的室内空气维持良好的品质[1-3,7-9,17]。",
+              "3.10 洗手间排风量计算"
+            ]
+          },
+          {
+            "page_number": 29,
+            "line_count": 35,
+            "text_length": 1084,
+            "lines": [
+              "25",
+              "本空调冷源系统主要由风冷式冷水机组、冷冻水循环泵、定压补水装置、膨胀水箱",
+              "以及各楼层的风机盘管或组合式空调箱等末端设备组成[2-3,7-9,16]。",
+              "在系统运行过程中，风冷式冷水机组作为核心制冷设备，通过压缩机做功，利用风",
+              "机强制空气流过冷凝器带走热量，从而制取低温冷冻水（出水温度为7℃）。",
+              "低温冷冻水经冷冻水泵输送至两期建筑各楼层的空调末端设备，在末端设备中与室",
+              "内空气进行热交换，吸收室内热量以达到降温除湿的目的[1-3,7-9,17]。",
+              "吸热后的回水（回水温度为12℃）再流回冷水机组重新被冷却，如此循环往复，",
+              "实现全楼的夏季供冷。",
+              "该方案不仅系统结构简单、维护方便，且符合国家节能减排与绿色建筑的政策要"
+            ]
+          },
+          {
+            "page_number": 30,
+            "line_count": 33,
+            "text_length": 893,
+            "lines": [
+              "26",
+              "续将分别对水泵的设计流量和扬程完成计算，以此确定最终的水泵型号参数[2,7-10,15-",
+              "16]。",
+              "3.14 水泵流量计算",
+              "依据文献[2]，水泵的流量选择具有安全富裕量10-20%，本次设计取10%；",
+              "水泵流量G（m3/h）按照下式（9-1）计算：",
+              "G=1.1QΔt c ρ (9-1)",
+              "⋅⋅",
+              "本次设计的机组供回水温度取7℃/12℃,依据文献[13]查得，此时水的密度",
+              "ρ=999.7kg/m3，水的比热容c=4200J/kg℃,二期建筑总冷负荷504.82kW。"
+            ]
+          },
+          {
+            "page_number": 31,
+            "line_count": 33,
+            "text_length": 961,
+            "lines": [
+              "27",
+              "3.17 膨胀水箱的设计",
+              "依据文献[10]第26 页关于膨胀水箱的相关阐述，膨胀水箱的主要作用如下：①容纳",
+              "膨胀水，因水温差异易致使管道内液体体积产生变化。",
+              "②定压，维持水系统压力的稳定。",
+              "本次设计的为机械循环系统，膨胀水箱应置于循环水泵吸入口之前，其连接点亦称",
+              "作定压点，以二期建筑为例。",
+              "膨胀水箱的有效容积可依据文献[10]第27 页的式2 - 4 - 1 计算得出，如下：",
+              "（9 - 5）",
+              "α 取值0.0006L/℃，此为水的膨胀体积系数；"
+            ]
+          },
+          {
+            "page_number": 32,
+            "line_count": 33,
+            "text_length": 989,
+            "lines": [
+              "28",
+              "为了进一步提升设计的科学性与精准度，我们利用Fluent 软件对关键区域的气流组",
+              "织进行了模拟优化，通过对送风口位置、形式及送风参数的调整，有效避免了气流死",
+              "角和温度分层现象，确保了室内室内热舒适与空气质量[1-3,7-9,17]。",
+              "结合潮州地区高湿热的气候条件，对风管与水管系统进行了合理的绝热和防潮设",
+              "计，选用了性能优良的橡塑保温材料，有效降低了系统运行过程中的冷量损失与能",
+              "耗，然而，回顾整个设计过程，仍存在一定的局限与不足之处[1-3,7-9,17]。",
+              "例如部分系数的选取及气流组织设计可能不够合理，设备校核精度有待提升，可能",
+              "导致负荷偏大、设计初期投资较高等问题，这些均需进一步优化完善[2-3,7-9,16]。",
+              "4  空调系统的消音设计"
+            ]
+          },
+          {
+            "page_number": 33,
+            "line_count": 35,
+            "text_length": 1003,
+            "lines": [
+              "29",
+              "潮州智联大厦暖通系统实施保温的主要目的在于提升能效、节约能源，同时减少",
+              "CO2 排放，改善室内环境质量[1-3,7-9,17]。",
+              "保温在暖通系统中具有关键作用，其有助于减少热量经建筑物外墙、屋顶和地面的",
+              "传递，进而降低冷却需求，减少能源消耗[2-3,7-9,16]。",
+              "保温材料的选取以及厚度计算对于保障系统高效运行至关重要。",
+              "合理的保温厚度能够防止结露现象的发生，避免因过度保温造成的投资浪费。",
+              "在本次设计中，主要针对空调冷冻系统和冷却系统的水管开展保温处理。",
+              "潮州智联大厦暖通系统保温的目的是通过减少热量传递、优化系统设计，达成节能",
+              "减排与提升室内环境质量的双重成效[1-3,7-9,17]。"
+            ]
+          },
+          {
+            "page_number": 34,
+            "line_count": 34,
+            "text_length": 1002,
+            "lines": [
+              "30",
+              "常用的隔振材料有软木、毛毡、酚醛树脂玻璃纤维板、橡胶、矿棉毡和玻璃棉板",
+              "等，这些材料在密度、阻尼系数和耐候性方面各有特点[5,11,16]。",
+              "针对潮州智联大厦这一高层办公建筑的特殊需求，考虑到软木具有优异的耐久性和",
+              "化学稳定性，经过碳化处理后，软木形变小、自振频率高，且耐潮湿，所以在设计中",
+              "优先选用天然软木作为机电设备机房的基础隔振垫层材料，以应对潮州地区湿热的气",
+              "候环境[1-3,7-9,17]。",
+              "4.4 设备和管道减振的设计",
+              "在潮州智联大厦工程项目的深化设计阶段17，严格依照相关设计标准，对中央暖",
+              "通系统的水管、风管以及末端设备均开展了缜密的减振与缓振设计。"
+            ]
+          },
+          {
+            "page_number": 35,
+            "line_count": 35,
+            "text_length": 1034,
+            "lines": [
+              "31",
+              "风冷热泵机组控制原理图如下图13-1：",
+              "图13-1 风冷冷水机组控制原理图",
+              "系统监控参数如下：",
+              "①冷冻水阀控制(1DO):冷冻水阀由DDC 输出控制信号进行启闭。",
+              "当风冷热泵机组启动前，先开启冷冻水阀，使蒸发器侧形成正常水流;机组停止运",
+              "行后，关闭冷冻水阀，避免水系统无效循环，减少不必要的能耗[2,7-10,15-16]。",
+              "②风冷热泵机组启停控制(1DO) : DDC 通过机组配电箱向风冷热泵机组发送启停指",
+              "令，实现设备的远程自动控制[2-3,7-9,16]。",
+              "管理人员可在上位机中设定机组运行时间，本建筑空调运行时间为8:00-23:00，系"
+            ]
+          },
+          {
+            "page_number": 36,
+            "line_count": 35,
+            "text_length": 1034,
+            "lines": [
+              "32",
+              "③冷冻水阀控制(1DI+1AO):冷冻水阀通过AO 信号调节开度，并通过D 信号反馈阀",
+              "门状态[2,7-10,15-16]。",
+              "系统运行时，DDC 根据供叵回水温度及设备启停要求调节冷冻水阀，使冷冻水流",
+              "量能够满足空调负荷需要[2-3,7-9,16]。",
+              "④旁通阀控制(1Dl+1AO):旁通阀主要根据供回水压差信号进行调节[1,12,15,18]。",
+              "当系统压差高于设定值时，旁通阀适当开启，以降低管网压力;当压差低于设定值",
+              "时，旁通阀开度减小，从而保证冷冻水系统压力处于合理范围[2,7-10,15-16]。",
+              "⑤冷冻水泵运行状态监测(6DI) :本系统设置两台冷冻水泵，采用一用一备的运行方",
+              "式[2,7-10,15-16]。"
+            ]
+          },
+          {
+            "page_number": 37,
+            "line_count": 38,
+            "text_length": 763,
+            "lines": [
+              "33",
+              "6.1 系统方案对比选择",
+              "表12-1 方案情况",
+              "(1)方案一机组参数",
+              "以下内容围绕方案一机组参数展开。",
+              "表12-2 方案一",
+              "(2)方案二机组参数",
+              "以下内容围绕方案二机组参数展开。",
+              "表12-3 方案二",
+              "(3)方案三机组参数"
+            ]
+          },
+          {
+            "page_number": 38,
+            "line_count": 33,
+            "text_length": 909,
+            "lines": [
+              "34",
+              "6.4 运行效益分析",
+              "针对本建筑的实际状况，机房设备只需计算夏季运行情况。",
+              "只需对夏季三种方案的机房设备运行情况进行详尽的耗电费用计算分析。",
+              "依据文献，得到潮州的电费标准为0.75 元/kWh，本设计预计每天设备运行时间为",
+              "7：00-18：00，总共11 个小时供冷天数为180 天。",
+              "运行费用按满负荷工况估算，实际部分负荷下能效更高，运行费用可能略低[1-2,7-",
+              "10,15-16]。",
+              "水冷机组因COP 高达6.05，年电费最低。",
+              "6.5 综合经济性对比"
+            ]
+          },
+          {
+            "page_number": 39,
+            "line_count": 33,
+            "text_length": 878,
+            "lines": [
+              "35",
+              "水冷冷水机组在制冷过程中无直接排放制冷剂，减少了对大气臭氧层的破坏[1-2,7-",
+              "10,15-16]。",
+              "风冷冷热水系统利用空气进行热交换，无需额外的水资源，符合可持续发展的理念",
+              "[2,7-10,15-16]。",
+              "上海达顺办公楼冷热源系统方案采用水冷冷水机组加风冷冷热水具有较高的能源效",
+              "益、运营成本降低、可持续发展、系统稳定性和可靠性、适应性和扩展性等经济性优",
+              "点[2,7-9,15-16]。",
+              "该方案能够为办公楼提供高效、可靠的供冷供热服务，并在长期运营中带来可观的",
+              "经济收益[1-2,7-10,15-16]。"
+            ]
+          },
+          {
+            "page_number": 40,
+            "line_count": 34,
+            "text_length": 967,
+            "lines": [
+              "36",
+              "依据文献[10]查得，其管段不平衡率一般应低于15%，下面以管段1 为例进行水力计",
+              "算。",
+              "(1)按照前文2003 营业大厅的设备选型，计算的风量为12523m3/h，采用假定流速法，",
+              "设定风管1 内新风流速为6m/s，可以计算出风管断面规格：",
+              "F=L3600V=125233600×6=0.58m2",
+              "初步选取尺寸为1000mm×500mm 的矩形送风管管，则管内风速为：",
+              "v1=125233600×1×0.5=6.96m/s",
+              "计算结果v1=6.96m/s 符合文献[2]要求的风管主管的风速设计要求，即符合规范规",
+              "定。"
+            ]
+          },
+          {
+            "page_number": 41,
+            "line_count": 34,
+            "text_length": 887,
+            "lines": [
+              "37",
+              "7.3 送风管道的校核计算",
+              "根据前文的选择，现以管段1 为例，对新风系统管道的管径进行校核，以使其平衡",
+              "率满足规范要求[2-3,6,17-18]。",
+              "将管段1 规格调整为1250mm×500mm 后，可计算管内实际风速：",
+              "v1=125233600×1.25×0.5=5.57m/s",
+              "由此可见，该风速符合规范要求。",
+              "此时矩形风管的当量直径为：",
+              "DV=2aba+b=2×1.25×0.51.25+0.5=714m",
+              "依据文献[10]查得，当v1=5.57m/s，Dv=714mm 时Rm=0.44Pa/m；"
+            ]
+          },
+          {
+            "page_number": 42,
+            "line_count": 34,
+            "text_length": 1005,
+            "lines": [
+              "38",
+              "风机盘管产生的冷凝水经冷凝水管道分别排至各层卫生间。",
+              "由于建筑左右跨度较大，左右区域房间被划分为独立分区，分别由两套立管负责供",
+              "回水。",
+              "管道设计遵循压力损失最小化与水流均匀分布原则[2]，主回路管道直径为50-100 毫",
+              "米，分支回路为20-50 毫米，并做保温处理以减少热量损失。",
+              "结合建筑功能需求与运行特点，本空调水系统采用一次泵变流量两管制系统，夏季",
+              "供冷水，通过改变水泵运行频率适配不同负荷下的流量需求，相较于定流量系统可降",
+              "低水泵运行能耗，兼顾运行效率与调节灵活性[2,7-10,15-16]",
+              "总体而言，水管设计需依据潮州智联大厦各楼层暖通系统方案及需水量进行针对性"
+            ]
+          },
+          {
+            "page_number": 43,
+            "line_count": 33,
+            "text_length": 865,
+            "lines": [
+              "39",
+              "参考标准管道尺寸，选取最接近且适用的公称直径，最终确定采用32mm 直径的管",
+              "道。",
+              "(2)计算水管摩擦损失",
+              "依据文献[10]可得，水管摩擦损失按照公式（7-3）计算：",
+              "Δpm=Rl (7-3)",
+              "依据文献[10]查得，当v1=0.61m/s，DV=32mm 时，比摩阻Rm=134.37Pa/m。",
+              "得管道段FG2 的沿程阻力为Pm=303Pa。",
+              "(3)计算水管局部损失",
+              "依据文献[10]可得，管段局部损失按照公式（7-4）计算："
+            ]
+          },
+          {
+            "page_number": 44,
+            "line_count": 35,
+            "text_length": 1058,
+            "lines": [
+              "40",
+              "铜管则具有优越的导热性能和良好的抗腐蚀能力，而且加工与安装都比较方便，不",
+              "过它的市场价格会偏高一些。",
+              "镀锌管的耐腐蚀性和加工便利性也得到不少认可，虽然其导热能力略逊于铜管，但",
+              "对于小型风机盘管系统来说，这个导热水平已经能够满足基本需求了[2,7-9,15-16]。",
+              "综合比较了实际使用需求和成本效益之后，我们最终选择了镀锌钢管作为本次工程",
+              "的材料。",
+              "在系统布局方面，风机盘管加新风系统的设计涉及几个关键部件，主要包括风机盘",
+              "管、送风口、回风口、新风送风口以及排风口[2-3,6,17-18]。",
+              "为了保证冷凝水能够顺畅排放，冷凝水管的布置需要与上述部件做到相互协调。"
+            ]
+          },
+          {
+            "page_number": 45,
+            "line_count": 35,
+            "text_length": 943,
+            "lines": [
+              "41",
+              "风机盘管加新风系统的空调房间1002、1004、1006、1009、1011、1012 选用DN20",
+              "规格的冷凝水管[2-3,6,17-18]。",
+              "其他建筑楼层的设计流程与此相同。",
+              "针对上海达顺办公楼各层洗手间的通风规划[12]，每层洗手间都配备了专用的通风",
+              "井。",
+              "这些通风井用于洗手间的排气，目的是维持洗手间内部的负压环境。",
+              "这样的设计可以有效地避免洗手间的异味扩散到建筑的其他部分，从而确保整个建",
+              "筑的室内空气维持良好的品质[1-3,7-9,17]。",
+              "7.10 洗手间排风量计算"
+            ]
+          },
+          {
+            "page_number": 46,
+            "line_count": 35,
+            "text_length": 1084,
+            "lines": [
+              "42",
+              "本空调冷源系统主要由风冷式冷水机组、冷冻水循环泵、定压补水装置、膨胀水箱",
+              "以及各楼层的风机盘管或组合式空调箱等末端设备组成[2-3,7-9,16]。",
+              "在系统运行过程中，风冷式冷水机组作为核心制冷设备，通过压缩机做功，利用风",
+              "机强制空气流过冷凝器带走热量，从而制取低温冷冻水（出水温度为7℃）。",
+              "低温冷冻水经冷冻水泵输送至两期建筑各楼层的空调末端设备，在末端设备中与室",
+              "内空气进行热交换，吸收室内热量以达到降温除湿的目的[1-3,7-9,17]。",
+              "吸热后的回水（回水温度为12℃）再流回冷水机组重新被冷却，如此循环往复，",
+              "实现全楼的夏季供冷。",
+              "该方案不仅系统结构简单、维护方便，且符合国家节能减排与绿色建筑的政策要"
+            ]
+          },
+          {
+            "page_number": 47,
+            "line_count": 33,
+            "text_length": 893,
+            "lines": [
+              "43",
+              "续将分别对水泵的设计流量和扬程完成计算，以此确定最终的水泵型号参数[2,7-10,15-",
+              "16]。",
+              "7.14 水泵流量计算",
+              "依据文献[2]，水泵的流量选择具有安全富裕量10-20%，本次设计取10%；",
+              "水泵流量G（m3/h）按照下式（9-1）计算：",
+              "G=1.1QΔt c ρ (9-1)",
+              "⋅⋅",
+              "本次设计的机组供回水温度取7℃/12℃,依据文献[13]查得，此时水的密度",
+              "ρ=999.7kg/m3，水的比热容c=4200J/kg℃,二期建筑总冷负荷504.82kW。"
+            ]
+          },
+          {
+            "page_number": 48,
+            "line_count": 33,
+            "text_length": 961,
+            "lines": [
+              "44",
+              "7.17 膨胀水箱的设计",
+              "依据文献[10]第26 页关于膨胀水箱的相关阐述，膨胀水箱的主要作用如下：①容纳",
+              "膨胀水，因水温差异易致使管道内液体体积产生变化。",
+              "②定压，维持水系统压力的稳定。",
+              "本次设计的为机械循环系统，膨胀水箱应置于循环水泵吸入口之前，其连接点亦称",
+              "作定压点，以二期建筑为例。",
+              "膨胀水箱的有效容积可依据文献[10]第27 页的式2 - 4 - 1 计算得出，如下：",
+              "（9 - 5）",
+              "α 取值0.0006L/℃，此为水的膨胀体积系数；"
+            ]
+          },
+          {
+            "page_number": 49,
+            "line_count": 9,
+            "text_length": 314,
+            "lines": [
+              "45",
+              "为了进一步提升设计的科学性与精准度，我们利用Fluent 软件对关键区域的气流组",
+              "织进行了模拟优化，通过对送风口位置、形式及送风参数的调整，有效避免了气流死",
+              "角和温度分层现象，确保了室内室内热舒适与空气质量[1-3,7-9,17]。",
+              "结合潮州地区高湿热的气候条件，对风管与水管系统进行了合理的绝热和防潮设",
+              "计，选用了性能优良的橡塑保温材料，有效降低了系统运行过程中的冷量损失与能",
+              "耗，然而，回顾整个设计过程，仍存在一定的局限与不足之处[1-3,7-9,17]。",
+              "例如部分系数的选取及气流组织设计可能不够合理，设备校核精度有待提升，可能",
+              "导致负荷偏大、设计初期投资较高等问题，这些均需进一步优化完善[2-3,7-9,16]。"
+            ]
+          },
+          {
+            "page_number": 50,
+            "line_count": 7,
+            "text_length": 175,
+            "lines": [
+              "46",
+              "谢  辞",
+              "在本次毕业设计和论文撰写过程中，张学静老师在课题理解、工程方案确定、计算",
+              "过程梳理、图表表达和论文格式规范等方面给予了耐心指导。同时感谢建筑与交通工",
+              "程学院相关课程教师在暖通空调系统设计、建筑设备运行和工程表达方面打下的专业",
+              "基础。感谢同学在资料核对、计算复查和文档整理过程中的帮助。本人将在后续学习",
+              "和工作中继续保持严谨的工程态度。"
+            ]
+          },
+          {
+            "page_number": 51,
+            "line_count": 25,
+            "text_length": 1153,
+            "lines": [
+              "47",
+              "参考文献",
+              "[1] GB 50243-2016, 通风与空调工程施工质量验收规范[S].",
+              "[2] 汪淑雅. 建筑暖通设计中的噪声与振动控制[J]. 设备管理与维修, 2025(24): 165-167.",
+              "[3] 张曌. 暖通系统中风量调节装置的气流组织与优化设计[J]. 安装, 2026(02): 87-89.",
+              "[4] GB/T 18883-2022, 室内空气质量标准[S].",
+              "[5] ANSI/ASHRAE/IES Standard 90.1-2022, Energy Standard for Sites and Buildings Except Low-Rise",
+              "Residential Buildings[S]. Atlanta: ASHRAE, 2022.",
+              "[6] GB 55037-2022, 建筑防火通用规范[S].",
+              "[7] 黎藤诚, 罗仁杰, 汪彬. 大空间建筑空调气流组织及数值模拟分析[J]. 城市建设理论研究(电子版),"
+            ]
+          }
+        ],
+        "render_backend": "libreoffice",
+        "timed_out_stage": "",
+        "phase_timings": {
+          "soffice_convert_sec": 8.752,
+          "render_validation_sec": 10.479
+        },
+        "pdf_export_succeeded": true,
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "export_stdout": "convert F:\\ļ\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\Ҫÿյ˵һ\\Ҫÿյ˵һ_罨2024Űո.docx as a Writer document -> E:\\Codex\\Generated\\Temp\\render_validate_vhrozlea\\Ҫÿյ˵һ_罨2024Űո.pdf using filter : writer_pdf_Export\n",
+        "export_stderr": "Could not find platform independent libraries <prefix>\n",
+        "output_pdf_path": "E:\\Codex\\Generated\\Temp\\render_validate_vhrozlea\\（重要）潮州智联大厦空调工程设计说明书第一版_桂电建环2024排版终稿.pdf",
+        "full_render_regression_confirmed": false
+      }
+    },
+    {
+      "name": "header_image_present",
+      "status": "PASS",
+      "details": "页眉图片校验通过。",
+      "payload": {
+        "header_drawing_count": 1,
+        "required": true
+      }
+    },
+    {
+      "name": "appendix_new_page",
+      "status": "PASS",
+      "details": "未提供附录标题，跳过附录另起页校验。",
+      "payload": {
+        "available": false
+      }
+    },
+    {
+      "name": "revision_verification_nonempty",
+      "status": "PASS",
+      "details": "验收检查项已实际执行。",
+      "payload": {
+        "check_count": 46
+      }
+    }
+  ],
+  "parsed_summary": {
+    "paragraph_count": 1044,
+    "nonempty_paragraph_count": 1023,
+    "heading_count": 127,
+    "table_count": 2,
+    "page_count": 50,
+    "page_break_count": 4,
+    "section_count": 3,
+    "toc_field_count": 0,
+    "static_toc_mode": true,
+    "static_toc_entry_count": 1,
+    "page_number_field_count": 1,
+    "page_number_start_values": [
+      1,
+      1
+    ],
+    "has_reference_page_break_before_title": true
+  }
+}

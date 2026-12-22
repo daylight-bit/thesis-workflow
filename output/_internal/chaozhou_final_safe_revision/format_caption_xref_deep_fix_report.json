@@ -1,0 +1,250 @@
+{
+  "source": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_自然语气降重检查版.docx",
+  "output": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\chaozhou_final_safe_revision\\潮州智联大厦空调工程设计_格式题注交叉引用修正版.docx",
+  "method": "OOXML scoped formatting; no full python-docx save",
+  "toc_strategy": "static TOC fallback rebuilt from final headings; headings have outline levels for Word update",
+  "margin_sections_touched": 15,
+  "format_counts": {
+    "headings": 72,
+    "body_paragraphs": 292,
+    "caption_paragraphs": 59,
+    "table_cell_paragraphs": 2215,
+    "citation_paragraphs_fixed": 121,
+    "reference_paragraphs": 18,
+    "special_titles": 5
+  },
+  "toc_entries": 72,
+  "captions": {
+    "total": 59,
+    "figure": 20,
+    "table": 39,
+    "position_risks": [
+      {
+        "type": "figure",
+        "text": "图2-1 一期建筑2001电化教研室结构图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图2-2 一期建筑2001电化教研室逐时冷负荷数据图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图4-2 一期2001电化教研室风机盘管+新风系统夏季空气过程将房间空气状态的参数列于表4-3中：",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图4-1 一期建筑1001营业大厅一次回风夏季处理焓湿图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图5-3 侧送下回网格划分",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图5-4 散流器上送下回网格划分",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图5-5 测送下回温度云图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图5-6 散流器上送上回温度云图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图5-7 测送下回速度云图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图5-8 测送下回速度矢量图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图5-9 测送下回入口迹线图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图5-10 散流器上送上回速度云图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图5-11 散流器上送上回速度矢量图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图5-12 散流器上送上回迹线图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图6-1 2003营业大厅送风管的设计图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图7-1 二期一层空调水系统图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图8-1 二期四厨房的位置图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图9-1 管网与冷冻水泵工作特性曲线图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图13-1 风冷冷水机组控制原理图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      },
+      {
+        "type": "figure",
+        "text": "图13-2 冷冻水泵一用一备控制原理图",
+        "risk": "图题前方未紧邻图片或对象，需人工确认"
+      }
+    ],
+    "position_risk_count": 20
+  },
+  "citation_report": {
+    "cited_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      22,
+      30
+    ],
+    "reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "missing_references_for_cites": [
+      22,
+      30
+    ],
+    "uncited_references": [],
+    "citation_not_superscript_after_fix": [
+      {
+        "paragraph_index": 150,
+        "text": "本课题研究对象为广东省潮州市智联大厦。该建筑分为两期：一期为地上四层，主要设置营业大厅、业务洽谈室、接待室、总经理室、秘书室、电化教研室和会议室；二期为地上五层，首层包括会客室、办公室、董事长办公室、休息室、餐厅食堂、厨房及辅助用房，二至四"
+      },
+      {
+        "paragraph_index": 264,
+        "text": "根据文献[7]，因为外墙的衰减系数β为0.68，所以可得，建筑外墙、架空楼板或屋面传热形成计算时刻冷负荷Qτ（W）按照公式（2-1）计算："
+      },
+      {
+        "paragraph_index": 406,
+        "text": "qf——电器设备功率密度，W/m2，根据文献[5]取；"
+      },
+      {
+        "paragraph_index": 455,
+        "text": "该房间在南端有4个相同外窗，面积均为2.25，总面积9，为根据文献[7],经过外窗温差传热所形成的冷负荷可按照公式（2-2）计算："
+      },
+      {
+        "paragraph_index": 642,
+        "text": "式中,φ——群集系数，根据文献[7]表20.7-2查得群集系数；"
+      },
+      {
+        "paragraph_index": 643,
+        "text": "——一名成年男子的显热散热量，根据文献[7]表20.7-3得。"
+      },
+      {
+        "paragraph_index": 644,
+        "text": "n——空调区域内总人数，根据文献[6]得，电化教研室人员密度为，故人；"
+      },
+      {
+        "paragraph_index": 780,
+        "text": "根据文献[6]，结合电化教研室的建筑类型，2001电化教研室取人均新风量为，该房间人数为17人，则。"
+      },
+      {
+        "paragraph_index": 783,
+        "text": "由于设计时一期建筑二层的2001电化教研室无局部排风系统，所以Lp1=0，根据文献[6]，由于，此时换气次数为0.7次/h，根据公式（2-10）计算："
+      },
+      {
+        "paragraph_index": 1789,
+        "text": "根据文献[16]查得，当，时；计算得到管段1得。"
+      },
+      {
+        "paragraph_index": 2945,
+        "text": "本次设计的机组供回水温度取7℃/12℃,根据文献[22]查得，此时水的密度，水的比热容,二期建筑总冷负荷504.82kW。将数据带入公式（9-1）计算得出："
+      },
+      {
+        "paragraph_index": 2952,
+        "text": "根据前文数据，选择设备主机压降为，B座水系统最不利环路阻力为，根据文献[16]，计算保留1.2倍的安全富裕量，可以得到冷冻水系统总阻力，水的密度，将数据带到公式（9-2）得："
+      },
+      {
+        "paragraph_index": 3041,
+        "text": "空调设备、风管和冷热水管设置保温层，主要是为了减少输送过程中的冷热量损失，并防止低温表面结露。潮州地区湿度较高，如果冷冻水管和低温风管保温不连续，容易产生冷量损失和凝露问题。因此，保温层厚度、材料吸水率和接缝密封性都需要重点考虑[3,5,7"
+      }
+    ],
+    "citation_not_superscript_count_after_fix": 13
+  },
+  "package_before": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0,
+    "document_xml_entries": 1
+  },
+  "package_after": {
+    "media": 77,
+    "embeddings": 55,
+    "objects": 54,
+    "drawings": 23,
+    "tables_xml": 43,
+    "omml": 170,
+    "error_refs": 0,
+    "document_xml_entries": 1
+  },
+  "package_counts_preserved": true
+}

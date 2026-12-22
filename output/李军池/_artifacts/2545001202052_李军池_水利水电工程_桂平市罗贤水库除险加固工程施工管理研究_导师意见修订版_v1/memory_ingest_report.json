@@ -1,0 +1,56 @@
+{
+  "task_id": "20260912_115121_revision_桂平市罗贤水库除险加固工程施工管理研究",
+  "memory_bucket": "国家开放大学__水利水电工程__thesis",
+  "memory_hits": [
+    "rule_e3f8b3e66bbe",
+    "rule_0ba50366f28a"
+  ],
+  "observed_count": 9,
+  "observed_rule_ids": [
+    "rule_8a917645d70a",
+    "rule_b523ed6ece23",
+    "rule_e92d2d0b6fa2",
+    "rule_44c19ba0605c",
+    "rule_1b5672f976ad",
+    "rule_1ef11769cead",
+    "rule_6f6c4f323944",
+    "rule_2d549448a72a",
+    "rule_c60add3e271f"
+  ],
+  "verification_gate_summary": {
+    "passed": false,
+    "overall_result": "FAIL",
+    "check_count": 48,
+    "failed_checks": [
+      "reference_recency_compliant",
+      "style_lint_passed"
+    ],
+    "render_validation_required": true,
+    "render_validation_passed": true,
+    "style_lint_passed": false,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "final_candidate_integrity": {
+      "passed": true,
+      "issues": [],
+      "artifact_complete": true,
+      "missing_artifacts": [],
+      "final_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究_导师意见修订版_v1.docx",
+      "final_docx_exists": true,
+      "final_docx_suffix_ok": true,
+      "final_docx_size_bytes": 32234,
+      "final_docx_size_ok": true,
+      "final_docx_parseable": true,
+      "parse_summary": {
+        "paragraph_count": 148,
+        "nonempty_paragraph_count": 145,
+        "heading_count": 33,
+        "table_count": 1,
+        "section_count": 3
+      },
+      "path_mismatches": []
+    },
+    "full_render_regression_confirmed": false
+  },
+  "updated_at": "2026-09-12T11:52:19"
+}

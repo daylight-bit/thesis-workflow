@@ -1,0 +1,87 @@
+{
+  "schema_version": 2,
+  "student_name": "黄云",
+  "student_id": "2545001200672",
+  "major": "护理学",
+  "thesis_title": "骨科护士中医护理技术培训现状调查与对策——以某医院为例",
+  "local_stage": "正文已生成",
+  "local_status": "公开资料分析稿已完成，方法调整待导师确认",
+  "last_local_update_at": "2026-09-07T03:52:36+08:00",
+  "submission_path": "",
+  "blocking_reasons": [
+    "原开题为匿名机构现状调查，当前按用户授权调整为公开资料分析，尚需导师认可研究方法及相关章节调整。",
+    "目录页码以 WPS 排版核对；LibreOffice 可完整渲染，但分页及页眉横线存在兼容差异。"
+  ],
+  "platform_status": "驳回",
+  "last_platform_refresh_at": "2026-09-02T22:51:00+08:00",
+  "platform_feedback": [
+    {
+      "id": "schedule_2545001200672_20260821",
+      "instruction": "进度安排与学校安排不符，按导师给出的四阶段时间节点修改。题目、框架、研究方法和内容质量均合格，本轮不作其他改动。",
+      "category": "format",
+      "target": "论文工作进度安排",
+      "expected_evidence": [
+        "8月上旬—8月21日",
+        "8月下旬—9月22日",
+        "9月下旬—10月24日",
+        "10月下旬—12月6日"
+      ],
+      "required_document_checks": [
+        "proposal_locked_school_schedule"
+      ],
+      "source_feedback_ids": [
+        "platform_2545001200672_20260821_20260821_204413"
+      ],
+      "prevention": {
+        "type": "required_schedule_terms",
+        "values": [
+          "8月上旬—8月21日",
+          "8月下旬—9月22日",
+          "9月下旬—10月24日",
+          "10月下旬—12月6日"
+        ]
+      },
+      "source": "平台审批日志截图",
+      "captured_at": "2026-08-21 20:44:13",
+      "status": "resolved",
+      "revision_evidence": {
+        "id": "schedule_2545001200672_20260821",
+        "instruction": "进度安排与学校安排不符，按导师给出的四阶段时间节点修改。题目、框架、研究方法和内容质量均合格，本轮不作其他改动。",
+        "category": "format",
+        "target": "论文工作进度安排",
+        "expected_evidence": [
+          "8月上旬—8月21日",
+          "8月下旬—9月22日",
+          "9月下旬—10月24日",
+          "10月下旬—12月6日"
+        ],
+        "required_document_checks": [
+          "proposal_locked_school_schedule"
+        ],
+        "source_feedback_ids": [
+          "platform_2545001200672_20260821_20260821_204413"
+        ],
+        "missing_evidence": [],
+        "citation_evidence_missing": [],
+        "failed_document_checks": [],
+        "status": "resolved",
+        "prevention": {
+          "type": "required_schedule_terms",
+          "values": [
+            "8月上旬—8月21日",
+            "8月下旬—9月22日",
+            "9月下旬—10月24日",
+            "10月下旬—12月6日"
+          ]
+        },
+        "forbidden_evidence_present": []
+      }
+    }
+  ],
+  "platform_feedback_source": "平台审批日志截图",
+  "rejection_count": 5,
+  "revision_round": 5,
+  "proposal_approval_status": "待重新提交",
+  "thesis_release_status": "终稿未放行",
+  "created_at": "2026-08-17T01:07:11+08:00"
+}

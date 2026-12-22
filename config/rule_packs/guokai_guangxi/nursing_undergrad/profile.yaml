@@ -1,0 +1,74 @@
+name: guokai_guangxi_nursing_undergrad
+display_name: 国家开放大学广西分部护理学本科论文
+school_name: 国家开放大学
+school_scope_key: guokai_guangxi
+school_scope_name: 国家开放大学广西分部
+school_scope_aliases:
+  - 国家开放大学广西学院
+  - 国家开放大学（广西）
+major_scope_key: nursing
+major_scope_name: 护理学
+major_scope_aliases:
+  - 护理
+  - 护理专业
+discipline_category: 医学类
+degree_level: 本科
+document_type: thesis
+strict_scope_match: true
+
+# 本规则包仅使用本次提供的附件3、附件4作为开题与写作规范真值。
+proposal_template_docx: assets/official/附件3：广西开放大学毕业论文开题报告.docx
+writing_spec_docx: assets/official/附件4：国家开放大学非学位毕业论文（设计）写作规范.docx
+# 论文封面/装订结构继续使用国开官方同构模板，而不是套用行政管理正文样稿。
+thesis_template_docx: guokaida_template.docx
+thesis_template_name: guokaida_template.docx
+official_baseline_docx: ../administration_undergrad/assets/official/（非学位）国家开放大学本科毕业论文排版装订样式.docx
+thesis_render_mode: builder
+
+toc_delivery_mode: static_sync
+toc_depth_policy: 3
+toc_title: 目录
+toc_title_spaced: true
+toc_update_hint_enabled: false
+toc_page_break_after: true
+toc_entry_line_spacing_mode: multiple
+abstract_title: 摘要
+abstract_title_spaced: true
+keywords_label: 关键词：
+references_title: 参考文献
+references_new_page: true
+
+page_margin_top_cm: 2.6
+page_margin_bottom_cm: 2.6
+page_margin_left_cm: 3.0
+page_margin_right_cm: 3.0
+page_header_distance_cm: 1.8
+page_footer_distance_cm: 1.8
+body_first_line_indent_cm: 0.74
+body_line_spacing: 1.5
+body_line_spacing_mode: multiple
+body_space_before_pt: 0.0
+body_space_after_pt: 0.0
+heading1_font_size_pt: 18.0
+heading1_space_before_pt: 24.0
+heading1_space_after_pt: 24.0
+heading2_font_size_pt: 15.0
+heading2_space_before_pt: 18.0
+heading2_space_after_pt: 18.0
+heading3_font_size_pt: 12.0
+heading3_space_before_pt: 12.0
+heading3_space_after_pt: 12.0
+heading3_line_spacing: 1.0
+heading4_font_size_pt: 12.0
+heading4_font_east_asia: 楷体
+
+thesis_required_sections:
+  - 绪论
+  - 结论
+proposal_required_sections:
+  - 论文选题目的和意义
+  - 研究内容
+  - 基本思路
+  - 研究方法
+  - 论文工作进度安排
+  - 论文框架

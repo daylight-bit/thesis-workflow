@@ -1,0 +1,46 @@
+{
+  "task_id": "20260904_005458_thesis_桂平市罗贤水库除险加固工程施工管理研究",
+  "memory_bucket": "guokai_guangxi__water_resources_engineering__thesis",
+  "memory_hits": [
+    "rule_76a4f6ff0e3f"
+  ],
+  "observed_count": 1,
+  "observed_rule_ids": [
+    "rule_f8f3a6297697"
+  ],
+  "verification_gate_summary": {
+    "passed": false,
+    "overall_result": "FAIL",
+    "check_count": 48,
+    "failed_checks": [
+      "blank_numbered_page_absent"
+    ],
+    "render_validation_required": true,
+    "render_validation_passed": false,
+    "style_lint_passed": true,
+    "artifact_complete": true,
+    "missing_artifacts": [],
+    "final_candidate_integrity": {
+      "passed": true,
+      "issues": [],
+      "artifact_complete": true,
+      "missing_artifacts": [],
+      "final_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\李军池\\2545001202052_李军池_水利水电工程_桂平市罗贤水库除险加固工程施工管理研究（论文）第六章重写版.docx",
+      "final_docx_exists": true,
+      "final_docx_suffix_ok": true,
+      "final_docx_size_bytes": 30149,
+      "final_docx_size_ok": true,
+      "final_docx_parseable": true,
+      "parse_summary": {
+        "paragraph_count": 130,
+        "nonempty_paragraph_count": 127,
+        "heading_count": 33,
+        "table_count": 1,
+        "section_count": 3
+      },
+      "path_mismatches": []
+    },
+    "full_render_regression_confirmed": false
+  },
+  "updated_at": "2026-09-04T00:54:58"
+}

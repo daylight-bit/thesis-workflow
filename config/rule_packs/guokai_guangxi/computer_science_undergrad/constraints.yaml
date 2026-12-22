@@ -1,0 +1,75 @@
+enforce_required_sections: true
+required_sections:
+  - 绪论
+  - 结论
+min_reference_count: 12
+min_chapter_count: 6
+min_abstract_length: 300
+max_title_characters: 25
+min_keyword_count: 3
+max_keyword_count: 5
+min_body_characters: 8000
+max_body_characters: 9000
+min_source_evidence: 12
+forbid_reference_urls: true
+fallback_body_title: 正文
+visual_content_policy:
+  enabled: true
+  decision_required: true
+  require_source_refs: true
+  require_visible_source: true
+  require_prior_body_reference: true
+
+toc_policy:
+  required_depth: 3
+  require_final_pagination_convergence: true
+  require_visible_title_level_page_match: true
+
+# “系统设计与实现”必须有真实项目支撑。源代码、运行截图和测试记录只在
+# 当前使用者本地核验，永远不得写入外发治理包或其他学生的材料目录。
+computer_science_project_policy:
+  require_real_project_evidence: true
+  min_source_files: 2
+  min_runtime_screenshots: 3
+  min_core_modules: 3
+  min_test_cases: 3
+  require_system_function_diagram: true
+  require_er_diagram_when_database_applicable: true
+  min_database_design_tables: 1
+  database_heading_aliases:
+    - 数据库设计
+    - 数据模型设计
+    - 数据设计
+  required_section_groups:
+    绪论:
+      - 绪论
+      - 前言
+    需求分析:
+      - 系统需求分析
+      - 需求分析
+    关键技术:
+      - 关键技术
+      - 技术介绍
+      - 开发技术
+      - 相关技术
+    总体设计:
+      - 系统总体设计
+      - 总体设计
+      - 系统设计
+    核心功能实现:
+      - 核心功能实现
+      - 功能实现
+      - 系统实现
+    系统测试:
+      - 系统测试
+      - 测试运行
+      - 功能测试
+    结论:
+      - 结论
+      - 总结
+
+reference_diversity_policy:
+  min_distinct_issuers: 6
+  max_same_issuer_references: 3
+  max_same_publication_year_references: 5
+  min_academic_reference_count: 5

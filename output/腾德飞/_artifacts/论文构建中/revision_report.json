@@ -1,0 +1,1083 @@
+{
+  "available": true,
+  "mode": "final_build",
+  "rewrite_trace": [
+    {
+      "target": "document",
+      "mode": "off",
+      "changed": false
+    }
+  ],
+  "rewrite_mode": "off",
+  "quality_gate": {
+    "quality_profile": "production",
+    "body_character_count": 8392,
+    "production_gate_required": true,
+    "approval": {
+      "approved": true,
+      "approved_title": "乡村振兴背景下高标准农田建后管护协同机制研究——以南宁市隆安县为例",
+      "confirmed_at": "2026-07-20T18:35:00+08:00",
+      "confirmation_note": "用户在当前 Codex 聊天中确认题目，并在要求立即完成时确认按本题标准大纲进入正文构建。",
+      "title_sha256": "4a9ed721b166358cff258662cc008b182607eed0cb833e6af8f6ab8067da714e",
+      "outline_sha256": "94d1dcc7f2120e7ca5f502e8e9e6f357499375764c6fe7ec08bcd063d1f77b49",
+      "outline_headings": [
+        "1:绪论",
+        "2:研究背景与意义",
+        "2:国内外研究现状",
+        "2:研究内容与方法",
+        "2:论文结构安排",
+        "1:高标准农田建后管护的制度基础与协同责任边界",
+        "2:高标准农田建后管护的对象与责任链条",
+        "2:建设验收资产移交与后续维护的衔接要求",
+        "2:县乡镇村集体与经营主体的协同职责",
+        "1:隆安县高标准农田建后管护的运行现状与协同堵点",
+        "2:项目建成后设施移交和台账管理的实际环节",
+        "2:灌排设施田间道路等日常维护的责任落实",
+        "2:管护资金巡查报修和问题处置的运行情况",
+        "2:部门协同与群众参与中的主要堵点",
+        "1:隆安县高标准农田建后管护协同机制的完善路径",
+        "2:建立建设移交与管护责任同步确认机制",
+        "2:完善县级统筹乡镇协调村级落实的联动流程",
+        "2:健全管护资金保障绩效评价与公开监督机制",
+        "2:引导受益农户和经营主体参与设施长效管护",
+        "1:结论"
+      ]
+    },
+    "outline_contract": {
+      "passed": true,
+      "chapter_count": 5,
+      "standard_intro": [
+        "研究背景与意义",
+        "国内外研究现状",
+        "研究内容与方法",
+        "论文结构安排"
+      ],
+      "topic_anchors": [
+        "高标准农田建后管",
+        "高标准农田建",
+        "高标准农",
+        "南宁市隆安县",
+        "南宁市隆",
+        "南宁市"
+      ],
+      "second_level_counts": [
+        4,
+        3,
+        4,
+        4,
+        0
+      ]
+    },
+    "batch_uniqueness": {
+      "passed": true,
+      "compared_record_count": 0,
+      "thresholds": {
+        "title_block": 0.78,
+        "outline_block": 0.72,
+        "evidence_overlap_block": 0.72,
+        "body_paragraph_overlap_block": 0.38
+      },
+      "top_comparisons": [],
+      "blockers": []
+    },
+    "advisor_feedback_prevention": {
+      "passed": true,
+      "applied_rule_ids": [],
+      "failures": []
+    },
+    "truth_scope": {
+      "passed": true,
+      "entity_name": "南宁市隆安县",
+      "entity_type": "高标准农田建后管护治理场景",
+      "location": "广西壮族自治区南宁市隆安县",
+      "timeframe": "2022-2026",
+      "scope_source_url_count": 2,
+      "matched_scope_source_url_count": 2
+    },
+    "source_evidence": {
+      "required": true,
+      "minimum_count": 12,
+      "valid_count": 12,
+      "covered_reference_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "uncovered_reference_numbers": [],
+      "reference_source_urls": {
+        "1": [
+          "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2024nzfgb/d4q/bmwj/t5865065.html"
+        ],
+        "2": [
+          "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2026nzfgb/d2q/bmwj/t6550407.html"
+        ],
+        "3": [
+          "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6671963.html"
+        ],
+        "4": [
+          "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6676569.html"
+        ],
+        "5": [
+          "https://www.nanning.gov.cn/ywzx/xqdt/2026nxqdt/t6518591.html"
+        ],
+        "6": [
+          "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/bzgf/t6357536.html"
+        ],
+        "7": [
+          "https://www.nanning.gov.cn/ywzx/tpxw/t5187905.html"
+        ],
+        "8": [
+          "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/zxcx_52584/t6672230.html"
+        ],
+        "9": [
+          "https://www.nanning.gov.cn/zwgk/fdzdgknr/zcwj/flfg/t5814367.html"
+        ],
+        "10": [
+          "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6670188.html"
+        ],
+        "11": [
+          "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6651018.html"
+        ],
+        "12": [
+          "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6670189.html"
+        ]
+      },
+      "records": [
+        {
+          "title": "南宁市农业农村局关于印发《南宁市高标准农田工程设施管护办法（试行）》的通知",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2024nzfgb/d4q/bmwj/t5865065.html",
+          "claim": "南宁市隆安县高标准农田建后管护可依据县负总责、乡镇监管、村为主体的机制落实。",
+          "body_anchor": "南宁市已提出“县负总责、乡镇监管、村为主体”的建后管护机制，并明确“谁受益、谁管护，谁使用、谁管护”的原则。[1]",
+          "source_quote": "建立健全“县负总责、乡镇监管、村为主体”的建后管护机制，按照“谁受益、谁管护，谁使用、谁管护”",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            1
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "乡镇监管",
+            "县负总责",
+            "村为主体"
+          ]
+        },
+        {
+          "title": "南宁市农业农村局关于印发《南宁市高标准农田建设质量管理实施办法》的通知",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2026nzfgb/d2q/bmwj/t6550407.html",
+          "claim": "南宁市高标准农田建设实行项目法人、招标投标、合同管理和工程监理制度。",
+          "body_anchor": "南宁市高标准农田建设质量管理实施办法规定，项目实行项目法人责任制、招标投标制、合同管理制和工程监理制。[2]",
+          "source_quote": "高标准农田建设项目实行项目法人责任制、招标投标制、合同管理制、工程监理制。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            2
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "合同管理制",
+            "工程监理制",
+            "招标投标制",
+            "项目法人责任制"
+          ]
+        },
+        {
+          "title": "南宁市农业农村局关于市十五届人大七次会议第YA059号代表建议的答复",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6671963.html",
+          "claim": "截至2025年底南宁市累计建成高标准农田314.51万亩。",
+          "body_anchor": "截至2025年底，全市累计建成高标准农田314.51万亩，约占全市耕地面积的44％。[3]",
+          "source_quote": "截至2025年底，全市累计建成高标准农田314.51万亩，约占全市耕地面积（712.8万亩）的44％",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            3
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "314.51万亩",
+            "截至2025年底"
+          ]
+        },
+        {
+          "title": "南宁市水利局关于市十五届人大七次会议第DH232号代表建议的答复",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6676569.html",
+          "claim": "邕北灌区工程范围涉及南宁市隆安县。",
+          "body_anchor": "南宁市隆安县又处在邕北灌区工程涉及范围内，灌排条件改善的长期效益需要与田间末端设施的日常管护相协调。[4]",
+          "source_quote": "工程范围涉及南宁市武鸣区、西乡塘区、隆安县、马山县及河池市大化瑶族自治县等5县（区）",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            4
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "工程范围涉及",
+            "隆安县"
+          ]
+        },
+        {
+          "title": "破解管护难题 提升耕地产能：我市首笔高标准农田工程质量潜在缺陷保险落地马山",
+          "url": "https://www.nanning.gov.cn/ywzx/xqdt/2026nxqdt/t6518591.html",
+          "claim": "高标准农田建后普遍存在管护责任主体不清晰、资金申请困难和专业力量薄弱等问题。",
+          "body_anchor": "公开报道总结的管护责任主体不清晰、资金申请困难、专业力量薄弱，以及道路损毁、沟渠淤堵等现象，具有普遍警示意义。[5]",
+          "source_quote": "目前高标准农田建成后普遍存在管护责任主体不清晰、管护资金申请困难、管护专业力量薄弱等问题，导致出现田间道路损毁，灌溉水渠杂草生长、淤泥垃圾堆积造成堵塞等情况。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            5
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "管护专业力量薄弱",
+            "管护责任主体不清晰",
+            "管护资金申请困难"
+          ]
+        },
+        {
+          "title": "中共中央、国务院印发《乡村全面振兴规划（2024—2027年）》",
+          "url": "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/bzgf/t6357536.html",
+          "claim": "乡村全面振兴以确保国家粮食安全和防止规模性返贫致贫为底线。",
+          "body_anchor": "从政策背景看，乡村全面振兴强调以国家粮食安全和防止规模性返贫致贫为底线，并要求推动乡村建设和乡村治理协同提升。[6]",
+          "source_quote": "以确保国家粮食安全、确保农村人口不发生规模性返贫致贫为底线",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            6
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "确保农村人口不发生规模性返贫致贫",
+            "确保国家粮食安全"
+          ]
+        },
+        {
+          "title": "深耕脚下田 端牢手中碗：南宁市科学有序推进高标准农田建设",
+          "url": "https://www.nanning.gov.cn/ywzx/tpxw/t5187905.html",
+          "claim": "南宁市通过灌溉排水、田间道路和土壤改良等工程提升农田防灾抗灾能力。",
+          "body_anchor": "南宁市公开报道指出，高标准农田建设通过灌溉和排水工程、田间道路工程、土壤改良与培肥工程等提升水土资源利用效率和防灾抗灾能力。[7]",
+          "source_quote": "通过实施灌溉和排水工程、田间道路工程、土壤改良与培肥工程等，提高水土资源利用效率，切实增强农田防灾抗灾能力。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            7
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "土壤改良与培肥工程",
+            "灌溉和排水工程",
+            "田间道路工程"
+          ]
+        },
+        {
+          "title": "广西壮族自治区农业农村厅公布高标准农田投诉举报电话",
+          "url": "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/zxcx_52584/t6672230.html",
+          "claim": "广西公布高标准农田投诉举报渠道以强化质量监管和拓宽问题反映渠道。",
+          "body_anchor": "广西公布高标准农田投诉举报渠道，反映出质量监管需要保留群众反映问题的入口。[8]",
+          "source_quote": "为扎实推进高标准农田建设突出问题整治行动，强化建设质量监管，拓宽问题反映渠道，现将自治区农业农村厅及各设区市高标准农田投诉举报电话公布如下",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            8
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "强化建设质量监管",
+            "拓宽问题反映渠道"
+          ]
+        },
+        {
+          "title": "中华人民共和国粮食安全保障法",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zcwj/flfg/t5814367.html",
+          "claim": "县级以上地方政府承担粮食安全具体责任，相关主管部门应协同配合。",
+          "body_anchor": "国家粮食安全保障法规定，县级以上地方政府承担本行政区域粮食安全的具体责任，相关主管部门应当依职责协同配合。[9]",
+          "source_quote": "县级以上地方人民政府应当承担保障本行政区域粮食安全的具体责任。县级以上人民政府发展改革、自然资源、农业农村、粮食和储备等主管部门依照本法和规定的职责，协同配合",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            9
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "具体责任",
+            "协同配合"
+          ]
+        },
+        {
+          "title": "南宁市农业农村局关于市十五届人大七次会议第DH199号代表建议的答复",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6670188.html",
+          "claim": "南宁市筹措资金支持新建和提升改造高标准农田项目。",
+          "body_anchor": "南宁市农业农村部门公开答复显示，南宁市正在筹措资金支持新建、提升改造高标准农田项目并整治提升农田基础设施和生产条件。[10]",
+          "source_quote": "我市积极筹措资金支持高标准农田建设，2025年以来，我市积极争取中央、自治区高标准农田建设项目资金共1.9亿元，用于支持新建、提升改造高标准农田项目，整治提升农田基础设施及生产条件等。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            10
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "新建、提升改造高标准农田项目",
+            "积极筹措资金支持高标准农田建设"
+          ]
+        },
+        {
+          "title": "南宁市农业农村局关于市十五届人大七次会议第DH046号代表建议的答复",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6651018.html",
+          "claim": "南宁市加强高标准农田建设并完善基础设施以提升灌溉保障能力。",
+          "body_anchor": "南宁市关于糖料蔗生产保护区建设的公开答复提出，加强高标准农田建设并完善基础设施，以提升灌溉保障能力和促进水利设施持续发挥作用。[11]",
+          "source_quote": "加强糖料蔗生产保护区和高标准农田建设，完善基础设施，把糖料蔗生产保护区优先纳入高标准农田建设范围，逐步把糖料蔗生产保护区内符合条件的永久基本农田全部建成高标准农田，不断提高蔗田灌溉保障能力，确保蔗区水利基础设施持久高效发挥作用。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            11
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "加强糖料蔗生产保护区和高标准农田建设",
+            "灌溉保障能力"
+          ]
+        },
+        {
+          "title": "南宁市农业农村局关于市十五届人大七次会议第DH263号代表建议的答复",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6670189.html",
+          "claim": "南宁市将指导各县区推进小块并大块田块整治并提升规模化集约化经营水平。",
+          "body_anchor": "南宁市有关土地整治工作强调推进“小块并大块”田块整治并提升农田规模化、集约化经营水平。[12]",
+          "source_quote": "下一步，我市将继续指导各县（市、区）科学规划、合理布局，扎实推进“小块并大块”田块整治工程，切实提升农田规模化和集约化经营水平。",
+          "accessed_on": "2026-07-20",
+          "reference_numbers": [
+            12
+          ],
+          "claim_support_type": "direct",
+          "claim_support_terms": [
+            "小块并大块",
+            "规模化和集约化经营水平"
+          ]
+        }
+      ]
+    },
+    "numeric_fact_audit": {
+      "passed": true,
+      "numeric_fact_count": 1,
+      "matched_facts": [
+        {
+          "sentence": "截至2025年底，全市累计建成高标准农田314.51万亩，约占全市耕地面积的44％。",
+          "tokens": [
+            "2025年",
+            "314.51万亩",
+            "44％"
+          ],
+          "reference_numbers": [
+            3
+          ]
+        }
+      ],
+      "unsupported_facts": []
+    },
+    "source_url_accessibility": {
+      "checked": true,
+      "checked_count": 12,
+      "results": [
+        {
+          "title": "南宁市农业农村局关于印发《南宁市高标准农田工程设施管护办法（试行）》的通知",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2024nzfgb/d4q/bmwj/t5865065.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "c71053b6221ba71f3c137767986e6dd112761824db342a74c74c898b6e027d08",
+          "error": ""
+        },
+        {
+          "title": "南宁市农业农村局关于印发《南宁市高标准农田建设质量管理实施办法》的通知",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zfgb/2026nzfgb/d2q/bmwj/t6550407.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "4060dd64a3c03a4e31253d8c9253013d8827149256cb50caa3d9b66df346f47c",
+          "error": ""
+        },
+        {
+          "title": "南宁市农业农村局关于市十五届人大七次会议第YA059号代表建议的答复",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6671963.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "116cd837e48a10880de5129dfef4df76ad990442cdd0ec67758a9f0d0773752a",
+          "error": ""
+        },
+        {
+          "title": "南宁市水利局关于市十五届人大七次会议第DH232号代表建议的答复",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6676569.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "6b5ab55af37cdd6b52bf1e83752b5e9feb22d403a587bc2ba6f5aec9cd5e3a01",
+          "error": ""
+        },
+        {
+          "title": "破解管护难题 提升耕地产能：我市首笔高标准农田工程质量潜在缺陷保险落地马山",
+          "url": "https://www.nanning.gov.cn/ywzx/xqdt/2026nxqdt/t6518591.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "b93a20f8b8b2bc91545585edafd09daea131c0d469cd6013c2236f50fe052403",
+          "error": ""
+        },
+        {
+          "title": "中共中央、国务院印发《乡村全面振兴规划（2024—2027年）》",
+          "url": "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/bzgf/t6357536.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "0c6ef4d0400726b76bd1e756397df5f2ae9d17e6bbfe0e8b21dd2b8e5c4c8860",
+          "error": ""
+        },
+        {
+          "title": "深耕脚下田 端牢手中碗：南宁市科学有序推进高标准农田建设",
+          "url": "https://www.nanning.gov.cn/ywzx/tpxw/t5187905.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "631a7dd8a731ef4c788c2fb9ab4c502bef5f925680bedda98c2676e464777f58",
+          "error": ""
+        },
+        {
+          "title": "广西壮族自治区农业农村厅公布高标准农田投诉举报电话",
+          "url": "https://www.nanning.gov.cn/zt/rdzt/ggtztpgjcgqmtjxczx/zxcx_52584/t6672230.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "47c3d2ce216991765af07ba4cb7f005b1cdfb052b0afe2dcff86d74a1a845a72",
+          "error": ""
+        },
+        {
+          "title": "中华人民共和国粮食安全保障法",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/zcwj/flfg/t5814367.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "e024a12605d881b4ed18f0e0a163ed149feadec02f0df7035d05db1616551f8d",
+          "error": ""
+        },
+        {
+          "title": "南宁市农业农村局关于市十五届人大七次会议第DH199号代表建议的答复",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6670188.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "bf295fd194d44a866a1381a66511c9c91821426eaf05143c27e1b955a151f467",
+          "error": ""
+        },
+        {
+          "title": "南宁市农业农村局关于市十五届人大七次会议第DH046号代表建议的答复",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6651018.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "460d603bbbf682d58f1f934a2464a588feb8dfa381dce88e8849437cead74c65",
+          "error": ""
+        },
+        {
+          "title": "南宁市农业农村局关于市十五届人大七次会议第DH263号代表建议的答复",
+          "url": "https://www.nanning.gov.cn/zwgk/fdzdgknr/jytajg/rdjy/t6670189.html",
+          "status_code": 200,
+          "accessible": true,
+          "source_quote_verified": true,
+          "content_sha256": "ce23b5f3336c1cce6d2f194a292fba5e247f5952a200569156cb4cf35f7097dd",
+          "error": ""
+        }
+      ]
+    }
+  },
+  "finalization_report": {
+    "available": true,
+    "toc_sync": {
+      "available": true,
+      "entries": [
+        {
+          "title": "一、绪论",
+          "normalized_title": "绪论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（一）研究背景与意义",
+          "normalized_title": "研究背景与意义",
+          "level": 2,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（二）国内外研究现状",
+          "normalized_title": "国内外研究现状",
+          "level": 2,
+          "page_number": 3,
+          "page_label": "3"
+        },
+        {
+          "title": "（三）研究内容与方法",
+          "normalized_title": "研究内容与方法",
+          "level": 2,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（四）论文结构安排",
+          "normalized_title": "论文结构安排",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "二、高标准农田建后管护的制度基础与协同责任边界",
+          "normalized_title": "高标准农田建后管护的制度基础与协同责任边界",
+          "level": 1,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（一）高标准农田建后管护的对象与责任链条",
+          "normalized_title": "高标准农田建后管护的对象与责任链条",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（二）建设验收、资产移交与后续维护的衔接要求",
+          "normalized_title": "建设验收、资产移交与后续维护的衔接要求",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（三）县、乡镇、村集体与经营主体的协同职责",
+          "normalized_title": "县、乡镇、村集体与经营主体的协同职责",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "三、隆安县高标准农田建后管护的运行现状与协同堵点",
+          "normalized_title": "隆安县高标准农田建后管护的运行现状与协同堵点",
+          "level": 1,
+          "page_number": 9,
+          "page_label": "9"
+        },
+        {
+          "title": "（一）项目建成后设施移交和台账管理的实际环节",
+          "normalized_title": "项目建成后设施移交和台账管理的实际环节",
+          "level": 2,
+          "page_number": 9,
+          "page_label": "9"
+        },
+        {
+          "title": "（二）灌排设施、田间道路等日常维护的责任落实",
+          "normalized_title": "灌排设施、田间道路等日常维护的责任落实",
+          "level": 2,
+          "page_number": 10,
+          "page_label": "10"
+        },
+        {
+          "title": "（三）管护资金、巡查报修和问题处置的运行情况",
+          "normalized_title": "管护资金、巡查报修和问题处置的运行情况",
+          "level": 2,
+          "page_number": 12,
+          "page_label": "12"
+        },
+        {
+          "title": "（四）部门协同与群众参与中的主要堵点",
+          "normalized_title": "部门协同与群众参与中的主要堵点",
+          "level": 2,
+          "page_number": 13,
+          "page_label": "13"
+        },
+        {
+          "title": "四、隆安县高标准农田建后管护协同机制的完善路径",
+          "normalized_title": "隆安县高标准农田建后管护协同机制的完善路径",
+          "level": 1,
+          "page_number": 14,
+          "page_label": "14"
+        },
+        {
+          "title": "（一）建立建设移交与管护责任同步确认机制",
+          "normalized_title": "建立建设移交与管护责任同步确认机制",
+          "level": 2,
+          "page_number": 14,
+          "page_label": "14"
+        },
+        {
+          "title": "（二）完善县级统筹、乡镇协调、村级落实的联动流程",
+          "normalized_title": "完善县级统筹、乡镇协调、村级落实的联动流程",
+          "level": 2,
+          "page_number": 16,
+          "page_label": "16"
+        },
+        {
+          "title": "（三）健全管护资金保障、绩效评价与公开监督机制",
+          "normalized_title": "健全管护资金保障、绩效评价与公开监督机制",
+          "level": 2,
+          "page_number": 17,
+          "page_label": "17"
+        },
+        {
+          "title": "（四）引导受益农户和经营主体参与设施长效管护",
+          "normalized_title": "引导受益农户和经营主体参与设施长效管护",
+          "level": 2,
+          "page_number": 19,
+          "page_label": "19"
+        },
+        {
+          "title": "五、结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 20,
+          "page_label": "20"
+        },
+        {
+          "title": "参考文献",
+          "normalized_title": "参考文献",
+          "level": 1,
+          "page_number": 22,
+          "page_label": "22"
+        }
+      ],
+      "body_start_page_number": 1,
+      "included_front_matter_titles_in_toc": []
+    },
+    "toc_rewrite": {
+      "available": true,
+      "entry_count": 21
+    },
+    "toc_visible_check": {
+      "available": true,
+      "passed": true,
+      "expected_entry_count": 21,
+      "visible_entry_count": 21,
+      "mismatches": [],
+      "expected_entries": [
+        {
+          "title": "一、绪论",
+          "normalized_title": "绪论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（一）研究背景与意义",
+          "normalized_title": "研究背景与意义",
+          "level": 2,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（二）国内外研究现状",
+          "normalized_title": "国内外研究现状",
+          "level": 2,
+          "page_number": 3,
+          "page_label": "3"
+        },
+        {
+          "title": "（三）研究内容与方法",
+          "normalized_title": "研究内容与方法",
+          "level": 2,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（四）论文结构安排",
+          "normalized_title": "论文结构安排",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "二、高标准农田建后管护的制度基础与协同责任边界",
+          "normalized_title": "高标准农田建后管护的制度基础与协同责任边界",
+          "level": 1,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（一）高标准农田建后管护的对象与责任链条",
+          "normalized_title": "高标准农田建后管护的对象与责任链条",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（二）建设验收、资产移交与后续维护的衔接要求",
+          "normalized_title": "建设验收、资产移交与后续维护的衔接要求",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（三）县、乡镇、村集体与经营主体的协同职责",
+          "normalized_title": "县、乡镇、村集体与经营主体的协同职责",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "三、隆安县高标准农田建后管护的运行现状与协同堵点",
+          "normalized_title": "隆安县高标准农田建后管护的运行现状与协同堵点",
+          "level": 1,
+          "page_number": 9,
+          "page_label": "9"
+        },
+        {
+          "title": "（一）项目建成后设施移交和台账管理的实际环节",
+          "normalized_title": "项目建成后设施移交和台账管理的实际环节",
+          "level": 2,
+          "page_number": 9,
+          "page_label": "9"
+        },
+        {
+          "title": "（二）灌排设施、田间道路等日常维护的责任落实",
+          "normalized_title": "灌排设施、田间道路等日常维护的责任落实",
+          "level": 2,
+          "page_number": 10,
+          "page_label": "10"
+        },
+        {
+          "title": "（三）管护资金、巡查报修和问题处置的运行情况",
+          "normalized_title": "管护资金、巡查报修和问题处置的运行情况",
+          "level": 2,
+          "page_number": 12,
+          "page_label": "12"
+        },
+        {
+          "title": "（四）部门协同与群众参与中的主要堵点",
+          "normalized_title": "部门协同与群众参与中的主要堵点",
+          "level": 2,
+          "page_number": 13,
+          "page_label": "13"
+        },
+        {
+          "title": "四、隆安县高标准农田建后管护协同机制的完善路径",
+          "normalized_title": "隆安县高标准农田建后管护协同机制的完善路径",
+          "level": 1,
+          "page_number": 14,
+          "page_label": "14"
+        },
+        {
+          "title": "（一）建立建设移交与管护责任同步确认机制",
+          "normalized_title": "建立建设移交与管护责任同步确认机制",
+          "level": 2,
+          "page_number": 14,
+          "page_label": "14"
+        },
+        {
+          "title": "（二）完善县级统筹、乡镇协调、村级落实的联动流程",
+          "normalized_title": "完善县级统筹、乡镇协调、村级落实的联动流程",
+          "level": 2,
+          "page_number": 16,
+          "page_label": "16"
+        },
+        {
+          "title": "（三）健全管护资金保障、绩效评价与公开监督机制",
+          "normalized_title": "健全管护资金保障、绩效评价与公开监督机制",
+          "level": 2,
+          "page_number": 17,
+          "page_label": "17"
+        },
+        {
+          "title": "（四）引导受益农户和经营主体参与设施长效管护",
+          "normalized_title": "引导受益农户和经营主体参与设施长效管护",
+          "level": 2,
+          "page_number": 19,
+          "page_label": "19"
+        },
+        {
+          "title": "五、结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 20,
+          "page_label": "20"
+        },
+        {
+          "title": "参考文献",
+          "normalized_title": "参考文献",
+          "level": 1,
+          "page_number": 22,
+          "page_label": "22"
+        }
+      ],
+      "visible_entries": [
+        {
+          "title": "一、绪论",
+          "normalized_title": "绪论",
+          "level": 1,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（一）研究背景与意义",
+          "normalized_title": "研究背景与意义",
+          "level": 2,
+          "page_number": 1,
+          "page_label": "1"
+        },
+        {
+          "title": "（二）国内外研究现状",
+          "normalized_title": "国内外研究现状",
+          "level": 2,
+          "page_number": 3,
+          "page_label": "3"
+        },
+        {
+          "title": "（三）研究内容与方法",
+          "normalized_title": "研究内容与方法",
+          "level": 2,
+          "page_number": 4,
+          "page_label": "4"
+        },
+        {
+          "title": "（四）论文结构安排",
+          "normalized_title": "论文结构安排",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "二、高标准农田建后管护的制度基础与协同责任边界",
+          "normalized_title": "高标准农田建后管护的制度基础与协同责任边界",
+          "level": 1,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（一）高标准农田建后管护的对象与责任链条",
+          "normalized_title": "高标准农田建后管护的对象与责任链条",
+          "level": 2,
+          "page_number": 5,
+          "page_label": "5"
+        },
+        {
+          "title": "（二）建设验收、资产移交与后续维护的衔接要求",
+          "normalized_title": "建设验收、资产移交与后续维护的衔接要求",
+          "level": 2,
+          "page_number": 7,
+          "page_label": "7"
+        },
+        {
+          "title": "（三）县、乡镇、村集体与经营主体的协同职责",
+          "normalized_title": "县、乡镇、村集体与经营主体的协同职责",
+          "level": 2,
+          "page_number": 8,
+          "page_label": "8"
+        },
+        {
+          "title": "三、隆安县高标准农田建后管护的运行现状与协同堵点",
+          "normalized_title": "隆安县高标准农田建后管护的运行现状与协同堵点",
+          "level": 1,
+          "page_number": 9,
+          "page_label": "9"
+        },
+        {
+          "title": "（一）项目建成后设施移交和台账管理的实际环节",
+          "normalized_title": "项目建成后设施移交和台账管理的实际环节",
+          "level": 2,
+          "page_number": 9,
+          "page_label": "9"
+        },
+        {
+          "title": "（二）灌排设施、田间道路等日常维护的责任落实",
+          "normalized_title": "灌排设施、田间道路等日常维护的责任落实",
+          "level": 2,
+          "page_number": 10,
+          "page_label": "10"
+        },
+        {
+          "title": "（三）管护资金、巡查报修和问题处置的运行情况",
+          "normalized_title": "管护资金、巡查报修和问题处置的运行情况",
+          "level": 2,
+          "page_number": 12,
+          "page_label": "12"
+        },
+        {
+          "title": "（四）部门协同与群众参与中的主要堵点",
+          "normalized_title": "部门协同与群众参与中的主要堵点",
+          "level": 2,
+          "page_number": 13,
+          "page_label": "13"
+        },
+        {
+          "title": "四、隆安县高标准农田建后管护协同机制的完善路径",
+          "normalized_title": "隆安县高标准农田建后管护协同机制的完善路径",
+          "level": 1,
+          "page_number": 14,
+          "page_label": "14"
+        },
+        {
+          "title": "（一）建立建设移交与管护责任同步确认机制",
+          "normalized_title": "建立建设移交与管护责任同步确认机制",
+          "level": 2,
+          "page_number": 14,
+          "page_label": "14"
+        },
+        {
+          "title": "（二）完善县级统筹、乡镇协调、村级落实的联动流程",
+          "normalized_title": "完善县级统筹、乡镇协调、村级落实的联动流程",
+          "level": 2,
+          "page_number": 16,
+          "page_label": "16"
+        },
+        {
+          "title": "（三）健全管护资金保障、绩效评价与公开监督机制",
+          "normalized_title": "健全管护资金保障、绩效评价与公开监督机制",
+          "level": 2,
+          "page_number": 17,
+          "page_label": "17"
+        },
+        {
+          "title": "（四）引导受益农户和经营主体参与设施长效管护",
+          "normalized_title": "引导受益农户和经营主体参与设施长效管护",
+          "level": 2,
+          "page_number": 19,
+          "page_label": "19"
+        },
+        {
+          "title": "五、结论",
+          "normalized_title": "结论",
+          "level": 1,
+          "page_number": 20,
+          "page_label": "20"
+        },
+        {
+          "title": "参考文献",
+          "normalized_title": "参考文献",
+          "level": 1,
+          "page_number": 22,
+          "page_label": "22"
+        }
+      ]
+    },
+    "front_matter_cleanup": {
+      "available": true,
+      "removed_paragraph_count": 1,
+      "page_break_before_set": true
+    },
+    "citation_seed": {
+      "available": true,
+      "seeded": false,
+      "reason": "disabled_for_production"
+    },
+    "citation_density_rewrite": {
+      "available": true,
+      "changed_paragraph_count": 0
+    },
+    "reference_order_normalization": {
+      "available": true,
+      "changed_body_paragraph_count": 0,
+      "changed_reference_count": 0,
+      "reason": "disabled_for_production"
+    },
+    "heading_bridge_rewrite": {
+      "available": true,
+      "inserted_paragraph_count": 1,
+      "replaced_paragraph_count": 0,
+      "override_count": 0
+    },
+    "page_number_normalization": {
+      "available": true,
+      "changed_section_count": 0,
+      "changed_section_indexes": [],
+      "toc_present": true,
+      "abstract_present": true,
+      "first_front_matter_index": 1,
+      "body_section_index": 2,
+      "section_page_number_types": [
+        {
+          "format": "",
+          "start": null
+        },
+        {
+          "format": "upperRoman",
+          "start": 1
+        },
+        {
+          "format": "decimal",
+          "start": 1
+        }
+      ]
+    },
+    "proposal_alignment": {
+      "available": false,
+      "passed": true,
+      "message": "未检测到对应开题报告，跳过开题一致性校验。"
+    },
+    "static_toc_enabled": true,
+    "included_front_matter_titles_in_toc": [],
+    "phase_timings": {
+      "word_fields_pre_finalize_sec": 1.913,
+      "word_fields_post_citation_normalization_sec": 1.783,
+      "word_fields_post_toc_rewrite_sec": 1.926,
+      "finalize_deliverable_sec": 16.857
+    },
+    "word_field_updates": [
+      {
+        "available": false,
+        "success": false,
+        "backend": "word_com",
+        "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+        "elapsed_sec": 1.913,
+        "timed_out_stage": "",
+        "phase_timings": {
+          "word_fields_update_sec": 1.913
+        },
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "returncode": 0,
+        "stage": "word_fields_pre_finalize"
+      },
+      {
+        "available": false,
+        "success": false,
+        "backend": "word_com",
+        "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+        "elapsed_sec": 1.783,
+        "timed_out_stage": "",
+        "phase_timings": {
+          "word_fields_update_sec": 1.783
+        },
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "returncode": 0,
+        "stage": "word_fields_post_citation_normalization"
+      },
+      {
+        "available": false,
+        "success": false,
+        "backend": "word_com",
+        "message": "Word COM 不可用：ModuleNotFoundError: No module named 'pythoncom'",
+        "elapsed_sec": 1.926,
+        "timed_out_stage": "",
+        "phase_timings": {
+          "word_fields_update_sec": 1.926
+        },
+        "cleanup": {
+          "before_count": 0,
+          "after_count": 0,
+          "new_process_count": 0,
+          "new_processes": [],
+          "terminated_pids": [],
+          "failed_pids": [],
+          "clean": true
+        },
+        "returncode": 0,
+        "stage": "word_fields_post_toc_rewrite"
+      }
+    ]
+  }
+}

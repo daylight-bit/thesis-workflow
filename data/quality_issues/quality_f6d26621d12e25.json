@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "issue_id": "quality_f6d26621d12e25",
+  "user_report": "正式开题报告不得把项目已知的机构、学习中心、指导教师和职称写空；用户指出文档问题后必须同步修复生成与验收逻辑，不能只手工修改当前 Word。",
+  "evidence_paths": [
+    "E:\\Codex\\Generated\\Temp\\codex-clipboard-8ae57d48-74f0-43dd-a12c-24325e36b1ba.png",
+    "E:\\Codex\\Generated\\Temp\\codex-clipboard-c955cb3c-f578-4c0a-9039-f2f4662f3889.png",
+    "E:\\Codex\\Generated\\Temp\\codex-clipboard-149d6800-959b-40a4-b903-8de39d0d9386.png"
+  ],
+  "affected_file": "国开广西行政管理开题报告正式版.docx",
+  "location": "顶部机构栏、学生信息表、教师字段及正式交付门禁",
+  "root_cause": "重建脚本允许空字符串覆盖已知档案，验收器未阻断已知字段空白，且历史修复未强制登记项目根因。",
+  "impact_scope": "guokai_guangxi_administration_global",
+  "task_id": "proposal_identity_and_continuous_correction_20260801",
+  "status": "已晋升",
+  "status_history": [
+    {
+      "status": "已记录",
+      "at": "2026-08-01T17:32:05+08:00"
+    },
+    {
+      "status": "已复现",
+      "at": "2026-08-01T17:40:52+08:00"
+    },
+    {
+      "status": "已修复",
+      "at": "2026-08-01T17:40:52+08:00"
+    },
+    {
+      "status": "回归通过",
+      "at": "2026-08-01T17:40:52+08:00"
+    },
+    {
+      "status": "已晋升",
+      "at": "2026-08-01T17:40:52+08:00"
+    }
+  ],
+  "updated_at": "2026-08-01T17:40:52+08:00",
+  "document_fix": {
+    "status": "verified",
+    "paths": [
+      "output\\_internal\\岳河川_开题报告重建候选.docx",
+      "output\\_internal\\腾德飞_开题报告重建候选.docx"
+    ],
+    "evidence": "两份候选均经 WPS COM 渲染为 3 页，结构 PASS，且未覆盖手工修正版。"
+  },
+  "project_fix": {
+    "paths": [
+      "config/proposal_identity_profiles.json",
+      "src/core/proposal_identity.py",
+      "src/core/proposal_builder.py",
+      "src/core/proposal_verifier.py",
+      "src/core/final_build_service.py",
+      "src/core/task_contract.py",
+      "src/core/output_organization.py",
+      "src/tools/run_safe_revision.py",
+      "AGENTS.md",
+      "docs/CODEX_START_HERE.md"
+    ],
+    "summary": "已知身份字段不可被空值覆盖；开题和论文终稿均强制任务合同、材料清单和交付证据；教师规则异常在修订链中闭环。"
+  },
+  "regression": {
+    "failed_before": true,
+    "passed_after": true,
+    "tests": [
+      "test_intelligent_proposal_contract.py",
+      "test_output_organization.py",
+      "test_rule_pack_final_build.py",
+      "test_document_pipeline_contract.py",
+      "test_format_profiles.py",
+      "test_advisor_feedback_loop.py",
+      "test_proposal_official_baseline.py",
+      "test_word_modifier_revision_behaviors.py",
+      "WPS candidate render: 2 documents / 3 pages each"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "student_key": "2445001200636",
+  "resolved_identity": {
+    "student_id": "2445001200636",
+    "student_name": "冯治滨",
+    "major": "行政管理",
+    "branch_school": "贵港开放大学",
+    "learning_center": "桂平市学习中心",
+    "teacher_name": "唐玉英",
+    "teacher_title": "讲师",
+    "thesis_title": "农村老年助餐服务存在的问题及对策研究——以桂平市寻旺乡南津村为例",
+    "proposal_header_prefix": "桂平开放大学、学习中心",
+    "proposal_header": "桂平开放大学、学习中心: 贵港开放大学桂平市学习中心 专业：行政管理"
+  },
+  "field_sources": {
+    "student_id": "chat_or_task_input",
+    "student_name": "chat_or_task_input",
+    "major": "chat_or_task_input",
+    "thesis_title": "chat_or_task_input",
+    "branch_school": "chat_or_task_input",
+    "learning_center": "chat_or_task_input",
+    "teacher_name": "chat_or_task_input",
+    "teacher_title": "chat_or_task_input",
+    "proposal_header_prefix": "school_major_profile"
+  },
+  "missing_fields": [],
+  "conflicts": [],
+  "formal_eligible": true
+}

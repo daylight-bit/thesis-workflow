@@ -1,0 +1,573 @@
+{
+  "sections": [
+    {
+      "i": 0,
+      "pgSz": {
+        "w": "11906",
+        "h": "16839",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "0",
+        "footer": "0"
+      },
+      "pgNum": {
+        "fmt": null,
+        "start": null
+      }
+    },
+    {
+      "i": 1,
+      "pgSz": {
+        "w": "11906",
+        "h": "16839",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "0",
+        "footer": "0"
+      },
+      "pgNum": {
+        "fmt": null,
+        "start": null
+      }
+    },
+    {
+      "i": 2,
+      "pgSz": {
+        "w": "11906",
+        "h": "16839",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "0",
+        "footer": "0"
+      },
+      "pgNum": {
+        "fmt": null,
+        "start": null
+      }
+    },
+    {
+      "i": 3,
+      "pgSz": {
+        "w": "11906",
+        "h": "16839",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "822",
+        "footer": "0"
+      },
+      "pgNum": {
+        "fmt": "upperRoman",
+        "start": "1"
+      }
+    },
+    {
+      "i": 4,
+      "pgSz": {
+        "w": "11906",
+        "h": "16839",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "822",
+        "footer": "0"
+      },
+      "pgNum": {
+        "fmt": "decimal",
+        "start": "1"
+      }
+    },
+    {
+      "i": 5,
+      "pgSz": {
+        "w": "11906",
+        "h": "16839",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "822",
+        "footer": "0"
+      },
+      "pgNum": {
+        "fmt": null,
+        "start": null
+      }
+    },
+    {
+      "i": 6,
+      "pgSz": {
+        "w": "11906",
+        "h": "16839",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "822",
+        "footer": "0"
+      },
+      "pgNum": {
+        "fmt": null,
+        "start": null
+      }
+    },
+    {
+      "i": 7,
+      "pgSz": {
+        "w": "11906",
+        "h": "16839",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "822",
+        "footer": "0"
+      },
+      "pgNum": {
+        "fmt": null,
+        "start": null
+      }
+    },
+    {
+      "i": 8,
+      "pgSz": {
+        "w": "11906",
+        "h": "16839",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "822",
+        "footer": "0"
+      },
+      "pgNum": {
+        "fmt": null,
+        "start": null
+      }
+    },
+    {
+      "i": 9,
+      "pgSz": {
+        "w": "11906",
+        "h": "16839",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "822",
+        "footer": "0"
+      },
+      "pgNum": {
+        "fmt": null,
+        "start": null
+      }
+    },
+    {
+      "i": 10,
+      "pgSz": {
+        "w": "11906",
+        "h": "16838",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "851",
+        "footer": "992"
+      },
+      "pgNum": {
+        "fmt": null,
+        "start": null
+      }
+    },
+    {
+      "i": 11,
+      "pgSz": {
+        "w": "11906",
+        "h": "16838",
+        "orient": null
+      },
+      "pgMar": {
+        "top": "1417",
+        "right": "1417",
+        "bottom": "1417",
+        "left": "1417",
+        "header": "851",
+        "footer": "992"
+      },
+      "pgNum": {
+        "fmt": null,
+        "start": null
+      }
+    }
+  ],
+  "samples": {
+    "body": {
+      "text": "本设计对象为广东潮州的智联大厦办公建筑。该建筑分为一期和二期：一期共四层，首层层高4.2m，二至四层层高3.6m，建筑总高度15m；二期共五层，首层层高3.9m，二至五层层高3.6m，建筑总高度18.",
+      "style": "2",
+      "run_count": 1,
+      "first_runs": [
+        {
+          "eastAsia": null,
+          "ascii": null,
+          "hAnsi": null,
+          "sz": "24"
+        }
+      ],
+      "jc": "both",
+      "spacing": {
+        "line": "307",
+        "lineRule": "auto",
+        "before": "78",
+        "after": null
+      },
+      "ind": {
+        "firstLine": "488",
+        "left": null,
+        "hanging": null
+      }
+    },
+    "toc_title": {
+      "text": "目    录",
+      "style": "",
+      "run_count": 1,
+      "first_runs": [
+        {
+          "eastAsia": "黑体",
+          "ascii": "Times New Roman",
+          "hAnsi": "Times New Roman",
+          "sz": "32"
+        }
+      ],
+      "jc": "center",
+      "spacing": {
+        "line": "360",
+        "lineRule": "auto",
+        "before": null,
+        "after": "240"
+      },
+      "ind": {
+        "firstLine": null,
+        "left": null,
+        "hanging": null
+      }
+    },
+    "heading1": {
+      "text": "引言",
+      "style": "Heading1",
+      "run_count": 1,
+      "first_runs": [
+        {
+          "eastAsia": "黑体",
+          "ascii": "Times New Roman",
+          "hAnsi": "Times New Roman",
+          "sz": "28"
+        }
+      ],
+      "jc": null,
+      "spacing": {
+        "line": "400",
+        "lineRule": "exact",
+        "before": "120",
+        "after": "80"
+      },
+      "ind": {
+        "firstLine": null,
+        "left": null,
+        "hanging": null
+      }
+    },
+    "heading2": {
+      "text": "1.1建筑概况",
+      "style": "Heading2",
+      "run_count": 1,
+      "first_runs": [
+        {
+          "eastAsia": "黑体",
+          "ascii": "Times New Roman",
+          "hAnsi": "Times New Roman",
+          "sz": "24"
+        }
+      ],
+      "jc": null,
+      "spacing": {
+        "line": "400",
+        "lineRule": "exact",
+        "before": "120",
+        "after": "80"
+      },
+      "ind": {
+        "firstLine": null,
+        "left": null,
+        "hanging": null
+      }
+    },
+    "caption": {
+      "text": "表1-1 潮州市室外设计参数[5]",
+      "style": "",
+      "run_count": 2,
+      "first_runs": [
+        {
+          "eastAsia": "黑体",
+          "ascii": "Times New Roman",
+          "hAnsi": "Times New Roman",
+          "sz": "21"
+        },
+        {
+          "eastAsia": "宋体",
+          "ascii": "Times New Roman",
+          "hAnsi": "Times New Roman",
+          "sz": "24"
+        }
+      ],
+      "jc": "center",
+      "spacing": {
+        "line": "300",
+        "lineRule": "exact",
+        "before": "80",
+        "after": "80"
+      },
+      "ind": {
+        "firstLine": null,
+        "left": null,
+        "hanging": null
+      }
+    },
+    "heading3": {
+      "text": "2.2.1外墙瞬变传热形成的逐时冷负荷",
+      "style": "Heading3",
+      "run_count": 1,
+      "first_runs": [
+        {
+          "eastAsia": "楷体",
+          "ascii": "Times New Roman",
+          "hAnsi": "Times New Roman",
+          "sz": "24"
+        }
+      ],
+      "jc": null,
+      "spacing": {
+        "line": "400",
+        "lineRule": "exact",
+        "before": "120",
+        "after": "80"
+      },
+      "ind": {
+        "firstLine": null,
+        "left": null,
+        "hanging": null
+      }
+    },
+    "reference": {
+      "text": "[1] GB 50189-2015, 公共建筑节能设计标准[S].",
+      "style": "",
+      "run_count": 2,
+      "first_runs": [
+        {
+          "eastAsia": "宋体",
+          "ascii": "Times New Roman",
+          "hAnsi": "Times New Roman",
+          "sz": "21"
+        },
+        {
+          "eastAsia": "宋体",
+          "ascii": "Times New Roman",
+          "hAnsi": "Times New Roman",
+          "sz": "21"
+        }
+      ],
+      "jc": null,
+      "spacing": {
+        "line": "300",
+        "lineRule": "auto",
+        "before": "260",
+        "after": "120"
+      },
+      "ind": {
+        "firstLine": null,
+        "left": "420",
+        "hanging": "425"
+      }
+    }
+  },
+  "top_fonts": [
+    {
+      "font": [
+        "宋体",
+        "Times New Roman",
+        "Times New Roman"
+      ],
+      "count": 3803
+    },
+    {
+      "font": [
+        null,
+        null,
+        null
+      ],
+      "count": 237
+    },
+    {
+      "font": [
+        "黑体",
+        "Times New Roman",
+        "Times New Roman"
+      ],
+      "count": 231
+    },
+    {
+      "font": [
+        "楷体",
+        "Times New Roman",
+        "Times New Roman"
+      ],
+      "count": 52
+    },
+    {
+      "font": [
+        "Times New Roman",
+        "Times New Roman",
+        "Times New Roman"
+      ],
+      "count": 50
+    },
+    {
+      "font": [
+        "Cambria Math",
+        "Cambria Math",
+        "Cambria Math"
+      ],
+      "count": 41
+    },
+    {
+      "font": [
+        null,
+        "宋体",
+        "宋体"
+      ],
+      "count": 20
+    },
+    {
+      "font": [
+        "宋体",
+        null,
+        "Cambria Math"
+      ],
+      "count": 15
+    },
+    {
+      "font": [
+        "宋体",
+        "Cambria Math",
+        "Cambria Math"
+      ],
+      "count": 10
+    },
+    {
+      "font": [
+        null,
+        "Times New Roman",
+        "Times New Roman"
+      ],
+      "count": 8
+    },
+    {
+      "font": [
+        null,
+        null,
+        "Cambria Math"
+      ],
+      "count": 8
+    },
+    {
+      "font": [
+        "宋体",
+        "宋体",
+        "宋体"
+      ],
+      "count": 3
+    }
+  ],
+  "top_sizes": [
+    {
+      "size": "21",
+      "count": 2718
+    },
+    {
+      "size": "24",
+      "count": 1716
+    },
+    {
+      "size": "28",
+      "count": 32
+    },
+    {
+      "size": "16",
+      "count": 5
+    },
+    {
+      "size": "31",
+      "count": 3
+    },
+    {
+      "size": "32",
+      "count": 3
+    },
+    {
+      "size": "15",
+      "count": 3
+    },
+    {
+      "size": "52",
+      "count": 1
+    },
+    {
+      "size": null,
+      "count": 1
+    },
+    {
+      "size": "14",
+      "count": 1
+    }
+  ]
+}

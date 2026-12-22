@@ -1,0 +1,28 @@
+﻿{
+  "student": {
+    "school_name": "桂林电子科技大学",
+    "college": "建筑与交通工程学院",
+    "name": "李明轩",
+    "student_id": "2024001001",
+    "major": "建筑环境与能源应用工程",
+    "supervisor": "张建华",
+    "advisor_title": "教授",
+    "level": "本科"
+  },
+  "thesis": {
+    "title": "校园综合楼暖通空调系统设计与节能优化研究",
+    "keywords": [
+      "建筑环境",
+      "暖通空调",
+      "节能优化"
+    ],
+    "keywords_en": [
+      "Building Environment",
+      "HVAC",
+      "Energy Optimization"
+    ],
+    "abstract": "本文以校园综合楼暖通空调系统设计与节能优化为研究对象，围绕建筑负荷特征、系统方案选择、运行控制策略与节能评价展开分析，形成满足本科毕业论文要求的中文摘要内容。摘要文本专门用于验证桂林电子科技大学建环专业 2024 版规则包在排版、分节、摘要、目录、页眉和参考文献等环节的最终构建能力。",
+    "abstract_en": "This thesis examines the integrated design and operational improvement of a campus building\nenvironment system for a teaching complex in Guilin. It first clarifies the local climate\nfeatures, the functional characteristics of the project, and the practical constraints that\naffect cooling, heating, ventilation, and indoor air quality in university buildings.\n\nBased on these boundary conditions, the study compares several system schemes from the\nperspectives of load adaptation, equipment arrangement, control flexibility, maintenance\nconvenience, and annual energy performance. The comparison does not stop at static selection,\nbut also evaluates whether each scheme can support later operation adjustment and staged\nrenovation under real campus management conditions.\n\nThe work then develops a coordinated design route that links envelope assumptions, fresh-air\ndemand, terminal layout, water-side and air-side organization, and supervisory control logic.\nInstead of describing isolated calculations only, the thesis highlights how each design\ndecision changes thermal comfort, system stability, and the balance between initial investment\nand long-term operating efficiency.\n\nTo improve the engineering credibility of the proposal, the analysis introduces typical\noperating scenarios such as lecture periods, evening self-study, vacation transition, and\npartial-load weather conditions. These scenarios are used to discuss equipment matching,\npump and fan regulation, fresh-air adjustment, and common sources of unnecessary energy use\nthat often appear in educational buildings with variable occupancy.\n\nOn the basis of the scenario analysis, the thesis proposes an operation optimization strategy\nthat combines demand-oriented scheduling, zone-based control, seasonal parameter resetting,\nand routine performance monitoring. The strategy emphasizes practical implementation rather\nthan abstract recommendation, so each measure is described together with its expected effect\non comfort, energy consumption, and operation management workload.\n\nThe results show that a coordinated building environment scheme can improve indoor thermal\nconditions while maintaining stable system operation and reducing avoidable energy waste.\nThe optimized design route is especially suitable for campus projects that require both\nengineering reliability and manageable operating costs, because it leaves enough space for\nfuture adjustment without undermining the original design logic.\n\nIn addition, the thesis summarizes the relationship between design quality and later system\nperformance, arguing that early interdisciplinary coordination is essential for achieving\ndurable energy-saving benefits. The findings provide a structured reference for undergraduate\nthesis writing in building environment and energy application engineering, where technical\nreasoning, format compliance, and engineering expression must be presented in a consistent way.\n\nOverall, the study forms a complete technical narrative covering scheme selection, system\nconfiguration, operational assessment, and optimization recommendations. It also provides a\nrealistic English abstract sample with natural sentence variation, moderate paragraph length,\nand sufficient disciplinary vocabulary for final document verification under the GUET 2024\nundergraduate formatting requirements.",
+    "acknowledgement": "感谢指导教师张建华教授在课题确定、系统方案分析、论文修改和工程表达规范方面给予的帮助。感谢建筑与交通工程学院老师的专业指导。"
+  }
+}

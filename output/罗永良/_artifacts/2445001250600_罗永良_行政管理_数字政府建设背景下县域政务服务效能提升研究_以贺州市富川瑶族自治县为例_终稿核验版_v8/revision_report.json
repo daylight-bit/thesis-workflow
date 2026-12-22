@@ -1,0 +1,245 @@
+{
+  "available": true,
+  "request": {
+    "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v7.docx",
+    "school_profile": "guokai_default",
+    "task_id": "20260424_153225_revision_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例",
+    "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例(开题报告).docx",
+    "instruction_text": "",
+    "revision_type": "advisor_feedback",
+    "metadata": {
+      "school_name": "国家开放大学",
+      "branch_school": "贵港开放大学",
+      "college": "贵港开放大学",
+      "learning_center": "桂平市学习中心",
+      "student_name": "罗永良",
+      "student_id": "2445001250600",
+      "major": "行政管理",
+      "thesis_title": "数字政府建设背景下县域政务服务效能提升研究——以贺州市富川瑶族自治县为例",
+      "advisor": "李岸",
+      "education_level": "本科",
+      "degree_type": "非学位",
+      "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例(开题报告).docx",
+      "output_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良",
+      "output_stem": "2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版",
+      "include_front_matter_titles_in_toc": [
+        "摘 要"
+      ]
+    },
+    "generated_replacements": {},
+    "revision_instructions": [
+      "按国家开放大学非学位论文格式统一封面、目录、摘要、关键词、页码、正文首行缩进和参考文献页排版。"
+    ],
+    "preloaded_rule_refs": [],
+    "memory_bucket": "国家开放大学__行政管理__thesis",
+    "truth_sources": {
+      "school_profile": "guokai_default",
+      "official_template_docx": "guokaida_template.docx",
+      "source_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v7.docx",
+      "proposal_docx_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例(开题报告).docx",
+      "mentor_instructions": [
+        "按国家开放大学非学位论文格式统一封面、目录、摘要、关键词、页码、正文首行缩进和参考文献页排版。"
+      ],
+      "expected_output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版.docx",
+      "official_baseline_docx": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+      "official_baseline_signature": {
+        "path": "F:\\Data Set\\（非学位）国家开放大学本科毕业论文排版装订样式.docx",
+        "table_count": 1,
+        "section_count": 4,
+        "toc_field_count": 14,
+        "page_number_field_count": 5,
+        "has_reference_page_break_before_title": true,
+        "first_table_shape": [
+          1,
+          6
+        ],
+        "first_table_texts": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "cover_table_key_labels": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "front_matter_titles": [
+          "目录",
+          "摘要",
+          "参考文献"
+        ],
+        "front_matter_positions": {
+          "目录": 0,
+          "摘要": 18,
+          "参考文献": 34
+        },
+        "section_page_number_formats": [
+          "",
+          "lowerRoman",
+          "",
+          ""
+        ],
+        "section_page_number_starts": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "section_layouts": [
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.54,
+            "bottom_margin_cm": 2.54,
+            "left_margin_cm": 3.17,
+            "right_margin_cm": 3.17,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 1.75
+          }
+        ],
+        "heading_titles": [
+          "目录",
+          "摘要",
+          "一、",
+          "（一）",
+          "二、",
+          "（一）",
+          "1.1 4级标题",
+          "参考文献"
+        ]
+      },
+      "runtime_template_docx": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+      "runtime_template_signature": {
+        "path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\templates\\guokaida_template.docx",
+        "table_count": 1,
+        "section_count": 4,
+        "toc_field_count": 14,
+        "page_number_field_count": 5,
+        "has_reference_page_break_before_title": true,
+        "first_table_shape": [
+          1,
+          6
+        ],
+        "first_table_texts": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "cover_table_key_labels": [
+          "国家开放大学 / 本科毕业论文",
+          "题目"
+        ],
+        "front_matter_titles": [
+          "目录",
+          "摘要",
+          "参考文献"
+        ],
+        "front_matter_positions": {
+          "目录": 0,
+          "摘要": 18,
+          "参考文献": 34
+        },
+        "section_page_number_formats": [
+          "",
+          "lowerRoman",
+          "",
+          ""
+        ],
+        "section_page_number_starts": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "section_layouts": [
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.5,
+            "bottom_margin_cm": 2.0,
+            "left_margin_cm": 2.8,
+            "right_margin_cm": 2.0,
+            "header_distance_cm": 1.6,
+            "footer_distance_cm": 1.5
+          },
+          {
+            "top_margin_cm": 2.54,
+            "bottom_margin_cm": 2.54,
+            "left_margin_cm": 3.17,
+            "right_margin_cm": 3.17,
+            "header_distance_cm": 1.5,
+            "footer_distance_cm": 1.75
+          }
+        ],
+        "heading_titles": [
+          "目录",
+          "摘要",
+          "一、",
+          "（一）",
+          "二、",
+          "（一）",
+          "1.1 4级标题",
+          "参考文献"
+        ]
+      },
+      "official_template_baseline_check": true,
+      "official_template_baseline_mismatches": []
+    }
+  },
+  "applied_steps": [
+    {
+      "instruction": "按国家开放大学非学位论文格式统一封面、目录、摘要、关键词、页码、正文首行缩进和参考文献页排版。",
+      "target_section": "",
+      "replace_mode": false,
+      "generated_text_supplied": false,
+      "plan": {
+        "apply_content": false,
+        "replace_mode": false,
+        "normalize_body": true,
+        "normalize_references": true,
+        "ensure_reference_new_page": false,
+        "cleanup_blank_paragraphs": false,
+        "normalize_headings": false,
+        "update_fields": true,
+        "global_scope": true
+      }
+    }
+  ],
+  "instruction_count": 1,
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\罗永良\\2445001250600_罗永良_行政管理_数字政府建设背景下县域政务服务效能提升研究_以贺州市富川瑶族自治县为例_终稿核验版_v8.docx",
+  "style_lint_passed": true,
+  "verification_overall_result": "FAIL"
+}

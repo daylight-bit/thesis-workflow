@@ -1,0 +1,403 @@
+{
+  "quality_profile": "production",
+  "body_character_count": 8886,
+  "production_gate_required": true,
+  "approval": {
+    "approved": true,
+    "approved_title": "乡村振兴背景下特色农产品质量安全监管协同机制研究——以玉林市北流市荔枝产业为例",
+    "confirmed_at": "2026-07-20",
+    "confirmation_note": "用户已在本次 Codex 聊天明确确认正式题目与六章论文大纲。",
+    "title_sha256": "a51df7045508d3bb4a79a04c622162d54502130a9e8f578b2432dbc116df205d",
+    "outline_sha256": "edd1d865dd900fc9a15af7529c04094d935fb03f0545f88e270c2331ad88afad",
+    "outline_headings": [
+      "1:一绪论",
+      "2:一研究背景与问题提出",
+      "2:二研究目的与研究意义",
+      "2:三国内外研究现状",
+      "2:四研究内容与方法",
+      "1:二相关概念与理论基础北流荔枝质量安全协同监管的制度依据与分析框架",
+      "2:一荔枝产业链各环节的质量安全责任",
+      "2:二农业农村市场监管与属地政府的职责分工",
+      "2:三协同监管的分析维度",
+      "1:三现状与问题分析北流市荔枝产业质量安全监管的运行情况",
+      "2:一生产与采收环节的投入品标准化管理",
+      "2:二收购流通环节的检测准出与监管衔接",
+      "2:三部门联动风险排查与信息传递",
+      "1:四北流荔枝质量安全协同监管中的问题及成因",
+      "2:一生产端与流通端监管衔接不紧密",
+      "2:二跨部门信息共享和整改反馈不足",
+      "2:三小规模经营主体责任落实不均衡",
+      "2:四检测追溯与信用约束尚未形成闭环",
+      "1:五对策建议北流荔枝质量安全协同监管的优化路径",
+      "2:一建立覆盖产业链重点环节的协同监管清单",
+      "2:二完善风险分级联合抽检和结果共享流程",
+      "2:三强化收购主体责任追溯管理与技术服务",
+      "1:六结论",
+      "2:一研究结论",
+      "2:二研究不足与后续研究方向"
+    ]
+  },
+  "batch_uniqueness": {
+    "passed": true,
+    "compared_record_count": 0,
+    "thresholds": {
+      "title_block": 0.78,
+      "outline_block": 0.72,
+      "evidence_overlap_block": 0.72,
+      "body_paragraph_overlap_block": 0.38
+    },
+    "top_comparisons": [],
+    "blockers": []
+  },
+  "advisor_feedback_prevention": {
+    "passed": true,
+    "applied_rule_ids": [],
+    "failures": []
+  },
+  "truth_scope": {
+    "passed": true,
+    "entity_name": "北流市",
+    "entity_type": "县级市特色农产品质量安全治理场景",
+    "location": "广西壮族自治区玉林市北流市",
+    "timeframe": "2018-2025",
+    "scope_source_url_count": 2,
+    "matched_scope_source_url_count": 2
+  },
+  "source_evidence": {
+    "required": true,
+    "minimum_count": 12,
+    "valid_count": 12,
+    "covered_reference_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "uncovered_reference_numbers": [],
+    "records": [
+      {
+        "title": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t1239343.shtml",
+        "claim": "北流荔枝农产品地理标志公共标识使用管理制度",
+        "body_anchor": "北流市已公开发布北流荔枝农产品地理标志公共标识使用管理制度，要求相关主体依规使用北流荔枝农产品地理标志公共标识[1]。",
+        "source_quote": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          1
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "北流荔枝农产品地理标志公共标识使用管理制度"
+        ]
+      },
+      {
+        "title": "关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t4102137.shtml",
+        "claim": "成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室",
+        "body_anchor": "北流市农业农村局、财政局还曾就北流荔枝广西特色农产品优势区项目成立实施工作领导小组办公室[2]，表明产业项目推进需要部门协同和组织保障。",
+        "source_quote": "北流市农业农村局 北流市财政局关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          2
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "北流荔枝广西特色农产品优势区项目实施工作领导小组办公室"
+        ]
+      },
+      {
+        "title": "关于同意成立北流市荔枝产业协会的批文",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/smzj/t11044804.shtml",
+        "claim": "同意成立北流市荔枝产业协会",
+        "body_anchor": "北流市民政局同意成立北流市荔枝产业协会，并明确其接受北流市农业农村局的业务指导和日常管理[3]，也为行业组织参与质量安全治理提供了公开可查的组织基础。",
+        "source_quote": "关于同意成立北流市荔枝产业协会的批文",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          3
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "同意成立北流市荔枝产业协会"
+        ]
+      },
+      {
+        "title": "关于北流市大罗荔枝品改项目建议书的批复",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/xxgkml/zdjsxmpzhsslygk/xmpzjgxx/t13276474.shtml",
+        "claim": "北流市大罗荔枝品改项目建议书",
+        "body_anchor": "北流市发展改革部门对大罗荔枝品改项目建议书作出批复[4]，说明产业发展并非完全依赖分散主体自发行动。",
+        "source_quote": "关于北流市大罗荔枝品改项目建议书的批复",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          4
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "北流市大罗荔枝品改项目建议书"
+        ]
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "claim": "农民专业合作社和农产品行业协会应当及时为其成员提供生产技术服务",
+        "body_anchor": "农产品质量安全法也要求农民专业合作社和行业协会及时为成员提供生产技术服务，建立质量安全管理制度并加强自律管理[5]。",
+        "source_quote": "农民专业合作社和农产品行业协会等应当及时为其成员提供生产技术服务，建立农产品质量安全管理制度，健全农产品质量安全控制体系，加强自律管理。",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          5
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "农产品行业协会",
+          "生产技术服务"
+        ]
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "claim": "加强对农产品生产经营者的培训和指导",
+        "body_anchor": "法律要求县级农业农村主管部门根据本地实际制定生产技术要求和操作规程，并加强培训和指导[6]。",
+        "source_quote": "县级以上地方人民政府农业农村主管部门应当根据本地区的实际情况，制定保障农产品质量安全的生产技术要求和操作规程，并加强对农产品生产经营者的培训和指导。",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          6
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "培训和指导"
+        ]
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "claim": "农产品生产企业农民专业合作社农业社会化服务组织应当建立农产品生产记录",
+        "body_anchor": "农产品质量安全法要求生产企业、农民专业合作社和农业社会化服务组织建立生产记录，如实记载农业投入品、病虫害防治和收获日期等事项[7]。",
+        "source_quote": "农产品生产企业、农民专业合作社、农业社会化服务组织应当建立农产品生产记录，如实记载下列事项",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          7
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "建立农产品生产记录"
+        ]
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "claim": "销售的农产品应当符合农产品质量安全标准",
+        "body_anchor": "法律明确销售的农产品应当符合质量安全标准，生产企业和农民专业合作社应当依照质量安全控制要求自行或委托检测，不合格产品不得销售[8]。",
+        "source_quote": "销售的农产品应当符合农产品质量安全标准。农产品生产企业、农民专业合作社应当根据质量安全控制要求自行或者委托检测机构对农产品质量安全进行检测",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          8
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "销售的农产品应当符合农产品质量安全标准"
+        ]
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "claim": "从事农产品收购的单位或者个人应当按照规定收取保存承诺达标合格证",
+        "body_anchor": "法律规定从事农产品收购的单位或者个人应当按规定收取、保存承诺达标合格证或者其他质量安全合格证明；对混装或分装后销售的，还应按规定开具相应证明[9]。",
+        "source_quote": "从事农产品收购的单位或者个人应当按照规定收取、保存承诺达标合格证或者其他质量安全合格证明",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          9
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "收取、保存承诺达标合格证"
+        ]
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "claim": "建立农产品质量安全追溯协作机制",
+        "body_anchor": "法律规定国家对列入目录的农产品实施追溯管理，并要求农业农村主管部门会同市场监管等部门建立追溯协作机制[10]；同时要求加强农产品质量安全信用体系建设，建立生产经营者信用记录并推进信用信息应用[12]。",
+        "source_quote": "国务院农业农村主管部门应当会同国务院市场监督管理等部门建立农产品质量安全追溯协作机制。",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          10
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "追溯协作机制"
+        ]
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "claim": "建立健全农产品质量安全全程监督管理协作机制",
+        "body_anchor": "现行法律已经对这一分工提出了协作要求。法律规定县级以上人民政府农业农村主管部门和市场监督管理等部门应当建立健全农产品质量安全全程监督管理协作机制，并在收购、储存、运输环节加强协调配合和执法衔接，及时通报和共享监督管理信息[11]。",
+        "source_quote": "县级以上人民政府农业农村主管部门和市场监督管理等部门应当建立健全农产品质量安全全程监督管理协作机制，确保农产品从生产到消费各环节的质量安全。",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          11
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "全程监督管理协作机制"
+        ]
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "claim": "加强农产品质量安全信用体系建设",
+        "body_anchor": "法律规定国家对列入目录的农产品实施追溯管理，并要求农业农村主管部门会同市场监管等部门建立追溯协作机制[10]；同时要求加强农产品质量安全信用体系建设，建立生产经营者信用记录并推进信用信息应用[12]。",
+        "source_quote": "县级以上人民政府农业农村等部门应当加强农产品质量安全信用体系建设，建立农产品生产经营者信用记录，记载行政处罚等信息，推进农产品质量安全信用信息的应用和管理。",
+        "accessed_on": "2026-07-20",
+        "reference_numbers": [
+          12
+        ],
+        "claim_support_type": "direct",
+        "claim_support_terms": [
+          "质量安全信用体系建设"
+        ]
+      }
+    ]
+  },
+  "numeric_fact_audit": {
+    "passed": true,
+    "numeric_fact_count": 0,
+    "matched_facts": [],
+    "unsupported_facts": []
+  },
+  "source_url_accessibility": {
+    "checked": true,
+    "checked_count": 12,
+    "results": [
+      {
+        "title": "北流市农业农村局关于印发《北流荔枝农产品地理标志公共标识使用管理制度》的通知",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t1239343.shtml",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "31a56315a51824191e1ab342296caa0aa07a091ca3b47a796ff8607b3c04826c",
+        "error": ""
+      },
+      {
+        "title": "关于成立北流荔枝广西特色农产品优势区项目实施工作领导小组办公室的通知",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/t4102137.shtml",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "dfa2e6ee844ede3e1dd06048022585aada6bbe9b9df9884b4b46d4908e3398d7",
+        "error": ""
+      },
+      {
+        "title": "关于同意成立北流市荔枝产业协会的批文",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/wjzl/bmwj/smzj/t11044804.shtml",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "c8b5aba58e4d7b028a88a6b2558281b44c1bdc821d3ef411c254a170d7bda82b",
+        "error": ""
+      },
+      {
+        "title": "关于北流市大罗荔枝品改项目建议书的批复",
+        "url": "http://www.beiliu.gov.cn/zfxxgk_1/xxgkml/zdjsxmpzhsslygk/xmpzjgxx/t13276474.shtml",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "c28495002bf2bfc7efd89c517dd1d02e334caaf4da4d2beef886e5470824dc8d",
+        "error": ""
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+        "error": ""
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+        "error": ""
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+        "error": ""
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+        "error": ""
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+        "error": ""
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+        "error": ""
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+        "error": ""
+      },
+      {
+        "title": "中华人民共和国农产品质量安全法",
+        "url": "http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html",
+        "status_code": 200,
+        "accessible": true,
+        "source_quote_verified": true,
+        "content_sha256": "a4fc16a4481cd38b099444590b22ff740de0317fc0771f5e5922fecf3ed02105",
+        "error": ""
+      }
+    ]
+  },
+  "delivery_status": "final_eligible",
+  "rule_pack": {
+    "rule_pack_dir": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\config\\rule_packs\\guokai_guangxi\\administration_undergrad",
+    "profile_name": "guokai_guangxi_administration_undergrad",
+    "display_name": "国家开放大学广西分部行政管理本科论文",
+    "school_scope_name": "国家开放大学广西分部",
+    "major_scope_name": "行政管理",
+    "degree_level": "本科",
+    "document_type": "thesis",
+    "discipline_category": "管理类",
+    "strict_scope_match": true,
+    "style_anchor_count": 1
+  },
+  "output_path": "F:\\论文监控\\thesis-workflow-new-2026-3-9\\thesis-workflow-new-2026-1-29\\output\\岳河川\\岳河川_行政管理_北流荔枝质量安全监管协同机制研究.docx"
+}

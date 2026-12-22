@@ -1,0 +1,16 @@
+本次使用全自动抓取流程生成。
+生成时间：2026-04-06T18:20:15
+论文题目：西江流域中小河流治理工程运行机制优化研究
+学生姓名：自动验证学生
+学号：AUTO2026001
+当前运行模式：auto
+user_input_used=False
+use_topic_lit_finder=False
+文献来源说明：全自动抓取
+用户文献路径：未提供
+用户参考内容路径：未提供
+qualified_count=13
+reference_threshold=12
+allow_partial_thesis=False
+开题报告：F:\论文监控\thesis-workflow-new-2026-3-9\thesis-workflow-new-2026-1-29\output\自动验证学生\AUTO2026001_自动验证学生_水利水电工程_西江流域中小河流治理工程运行机制优化研究（开题报告）.docx
+论文正文：F:\论文监控\thesis-workflow-new-2026-3-9\thesis-workflow-new-2026-1-29\output\自动验证学生\AUTO2026001_自动验证学生_水利水电工程_西江流域中小河流治理工程运行机制优化研究.docx

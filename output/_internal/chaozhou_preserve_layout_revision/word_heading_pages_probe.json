@@ -1,0 +1,142 @@
+[
+  {
+    "Index": 179,
+    "Level": 1,
+    "Text": "引言",
+    "Page": 8,
+    "Adjusted": 8
+  },
+  {
+    "Index": 188,
+    "Level": 1,
+    "Text": "1工程简介",
+    "Page": 8,
+    "Adjusted": 8
+  },
+  {
+    "Index": 190,
+    "Level": 2,
+    "Text": "1.1建筑概况",
+    "Page": 8,
+    "Adjusted": 8
+  },
+  {
+    "Index": 193,
+    "Level": 2,
+    "Text": "1.2室外的设计相关参数",
+    "Page": 9,
+    "Adjusted": 9
+  },
+  {
+    "Index": 217,
+    "Level": 2,
+    "Text": "1.3室内的设计相关参数",
+    "Page": 9,
+    "Adjusted": 9
+  },
+  {
+    "Index": 271,
+    "Level": 1,
+    "Text": "2负荷计算",
+    "Page": 10,
+    "Adjusted": 10
+  },
+  {
+    "Index": 273,
+    "Level": 2,
+    "Text": "2.1建筑围护结构资料",
+    "Page": 10,
+    "Adjusted": 10
+  },
+  {
+    "Index": 303,
+    "Level": 2,
+    "Text": "2.2冷、湿负荷的计算",
+    "Page": 10,
+    "Adjusted": 10
+  },
+  {
+    "Index": 310,
+    "Level": 3,
+    "Text": "2.2.1外墙瞬变传热形成的逐时冷负荷",
+    "Page": 11,
+    "Adjusted": 11
+  },
+  {
+    "Index": 465,
+    "Level": 3,
+    "Text": "2.2.2设备冷负荷",
+    "Page": 11,
+    "Adjusted": 11
+  },
+  {
+    "Index": 521,
+    "Level": 3,
+    "Text": "2.2.2外窗温差传热形成的逐时冷负荷",
+    "Page": 12,
+    "Adjusted": 12
+  },
+  {
+    "Index": 717,
+    "Level": 3,
+    "Text": "2.2.3人体负荷",
+    "Page": 13,
+    "Adjusted": 13
+  },
+  {
+    "Index": 810,
+    "Level": 3,
+    "Text": "2.2.4照明冷负荷",
+    "Page": 14,
+    "Adjusted": 14
+  },
+  {
+    "Index": 866,
+    "Level": 3,
+    "Text": "2.2.6新风冷负荷",
+    "Page": 15,
+    "Adjusted": 15
+  },
+  {
+    "Index": 887,
+    "Level": 2,
+    "Text": "2.3一期2001电化教研室冷负荷汇总",
+    "Page": 15,
+    "Adjusted": 15
+  },
+  {
+    "Index": 1031,
+    "Level": 1,
+    "Text": "3空调系统方案",
+    "Page": 17,
+    "Adjusted": 17
+  },
+  {
+    "Index": 1036,
+    "Level": 1,
+    "Text": "4空气处理过程计算和设备选型",
+    "Page": 18,
+    "Adjusted": 18
+  },
+  {
+    "Index": 1038,
+    "Level": 2,
+    "Text": "4.1风机盘管加独立新风系统",
+    "Page": 18,
+    "Adjusted": 18
+  },
+  {
+    "Index": 1040,
+    "Level": 3,
+    "Text": "4.1.1夏季处理过程",
+    "Page": 18,
+    "Adjusted": 18
+  },
+  {
+    "Index": 1132,
+    "Level": 3,
+    "Text": "4.1.2风机盘管供冷量校核",
+    "Page": 20,
+    "Adjusted": 20
+  }
+]

@@ -1,0 +1,124 @@
+enforce_required_sections: true
+required_sections:
+  - 绪论
+  - 结论
+min_reference_count: 12
+min_chapter_count: 5
+min_abstract_length: 300
+max_title_characters: 25
+min_keyword_count: 3
+max_keyword_count: 5
+min_body_characters: 8000
+max_body_characters: 9000
+min_source_evidence: 12
+reference_diversity_policy:
+  # 防止把同一部门、同一年、同类型“建议答复”拆成多条来凑满 12 条。
+  min_distinct_issuers: 6
+  max_same_issuer_references: 3
+  max_representative_reply_references: 2
+  # 新近村级案例的开办报道、地方政策与当年研究可能集中于同一年；仍由来源卡和发行方多样性约束逐条核验。
+  max_same_publication_year_references: 10
+  min_academic_reference_count: 3
+outline_policy:
+  standard_intro_subheadings:
+    - 研究背景与意义
+    - 国内外研究现状
+    - 研究内容与方法
+    - 论文结构安排
+  min_second_level_per_case_chapter: 3
+  max_second_level_per_chapter: 4
+  generic_chapter_titles:
+    - 相关概念与理论基础
+    - 理论基础
+    - 现状分析
+    - 问题分析
+    - 现状与问题分析
+    - 对策与建议
+    - 对策建议
+    - 分析框架
+chapter_architecture_policy:
+  # 章节职责必须形成“绪论—基础—现状—问题—成因—路径—结论”问题链，
+  # 防止把同一套协同治理话术在多个章节重复解释。
+  required_min_heading_level: 3
+  intro_max_share: 0.26
+  min_second_level_per_chapter: 3
+  max_second_level_per_chapter: 4
+  minimum_explanatory_characters: 60
+  max_concept_chapters: 3
+  default_min_chapter_characters: 0
+  adaptive_severity_policy:
+    # 以下为“建议目标 + 明显失衡才阻断”，避免把不同题目机械套入同一字数模板。
+    intro_hard_max_share: 0.32
+    chapter_hard_floor_ratio: 0.72
+    hard_min_second_level_per_chapter: 2
+    hard_max_second_level_per_chapter: 6
+    concept_hard_max_chapters: 5
+    duplicate_role_severity: warning
+    role_overlap_severity: warning
+    combined_role_severity: warning
+  combined_role_pairs:
+    - name: 现状与问题
+      left_patterns: ["现状", "运行情况"]
+      right_patterns: ["问题", "堵点", "不足"]
+    - name: 问题与成因
+      left_patterns: ["问题", "堵点", "不足"]
+      right_patterns: ["成因", "原因"]
+  theory_subsection_policy:
+    enabled: true
+    title_trigger_patterns: ["理论"]
+    subheading_patterns: ["理论", "协同治理", "整体性治理", "多中心治理"]
+    min_subsection_characters: 250
+    hard_min_subsection_characters: 150
+  chapter_roles:
+    - name: 绪论
+      patterns: ["^绪论", "^引言", "^前言"]
+      min_characters: 1500
+    - name: 制度与责任基础
+      patterns: ["制度基础", "责任边界", "理论基础", "概念与理论"]
+      min_characters: 900
+      missing_severity: warning
+    - name: 案例运行现状
+      patterns: ["运行现状", "现状", "基本情况", "案例概况"]
+      min_characters: 1000
+      missing_severity: warning
+    - name: 主要问题
+      patterns: ["问题", "堵点", "困境", "障碍", "不足"]
+      min_characters: 900
+    - name: 成因分析
+      patterns: ["成因", "原因", "影响因素"]
+      min_characters: 1000
+      missing_severity: warning
+    - name: 完善路径
+      patterns: ["完善", "优化", "路径", "对策", "建议"]
+      min_characters: 1100
+    - name: 结论
+      patterns: ["^结论", "^结语"]
+      min_characters: 550
+      second_level_exempt: true
+  concept_groups:
+    - name: 协同治理与联动
+      keywords: ["协同治理", "部门协同", "协同", "联动"]
+      minimum_distinct_hits: 2
+      max_explanatory_chapters: 3
+    - name: 建设验收与移交
+      keywords: ["建设", "验收", "移交", "交接"]
+      minimum_distinct_hits: 2
+      max_explanatory_chapters: 3
+    - name: 台账巡查报修闭环
+      keywords: ["台账", "巡查", "报修", "维修", "闭环"]
+      minimum_distinct_hits: 2
+      max_explanatory_chapters: 3
+    - name: 资金与主体参与
+      keywords: ["资金", "经费", "农户", "村集体", "主体参与"]
+      minimum_distinct_hits: 2
+      max_explanatory_chapters: 3
+disallowed_source_urls:
+  - http://www.npc.gov.cn/npc/c2/c30834/202209/t20220902_319195.html
+forbid_reference_urls: true
+fallback_body_title: 正文
+visual_content_policy:
+  enabled: true
+  decision_required: false
+  require_source_refs: true
+  require_visible_source: true
+  require_prior_body_reference: true

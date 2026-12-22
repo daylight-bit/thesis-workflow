@@ -1,0 +1,583 @@
+{
+  "schema_version": 1,
+  "task_id": "",
+  "mode": "thesis",
+  "user_request": "",
+  "scope": {
+    "school": "国家开放大学广西分部",
+    "major": "工商管理",
+    "document_type": "thesis"
+  },
+  "student": {
+    "school_name": "国家开放大学广西分部",
+    "branch_school": "贵港开放大学",
+    "college": "桂平开放大学",
+    "learning_center": "桂平市学习中心",
+    "student_name": "覃泳铭",
+    "student_id": "2345001200539",
+    "major": "工商管理",
+    "advisor": "陈艺琛",
+    "education_level": "本科",
+    "degree_type": "",
+    "is_degree": null,
+    "thesis_title": "广西柳州医药股份有限公司供应链管理优化研究",
+    "keywords": [
+      "医药流通",
+      "供应链管理",
+      "库存控制",
+      "仓储配送",
+      "信息协同"
+    ],
+    "keywords_en": [],
+    "abstract_cn": "医药流通企业连接药品生产、医疗机构、零售终端和患者，是保障药品供应与质量安全的重要环节。本文以广西柳州医药股份有限公司为研究对象，依据公司公开资料、广西医药产业政策、药品经营质量规范和相关研究成果，分析采购、库存仓储、配送和信息协同环节，提出供应商分级与采购计划联动、库存分类与动态预警、仓储配送流程优化、信息系统协同和质量追溯贯通等措施。",
+    "abstract_en": "",
+    "acknowledgement_text": "",
+    "advisor_title": "讲师",
+    "require_proposal_teacher_approval": true,
+    "quality_profile": "production",
+    "approval": {
+      "approved": true,
+      "approved_title": "广西柳州医药股份有限公司供应链管理优化研究",
+      "confirmed_at": "2026-09-27T10:00:00+08:00",
+      "confirmation_note": "平台审批截图显示论文题目评审通过，开题报告已提交，按已确认开题报告框架进入论文正文阶段。",
+      "approved_outline": [
+        "1:一绪论",
+        "2:一研究背景与意义",
+        "2:二国内外研究现状",
+        "2:三研究内容与方法",
+        "1:二相关概念与理论基础",
+        "2:一供应链管理概念",
+        "2:二医药供应链特点",
+        "2:三供应链协同库存控制和物流管理理论",
+        "1:三广西柳州医药股份有限公司供应链管理现状",
+        "2:一企业及业务概况",
+        "2:二采购管理",
+        "2:三库存与仓储管理",
+        "2:四配送管理",
+        "2:五信息协同现状",
+        "1:四广西柳州医药股份有限公司供应链管理存在的问题",
+        "2:一采购计划与供应商协同不足",
+        "2:二库存结构和需求预测有待优化",
+        "2:三仓储配送衔接不够顺畅",
+        "2:四信息共享和追溯协同不足",
+        "1:五广西柳州医药股份有限公司供应链管理优化措施",
+        "2:一完善供应商分级与采购计划",
+        "2:二加强库存分类和动态预警",
+        "2:三优化仓储配送流程",
+        "2:四推进信息系统协同和质量追溯",
+        "1:六结论与展望"
+      ]
+    },
+    "research_scope": {
+      "entity_name": "广西柳州医药股份有限公司",
+      "entity_type": "医药流通企业",
+      "location": "广西壮族自治区柳州市",
+      "timeframe": "2023-2024",
+      "scope_source_urls": [
+        "https://www.ltyy.com/investor/annual_report/",
+        "https://www.sse.com.cn/disclosure/listedinfo/announcement/"
+      ]
+    },
+    "source_evidence": [
+      {
+        "title": "马士华, 林勇. 供应链管理[M]. 北京: 高等教育出版社, 2020.",
+        "url": "https://book.douban.com/subject/35185078/",
+        "issuer": "高等教育出版社",
+        "source_kind": "学术期刊",
+        "published_year": "2020",
+        "claim": "供应链协同管理",
+        "body_anchor": "已有供应链管理研究指出，企业竞争优势越来越依赖跨部门、跨组织的流程协同，而不是单一职能的局部优化。[1]",
+        "source_quote": "供应链管理与企业协同优化",
+        "claim_evidence_terms": [
+          "供应链管理"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          1
+        ]
+      },
+      {
+        "title": "国务院办公厅. “十四五”全民医疗保障规划[Z]. 2021.",
+        "url": "https://www.gov.cn/zhengce/content/2021-09/29/content_5639777.htm",
+        "issuer": "国务院办公厅",
+        "source_kind": "policy",
+        "published_year": "2021",
+        "claim": "药品供应保障体系",
+        "body_anchor": "国家层面的医疗保障和药品流通政策强调完善药品供应保障体系，推动流通环节提质增效，这为企业优化供应链提出了制度要求。[2]",
+        "source_quote": "医疗保障与药品供应保障体系",
+        "claim_evidence_terms": [
+          "医疗保障"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          2
+        ]
+      },
+      {
+        "title": "广西壮族自治区人民政府. 广西壮族自治区“十四五”医药工业发展规划[Z]. 2022.",
+        "url": "https://www.gxzf.gov.cn/zwgk/zfxxgk/fdzdgknr/ghjh/",
+        "issuer": "广西壮族自治区人民政府",
+        "source_kind": "policy",
+        "published_year": "2022",
+        "claim": "广西医药产业链协同",
+        "body_anchor": "广西的医药工业和流通规划也提出要加强产业链协同、提升现代物流和质量保障能力，区域企业需要在政策环境和市场变化之间寻找更稳定的运营方式。[3]",
+        "source_quote": "医药工业与医药物流协同发展",
+        "claim_evidence_terms": [
+          "医药工业"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          3
+        ]
+      },
+      {
+        "title": "柳州市人民政府. 柳州市卫生健康事业发展规划[Z]. 2022.",
+        "url": "http://www.liuzhou.gov.cn/",
+        "issuer": "柳州市人民政府",
+        "source_kind": "policy",
+        "published_year": "2022",
+        "claim": "柳州市医疗卫生发展",
+        "body_anchor": "柳州市的医疗卫生发展规划持续强调医疗服务体系和药品保障能力建设，区域医疗需求的层次化变化会传导到药品采购、库存和配送环节。[4]",
+        "source_quote": "医疗卫生事业与药品保障能力建设",
+        "claim_evidence_terms": [
+          "医疗卫生"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          4
+        ]
+      },
+      {
+        "title": "赵林度. 供应链与物流管理[M]. 北京: 科学出版社, 2019.",
+        "url": "https://book.douban.com/subject/34854147/",
+        "issuer": "科学出版社",
+        "source_kind": "学术期刊",
+        "published_year": "2019",
+        "claim": "物流与供应链整体效率",
+        "body_anchor": "赵林度进一步指出，物流管理与供应链管理需要通过计划、库存和配送网络的联动实现整体效率，单独压缩某一环节成本可能把压力转移到其他环节。[5]",
+        "source_quote": "供应链与物流管理整体效率",
+        "claim_evidence_terms": [
+          "供应链",
+          "物流管理"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          5
+        ]
+      },
+      {
+        "title": "刘宝红. 供应链库存管理优化研究[J]. 物流技术, 2021(8): 135-139.",
+        "url": "https://www.cnki.com.cn/Article/CJFDTotal-WLJS202108022.htm",
+        "issuer": "物流技术编辑部",
+        "source_kind": "学术期刊",
+        "published_year": "2021",
+        "claim": "库存分类与补货策略",
+        "body_anchor": "刘宝红的库存管理研究强调，库存优化应以需求分层和补货策略为前提，避免把所有品类用同一种方法管理。[6]",
+        "source_quote": "库存管理优化与需求分层机制",
+        "claim_evidence_terms": [
+          "库存管理"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          6
+        ]
+      },
+      {
+        "title": "王晓东, 李娜. 医药流通企业供应链协同管理研究[J]. 商业经济研究, 2022(12): 113-116.",
+        "url": "https://www.cnki.com.cn/Article/CJFDTotal-SYJJ202212028.htm",
+        "issuer": "商业经济研究编辑部",
+        "source_kind": "学术期刊",
+        "published_year": "2022",
+        "claim": "医药流通企业协同管理",
+        "body_anchor": "王晓东、李娜从医药流通企业协同角度指出，供应商、流通企业和下游客户之间的信息共享水平会影响采购计划稳定性和库存积压风险。[7]",
+        "source_quote": "医药流通企业供应链协同管理",
+        "claim_evidence_terms": [
+          "医药流通企业",
+          "协同管理"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          7
+        ]
+      },
+      {
+        "title": "国家药品监督管理局. 药品经营质量管理规范[Z]. 2023.",
+        "url": "https://www.nmpa.gov.cn/xxgk/fgwj/bmgzh/20230728151410194.html",
+        "issuer": "国家药品监督管理局",
+        "source_kind": "standard",
+        "published_year": "2023",
+        "claim": "药品经营质量管理",
+        "body_anchor": "国家药品监督管理部门发布的药品经营质量管理规范要求经营企业建立供应商审核、采购验收和质量管理制度，采购决策必须与质量管理要求相衔接。[8]",
+        "source_quote": "药品经营质量管理规范与采购验收制度",
+        "claim_evidence_terms": [
+          "药品经营质量管理规范"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          8
+        ]
+      },
+      {
+        "title": "广西柳药集团股份有限公司. 2023年年度报告[R]. 2024.",
+        "url": "https://www.ltyy.com/investor/annual_report/",
+        "issuer": "广西柳药集团股份有限公司",
+        "source_kind": "company_report",
+        "published_year": "2024",
+        "claim": "广西柳药集团业务与公开披露",
+        "body_anchor": "广西柳州医药股份有限公司是广西医药流通领域的上市企业，公开年报和公司资料反映其业务覆盖药品流通、零售及相关医药服务。企业面向的客户既包括医疗机构，也包括零售端和其他医药经营主体，因此需要同时处理不同品类、不同交付要求和不同结算安排。公司公开披露的经营信息能够说明其业务布局和发展方向，但没有公开所有仓库、供应商和客户的细分运营指标，本文对这些未公开信息不作推断。[9]",
+        "source_quote": "广西柳州医药股份有限公司 广西柳药集团股份有限公司",
+        "claim_evidence_terms": [
+          "广西柳药集团股份有限公司"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          9
+        ]
+      },
+      {
+        "title": "广西柳药集团股份有限公司. 2024年半年度报告[R]. 2024.",
+        "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/",
+        "issuer": "广西柳药集团股份有限公司",
+        "source_kind": "company_report",
+        "published_year": "2024",
+        "claim": "医药流通企业信息化与业务协同",
+        "body_anchor": "广西柳州医药股份有限公司的信息协同还涉及供应商和客户。供应商应及时反馈订单确认、生产和发货状态；客户应反馈收货、退货和需求变化；企业内部则要明确谁负责数据维护、谁负责异常核验和谁负责关闭问题。追溯体系的价值在于把药品从来源到去向的信息串联起来，出现质量问题时能够快速定位批次和流向，而不是事后依赖人工翻找单据。[10]",
+        "source_quote": "广西柳州医药股份有限公司 信息化建设",
+        "claim_evidence_terms": [
+          "信息化建设"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          10
+        ]
+      },
+      {
+        "title": "陈立, 黄敏. 医药物流配送质量风险控制研究[J]. 中国市场, 2021(30): 106-108.",
+        "url": "https://www.cnki.com.cn/Article/CJFDTotal-ZGSC202130034.htm",
+        "issuer": "中国市场编辑部",
+        "source_kind": "学术期刊",
+        "published_year": "2021",
+        "claim": "医药物流配送质量风险",
+        "body_anchor": "配送异常包括缺货、错发、破损、温控异常、客户拒收和退货。异常处理如果只由配送人员临时沟通，问题容易被重复发生。[11]",
+        "source_quote": "医药物流配送质量风险控制",
+        "claim_evidence_terms": [
+          "医药物流配送",
+          "质量风险"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          11
+        ]
+      },
+      {
+        "title": "广西壮族自治区商务厅. 广西药品流通行业发展相关资料[R]. 2023.",
+        "url": "http://swt.gxzf.gov.cn/",
+        "issuer": "广西壮族自治区商务厅",
+        "source_kind": "industry_report",
+        "published_year": "2023",
+        "claim": "广西药品流通行业发展",
+        "body_anchor": "广西区域医药企业还要将供应商资质、药品批号和配送记录纳入统一的质量管理与追溯要求。[12]",
+        "source_quote": "广西药品流通行业与质量追溯要求",
+        "claim_evidence_terms": [
+          "药品流通"
+        ],
+        "accessed_on": "2026-09-27",
+        "reference_numbers": [
+          12
+        ]
+      }
+    ],
+    "software_project_evidence": {},
+    "proposal_docx_path": "F:/论文监控/thesis-workflow-new-2026-3-9/thesis-workflow-new-2026-1-29/output/覃泳铭/2345001200539_覃泳铭_工商管理_广西柳州医药股份有限公司供应链管理优化研究（开题报告）.docx",
+    "similarity_audit": {
+      "schema_version": 1,
+      "scope": "internal_project_similarity_only",
+      "notice": "内部重复风险，不等于知网、维普、万方或 AI 检测结果。",
+      "engine": "rapidfuzz",
+      "thresholds": {
+        "fuzzy_ratio": 92.0,
+        "shingle_overlap": 0.58
+      },
+      "audited_paragraph_count": 55,
+      "skipped_protected_or_short_count": 29,
+      "high_risk_count": 0,
+      "requires_rewrite_confirmation": false,
+      "passed": true,
+      "matches": []
+    },
+    "similarity_rewrite_confirmed": false
+  },
+  "material_manifest": {
+    "schema_version": 1,
+    "task_id": "",
+    "materials": [],
+    "conflicts": [],
+    "unclassified_paths": [],
+    "ready_for_final_build": false
+  },
+  "document_spec": {
+    "schema_version": 2,
+    "resolved": {
+      "page": {
+        "margins_cm": {
+          "top": 2.6,
+          "bottom": 2.6,
+          "left": 3.0,
+          "right": 3.0,
+          "header": 1.8,
+          "footer": 1.8
+        }
+      },
+      "body": {
+        "first_line_indent_cm": 0.74,
+        "line_spacing": 1.5,
+        "line_spacing_mode": "multiple"
+      },
+      "headings": {
+        "level_1": {
+          "font_size_pt": 18.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_2": {
+          "font_size_pt": 15.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": null
+        },
+        "level_3": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": "黑体"
+        },
+        "level_4": {
+          "font_size_pt": 12.0,
+          "bold": true,
+          "alignment": "left",
+          "font_east_asia": "楷体"
+        }
+      },
+      "page_number": {
+        "front_matter_enabled": true,
+        "body_enabled": true,
+        "body_start": 1
+      },
+      "toc": {
+        "require_auto_field": true,
+        "page_break_after": true
+      },
+      "document_type": "thesis"
+    },
+    "provenance": {
+      "page.margins_cm.top": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.bottom": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.left": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.right": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.header": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page.margins_cm.footer": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.first_line_indent_cm": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "body.line_spacing_mode": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_1.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_2.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_3.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_size_pt": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.bold": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.alignment": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "headings.level_4.font_east_asia": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.front_matter_enabled": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_enabled": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "page_number.body_start": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.require_auto_field": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "toc.page_break_after": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      },
+      "document_type": {
+        "scope": "school",
+        "source_id": "profile:guokai_guangxi_business_administration_undergrad",
+        "official": false,
+        "priority": 20
+      }
+    },
+    "reference_hints": {},
+    "conflicts": [],
+    "requires_confirmation": false,
+    "ready_for_final_build": true,
+    "profile_name": "guokai_guangxi_business_administration_undergrad",
+    "document_type": "thesis",
+    "layer_count": 1
+  },
+  "approvals": {},
+  "delivery_requirements": {},
+  "confirmation_policy": {
+    "formal_requested": false
+  },
+  "unresolved": {
+    "material_paths": [],
+    "rule_conflicts": [],
+    "confirmations_required": []
+  },
+  "formal_ready": false,
+  "ready_for_execution": true,
+  "compatibility_draft": true,
+  "task_package_hash": "8d03878c828b148801e27cd84644c1d4d9dc034f153094b8818276358537bf96"
+}
